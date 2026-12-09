@@ -76,14 +76,12 @@ const process = t.process.steps;
 >
   <DeskHero
     locale={locale}
-    deskId="study"
     crumb={t.crumb}
     title={t.hero.title}
     lede={t.hero.lede}
     qa={{ strong: t.qa.strong, rest: t.qa.rest }}
-    stepTotal={3}
-    enquiryHref="#apply"
     destLabel="Beijing"
+    purpose="study"
   />
 
   <!-- Programmes -->
@@ -258,8 +256,8 @@ const process = t.process.steps;
     display: block;
     aspect-ratio: 4 / 3;
     overflow: hidden;
-    border-radius: var(--radius-l);
-    background: var(--paper-sunken);
+    border-radius: var(--radius-card);
+    background: var(--color-paper-2);
   }
 
   .edu-photo :global(img) {
@@ -272,7 +270,7 @@ const process = t.process.steps;
   .edu-photo figcaption {
     margin-top: 0.7rem;
     font-size: 0.82rem;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   .prog-grid {
@@ -283,17 +281,17 @@ const process = t.process.steps;
 
   .prog-card {
     padding: 1.6rem 1.6rem 1.8rem;
-    transition: border-color 0.2s var(--ease-out);
+    transition: border-color 0.2s var(--ease-out-soft);
   }
 
   .prog-card:hover {
-    border-color: color-mix(in srgb, var(--ink) 30%, transparent);
+    border-color: color-mix(in srgb, var(--color-ink) 30%, transparent);
   }
 
   .prog-card svg {
     width: 2rem;
     height: 2rem;
-    color: var(--accent-text);
+    color: var(--color-blue);
   }
 
   .prog-card h3 {
@@ -304,7 +302,7 @@ const process = t.process.steps;
   .prog-card p {
     margin-top: 0.55rem;
     font-size: 0.92rem;
-    color: var(--ink-soft);
+    color: var(--color-ink-2);
     line-height: 1.6;
   }
 
@@ -330,12 +328,12 @@ const process = t.process.steps;
     top: 2.1rem;
     bottom: 0.3rem;
     width: 0;
-    border-left: 1px dotted color-mix(in srgb, var(--ink) 20%, transparent);
+    border-left: 1px dotted color-mix(in srgb, var(--color-ink) 20%, transparent);
   }
 
   .t-num {
     text-align: center;
-    color: var(--accent-text);
+    color: var(--color-blue);
     font-weight: 600;
     font-size: 0.9rem;
     line-height: 1.5;
@@ -350,12 +348,12 @@ const process = t.process.steps;
     font-size: 0.78rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   .t-body p:last-child {
     margin-top: 0.5rem;
-    color: var(--ink-soft);
+    color: var(--color-ink-2);
     line-height: 1.65;
     max-width: 58ch;
   }
@@ -371,12 +369,12 @@ const process = t.process.steps;
 
   .calc-teaser h2 {
     margin-top: 0.9rem;
-    font-size: var(--step-3);
+    font-size: clamp(1.5rem, 1.3rem + 0.95vw, 2.1rem);
   }
 
   .calc-teaser p {
     margin-top: 0.9rem;
-    color: var(--ink-soft);
+    color: var(--color-ink-2);
     line-height: 1.6;
     max-width: 52ch;
   }
@@ -394,12 +392,12 @@ const process = t.process.steps;
   .calc-stats .num {
     font-size: 2.2rem;
     font-weight: 600;
-    color: var(--accent-text);
+    color: var(--color-blue);
   }
 
   .calc-stats p:last-child {
     font-size: 0.82rem;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   /* Universities */
@@ -413,17 +411,17 @@ const process = t.process.steps;
     overflow: hidden;
     text-decoration: none;
     color: inherit;
-    transition: border-color 0.2s var(--ease-out);
+    transition: border-color 0.2s var(--ease-out-soft);
   }
 
   .uni-card:hover {
-    border-color: color-mix(in srgb, var(--ink) 30%, transparent);
+    border-color: color-mix(in srgb, var(--color-ink) 30%, transparent);
   }
 
   .uni-media {
     aspect-ratio: 16 / 9;
     overflow: hidden;
-    background: var(--paper-sunken);
+    background: var(--color-paper-2);
   }
 
   .uni-media :global(img) {
@@ -446,13 +444,13 @@ const process = t.process.steps;
     font-size: 0.76rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   .uni-body p:not(.uni-city) {
     margin-top: 0.5rem;
     font-size: 0.92rem;
-    color: var(--ink-soft);
+    color: var(--color-ink-2);
   }
 
   .uni-body .link {
@@ -478,9 +476,9 @@ const process = t.process.steps;
 
   .what-next li {
     padding: 1rem 1.2rem;
-    background: var(--paper-raised);
-    border: 1px solid var(--line);
-    border-radius: var(--radius-m);
+    background: var(--color-card);
+    border: 1px solid var(--color-line);
+    border-radius: 14px;
     font-size: 0.95rem;
     line-height: 1.55;
   }
@@ -512,14 +510,14 @@ const process = t.process.steps;
   }
 
   .visa-code {
-    font-size: var(--step-2);
+    font-size: clamp(1.25rem, 1.14rem + 0.55vw, 1.55rem);
     font-weight: 600;
-    color: var(--accent-text);
+    color: var(--color-blue);
   }
 
   .visa-dur {
     font-size: 0.78rem;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
     letter-spacing: 0.04em;
   }
 
@@ -531,7 +529,7 @@ const process = t.process.steps;
   .visa-card p {
     margin-top: 0.5rem;
     font-size: 0.9rem;
-    color: var(--ink-soft);
+    color: var(--color-ink-2);
     line-height: 1.6;
   }
 

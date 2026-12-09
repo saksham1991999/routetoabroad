@@ -1,22 +1,23 @@
 ---
 /**
- * Desk hero with the route-planner card (shared by StudyInChinaPage,
- * ChinaTravelPage and ChinaSourcingPage only). Page-local helper for the
- * three desk pages; not a site-wide primitive.
+ * Desk hero shared by StudyInChinaPage, ChinaTravelPage and ChinaSourcingPage.
+ * The right-hand card is the same RoutePlanner as the home page, with the
+ * desk's purpose preselected; the planner starts at the origin step and ends
+ * in the WhatsApp hand-off. Page-local helper, not a site-wide primitive.
  */
+import RoutePlanner from '../RoutePlanner.astro';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { uiFor } from '../../i18n/ui';
-import { PLANNER, PLANNER_COUNTRIES } from '../../i18n/pages/desk-planner';
+import { HOME } from '../../i18n/pages/home';
 
 interface Props {
   locale?: Locale;
-  deskId: string;
   crumb: string;
   title: string;
   lede: string;
   qa?: { strong: string; rest: string };
-  stepTotal: number;
-  enquiryHref: string;
+  /** Preselected planner purpose; the purpose step is skipped. */
+  purpose: 'study' | 'travel' | 'trade';
   originLabel?: string;
   destLabel?: string;
   showOrigin?: boolean;
@@ -24,25 +25,21 @@ interface Props {
 
 const {
   locale = DEFAULT_LOCALE,
-  deskId,
   crumb,
   title,
   lede,
   qa,
-  stepTotal,
-  enquiryHref,
+  purpose,
   originLabel = 'United States',
   destLabel = 'China',
   showOrigin = true,
 } = Astro.props;
 
-const p = PLANNER[locale];
 const ui = uiFor(locale);
-const searchId = `country-search-${deskId}`;
-const helpId = `country-search-help-${deskId}`;
+const plannerLabel = HOME[locale].planner.label;
 ---
 
-<section id="plan" class="desk-hero" aria-label={p.label}>
+<section id="plan" class="desk-hero" aria-label={plannerLabel}>
   <div class="wrap desk-hero-grid">
     <div class="desk-hero-main">
       <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -87,85 +84,7 @@ const helpId = `country-search-help-${deskId}`;
     </div>
 
     <div class="desk-hero-side">
-      <div class="card desk-planner" data-planner>
-        <div class="planner-head">
-          <span class="planner-title">{p.label}</span>
-          <span class="planner-step tnum" aria-live="polite">{p.step(1, stepTotal)}</span>
-        </div>
-        <div
-          class="planner-progress"
-          role="progressbar"
-          aria-valuemin="0"
-          aria-valuemax={stepTotal}
-          aria-valuenow="0"
-          aria-label={p.progressLabel}
-        >
-          <span style={`width: ${Math.round(100 / stepTotal)}%`}></span>
-        </div>
-
-        <fieldset class="planner-fieldset">
-          <legend class="planner-q">{p.question}</legend>
-          <p class="planner-hint">
-            {p.looksLike} <strong data-selected-label>{PLANNER_COUNTRIES[0]}</strong>{p.confirm}
-          </p>
-          <div class="planner-countries">
-            {PLANNER_COUNTRIES.map((c) => (
-              <button type="button" class="planner-country" aria-pressed={c === PLANNER_COUNTRIES[0]} data-country={c}>
-                <span>{c}</span>
-                <span class="planner-check" aria-hidden="true">✓</span>
-              </button>
-            ))}
-          </div>
-
-          <label class="planner-search-label" for={searchId}>{p.searchLabel}</label>
-          <div class="planner-search">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-              <path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13Z"></path>
-              <path d="M15.5 15.5 20 20"></path>
-            </svg>
-            <input
-              id={searchId}
-              type="search"
-              autocomplete="country-name"
-              placeholder={p.searchPlaceholder}
-              aria-describedby={helpId}
-              data-country-search
-            />
-          </div>
-          <p id={helpId} class="sr-only">{p.searchHelp}</p>
-          <p class="planner-empty caption" data-empty hidden>{p.noResults}</p>
-
-          <a class="btn btn-primary planner-cta" href={enquiryHref}>{p.cta}</a>
-        </fieldset>
-      </div>
+      <RoutePlanner locale={locale} initialPurpose={purpose} />
     </div>
   </div>
 </section>
-
-<script>
-  const planner = document.querySelector<HTMLElement>('[data-planner]');
-  if (planner) {
-    const buttons = Array.from(planner.querySelectorAll<HTMLButtonElement>('[data-country]'));
-    const label = planner.querySelector<HTMLElement>('[data-selected-label]');
-    const input = planner.querySelector<HTMLInputElement>('[data-country-search]');
-    const empty = planner.querySelector<HTMLElement>('[data-empty]');
-
-    buttons.forEach((button) => {
-      button.addEventListener('click', () => {
-        buttons.forEach((other) => other.setAttribute('aria-pressed', String(other === button)));
-        if (label) label.textContent = button.dataset.country ?? '';
-      });
-    });
-
-    input?.addEventListener('input', () => {
-      const query = input.value.trim().toLowerCase();
-      let shown = 0;
-      buttons.forEach((button) => {
-        const match = !query || (button.dataset.country ?? '').toLowerCase().includes(query);
-        button.hidden = !match;
-        if (match) shown += 1;
-      });
-      if (empty) empty.hidden = shown > 0;
-    });
-  }
-</script>
