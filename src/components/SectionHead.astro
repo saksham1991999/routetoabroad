@@ -30,13 +30,12 @@ const { eyebrow, title, lede, center = false, index, action } = Astro.props;
     </div>
   )}
   <h2 set:html={title} />
-  {lede && <p class="lede">{lede}</p>}
+  {lede && <p class="lead">{lede}</p>}
 </div>
 
 <style>
   .section-head h2 {
     font-size: clamp(1.9rem, 4.4vw, 3.25rem);
-    font-weight: 500;
     letter-spacing: -0.03em;
     line-height: 1.02;
   }
@@ -53,7 +52,7 @@ const { eyebrow, title, lede, center = false, index, action } = Astro.props;
     font-size: 0.66rem;
     letter-spacing: 0.07em;
     text-transform: uppercase;
-    color: var(--accent-text);
+    color: var(--color-blue);
     text-decoration: none;
     /* ~44px tap target; negative margin cancels the padding so the hairline
        rail keeps its exact height and the action label its exact position. */
@@ -62,7 +61,7 @@ const { eyebrow, title, lede, center = false, index, action } = Astro.props;
   }
 
   .sh-action span {
-    transition: transform 0.25s var(--ease-out);
+    transition: transform 0.25s var(--ease-out-soft);
   }
 
   .sh-action:hover span {

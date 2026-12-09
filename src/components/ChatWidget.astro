@@ -93,6 +93,19 @@ const ui = uiFor(locale);
     gap: 0.75rem;
   }
 
+  /* The fixed mobile action bar owns the bottom edge below 768px: lift the
+     chat FAB above it and drop the WhatsApp pill (the bar carries WhatsApp). */
+  @media (max-width: 767px) {
+    .chat-root {
+      bottom: calc(86px + env(safe-area-inset-bottom) + 0.75rem);
+      right: 0.75rem;
+    }
+
+    .wa-fab {
+      display: none;
+    }
+  }
+
   /* The mobile menu owns the screen — never float over it */
   body:has(.mobile-menu:not([hidden])) .chat-root {
     opacity: 0;
@@ -111,22 +124,22 @@ const ui = uiFor(locale);
     display: inline-flex;
     align-items: center;
     gap: 0.45rem;
-    background: var(--paper-raised);
-    color: var(--ink);
-    border: 1px solid color-mix(in srgb, var(--ink) 16%, transparent);
+    background: var(--color-card);
+    color: var(--color-ink);
+    border: 1px solid color-mix(in srgb, var(--color-ink) 16%, transparent);
     border-radius: 999px;
     padding: 0.72rem 1.05rem;
     font-weight: 500;
     font-size: 0.85rem;
     text-decoration: none;
     box-shadow: var(--shadow-fab);
-    transition: transform 0.25s var(--ease-out), border-color 0.2s;
+    transition: transform 0.25s var(--ease-out-soft), border-color 0.2s;
   }
 
   .wa-fab:hover {
     transform: translateY(-2px);
-    border-color: var(--accent);
-    color: var(--accent-text);
+    border-color: var(--color-blue);
+    color: var(--color-blue);
   }
 
   .wa-fab svg {
@@ -148,29 +161,23 @@ const ui = uiFor(locale);
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    background: var(--accent-surface);
-    color: var(--on-accent);
+    background: var(--color-blue);
+    color: var(--color-white);
     border-radius: 999px;
     padding: 0.8rem 1.3rem;
     font-weight: 500;
     font-size: 0.9rem;
     box-shadow: var(--shadow-fab);
-    transition: transform 0.25s var(--ease-out), background 0.2s, box-shadow 0.25s var(--ease-out);
+    transition: transform 0.25s var(--ease-out-soft), background 0.2s, box-shadow 0.25s var(--ease-out-soft);
   }
 
   .chat-fab:hover {
-    background: var(--accent-btn-hover);
+    background: var(--color-blue-deep);
     transform: translateY(-2px);
     box-shadow: 0 4px 24px rgba(33, 66, 230, 0.4);
   }
 
-  html[data-theme='dark'] .chat-fab {
-    color: var(--on-accent);
-  }
 
-  html[data-theme='dark'] .chat-fab:hover {
-    background: var(--accent-strong);
-  }
 
   .chat-fab svg {
     width: 1.2rem;
@@ -183,7 +190,7 @@ const ui = uiFor(locale);
     position: absolute;
     inset: -3px;
     border-radius: 999px;
-    border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+    border: 1px solid color-mix(in srgb, var(--color-blue) 55%, transparent);
     animation: fab-pulse 2.6s ease-out infinite;
     pointer-events: none;
   }
@@ -214,16 +221,16 @@ const ui = uiFor(locale);
   .chat-panel {
     width: min(24rem, calc(100vw - 2rem));
     height: min(30rem, calc(100dvh - 7rem));
-    background: var(--paper-raised);
-    border: 1px solid color-mix(in srgb, var(--ink) 10%, transparent);
-    border-radius: var(--radius-l);
+    background: var(--color-card);
+    border: 1px solid color-mix(in srgb, var(--color-ink) 10%, transparent);
+    border-radius: var(--radius-card);
     box-shadow: var(--shadow-pop);
     display: flex;
     flex-direction: column;
     overflow: hidden;
     opacity: 1;
     transform: translateY(0) scale(1);
-    transition: opacity 0.3s var(--ease-out), transform 0.3s var(--ease-out);
+    transition: opacity 0.3s var(--ease-out-soft), transform 0.3s var(--ease-out-soft);
     transform-origin: bottom right;
   }
 
@@ -252,8 +259,8 @@ const ui = uiFor(locale);
     align-items: center;
     justify-content: space-between;
     padding: 0.85rem 1.1rem;
-    border-bottom: 1px solid var(--line);
-    background: var(--paper);
+    border-bottom: 1px solid var(--color-line);
+    background: var(--color-paper);
   }
 
   .chat-id {
@@ -267,21 +274,21 @@ const ui = uiFor(locale);
     width: 0.5rem;
     height: 0.5rem;
     border-radius: 999px;
-    background: var(--ok);
-    box-shadow: 0 0 0 3px color-mix(in srgb, var(--ok) 18%, transparent);
+    background: var(--color-ok-ink);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-ok-ink) 18%, transparent);
   }
 
   .chat-head strong {
     display: block;
     font-size: 0.95rem;
     font-weight: 500;
-    color: var(--ink);
+    color: var(--color-ink);
   }
 
   .chat-head span {
     display: block;
     font-size: 0.75rem;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   .chat-head-actions {
@@ -297,14 +304,14 @@ const ui = uiFor(locale);
     width: 2rem;
     height: 2rem;
     border-radius: 999px;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
     transition: color 0.15s, background-color 0.15s;
   }
 
   .chat-close:hover,
   .chat-reset:hover {
-    color: var(--ink);
-    background: color-mix(in srgb, var(--ink) 6%, transparent);
+    color: var(--color-ink);
+    background: color-mix(in srgb, var(--color-ink) 6%, transparent);
   }
 
   .chat-reset[hidden] {
@@ -314,7 +321,7 @@ const ui = uiFor(locale);
   /* Suggested prompts — shown until the first turn */
   .chat-suggestions {
     padding: 0.25rem 0.9rem 0.75rem;
-    border-top: 1px solid var(--line);
+    border-top: 1px solid var(--color-line);
   }
 
   .chat-suggestions[hidden] {
@@ -327,7 +334,7 @@ const ui = uiFor(locale);
     font-size: 0.58rem;
     letter-spacing: 0.1em;
     text-transform: uppercase;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   .chat-sug-row {
@@ -338,20 +345,20 @@ const ui = uiFor(locale);
 
   .chat-sug-row button {
     padding: 0.55rem 0.85rem;
-    border: 1px solid var(--line-strong);
+    border: 1px solid var(--color-stone);
     border-radius: 999px;
     font-size: 0.76rem;
     line-height: 1.2;
-    color: var(--ink-soft);
-    background: var(--paper-raised);
+    color: var(--color-ink-2);
+    background: var(--color-card);
     text-align: start;
     transition: border-color 0.15s, color 0.15s, background 0.15s;
   }
 
   .chat-sug-row button:hover {
-    border-color: var(--ink);
-    color: var(--ink);
-    background: var(--paper);
+    border-color: var(--color-ink);
+    color: var(--color-ink);
+    background: var(--color-paper);
   }
 
   .chat-log {
@@ -367,24 +374,24 @@ const ui = uiFor(locale);
     display: flex;
     gap: 0.5rem;
     padding: 0.75rem;
-    border-top: 1px solid var(--line);
+    border-top: 1px solid var(--color-line);
   }
 
   .chat-form input {
     flex: 1;
     min-width: 0;
-    border: 1px solid color-mix(in srgb, var(--ink) 10%, transparent);
+    border: 1px solid color-mix(in srgb, var(--color-ink) 10%, transparent);
     border-radius: 999px;
     padding: 0.55rem 1rem;
     font-size: 0.92rem;
-    background: var(--paper-raised);
-    color: var(--ink);
+    background: var(--color-card);
+    color: var(--color-ink);
     transition: border-color 0.2s;
   }
 
   .chat-form input:focus {
     outline: none;
-    border-color: var(--accent);
+    border-color: var(--color-blue);
     box-shadow: var(--glow-accent);
   }
 
@@ -393,28 +400,22 @@ const ui = uiFor(locale);
     width: 2.4rem;
     height: 2.4rem;
     border-radius: 999px;
-    background: var(--accent-surface);
-    color: var(--on-accent);
+    background: var(--color-blue);
+    color: var(--color-white);
     display: grid;
     place-items: center;
-    transition: background 0.2s, transform 0.2s var(--ease-out), opacity 0.2s;
+    transition: background 0.2s, transform 0.2s var(--ease-out-soft), opacity 0.2s;
   }
 
   .chat-send:hover {
-    background: var(--accent-btn-hover);
+    background: var(--color-blue-deep);
   }
 
   .chat-send:active {
     transform: scale(0.94);
   }
 
-  html[data-theme='dark'] .chat-send {
-    color: var(--on-accent);
-  }
 
-  html[data-theme='dark'] .chat-send:hover {
-    background: var(--accent-strong);
-  }
 
   .chat-send:disabled {
     opacity: 0.5;
@@ -454,12 +455,12 @@ const ui = uiFor(locale);
   .chat-msg {
     max-width: 85%;
     padding: 0.65rem 0.95rem;
-    border-radius: var(--radius-m);
+    border-radius: 14px;
     font-size: 0.92rem;
     line-height: 1.55;
     white-space: pre-wrap;
     word-wrap: break-word;
-    animation: chat-in 0.3s var(--ease-out);
+    animation: chat-in 0.3s var(--ease-out-soft);
   }
 
   @keyframes chat-in {
@@ -482,20 +483,20 @@ const ui = uiFor(locale);
   .chat-msg.user {
     justify-self: end;
     background: #0B1533;
-    color: var(--on-accent);
+    color: var(--color-white);
     border-bottom-right-radius: 4px;
   }
 
   .chat-msg.bot {
     justify-self: start;
-    background: var(--paper-sunken);
-    color: var(--ink);
+    background: var(--color-paper-2);
+    color: var(--color-ink);
     border-bottom-left-radius: 4px;
   }
 
   .chat-msg.error {
-    background: color-mix(in srgb, var(--err) 8%, var(--paper-sunken));
-    color: var(--err);
+    background: color-mix(in srgb, var(--color-err-ink) 8%, var(--color-paper-2));
+    color: var(--color-err-ink);
   }
 
   /* Inline retry affordance on failed replies — the retry button is created
@@ -504,7 +505,7 @@ const ui = uiFor(locale);
     margin-top: 0.4rem;
     font-size: 0.8rem;
     font-weight: 500;
-    color: var(--accent-text);
+    color: var(--color-blue);
     text-decoration: underline;
     text-underline-offset: 3px;
   }

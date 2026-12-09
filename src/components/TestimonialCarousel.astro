@@ -13,15 +13,15 @@ const testimonials = TESTIMONIALS[locale];
 ---
 
 <section class="testimonials section" aria-label={ui.sectionAria}>
-  <div class="container">
+  <div class="wrap">
     <div class="section-head section-head--center" data-reveal>
       <p class="eyebrow">{ui.eyebrow}</p>
       <h2>{ui.heading}</h2>
-      <p class="lede">{ui.lede}</p>
+      <p class="lead">{ui.lede}</p>
     </div>
   </div>
 
-  <div class="container carousel-shell" data-reveal>
+  <div class="wrap carousel-shell" data-reveal>
     <div class="carousel" id="testimonial-carousel" tabindex="0" aria-label={ui.carouselAria}>
       {testimonials.map((t) => (
         <figure class="t-card">
@@ -48,8 +48,8 @@ const testimonials = TESTIMONIALS[locale];
 
 <style>
   .testimonials {
-    background: var(--paper);
-    border-block: 1px solid var(--line);
+    background: var(--color-paper);
+    border-block: 1px solid var(--color-line);
   }
 
   .carousel-shell {
@@ -61,7 +61,7 @@ const testimonials = TESTIMONIALS[locale];
     overflow-x: auto;
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
-    border-radius: var(--radius-l);
+    border-radius: var(--radius-card);
   }
 
   .carousel::-webkit-scrollbar {
@@ -71,9 +71,9 @@ const testimonials = TESTIMONIALS[locale];
   .t-card {
     flex: 0 0 100%;
     scroll-snap-align: center;
-    background: var(--paper-raised);
-    border: 1px solid color-mix(in srgb, var(--ink) 10%, transparent);
-    border-radius: var(--radius-l);
+    background: var(--color-card);
+    border: 1px solid color-mix(in srgb, var(--color-ink) 10%, transparent);
+    border-radius: var(--radius-card);
     box-shadow: none;
     padding: clamp(1.75rem, 4vw, 3rem);
     margin: 0;
@@ -84,7 +84,7 @@ const testimonials = TESTIMONIALS[locale];
     font-weight: 500;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: var(--accent-text);
+    color: var(--color-blue);
   }
 
   blockquote {
@@ -93,7 +93,7 @@ const testimonials = TESTIMONIALS[locale];
     line-height: 1.35;
     font-weight: 500;
     letter-spacing: -0.015em;
-    color: var(--ink);
+    color: var(--color-ink);
   }
 
   figcaption {
@@ -109,8 +109,8 @@ const testimonials = TESTIMONIALS[locale];
     width: 2.5rem; /* 40px */
     height: 2.5rem;
     border-radius: 999px;
-    border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
-    color: var(--accent-text);
+    border: 1px solid color-mix(in srgb, var(--color-blue) 40%, transparent);
+    color: var(--color-blue);
     background: transparent;
     font-weight: 500;
     font-size: 0.85rem;
@@ -120,14 +120,14 @@ const testimonials = TESTIMONIALS[locale];
     display: block;
     font-size: 0.95rem;
     font-weight: 500;
-    color: var(--ink);
+    color: var(--color-ink);
   }
 
   figcaption em {
     display: block;
     font-style: normal;
     font-size: 0.8125rem;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
     margin-top: 0.15rem;
   }
 
@@ -143,8 +143,8 @@ const testimonials = TESTIMONIALS[locale];
     width: 2.75rem;
     height: 2.75rem;
     border-radius: 999px;
-    border: 1px solid var(--line-strong);
-    color: var(--ink-label);
+    border: 1px solid var(--color-stone);
+    color: var(--color-ink-3);
     font-size: 1rem;
     transition: border-color 0.15s, color 0.15s;
   }
@@ -154,8 +154,8 @@ const testimonials = TESTIMONIALS[locale];
   }
 
   .c-btn:hover {
-    border-color: color-mix(in srgb, var(--ink) 45%, transparent);
-    color: var(--ink);
+    border-color: color-mix(in srgb, var(--color-ink) 45%, transparent);
+    color: var(--color-ink);
   }
 
   .c-dots {
@@ -174,7 +174,7 @@ const testimonials = TESTIMONIALS[locale];
     width: 0.5rem;
     height: 0.5rem;
     border-radius: 999px;
-    background: var(--line-strong);
+    background: var(--color-stone);
     transition: background 0.2s, transform 0.2s;
     padding: 0;
   }
@@ -188,7 +188,7 @@ const testimonials = TESTIMONIALS[locale];
   }
 
   .c-dot[aria-current='true'] {
-    background: var(--accent);
+    background: var(--color-blue);
     transform: scale(1.25);
   }
 </style>
