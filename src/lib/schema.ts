@@ -36,7 +36,7 @@ export function organizationSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    '@id': `${SITE.url}/#organization`,
+    '@id': `${SITE.url}/#org`,
     name: SITE.name,
     legalName: SITE.legalName,
     url: SITE.url,
@@ -77,15 +77,59 @@ export function websiteSchema() {
     url: SITE.url,
     name: SITE.name,
     description: SITE.description,
-    publisher: { '@id': `${SITE.url}/#organization` },
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: {
-        '@type': 'EntryPoint',
-        urlTemplate: `${SITE.url}/blog?q={search_term_string}`,
-      },
-      'query-input': 'required name=search_term_string',
-    },
+    publisher: { '@id': `${SITE.url}/#org` },
+    inLanguage: ['en', 'zh', 'fr', 'ar', 'es', 'de', 'ja', 'pt', 'hi'],
+  };
+}
+
+/**
+ * ProfessionalService subtype of the Organization. Same addresses and contact
+ * details as the parent, scoped to advisory and execution work.
+ */
+export function professionalServiceSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ProfessionalService',
+    '@id': `${SITE.url}/#professional-service`,
+    name: SITE.name,
+    legalName: SITE.legalName,
+    url: SITE.url,
+    telephone: SITE.phoneIndia,
+    email: SITE.email,
+    areaServed: 'Worldwide',
+    address: [SITE.registeredOffice, ...SITE.offices].map((o) => ({
+      '@type': 'PostalAddress',
+      streetAddress: o.street,
+      addressLocality: o.city,
+      addressRegion: o.region,
+      postalCode: o.postal,
+      addressCountry: o.country,
+    })),
+    parentOrganization: { '@id': `${SITE.url}/#org` },
+  };
+}
+
+/** EducationalOrganization subtype, used by the Study in China desk. */
+export function educationalOrganizationSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'EducationalOrganization',
+    '@id': `${SITE.url}/#educational-organization`,
+    name: SITE.name,
+    legalName: SITE.legalName,
+    url: SITE.url,
+    telephone: SITE.phoneIndia,
+    email: SITE.email,
+    areaServed: 'Worldwide',
+    address: [SITE.registeredOffice, ...SITE.offices].map((o) => ({
+      '@type': 'PostalAddress',
+      streetAddress: o.street,
+      addressLocality: o.city,
+      addressRegion: o.region,
+      postalCode: o.postal,
+      addressCountry: o.country,
+    })),
+    parentOrganization: { '@id': `${SITE.url}/#org` },
   };
 }
 
@@ -101,7 +145,7 @@ export function localBusinessSchema(officeIndex: number) {
     '@type': 'LocalBusiness',
     '@id': `${SITE.url}/#office-${o.id}`,
     name: `${SITE.name} — ${o.city}`,
-    parentOrganization: { '@id': `${SITE.url}/#organization` },
+    parentOrganization: { '@id': `${SITE.url}/#org` },
     url: SITE.url,
     email: SITE.email,
     ...(telephone ? { telephone } : {}),
@@ -225,7 +269,7 @@ export function serviceSchema(opts: {
     url: absUrl(opts.url),
     serviceType: opts.serviceType,
     areaServed: opts.areaServed ?? ['IN', 'CN'],
-    provider: { '@id': `${SITE.url}/#organization` },
+    provider: { '@id': `${SITE.url}/#org` },
   };
 }
 
@@ -255,7 +299,7 @@ export function articleSchema(opts: {
       name: opts.authorName,
       ...(opts.authorUrl ? { url: opts.authorUrl } : {}),
     },
-    publisher: { '@id': `${SITE.url}/#organization` },
+    publisher: { '@id': `${SITE.url}/#org` },
     mainEntityOfPage: { '@type': 'WebPage', '@id': absUrl(opts.url) },
     ...(opts.section ? { articleSection: opts.section } : {}),
   };
@@ -273,7 +317,7 @@ export function personSchema(opts: {
     '@type': 'Person',
     name: opts.name,
     jobTitle: opts.jobTitle,
-    worksFor: { '@id': `${SITE.url}/#organization` },
+    worksFor: { '@id': `${SITE.url}/#org` },
     ...(opts.url ? { url: opts.url } : {}),
     ...(opts.sameAs ? { sameAs: opts.sameAs } : {}),
     ...(opts.description ? { description: opts.description } : {}),
@@ -288,7 +332,7 @@ export function reviewSchema(reviews: {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    '@id': `${SITE.url}/#organization`,
+    '@id': `${SITE.url}/#org`,
     name: SITE.name,
     url: SITE.url,
     logo: `${SITE.url}/icon-512.png?v=2`,
@@ -311,7 +355,7 @@ export function definedTermSchemas(terms: { term: string; definition: string }[]
     description: t.definition,
     inDefinedTermSet: {
       '@type': 'DefinedTermSet',
-      name: 'RouteToAbroad Glossary — East Asia education, travel and trade terms',
+      name: 'RouteToAbroad Glossary — China education, travel and trade terms',
       url: `${SITE.url}/glossary`,
     },
   }));
@@ -334,7 +378,7 @@ export function speakableSchema(opts: { url: string; cssSelector?: string[] }) {
 /** GEO/SEO OfferCatalog for China-to-World sourcing categories & SKUs. */
 export function tradeOfferCatalogSchema(
   items: { name: string; sku: string; category: string; description: string }[],
-  url = '/trade'
+  url = '/china-sourcing'
 ) {
   return {
     '@context': 'https://schema.org',

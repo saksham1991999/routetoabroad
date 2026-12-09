@@ -5,7 +5,7 @@
  * so a visitor's progress survives switching language.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../PageHero.astro';
+import '../../styles/tools.css';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { CHECKLIST_STRINGS } from '../../i18n/tools/document-checklist';
 
@@ -26,19 +26,28 @@ const t = CHECKLIST_STRINGS[locale];
     { name: t.crumb, url: translatePath('/tools/document-checklist', locale) },
   ]}
 >
-  <PageHero
-    eyebrow={t.hero.eyebrow}
-    title={t.hero.title}
-    lede={t.hero.lede}
-    crumbs={[
-      { name: t.toolsCrumb, url: translatePath('/tools', locale) },
-      { name: t.crumb, url: translatePath('/tools/document-checklist', locale) },
-    ]}
-  />
+  <main id="main" class="tool-page">
+    <section class="section tool-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href={translatePath('/', locale)}>Home</a>
+          <span aria-hidden="true">/</span>
+          <a href={translatePath('/tools', locale)}>{t.toolsCrumb}</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{t.crumb}</span>
+        </nav>
+        <p class="eyebrow">{t.hero.eyebrow}</p>
+        <h1 class="h-display">{t.hero.title}</h1>
+        <p class="lead">{t.hero.lede}</p>
+      </div>
+    </section>
 
-  <section class="section">
-    <div class="container-text">
-      <div class="calc card card-pad" id="cl-card" data-i18n={JSON.stringify(t.script)}>
+    <section class="section">
+    <div class="wrap">
+      <div class="tool-layout">
+      <div class="card tool-form-card" id="cl-card" data-i18n={JSON.stringify(t.script)}>
+        <h2 class="h-card">{t.hero.title}</h2>
+        <p class="tool-form-sub">{t.hero.lede}</p>
         <div class="calc-form" id="cl-form">
           <div class="cl-row">
             <div class="field">
@@ -85,6 +94,9 @@ const t = CHECKLIST_STRINGS[locale];
           <button type="button" class="btn btn-primary" id="cl-go">{t.generate}</button>
         </div>
 
+      </div>
+
+      <div class="card tool-result-card">
         <div class="cl-result" id="cl-result" hidden aria-live="polite">
           <div class="cl-head">
             <div class="cl-progress-wrap">
@@ -102,8 +114,10 @@ const t = CHECKLIST_STRINGS[locale];
           </p>
         </div>
       </div>
+      </div>
     </div>
-  </section>
+    </section>
+  </main>
 </BaseLayout>
 
 

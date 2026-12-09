@@ -5,7 +5,7 @@
  * script reads its strings from data-i18n and formats USD with Intl.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../PageHero.astro';
+import '../../styles/tools.css';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { TRADE_COST_STRINGS } from '../../i18n/tools/trade-cost-calculator';
 
@@ -26,19 +26,28 @@ const t = TRADE_COST_STRINGS[locale];
     { name: t.crumb, url: translatePath('/tools/trade-cost-calculator', locale) },
   ]}
 >
-  <PageHero
-    eyebrow={t.hero.eyebrow}
-    title={t.hero.title}
-    lede={t.hero.lede}
-    crumbs={[
-      { name: t.toolsCrumb, url: translatePath('/tools', locale) },
-      { name: t.crumb, url: translatePath('/tools/trade-cost-calculator', locale) },
-    ]}
-  />
+  <main id="main" class="tool-page">
+    <section class="section tool-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href={translatePath('/', locale)}>Home</a>
+          <span aria-hidden="true">/</span>
+          <a href={translatePath('/tools', locale)}>{t.toolsCrumb}</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{t.crumb}</span>
+        </nav>
+        <p class="eyebrow">{t.hero.eyebrow}</p>
+        <h1 class="h-display">{t.hero.title}</h1>
+        <p class="lead">{t.hero.lede}</p>
+      </div>
+    </section>
 
-  <section class="section">
-    <div class="container-text">
-      <div class="calc card card-pad" id="tcalc-root" data-i18n={JSON.stringify(t.script)}>
+    <section class="section">
+    <div class="wrap">
+      <div class="tool-layout">
+      <div class="card tool-form-card" id="tcalc-root" data-i18n={JSON.stringify(t.script)}>
+        <h2 class="h-card">{t.hero.title}</h2>
+        <p class="tool-form-sub">{t.hero.lede}</p>
         <div class="calc-form" id="tcalc-form">
           <div class="calc-row">
             <div class="field">
@@ -107,17 +116,22 @@ const t = TRADE_COST_STRINGS[locale];
           </div>
         </div>
 
-        <div class="calc-result" id="tcalc-result" hidden aria-live="polite"></div>
       </div>
 
-      <div class="quick-answer calc-note" data-reveal>
+      <div class="card tool-result-card">
+        <div class="calc-result" id="tcalc-result" hidden aria-live="polite"></div>
+      </div>
+      </div>
+
+      <div class="quick-answer tool-note" data-reveal>
         <p class="qa-label">{t.included.label}</p>
         <p>
           {t.included.before} <strong>{t.included.bold}</strong> {t.included.after}
         </p>
       </div>
     </div>
-  </section>
+    </section>
+  </main>
 </BaseLayout>
 
 <style is:global>

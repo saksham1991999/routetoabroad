@@ -7,9 +7,9 @@
 export const SITE = {
   name: 'RouteToAbroad',
   legalName: 'RouteToAbroad Consulting',
-  title: 'RouteToAbroad — Study in China, Travel & Trade Across Borders',
+  title: 'RouteToAbroad — Study in China, China Travel & China Sourcing',
   description:
-    'Education, tourism and trade from all countries to China and East Asia. RouteToAbroad places international students in Chinese universities, designs private and group journeys across China and Japan, and runs global-to-China sourcing and trade operations.',
+    'Your route to China from anywhere in the world. RouteToAbroad places international students in Chinese universities, designs private and group journeys across China, and runs worldwide-to-China sourcing and trade operations from one accountable team.',
   url: 'https://routetoabroad.com',
   email: 'info@routetoabroad.com',
   phoneIndia: '+91 96330 61109',

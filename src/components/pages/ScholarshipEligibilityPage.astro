@@ -5,7 +5,7 @@
  * script through the data-i18n attribute.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../PageHero.astro';
+import '../../styles/tools.css';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { SCHOLARSHIP_STRINGS } from '../../i18n/tools/scholarship-eligibility';
 
@@ -26,19 +26,28 @@ const t = SCHOLARSHIP_STRINGS[locale];
     { name: t.crumb, url: translatePath('/tools/scholarship-eligibility', locale) },
   ]}
 >
-  <PageHero
-    eyebrow={t.hero.eyebrow}
-    title={t.hero.title}
-    lede={t.hero.lede}
-    crumbs={[
-      { name: t.toolsCrumb, url: translatePath('/tools', locale) },
-      { name: t.crumb, url: translatePath('/tools/scholarship-eligibility', locale) },
-    ]}
-  />
+  <main id="main" class="tool-page">
+    <section class="section tool-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href={translatePath('/', locale)}>Home</a>
+          <span aria-hidden="true">/</span>
+          <a href={translatePath('/tools', locale)}>{t.toolsCrumb}</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{t.crumb}</span>
+        </nav>
+        <p class="eyebrow">{t.hero.eyebrow}</p>
+        <h1 class="h-display">{t.hero.title}</h1>
+        <p class="lead">{t.hero.lede}</p>
+      </div>
+    </section>
 
-  <section class="section">
-    <div class="container-text">
-      <div class="calc card card-pad" id="sch-root" data-i18n={JSON.stringify(t.script)}>
+    <section class="section">
+    <div class="wrap">
+      <div class="tool-layout">
+      <div class="card tool-form-card" id="sch-root" data-i18n={JSON.stringify(t.script)}>
+        <h2 class="h-card">{t.hero.title}</h2>
+        <p class="tool-form-sub">{t.hero.lede}</p>
         <div class="calc-form" id="sch-form">
           <div class="field">
             <label for="sch-level">{t.labels.level}</label>
@@ -72,11 +81,14 @@ const t = SCHOLARSHIP_STRINGS[locale];
           </p>
           <button type="button" class="btn btn-primary" id="sch-go">{t.go}</button>
         </div>
-
-        <div class="calc-result" id="sch-result" hidden aria-live="polite"></div>
       </div>
 
-      <div class="calc-note" data-reveal>
+      <div class="card tool-result-card">
+        <div class="calc-result" id="sch-result" hidden aria-live="polite"></div>
+      </div>
+      </div>
+
+      <div class="tool-note" data-reveal>
         <div class="quick-answer">
           <p class="qa-label">{t.how.label}</p>
           <p>
@@ -85,7 +97,8 @@ const t = SCHOLARSHIP_STRINGS[locale];
         </div>
       </div>
     </div>
-  </section>
+    </section>
+  </main>
 </BaseLayout>
 
 
