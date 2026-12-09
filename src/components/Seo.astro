@@ -8,10 +8,10 @@ interface Props {
   title: string;
   description: string;
   /**
-   * Path beginning with /, e.g. /education. For a localized page, pass
+   * Path beginning with /, e.g. /study-in-china. For a localized page, pass
    * EITHER the unprefixed English path with the `locale` prop
-   * (path="/education" + locale="zh"), OR the localized path
-   * (path="/zh/education" + locale="zh"). Both produce the same, correct
+   * (path="/study-in-china" + locale="zh"), OR the localized path
+   * (path="/zh/study-in-china" + locale="zh"). Both produce the same, correct
    * self-canonical and hreflang output — prefixed values are stripped first.
    */
   path: string;
@@ -41,7 +41,7 @@ const {
 } = Astro.props;
 
 // The English canonical path for this page. Locale-prefixed callers pass
-// e.g. path="/zh/education" + locale="zh"; strip the locale segment so every
+// e.g. path="/zh/study-in-china" + locale="zh"; strip the locale segment so every
 // URL computation (canonical, hreflang, og:url) is derived from one source.
 const englishPath = stripLocalePrefix(path);
 // i18n: when this page is a localized copy, the canonical points at the

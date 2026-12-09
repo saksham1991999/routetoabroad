@@ -65,15 +65,6 @@ export async function universityPaths(locale: Locale = DEFAULT_LOCALE) {
   return entries.map((u) => ({ params: { slug: entrySlug(u) }, props: { university: u } }));
 }
 
-export async function countryPaths(locale: Locale = DEFAULT_LOCALE) {
-  const entries = withoutRemoved(
-    localizedEntries(await getCollection('countries'), locale),
-    'countries',
-    entrySlug
-  );
-  return entries.map((c) => ({ params: { slug: entrySlug(c) }, props: { country: c } }));
-}
-
 export function comparePaths() {
   // Slugs are identical across locales; the en set is the slug source of truth.
   return COMPARISONS.en
