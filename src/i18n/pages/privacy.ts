@@ -44,7 +44,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
     sections: {
       collect: {
         h: '1. What we collect',
-        p: 'When you submit an enquiry or form on this site, we collect the fields you fill in — typically your name, email, phone number, and the message or programme details you share. We use them only to respond to your enquiry and, if you proceed, to run your file.',
+        p: 'When you submit an enquiry or form on this site, we collect the fields you fill in — typically your name, email, phone number, and the message or programme details you share. We use them only to respond to your enquiry and, if you proceed, to run your file. We are Route to Abroad LLC, a Wyoming limited liability company.',
       },
       never: {
         h: '2. What we never do',
@@ -52,7 +52,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
       },
       storage: {
         h: '3. Functional storage',
-        p: 'A few small pieces of state live in your browser’s local storage: your light/dark theme preference, your saved progress on the document checklist tool, the values you enter into the cost calculator, fit check and timeline planner, your conversation with the AI assistant, and a flag that remembers you have already seen the homepage intro. None of it leaves your device.',
+        p: 'A few small pieces of state live in your browser’s local storage: your saved progress on the document checklist tool, the values you enter into the cost calculator, fit check and timeline planner, your conversation with the AI assistant, and a flag that remembers you have already seen the homepage intro. None of it leaves your device.',
       },
       forms: {
         h: '4. Form processing',
@@ -89,7 +89,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
     sections: {
       collect: {
         h: '1. 我们收集什么',
-        p: '当你在本站提交咨询或表单时，我们会收集你填写的字段——通常是姓名、邮箱、电话号码，以及你分享的留言或课程信息。我们只将其用于回复你的咨询，以及在你推进之后为你办理申请。',
+        p: '当你在本站提交咨询或表单时，我们会收集你填写的字段——通常是姓名、邮箱、电话号码，以及你分享的留言或课程信息。我们只将其用于回复你的咨询，以及在你推进之后为你办理申请。我们是 Route to Abroad LLC，一家怀俄明州有限责任公司。',
       },
       never: {
         h: '2. 我们绝不做什么',
@@ -97,7 +97,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
       },
       storage: {
         h: '3. 功能性存储',
-        p: '你的浏览器本地存储中有几小段状态：你的明暗主题偏好、你在文件清单工具中的保存进度、你在费用计算器 / 适配检查 / 时间线规划中输入的数值、你与 AI 助手的对话，以及记录你是否看过首页开场动画的标记。它们都不会离开你的设备。',
+        p: '你的浏览器本地存储中有几小段状态：你在文件清单工具中的保存进度、你在费用计算器 / 适配检查 / 时间线规划中输入的数值、你与 AI 助手的对话，以及记录你是否看过首页开场动画的标记。它们都不会离开你的设备。',
       },
       forms: {
         h: '4. 表单处理',
@@ -135,7 +135,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
     sections: {
       collect: {
         h: '1. Ce que nous collectons',
-        p: 'Lorsque vous envoyez une demande via ce site, nous collectons les champs que vous remplissez — généralement votre nom, e-mail, numéro de téléphone, et le message ou les détails de programme que vous partagez. Nous ne les utilisons que pour répondre à votre demande et, si vous poursuivez, pour instruire votre dossier.',
+        p: 'Lorsque vous envoyez une demande via ce site, nous collectons les champs que vous remplissez — généralement votre nom, e-mail, numéro de téléphone, et le message ou les détails de programme que vous partagez. Nous ne les utilisons que pour répondre à votre demande et, si vous poursuivez, pour instruire votre dossier. Nous sommes Route to Abroad LLC, une société à responsabilité limitée du Wyoming.',
       },
       never: {
         h: '2. Ce que nous ne faisons jamais',
@@ -143,7 +143,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
       },
       storage: {
         h: '3. Stockage fonctionnel',
-        p: 'Quelques petites données vivent dans le stockage local de votre navigateur : votre préférence de thème clair/sombre, votre progression sauvegardée sur la liste de documents, les valeurs saisies dans le calculateur de coûts, le test de compatibilité et le planificateur, votre conversation avec l’assistant IA, ainsi qu’un indicateur mémorisant que vous avez déjà vu l’introduction de la page d’accueil. Aucune ne quitte votre appareil.',
+        p: 'Quelques petites données vivent dans le stockage local de votre navigateur : votre progression sauvegardée sur la liste de documents, les valeurs saisies dans le calculateur de coûts, le test de compatibilité et le planificateur, votre conversation avec l’assistant IA, ainsi qu’un indicateur mémorisant que vous avez déjà vu l’introduction de la page d’accueil. Aucune ne quitte votre appareil.',
       },
       forms: {
         h: '4. Traitement des formulaires',
@@ -180,7 +180,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
     sections: {
       collect: {
         h: '1. ما نجمعه',
-        p: 'عند إرسال استفسار أو نموذج على هذا الموقع، نجمع الحقول التي تعبئها — عادةً اسمك وبريدك ورقم هاتفك والرسالة أو تفاصيل البرنامج التي تشاركها. نستخدمها فقط للرد على استفسارك، وإن واصلت، لإدارة ملفك.',
+        p: 'عند إرسال استفسار أو نموذج على هذا الموقع، نجمع الحقول التي تعبئها — عادةً اسمك وبريدك ورقم هاتفك والرسالة أو تفاصيل البرنامج التي تشاركها. نستخدمها فقط للرد على استفسارك، وإن واصلت، لإدارة ملفك. نحن Route to Abroad LLC، شركة ذات مسؤولية محدودة في وايومنغ.',
       },
       never: {
         h: '2. ما لا نفعله أبدًا',
@@ -188,7 +188,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
       },
       storage: {
         h: '3. تخزين وظيفي',
-        p: 'عدة أجزاء صغيرة من البيانات تعيش في التخزين المحلي لمتصفحك: تفضيلك للوضع الفاتح/الداكن، وتقدمك المحفوظ في أداة قائمة المستندات، والقيم التي تُدخلها في حاسبة التكاليف وفحص التوافق ومخطط الجدول الزمني، ومحادثتك مع المساعد الذكي، وعلامة تذكّر أنك شاهدت مقدم الصفحة الرئيسية. لا شيء منها يغادر جهازك.',
+        p: 'عدة أجزاء صغيرة من البيانات تعيش في التخزين المحلي لمتصفحك: وتقدمك المحفوظ في أداة قائمة المستندات، والقيم التي تُدخلها في حاسبة التكاليف وفحص التوافق ومخطط الجدول الزمني، ومحادثتك مع المساعد الذكي، وعلامة تذكّر أنك شاهدت مقدم الصفحة الرئيسية. لا شيء منها يغادر جهازك.',
       },
       forms: {
         h: '4. معالجة النماذج',
@@ -226,7 +226,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
     sections: {
       collect: {
         h: '1. Qué recopilamos',
-        p: 'Cuando envías una consulta o formulario en este sitio, recopilamos los campos que rellenas — normalmente tu nombre, correo, teléfono y el mensaje o los detalles del programa que compartes. Los usamos solo para responder a tu consulta y, si continúas, para gestionar tu expediente.',
+        p: 'Cuando envías una consulta o formulario en este sitio, recopilamos los campos que rellenas — normalmente tu nombre, correo, teléfono y el mensaje o los detalles del programa que compartes. Los usamos solo para responder a tu consulta y, si continúas, para gestionar tu expediente. Somos Route to Abroad LLC, una sociedad de responsabilidad limitada de Wyoming.',
       },
       never: {
         h: '2. Qué nunca hacemos',
@@ -234,7 +234,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
       },
       storage: {
         h: '3. Almacenamiento funcional',
-        p: 'Algunos pequeños datos viven en el almacenamiento local de tu navegador: tu preferencia de tema claro/oscuro, tu progreso guardado en la lista de documentos, los valores que introduces en la calculadora de costes, el fit check y el planificador, tu conversación con el asistente de IA y una marca que recuerda que ya viste la introducción de la portada. Ninguno sale de tu dispositivo.',
+        p: 'Algunos pequeños datos viven en el almacenamiento local de tu navegador: tu progreso guardado en la lista de documentos, los valores que introduces en la calculadora de costes, el fit check y el planificador, tu conversación con el asistente de IA y una marca que recuerda que ya viste la introducción de la portada. Ninguno sale de tu dispositivo.',
       },
       forms: {
         h: '4. Procesamiento de formularios',
@@ -272,7 +272,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
     sections: {
       collect: {
         h: '1. Was wir sammeln',
-        p: 'Wenn Sie auf dieser Website eine Anfrage oder ein Formular absenden, sammeln wir die von Ihnen ausgefüllten Felder — in der Regel Name, E-Mail, Telefonnummer sowie die Nachricht oder Studiengangsdetails, die Sie mitteilen. Wir verwenden sie ausschließlich, um Ihre Anfrage zu beantworten und, wenn Sie fortfahren, Ihre Akte zu betreuen.',
+        p: 'Wenn Sie auf dieser Website eine Anfrage oder ein Formular absenden, sammeln wir die von Ihnen ausgefüllten Felder — in der Regel Name, E-Mail, Telefonnummer sowie die Nachricht oder Studiengangsdetails, die Sie mitteilen. Wir verwenden sie ausschließlich, um Ihre Anfrage zu beantworten und, wenn Sie fortfahren, Ihre Akte zu betreuen. Wir sind Route to Abroad LLC, eine Gesellschaft mit beschränkter Haftung aus Wyoming.',
       },
       never: {
         h: '2. Was wir niemals tun',
@@ -280,7 +280,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
       },
       storage: {
         h: '3. Funktionale Speicherung',
-        p: 'Einige kleine Zustände liegen im lokalen Speicher Ihres Browsers: Ihre Hell-/Dunkel-Präferenz, Ihr gespeicherter Fortschritt in der Dokumenten-Checkliste, die Werte aus Kostenrechner, Eignungscheck und Zeitplaner, Ihr Gespräch mit dem KI-Assistenten sowie ein Merker, der sich merkt, dass Sie die Startseiten-Intro bereits gesehen haben. Nichts davon verlässt Ihr Gerät.',
+        p: 'Einige kleine Zustände liegen im lokalen Speicher Ihres Browsers: Ihr gespeicherter Fortschritt in der Dokumenten-Checkliste, die Werte aus Kostenrechner, Eignungscheck und Zeitplaner, Ihr Gespräch mit dem KI-Assistenten sowie ein Merker, der sich merkt, dass Sie die Startseiten-Intro bereits gesehen haben. Nichts davon verlässt Ihr Gerät.',
       },
       forms: {
         h: '4. Formularverarbeitung',
@@ -317,7 +317,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
     sections: {
       collect: {
         h: '1. 収集する情報',
-        p: '本サイトでお問い合わせやフォームを送信される際、ご入力いただいた項目 — 通常は氏名、メールアドレス、電話番号、およびご共有いただいたメッセージやプログラムの詳細 — を収集します。これらはお問い合わせへのお答えと、ご依頼進行後の案件処理にのみ使用します。',
+        p: '本サイトでお問い合わせやフォームを送信される際、ご入力いただいた項目 — 通常は氏名、メールアドレス、電話番号、およびご共有いただいたメッセージやプログラムの詳細 — を収集します。これらはお問い合わせへのお答えと、ご依頼進行後の案件処理にのみ使用します。当社はワイオミング州の有限責任会社 Route to Abroad LLC です。',
       },
       never: {
         h: '2. 決して行わないこと',
@@ -325,7 +325,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
       },
       storage: {
         h: '3. 機能的な保存',
-        p: 'ブラウザのローカルストレージにはいくつかの小さな状態が保存されます：ライト/ダークテーマの設定、書類チェックリストの保存された進捗、費用計算ツール・マッチング診断・タイムラインプランナーに入力した値、AI アシスタントとの会話、そしてホームページのイントロをすでにご覧になったことを記憶するフラグ。いずれも端末の外に出ることはありません。',
+        p: 'ブラウザのローカルストレージにはいくつかの小さな状態が保存されます：書類チェックリストの保存された進捗、費用計算ツール・マッチング診断・タイムラインプランナーに入力した値、AI アシスタントとの会話、そしてホームページのイントロをすでにご覧になったことを記憶するフラグ。いずれも端末の外に出ることはありません。',
       },
       forms: {
         h: '4. フォームの処理',
@@ -363,7 +363,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
     sections: {
       collect: {
         h: '1. O que coletamos',
-        p: 'Quando você envia uma consulta ou formulário neste site, coletamos os campos que você preenche — normalmente nome, e-mail, telefone e a mensagem ou os detalhes do programa que compartilha. Usamos esses dados apenas para responder à sua consulta e, se você seguir adiante, para conduzir o seu processo.',
+        p: 'Quando você envia uma consulta ou formulário neste site, coletamos os campos que você preenche — normalmente nome, e-mail, telefone e a mensagem ou os detalhes do programa que compartilha. Usamos esses dados apenas para responder à sua consulta e, se você seguir adiante, para conduzir o seu processo. Somos a Route to Abroad LLC, uma sociedade de responsabilidade limitada do Wyoming.',
       },
       never: {
         h: '2. O que nunca fazemos',
@@ -371,7 +371,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
       },
       storage: {
         h: '3. Armazenamento funcional',
-        p: 'Alguns pequenos estados vivem no armazenamento local do seu navegador: a sua preferência de tema claro/escuro, o progresso salvo na checklist de documentos, os valores que você insere na calculadora de custos, na avaliação de perfil e no planejador de cronograma, a sua conversa com o assistente de IA e um marcador que lembra que você já viu a introdução da página inicial. Nada disso sai do seu dispositivo.',
+        p: 'Alguns pequenos estados vivem no armazenamento local do seu navegador: o progresso salvo na checklist de documentos, os valores que você insere na calculadora de custos, na avaliação de perfil e no planejador de cronograma, a sua conversa com o assistente de IA e um marcador que lembra que você já viu a introdução da página inicial. Nada disso sai do seu dispositivo.',
       },
       forms: {
         h: '4. Processamento de formulários',
@@ -409,7 +409,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
     sections: {
       collect: {
         h: '1. हम क्या एकत्र करते हैं',
-        p: 'जब आप इस साइट पर पूछताछ या फ़ॉर्म भेजते हैं, तो हम आपके भरे हुए फ़ील्ड एकत्र करते हैं — आमतौर पर नाम, ईमेल, फ़ोन नंबर, और आपका संदेश या प्रोग्राम विवरण। हम इनका उपयोग केवल आपकी पूछताछ का उत्तर देने और, आगे बढ़ने पर, आपकी फ़ाइल चलाने के लिए करते हैं।',
+        p: 'जब आप इस साइट पर पूछताछ या फ़ॉर्म भेजते हैं, तो हम आपके भरे हुए फ़ील्ड एकत्र करते हैं — आमतौर पर नाम, ईमेल, फ़ोन नंबर, और आपका संदेश या प्रोग्राम विवरण। हम इनका उपयोग केवल आपकी पूछताछ का उत्तर देने और, आगे बढ़ने पर, आपकी फ़ाइल चलाने के लिए करते हैं। हम Route to Abroad LLC हैं, वायोमिंग की एक सीमित देयता कंपनी।',
       },
       never: {
         h: '2. हम कभी क्या नहीं करते',
@@ -417,7 +417,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
       },
       storage: {
         h: '3. कार्यात्मक भंडारण',
-        p: 'आपके ब्राउज़र के लोकल स्टोरेज में कुछ छोटी स्थितियाँ रहती हैं: आपकी लाइट/डार्क थीम पसंद, दस्तावेज़ चेकलिस्ट टूल में आपकी सहेजी गई प्रगति, लागत कैलकुलेटर, फ़िट जाँच और समय-योजना टूल में डाले गए मान, AI सहायक से आपकी बातचीत, और एक चिह्न जो याद रखता है कि आपने होमपेज इंट्रो देख ली है। इनमें से कुछ भी आपके डिवाइस से बाहर नहीं जाता।',
+        p: 'आपके ब्राउज़र के लोकल स्टोरेज में कुछ छोटी स्थितियाँ रहती हैं: दस्तावेज़ चेकलिस्ट टूल में आपकी सहेजी गई प्रगति, लागत कैलकुलेटर, फ़िट जाँच और समय-योजना टूल में डाले गए मान, AI सहायक से आपकी बातचीत, और एक चिह्न जो याद रखता है कि आपने होमपेज इंट्रो देख ली है। इनमें से कुछ भी आपके डिवाइस से बाहर नहीं जाता।',
       },
       forms: {
         h: '4. फ़ॉर्म प्रोसेसिंग',

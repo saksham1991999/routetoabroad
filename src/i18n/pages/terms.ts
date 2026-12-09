@@ -94,7 +94,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       },
       law: {
         h: '8. Governing law',
-        p: 'These terms are governed by the laws of the State of Wyoming, USA, unless a signed service agreement specifies otherwise.',
+        p: 'These terms are governed by the laws of the State of Wyoming, USA, unless a signed service agreement specifies otherwise. They are entered into with Route to Abroad LLC, a Wyoming limited liability company.',
       },
       contact: {
         h: '9. Contact',
@@ -152,7 +152,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       },
       law: {
         h: '8. 适用法律',
-        p: '本条款受美国怀俄明州法律管辖，除非签署的服务协议另有规定。',
+        p: '本条款受美国怀俄明州法律管辖，除非签署的服务协议另有规定。本条款的缔约方为 Route to Abroad LLC，一家怀俄明州有限责任公司。',
       },
       contact: {
         h: '9. 联系我们',
@@ -211,7 +211,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       },
       law: {
         h: '8. Droit applicable',
-        p: 'Les présentes conditions sont régies par le droit de l’État du Wyoming, aux États-Unis, sauf accord de service signé en disposant autrement.',
+        p: 'Les présentes conditions sont régies par le droit de l’État du Wyoming, aux États-Unis, sauf accord de service signé en disposant autrement. Elles sont conclues avec Route to Abroad LLC, une société à responsabilité limitée du Wyoming.',
       },
       contact: {
         h: '9. Contact',
@@ -269,7 +269,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       },
       law: {
         h: '8. القانون الحاكم',
-        p: 'تخضع هذه الشروط لقوانين ولاية وايومنغ بالولايات المتحدة، ما لم ينص اتفاق خدمة موقّع على خلاف ذلك.',
+        p: 'تخضع هذه الشروط لقوانين ولاية وايومنغ بالولايات المتحدة، ما لم ينص اتفاق خدمة موقّع على خلاف ذلك. تُبرم هذه الشروط مع Route to Abroad LLC، شركة ذات مسؤولية محدودة في وايومنغ.',
       },
       contact: {
         h: '9. تواصل',
@@ -328,7 +328,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       },
       law: {
         h: '8. Ley aplicable',
-        p: 'Estos términos se rigen por las leyes del Estado de Wyoming, EE. UU., salvo que un acuerdo de servicio firmado disponga lo contrario.',
+        p: 'Estos términos se rigen por las leyes del Estado de Wyoming, EE. UU., salvo que un acuerdo de servicio firmado disponga lo contrario. Se celebran con Route to Abroad LLC, una sociedad de responsabilidad limitada de Wyoming.',
       },
       contact: {
         h: '9. Contacto',
@@ -387,7 +387,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       },
       law: {
         h: '8. Anwendbares Recht',
-        p: 'Diese Bedingungen unterliegen dem Recht des Staates Wyoming, USA, sofern eine unterzeichnete Leistungsvereinbarung nichts anderes vorsieht.',
+        p: 'Diese Bedingungen unterliegen dem Recht des Staates Wyoming, USA, sofern eine unterzeichnete Leistungsvereinbarung nichts anderes vorsieht. Sie werden mit Route to Abroad LLC, einer Gesellschaft mit beschränkter Haftung aus Wyoming, geschlossen.',
       },
       contact: {
         h: '9. Kontakt',
@@ -445,7 +445,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       },
       law: {
         h: '8. 準拠法',
-        p: '本規約は米国ワイオミング州法に準拠し、署名済みのサービス契約に別段の定めがある場合はそれに従います。',
+        p: '本規約は米国ワイオミング州法に準拠し、署名済みのサービス契約に別段の定めがある場合はそれに従います。本規約はワイオミング州の有限責任会社 Route to Abroad LLC との間で締結されます。',
       },
       contact: {
         h: '9. お問い合わせ',
@@ -504,7 +504,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       },
       law: {
         h: '8. Lei aplicável',
-        p: 'Estes termos são regidos pelas leis do Estado do Wyoming, EUA, salvo se um contrato de serviço assinado dispuser de outra forma.',
+        p: 'Estes termos são regidos pelas leis do Estado do Wyoming, EUA, salvo se um contrato de serviço assinado dispuser de outra forma. São celebrados com a Route to Abroad LLC, uma sociedade de responsabilidade limitada do Wyoming.',
       },
       contact: {
         h: '9. Contato',
@@ -563,7 +563,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       },
       law: {
         h: '8. लागू क़ानून',
-        p: 'ये शर्तें अमेरिका के वायोमिंग राज्य के क़ानूनों के अधीन हैं, जब तक कि हस्ताक्षरित सेवा अनुबंध कुछ और निर्धारित न करे।',
+        p: 'ये शर्तें अमेरिका के वायोमिंग राज्य के क़ानूनों के अधीन हैं, जब तक कि हस्ताक्षरित सेवा अनुबंध कुछ और निर्धारित न करे। ये शर्तें Route to Abroad LLC, वायोमिंग की एक सीमित देयता कंपनी, के साथ की गई हैं।',
       },
       contact: {
         h: '9. संपर्क',

@@ -28,7 +28,7 @@ bestTime: 'October–December and March–April (outside the summer humidity; al
 faqs:
   - question: 'When should business visitors come to Guangzhou?'
     answer: 'For the Canton Fair: phase 1 (electronics/machinery) opens mid-April and mid-October, with phases 2–3 (consumer goods; textiles) following over the subsequent weeks of the same session. Hotels triple in price — book months ahead. Off-fair weeks suit factory visits better anyway.'
-  - question: 'Why is our trade office in Guangzhou?'
+  - question: 'Why does Guangzhou matter for China sourcing?'
     answer: 'The Pearl River Delta is the world''s densest manufacturing cluster — Shenzhen electronics, Foshan furniture, Dongguan factories are all within 1–2 hours. Our sourcing team coordinates audits and QC across the Pearl River Delta, within same-day reach of almost any supplier.'
 order: 3
 verify:
@@ -76,7 +76,7 @@ relatedLinks:
 
 ---
 
-Guangzhou (Canton) has traded with the world since the Silk Road sea routes, and it shows: this is the pragmatic, food-obsessed, deal-making south. Travellers find it less polished than Shanghai and more fun for it. Business visitors find the point of the entire India–China trade corridor within a metro ride of our office.
+Guangzhou (Canton) has traded with the world since the Silk Road sea routes, and it shows: this is the pragmatic, food-obsessed, deal-making south. Travellers find it less polished than Shanghai and more fun for it. Business visitors find the point of the entire India–China trade corridor within a metro ride.
 
 ## Trade and sourcing
 

@@ -27,7 +27,7 @@ Contatos do Alibaba e da Canton Fair são candidatos, não fornecedores. Filtre 
 
 ## Passo 2: Audite antes de negociar
 
-Uma auditoria de um dia à fábrica responde perguntas que nenhum certificado responde: o endereço registrado coincide com a planta, qual é a capacidade real, de quem são as máquinas, como o controle de qualidade é feito hoje. O custo é trivial diante de um contêiner ruim. Nosso escritório em Guangzhou realiza auditorias com relatórios fotográficos e em vídeo, normalmente em até 72 horas.
+Uma auditoria de um dia à fábrica responde perguntas que nenhum certificado responde: o endereço registrado coincide com a planta, qual é a capacidade real, de quem são as máquinas, como o controle de qualidade é feito hoje. O custo é trivial diante de um contêiner ruim. Nossa equipe na China realiza auditorias com relatórios fotográficos e em vídeo, normalmente em até 72 horas.
 
 ## Passo 3: Trate a amostra como um contrato (porque é)
 

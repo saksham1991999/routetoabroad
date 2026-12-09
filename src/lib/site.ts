@@ -4,6 +4,25 @@
  * so entity details stay consistent for search engines and AI crawlers.
  */
 
+/**
+ * Shape of an operational office. Typed explicitly (rather than inferred as a
+ * one-element tuple) so consumers that index the array stay type-safe while
+ * the list can still grow: only Chongqing remains after the IA change.
+ */
+export type Office = {
+  id: string;
+  code: string;
+  country: string;
+  city: string;
+  street: string;
+  postal: string;
+  region: string;
+  lat: number;
+  lng: number;
+  localName?: string;
+  addressZh?: string;
+};
+
 export const SITE = {
   name: 'Route to Abroad',
   legalName: 'Route to Abroad LLC',
@@ -45,7 +64,7 @@ export const SITE = {
       /** Full Chinese-language address line. */
       addressZh: '重庆市九龙坡区渝州路街道石桥铺渝州路18号第6层609室',
     },
-  ],
+  ] as Office[],
   socials: {
     facebook: 'https://www.facebook.com/people/Route-To-Abroad/61596993773595/',
     instagram: 'https://www.instagram.com/routetoabroadofficial',

@@ -14,7 +14,7 @@ verify:
   - "Removed until confirmed: sea freight transit days ('roughly 18–25 days port to port') and air freight transit days ('3–7 days')"
 ---
 
-India–China bilateral trade crossed $100 billion in 2024, driven by Indian demand for electronics, machinery, chemicals and intermediate goods. The opportunity is large and the complexity is real. This guide covers the regulatory landscape, factory verification, compliance checkpoints, logistics and payment terms, from our Guangzhou desk.
+India–China bilateral trade crossed $100 billion in 2024, driven by Indian demand for electronics, machinery, chemicals and intermediate goods. The opportunity is large and the complexity is real. This guide covers the regulatory landscape, factory verification, compliance checkpoints, logistics and payment terms, from our China sourcing team.
 
 ## The regulatory landscape has shifted
 

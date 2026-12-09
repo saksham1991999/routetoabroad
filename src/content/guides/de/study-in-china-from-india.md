@@ -57,4 +57,4 @@ Stipendien verändern die Rechnung: Ein vollständiges CSC-Stipendium nullt Stud
 
 ## Was wir für Sie übernehmen
 
-Shortlisting, Bewerbungen, Stipendienakten, Visumformalitäten, Anreiselogistik und die Einrichtung der ersten Woche – plus einen Berater in Delhi, erreichbar unter +91 96330 61109, und ein Team vor Ort in Guangzhou. Beginnen Sie mit dem Vier-Fragen-Fit-Check für eine ehrliche Einschätzung Ihres Profils.
+Shortlisting, Bewerbungen, Stipendienakten, Visumformalitäten, Anreiselogistik und die Einrichtung der ersten Woche – plus einen Berater, erreichbar unter +91 96330 61109, und ein Team vor Ort in Chongqing. Beginnen Sie mit dem Vier-Fragen-Fit-Check für eine ehrliche Einschätzung Ihres Profils.

@@ -85,7 +85,7 @@ export const FAQ: Record<Locale, FaqStrings> = {
     groups: {
       general: { heading: 'Général' },
       education: { eyebrow: 'Études', heading: 'Étudier en Chine', link: 'Page FAQ Études' },
-      tourism: { eyebrow: 'Tourisme', heading: 'Voyager en en Chine', link: 'Page FAQ Tourisme' },
+      tourism: { eyebrow: 'Tourisme', heading: 'Voyager en Chine', link: 'Page FAQ Tourisme' },
       trade: { eyebrow: 'Commerce', heading: 'Sourcing et commerce en Chine', link: 'Page FAQ Commerce' },
     },
   },
@@ -190,7 +190,7 @@ export const FAQ: Record<Locale, FaqStrings> = {
     groups: {
       general: { heading: 'Geral' },
       education: { eyebrow: 'Educação', heading: 'Estudar na China', link: 'Página de FAQ de Educação' },
-      tourism: { eyebrow: 'Turismo', heading: 'Viajar para China e Japão', link: 'Página de FAQ de Turismo' },
+      tourism: { eyebrow: 'Turismo', heading: 'Viajar a China', link: 'Página de FAQ de Turismo' },
       trade: { eyebrow: 'Comércio', heading: 'Comércio Índia–China', link: 'Página de FAQ de Comércio' },
     },
   },

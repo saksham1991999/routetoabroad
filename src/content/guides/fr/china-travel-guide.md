@@ -47,7 +47,7 @@ Le rail à grande vitesse (300+ km/h) bat l'avion sous ~1 200 km : Pékin→Xi'a
 - **Idéal :** avril–mai et septembre–octobre (doux, fleurs/feuillages)
 - **À éviter :** les Golden Weeks (1–7 oct, Nouvel An chinois) — foules et prix de pointe
 - **Le moins cher :** novembre–mars (froid, mais clair et calme)
-- **Combiner avec le Japon :** avril pour les cerisiers en fleurs à Kyoto après le réchauffement du nord de la Chine
+- **Combinaison de printemps :** avril pour les floraisons à Pékin et dans le delta du Yangtze, une fois le nord de la Chine réchauffé
 
 ## Visa et formalités
 

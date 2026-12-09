@@ -85,7 +85,6 @@ export interface UiStrings {
   nav: { label: string }[];
   navAria: string;
   mobileNavAria: string;
-  themeAria: string;
   menuOpenAria: string;
   menuCloseAria: string;
   headerWordmarkAria: string;
@@ -299,7 +298,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     ],
     navAria: '主导航',
     mobileNavAria: '移动端导航',
-    themeAria: '切换深浅模式',
     menuOpenAria: '打开菜单',
     menuCloseAria: '关闭菜单',
     headerWordmarkAria: 'RouteToAbroad — 返回首页',
@@ -580,7 +578,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     ],
     navAria: 'Navigation principale',
     mobileNavAria: 'Navigation mobile',
-    themeAria: 'Basculer le mode sombre',
     menuOpenAria: 'Ouvrir le menu',
     menuCloseAria: 'Fermer le menu',
     headerWordmarkAria: 'RouteToAbroad — accueil',
@@ -861,7 +858,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     ],
     navAria: 'التنقل الرئيسي',
     mobileNavAria: 'التنقل الجوال',
-    themeAria: 'تبديل الوضع الداكن',
     menuOpenAria: 'فتح القائمة',
     menuCloseAria: 'إغلاق القائمة',
     headerWordmarkAria: 'RouteToAbroad — الرئيسية',
@@ -1144,7 +1140,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     ],
     navAria: 'Navegación principal',
     mobileNavAria: 'Navegación móvil',
-    themeAria: 'Alternar modo oscuro',
     menuOpenAria: 'Abrir menú',
     menuCloseAria: 'Cerrar menú',
     headerWordmarkAria: 'RouteToAbroad — inicio',
@@ -1425,7 +1420,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     ],
     navAria: 'Hauptnavigation',
     mobileNavAria: 'Mobile Navigation',
-    themeAria: 'Dunkelmodus umschalten',
     menuOpenAria: 'Menü öffnen',
     menuCloseAria: 'Menü schließen',
     headerWordmarkAria: 'RouteToAbroad — Startseite',
@@ -1706,7 +1700,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     ],
     navAria: 'メインナビゲーション',
     mobileNavAria: 'モバイルナビゲーション',
-    themeAria: 'ダークモードを切り替え',
     menuOpenAria: 'メニューを開く',
     menuCloseAria: 'メニューを閉じる',
     headerWordmarkAria: 'RouteToAbroad — ホーム',
@@ -1987,7 +1980,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     ],
     navAria: 'Navegação principal',
     mobileNavAria: 'Navegação móvel',
-    themeAria: 'Alternar modo escuro',
     menuOpenAria: 'Abrir menu',
     menuCloseAria: 'Fechar menu',
     headerWordmarkAria: 'RouteToAbroad — início',
@@ -2268,7 +2260,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     ],
     navAria: 'मुख्य नेविगेशन',
     mobileNavAria: 'मोबाइल नेविगेशन',
-    themeAria: 'डार्क मोड बदलें',
     menuOpenAria: 'मेन्यू खोलें',
     menuCloseAria: 'मेन्यू बंद करें',
     headerWordmarkAria: 'RouteToAbroad — होम',
@@ -2583,7 +2574,6 @@ export const UI_EN: UiStrings = {
   ],
   navAria: 'Primary',
   mobileNavAria: 'Mobile',
-  themeAria: 'Toggle dark mode',
   menuOpenAria: 'Open menu',
   menuCloseAria: 'Close menu',
   headerWordmarkAria: 'RouteToAbroad — home',

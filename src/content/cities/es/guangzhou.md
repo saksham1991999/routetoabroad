@@ -28,9 +28,9 @@ bestTime: 'Octubre–diciembre y marzo–abril (fuera de la humedad del verano; 
 faqs:
   - question: '¿Cuándo deberían venir los visitantes de negocios a Guangzhou?'
     answer: 'Para la Feria de Cantón: la fase 1 (electrónica/maquinaria) abre a mediados de abril y de octubre, y las fases 2–3 (bienes de consumo; textiles) siguen en las semanas posteriores de la misma sesión. Los hoteles triplican sus precios — reserva con meses de antelación. Las semanas sin feria van mejor para visitar fábricas.'
-  - question: '¿Por qué está en Guangzhou nuestra oficina comercial?'
+  - question: '¿Por qué es Guangzhou importante para el abastecimiento en China?'
     answer: 'El delta del río de las Perlas es el clúster manufacturero más denso del mundo — la electrónica de Shenzhen, el mobiliario de Foshan y las fábricas de Dongguan están a 1–2 horas. Nuestro equipo de sourcing coordina auditorías y control de calidad en el delta del río de las Perlas, al alcance del mismo día de casi cualquier proveedor.'
 order: 3
 ---
 
-Guangzhou (Cantón) comercia con el mundo desde las rutas marítimas de la Ruta de la Seda, y se nota: este es el sur pragmático, obsesionado con la comida y aficionado a los tratos. Los viajeros la encuentran menos pulida que Shanghái y más divertida por ello. Los visitantes de negocios encuentran el sentido de todo el corredor comercial India–China a un trayecto de metro de nuestra oficina.
+Guangzhou (Cantón) comercia con el mundo desde las rutas marítimas de la Ruta de la Seda, y se nota: este es el sur pragmático, obsesionado con la comida y aficionado a los tratos. Los viajeros la encuentran menos pulida que Shanghái y más divertida por ello. Los visitantes de negocios encuentran el sentido de todo el corredor comercial India–China a un trayecto de metro.

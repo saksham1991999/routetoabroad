@@ -47,7 +47,7 @@ O trem-bala (300+ km/h) vence o avião abaixo de ~1.200 km: Pequim→Xi''an ≈ 
 - **Melhor:** abril–maio e setembro–outubro (clima ameno, flores/folhagem)
 - **Evitar:** Golden Weeks (1–7 out., Ano-Novo Chinês) — multidões e preços de pico
 - **Mais barato:** novembro–março (frio, mas limpo e tranquilo)
-- **Combinação com o Japão:** abril para o sakura em Kyoto, depois que o norte da China esquenta
+- **Combinação de primavera:** abril para a floração em Pequim e no delta do Yangtzé, depois que o norte da China esquenta
 
 ## Visto e burocracia
 
