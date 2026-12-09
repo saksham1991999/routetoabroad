@@ -5,7 +5,8 @@
  * script reads its strings from data-i18n and formats USD with Intl.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../PageHero.astro';
+import CtaBand from '../CtaBand.astro';
+import '../../styles/tools.css';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { TRADE_COST_STRINGS } from '../../i18n/tools/trade-cost-calculator';
 
@@ -26,19 +27,28 @@ const t = TRADE_COST_STRINGS[locale];
     { name: t.crumb, url: translatePath('/tools/trade-cost-calculator', locale) },
   ]}
 >
-  <PageHero
-    eyebrow={t.hero.eyebrow}
-    title={t.hero.title}
-    lede={t.hero.lede}
-    crumbs={[
-      { name: t.toolsCrumb, url: translatePath('/tools', locale) },
-      { name: t.crumb, url: translatePath('/tools/trade-cost-calculator', locale) },
-    ]}
-  />
+  <main id="main" class="tool-page">
+    <section class="section tool-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href={translatePath('/', locale)}>Home</a>
+          <span aria-hidden="true">/</span>
+          <a href={translatePath('/tools', locale)}>{t.toolsCrumb}</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{t.crumb}</span>
+        </nav>
+        <p class="eyebrow">{t.hero.eyebrow}</p>
+        <h1 class="h-display">{t.hero.title}</h1>
+        <p class="lead">{t.hero.lede}</p>
+      </div>
+    </section>
 
-  <section class="section">
-    <div class="container-text">
-      <div class="calc card card-pad" id="tcalc-root" data-i18n={JSON.stringify(t.script)}>
+    <section class="section">
+    <div class="wrap">
+      <div class="tool-layout">
+      <div class="card tool-form-card" id="tcalc-root" data-i18n={JSON.stringify(t.script)}>
+        <h2 class="h-card">{t.hero.title}</h2>
+        <p class="tool-form-sub">{t.hero.lede}</p>
         <div class="calc-form" id="tcalc-form">
           <div class="calc-row">
             <div class="field">
@@ -107,17 +117,23 @@ const t = TRADE_COST_STRINGS[locale];
           </div>
         </div>
 
-        <div class="calc-result" id="tcalc-result" hidden aria-live="polite"></div>
       </div>
 
-      <div class="quick-answer calc-note" data-reveal>
+      <div class="card tool-result-card">
+        <div class="calc-result" id="tcalc-result" hidden aria-live="polite"></div>
+      </div>
+      </div>
+
+      <div class="quick-answer tool-note" data-reveal>
         <p class="qa-label">{t.included.label}</p>
         <p>
           {t.included.before} <strong>{t.included.bold}</strong> {t.included.after}
         </p>
       </div>
     </div>
-  </section>
+    </section>
+    <CtaBand locale={locale} />
+  </main>
 </BaseLayout>
 
 <style is:global>
@@ -145,7 +161,7 @@ const t = TRADE_COST_STRINGS[locale];
   }
 
   .calc-result {
-    border-top: 1px solid var(--line);
+    border-top: 1px solid var(--color-line);
     margin-top: 1.8rem;
     padding-top: 1.8rem;
   }
@@ -166,13 +182,13 @@ const t = TRADE_COST_STRINGS[locale];
 
   .cost-total-label {
     font-size: 0.85rem;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   .tcalc-transit {
     margin-top: 0.6rem;
     font-size: 0.82rem;
-    color: var(--accent-text);
+    color: var(--color-blue);
     letter-spacing: 0.04em;
   }
 
@@ -187,7 +203,7 @@ const t = TRADE_COST_STRINGS[locale];
   table.cost-table td {
     text-align: start;
     padding: 0.65rem 0.5rem;
-    border-bottom: 1px solid var(--line);
+    border-bottom: 1px solid var(--color-line);
   }
 
   table.cost-table th {
@@ -195,7 +211,7 @@ const t = TRADE_COST_STRINGS[locale];
     font-size: 0.72rem;
     letter-spacing: 0.1em;
     text-transform: uppercase;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   table.cost-table td:last-child {
@@ -212,7 +228,7 @@ const t = TRADE_COST_STRINGS[locale];
   .cost-note {
     margin-top: 1.2rem;
     font-size: 0.85rem;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
     line-height: 1.6;
   }
 
@@ -229,13 +245,13 @@ const t = TRADE_COST_STRINGS[locale];
   }
 
   .field.field-missing label {
-    color: var(--err);
+    color: var(--color-err-ink);
   }
 
   .field.field-missing select,
   .field.field-missing input {
-    border-color: var(--err);
-    animation: field-nudge 0.35s var(--ease-out);
+    border-color: var(--color-err-ink);
+    animation: field-nudge 0.35s var(--ease-out-soft);
   }
 
   @keyframes field-nudge {
@@ -259,7 +275,7 @@ const t = TRADE_COST_STRINGS[locale];
   }
 
   .calc-result.is-revealed {
-    animation: result-in 0.5s var(--ease-out);
+    animation: result-in 0.5s var(--ease-out-soft);
   }
 
   @keyframes result-in {
@@ -587,8 +603,8 @@ const t = TRADE_COST_STRINGS[locale];
         </table>
         <p class="cost-note">${T.note}</p>
         <div class="cost-actions">
-          <a class="btn btn-primary" href="${localizeHref('/trade#enquire')}">${T.ctaQuote}</a>
-          <a class="btn btn-outline" href="${localizeHref('/trade#catalog')}">${T.ctaCatalog}</a>
+          <a class="btn btn-primary" href="${localizeHref('/china-sourcing#enquire')}">${T.ctaQuote}</a>
+          <a class="btn btn-outline" href="${localizeHref('/china-sourcing#catalog')}">${T.ctaCatalog}</a>
           <button type="button" class="btn btn-ghost" data-share>${T.copyLink}</button>
         </div>
       `;

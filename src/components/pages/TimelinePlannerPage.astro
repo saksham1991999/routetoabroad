@@ -5,7 +5,8 @@
  * text via data-i18n and formats month names with Intl for the page locale.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../PageHero.astro';
+import CtaBand from '../CtaBand.astro';
+import '../../styles/tools.css';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { howToSchema } from '../../lib/schema';
 import { TIMELINE_STRINGS } from '../../i18n/tools/timeline-planner';
@@ -34,19 +35,28 @@ const t = TIMELINE_STRINGS[locale];
     }),
   ]}
 >
-  <PageHero
-    eyebrow={t.hero.eyebrow}
-    title={t.hero.title}
-    lede={t.hero.lede}
-    crumbs={[
-      { name: t.toolsCrumb, url: translatePath('/tools', locale) },
-      { name: t.crumb, url: translatePath('/tools/timeline-planner', locale) },
-    ]}
-  />
+  <main id="main" class="tool-page">
+    <section class="section tool-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href={translatePath('/', locale)}>Home</a>
+          <span aria-hidden="true">/</span>
+          <a href={translatePath('/tools', locale)}>{t.toolsCrumb}</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{t.crumb}</span>
+        </nav>
+        <p class="eyebrow">{t.hero.eyebrow}</p>
+        <h1 class="h-display">{t.hero.title}</h1>
+        <p class="lead">{t.hero.lede}</p>
+      </div>
+    </section>
 
-  <section class="section">
-    <div class="container-text">
-      <div class="calc card card-pad" id="tl-root" data-i18n={JSON.stringify(t.script)}>
+    <section class="section">
+    <div class="wrap">
+      <div class="tool-layout">
+      <div class="card tool-form-card" id="tl-root" data-i18n={JSON.stringify(t.script)}>
+        <h2 class="h-card">{t.hero.title}</h2>
+        <p class="tool-form-sub">{t.hero.lede}</p>
         <div class="calc-form">
           <div class="field">
             <label for="tl-intake">{t.intakeLabel}</label>
@@ -62,11 +72,15 @@ const t = TIMELINE_STRINGS[locale];
           </div>
         </div>
 
+      </div>
+
+      <div class="card tool-result-card">
         <p class="tl-summary" id="tl-summary" hidden aria-live="polite"></p>
         <ol class="tl-list" id="tl-list" hidden></ol>
       </div>
+      </div>
 
-      <div class="quick-answer calc-note" data-reveal>
+      <div class="quick-answer tool-note" data-reveal>
         <p class="qa-label">{t.legend.label}</p>
         <p>
           <span class="mk mk-red">●</span> {t.legend.hard} ·
@@ -75,7 +89,9 @@ const t = TIMELINE_STRINGS[locale];
         </p>
       </div>
     </div>
-  </section>
+    </section>
+    <CtaBand locale={locale} />
+  </main>
 </BaseLayout>
 
 
@@ -108,20 +124,20 @@ const t = TIMELINE_STRINGS[locale];
     font-size: 0.68rem;
     letter-spacing: 0.05em;
     text-transform: uppercase;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
     line-height: 1.7;
   }
 
   .tl-summary strong {
     font-weight: 500;
-    color: var(--ink);
+    color: var(--color-ink);
   }
 
   .tl-list {
     list-style: none;
     margin: 1.4rem 0 0;
     padding: 1.4rem 0 0;
-    border-top: 1px solid var(--line);
+    border-top: 1px solid var(--color-line);
     display: grid;
     gap: 0;
   }
@@ -131,7 +147,7 @@ const t = TIMELINE_STRINGS[locale];
     grid-template-columns: 8.5rem 1fr;
     gap: 1.4rem;
     padding: 1.05rem 0;
-    border-bottom: 1px solid var(--line);
+    border-bottom: 1px solid var(--color-line);
   }
 
   .tl-item:last-child {
@@ -147,12 +163,12 @@ const t = TIMELINE_STRINGS[locale];
   }
 
   .tl-when .mk {
-    color: var(--accent-text);
+    color: var(--color-blue);
     margin-right: 0.4rem;
   }
 
   .tl-when .mk.mk-red {
-    color: var(--err);
+    color: var(--color-err-ink);
   }
 
   .tl-item.past .tl-when,
@@ -161,11 +177,11 @@ const t = TIMELINE_STRINGS[locale];
   }
 
   .tl-item.next {
-    background: color-mix(in srgb, var(--accent) 4%, transparent);
+    background: color-mix(in srgb, var(--color-blue) 4%, transparent);
   }
 
   .tl-item.next .tl-when {
-    color: var(--accent-text);
+    color: var(--color-blue);
   }
 
   .tl-body h3 {
@@ -177,7 +193,7 @@ const t = TIMELINE_STRINGS[locale];
   .tl-body p {
     margin-top: 0.25rem;
     font-size: 0.88rem;
-    color: var(--ink-soft);
+    color: var(--color-ink-2);
     line-height: 1.55;
   }
 
@@ -187,7 +203,7 @@ const t = TIMELINE_STRINGS[locale];
   }
 
   .mk {
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   @media (max-width: 40rem) {

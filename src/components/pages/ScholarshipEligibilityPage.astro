@@ -5,7 +5,8 @@
  * script through the data-i18n attribute.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../PageHero.astro';
+import CtaBand from '../CtaBand.astro';
+import '../../styles/tools.css';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { SCHOLARSHIP_STRINGS } from '../../i18n/tools/scholarship-eligibility';
 
@@ -26,19 +27,28 @@ const t = SCHOLARSHIP_STRINGS[locale];
     { name: t.crumb, url: translatePath('/tools/scholarship-eligibility', locale) },
   ]}
 >
-  <PageHero
-    eyebrow={t.hero.eyebrow}
-    title={t.hero.title}
-    lede={t.hero.lede}
-    crumbs={[
-      { name: t.toolsCrumb, url: translatePath('/tools', locale) },
-      { name: t.crumb, url: translatePath('/tools/scholarship-eligibility', locale) },
-    ]}
-  />
+  <main id="main" class="tool-page">
+    <section class="section tool-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href={translatePath('/', locale)}>Home</a>
+          <span aria-hidden="true">/</span>
+          <a href={translatePath('/tools', locale)}>{t.toolsCrumb}</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{t.crumb}</span>
+        </nav>
+        <p class="eyebrow">{t.hero.eyebrow}</p>
+        <h1 class="h-display">{t.hero.title}</h1>
+        <p class="lead">{t.hero.lede}</p>
+      </div>
+    </section>
 
-  <section class="section">
-    <div class="container-text">
-      <div class="calc card card-pad" id="sch-root" data-i18n={JSON.stringify(t.script)}>
+    <section class="section">
+    <div class="wrap">
+      <div class="tool-layout">
+      <div class="card tool-form-card" id="sch-root" data-i18n={JSON.stringify(t.script)}>
+        <h2 class="h-card">{t.hero.title}</h2>
+        <p class="tool-form-sub">{t.hero.lede}</p>
         <div class="calc-form" id="sch-form">
           <div class="field">
             <label for="sch-level">{t.labels.level}</label>
@@ -72,11 +82,14 @@ const t = SCHOLARSHIP_STRINGS[locale];
           </p>
           <button type="button" class="btn btn-primary" id="sch-go">{t.go}</button>
         </div>
-
-        <div class="calc-result" id="sch-result" hidden aria-live="polite"></div>
       </div>
 
-      <div class="calc-note" data-reveal>
+      <div class="card tool-result-card">
+        <div class="calc-result" id="sch-result" hidden aria-live="polite"></div>
+      </div>
+      </div>
+
+      <div class="tool-note" data-reveal>
         <div class="quick-answer">
           <p class="qa-label">{t.how.label}</p>
           <p>
@@ -85,7 +98,9 @@ const t = SCHOLARSHIP_STRINGS[locale];
         </div>
       </div>
     </div>
-  </section>
+    </section>
+    <CtaBand locale={locale} />
+  </main>
 </BaseLayout>
 
 
@@ -106,7 +121,7 @@ const t = SCHOLARSHIP_STRINGS[locale];
   }
 
   .calc-result {
-    border-top: 1px solid var(--line);
+    border-top: 1px solid var(--color-line);
     margin-top: 1.6rem;
     padding-top: 1.6rem;
   }
@@ -129,7 +144,7 @@ const t = SCHOLARSHIP_STRINGS[locale];
 
   .band-body {
     margin-top: 0.8rem;
-    color: var(--ink-soft);
+    color: var(--color-ink-2);
     line-height: 1.65;
   }
 
@@ -199,7 +214,7 @@ const t = SCHOLARSHIP_STRINGS[locale];
       sel.closest('.field')?.classList.remove('invalid');
     });
 
-    let color = 'var(--warn)';
+    let color = 'var(--color-warn-ink)';
     let band: { label: string; title: string; body: string } = T.bachLow;
 
     const strong = marks === '90';
@@ -208,46 +223,47 @@ const t = SCHOLARSHIP_STRINGS[locale];
 
     if (level === 'phd') {
       if (strong || good) {
-        color = 'var(--ok)';
+        color = 'var(--color-ok-ink)';
         band = T.phdStrong;
       } else if (mid) {
-        color = 'var(--warn)';
+        color = 'var(--color-warn-ink)';
         band = T.phdMid;
       } else {
-        color = 'var(--err)';
+        color = 'var(--color-err-ink)';
         band = T.phdLow;
       }
     } else if (level === 'master') {
       if (strong) {
-        color = 'var(--ok)';
+        color = 'var(--color-ok-ink)';
         band = T.masterStrong;
       } else if (good) {
-        color = 'var(--ok)';
+        color = 'var(--color-ok-ink)';
         band = T.masterGood;
       } else if (mid) {
-        color = 'var(--warn)';
+        color = 'var(--color-warn-ink)';
         band = T.masterMid;
       } else {
-        color = 'var(--err)';
+        color = 'var(--color-err-ink)';
         band = T.masterLow;
       }
     } else {
       // bachelor
       if (strong) {
-        color = 'var(--ok)';
+        color = 'var(--color-ok-ink)';
         band = T.bachStrong;
       } else if (good) {
-        color = 'var(--warn)';
+        color = 'var(--color-warn-ink)';
         band = T.bachGood;
       } else if (mid) {
-        color = 'var(--warn)';
+        color = 'var(--color-warn-ink)';
         band = T.bachMid;
       } else {
-        color = 'var(--err)';
+        color = 'var(--color-err-ink)';
         band = T.bachLow;
       }
     }
 
+    const tone = color === 'var(--color-ok-ink)' ? 'strong' : color === 'var(--color-warn-ink)' ? 'mid' : 'low';
     const { label, title } = band;
     let body = band.body;
     if (!english.match(/yes/)) {
@@ -256,12 +272,12 @@ const t = SCHOLARSHIP_STRINGS[locale];
 
     result.hidden = false;
     result.innerHTML = `
-      <p class="band-label" style="color: ${color}">${label}</p>
+      <p class="band-label band-${tone}">${label}</p>
       <p class="band-title">${title}</p>
       <p class="band-body">${body}</p>
       <div class="band-actions">
         <a class="btn btn-primary" href="${localizeHref('/guides/csc-scholarship')}">${T.ctaGuide}</a>
-        <a class="btn btn-outline" href="${localizeHref('/education#apply')}">${T.ctaReview}</a>
+        <a class="btn btn-outline" href="${localizeHref('/study-in-china#apply')}">${T.ctaReview}</a>
       </div>
     `;
     result.scrollIntoView({ behavior: 'smooth', block: 'nearest' });

@@ -1,31 +1,40 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Guidance for Claude Code when working in this repository.
 
 ## Commands
 
 ```bash
 npm run dev        # Astro dev server → http://localhost:4321
-npm run build      # Production build → dist/ (56 static pages)
+npm run build      # Production build → dist/ (631 static pages)
 npm run preview    # Serve dist/ locally
-node scripts/validate-site.mjs   # QA: titles, canonicals, JSON-LD, sitemap coverage (exit 1 on error)
-npm run images:generate   # Regenerate site imagery via Agnes AI (scripts/images.config.json)
-npm run images:process    # Optimize raw PNGs → src/assets/images + public/og
+npm run check      # astro check — must report 0 errors (deploy gate; enforces i18n key parity)
+node scripts/validate-site.mjs   # QA gate: titles, canonicals, JSON-LD, hreflang, links, sitemap
+npm run globe:build      # rebuild src/data/globe.generated.json
+npm run icons:generate   # rebuild favicons / PWA icons
+npm run images:generate  # regenerate imagery via Agnes AI (scripts/images.config.json)
+npm run images:process   # optimise raw PNGs → src/assets/images + public/og
 ```
 
 No test runner is configured; `scripts/validate-site.mjs` is the build gate.
 
 ## Architecture
 
-RouteToAbroad v3 is a fully static **Astro 5** site (zero UI-framework islands) for a consultancy
-with three pillars: **Education, Tourism, Trade** (India ↔ East Asia). All interactivity is
-vanilla TypeScript in `<script>` blocks; there are no webfonts (Helvetica system stack).
+RouteToAbroad v3 is a fully static **Astro 7** site (zero UI-framework islands) for a consultancy
+working "from anywhere in the world to China" across three desks: **Study in China**,
+**China Travel**, **China Sourcing**. All interactivity is vanilla TypeScript in `<script>`
+blocks. The design is light-only and uses self-hosted PP Mori.
 
 ### Routing & pages
-- File-based routing in `src/pages/` → 56 static pages: core pages, 5 interactive tools
-  (`/tools/*`), 10 guides, 6 blog posts, 5 university + 4 city + 2 country programmatic pages,
-  3 comparison pages, FAQ hub, glossary, legal pages.
-- Site URL and sitemap config live in `astro.config.mjs`.
+- File-based routing in `src/pages/` → 631 static pages across 9 locales (en unprefixed root,
+  plus zh fr ar es de ja pt hi). Includes core pages, 6 interactive tools (`/tools/*`), guides,
+  blog, university/city/country programmatic pages, comparison pages, FAQ hub, glossary, legal.
+- Pillars are `/study-in-china`, `/china-travel`, `/china-sourcing` (renamed from
+  education/tourism/trade in every locale; old paths 301). Japan routes are retired.
+- Every route's markup lives in ONE shared component, `src/components/pages/<Route>Page.astro`
+  (takes a `locale` prop); `src/pages/**` files are ~6-line shells. Change a page by editing the
+  component, never a shell. `[slug]` shells delegate `getStaticPaths` to `src/lib/static-paths.ts`.
+- Site URL, sitemap, i18n and the IA redirect map live in `astro.config.mjs`.
 
 ### Content
 - Content collections (schemas in `src/content.config.ts`): `blog`, `guides`, `universities`,
@@ -36,11 +45,12 @@ vanilla TypeScript in `<script>` blocks; there are no webfonts (Helvetica system
   inline. JSON-LD builders live in `src/lib/schema.ts`.
 
 ### Design system
-- Tokens in `src/styles/tokens.css`, primitives in `src/styles/global.css` (no Tailwind).
-- "Editorial instrument" language: paper `#f7f7f7` / ink `#111` / signal periwinkle `#5e78ee`
-  used as a pen (eyebrows, numerals), hairline rules over cards, weight-500 headings with tight
-  tracking. Dark mode via `[data-theme]` (inner pages invert; homepage hero is a fixed-light
-  composition with tone-switching chrome).
+- `docs/css-vocabulary.md` is the class/token contract. Tokens in `src/styles/tokens.css`,
+  primitives in `src/styles/global.css` (no Tailwind), Arabic-only overrides in
+  `src/styles/rtl.css`. Page-specific CSS goes in the page component's scoped `<style>` (or a
+  namespaced file such as `src/styles/tools.css`) — never in `global.css`.
+- **Light only**: no dark theme, no `[data-theme]` toggle.
+- Type: self-hosted PP Mori (`--font-mori`) with Arial metric fallbacks; no other webfonts.
 - Homepage loader/globe/journey animations live in `src/pages/index.astro` +
   `src/layouts/BaseLayout.astro` and are all `prefers-reduced-motion`-gated.
 
@@ -50,13 +60,23 @@ vanilla TypeScript in `<script>` blocks; there are no webfonts (Helvetica system
 - AI counselor: `netlify/functions/chat.mts` streams from Claude; requires `ANTHROPIC_API_KEY`
   and `ANTHROPIC_API_URL` env vars in Netlify.
 
+### Internationalization
+- 9 locales via Astro i18n routing, no fallback (a missing localized route 404s). Chrome strings:
+  `src/i18n/ui.ts`; page copy: `src/i18n/pages/*.ts`; tool strings: `src/i18n/tools/*.ts`
+  (typed `Record<Locale, …>`; `npm run check` enforces key parity).
+- Never hardcode `/zh/…` hrefs: use `translatePath(path, locale)` (`src/lib/i18n.ts`); in tool
+  client scripts use `localizeHref` / `intlTag` / `readI18n` (`src/lib/i18n-client.ts`).
+- RTL: `src/styles/rtl.css` is injected inline on `/ar/` pages only. Wrap phone numbers/hours in
+  `<bdi>`. Body prose is still English in every locale (known gap; translations need review).
+
 ### Images
-- All imagery is generated from versioned prompts in `scripts/images.config.json`
-  (see README for the regeneration workflow). Founder portraits are real files — never
-  AI-generate faces for real people.
+- All imagery is generated from versioned prompts in `scripts/images.config.json` (see README).
+  Founder portraits are real files — never AI-generate faces for real people.
 
 ## Key conventions
 - `{{VERIFY}}` markers in content = facts needing owner confirmation; do not remove silently.
 - SEO layer (`Seo.astro`, `JsonLd.astro`, `SiteSchemas.astro`) is contract-stable: every page
   passes unique title/description/crumbs/jsonLd.
-- After content/page changes run `npm run build && node scripts/validate-site.mjs`.
+- After content/page changes run `npm run check && npm run build && node scripts/validate-site.mjs`.
+- Facts (phones, hours) in translated strings must interpolate `SITE` (`src/lib/site.ts`), never
+  be typed inline.
