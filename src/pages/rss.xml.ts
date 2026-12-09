@@ -14,7 +14,7 @@ export async function GET(context: APIContext) {
 
   return rss({
     title: `${SITE.name} Insights`,
-    description: 'Field notes on studying, travelling and trading across the India–East Asia corridor.',
+    description: 'Field notes on studying, travelling and sourcing in China, from anywhere in the world.',
     site: context.site ?? SITE.url,
     trailingSlash: true,
     items: posts.map((post) => ({

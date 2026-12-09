@@ -8,6 +8,599 @@
 [build.environment]
   NODE_VERSION = "24"
 
+# --- IA migration 2026: pillar renames, /countries/china merge, Japan retirement ---
+# Old pillar URLs keep their sub-paths (e.g. /education/faq -> /study-in-china/faq).
+# Japan pages were 410 on the new site; here they 301 to the closest surviving
+# page (Option B in specs/redirect-plan.md) so existing in-copy links still resolve.
+# `force = true`: the Astro build also emits redirect stubs at these paths for
+# dev/preview (see astro.config.mjs IA_REDIRECTS); the real 301s must win over them.
+# Generated per locale; keep in sync with IA_REDIRECTS in astro.config.mjs.
+[[redirects]]
+  from = "/education"
+  to = "/study-in-china/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/education/faq"
+  to = "/study-in-china/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/tourism"
+  to = "/china-travel/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/tourism/faq"
+  to = "/china-travel/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/trade"
+  to = "/china-sourcing/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/trade/faq"
+  to = "/china-sourcing/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/countries/china"
+  to = "/study-in-china/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/countries/japan"
+  to = "/china-travel/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/cities/kyoto"
+  to = "/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/cities/osaka"
+  to = "/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/cities/tokyo"
+  to = "/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/guides/japan-travel-guide"
+  to = "/guides/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/compare/china-vs-japan-travel"
+  to = "/compare/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/education"
+  to = "/zh/study-in-china/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/education/faq"
+  to = "/zh/study-in-china/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/tourism"
+  to = "/zh/china-travel/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/tourism/faq"
+  to = "/zh/china-travel/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/trade"
+  to = "/zh/china-sourcing/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/trade/faq"
+  to = "/zh/china-sourcing/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/countries/china"
+  to = "/zh/study-in-china/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/countries/japan"
+  to = "/zh/china-travel/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/cities/kyoto"
+  to = "/zh/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/cities/osaka"
+  to = "/zh/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/cities/tokyo"
+  to = "/zh/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/guides/japan-travel-guide"
+  to = "/zh/guides/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/compare/china-vs-japan-travel"
+  to = "/zh/compare/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/education"
+  to = "/fr/study-in-china/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/education/faq"
+  to = "/fr/study-in-china/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/tourism"
+  to = "/fr/china-travel/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/tourism/faq"
+  to = "/fr/china-travel/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/trade"
+  to = "/fr/china-sourcing/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/trade/faq"
+  to = "/fr/china-sourcing/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/countries/china"
+  to = "/fr/study-in-china/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/countries/japan"
+  to = "/fr/china-travel/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/cities/kyoto"
+  to = "/fr/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/cities/osaka"
+  to = "/fr/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/cities/tokyo"
+  to = "/fr/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/guides/japan-travel-guide"
+  to = "/fr/guides/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/compare/china-vs-japan-travel"
+  to = "/fr/compare/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ar/education"
+  to = "/ar/study-in-china/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ar/education/faq"
+  to = "/ar/study-in-china/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ar/tourism"
+  to = "/ar/china-travel/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ar/tourism/faq"
+  to = "/ar/china-travel/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ar/trade"
+  to = "/ar/china-sourcing/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ar/trade/faq"
+  to = "/ar/china-sourcing/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ar/countries/china"
+  to = "/ar/study-in-china/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ar/countries/japan"
+  to = "/ar/china-travel/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ar/cities/kyoto"
+  to = "/ar/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ar/cities/osaka"
+  to = "/ar/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ar/cities/tokyo"
+  to = "/ar/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ar/guides/japan-travel-guide"
+  to = "/ar/guides/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ar/compare/china-vs-japan-travel"
+  to = "/ar/compare/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/education"
+  to = "/es/study-in-china/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/education/faq"
+  to = "/es/study-in-china/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/tourism"
+  to = "/es/china-travel/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/tourism/faq"
+  to = "/es/china-travel/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/trade"
+  to = "/es/china-sourcing/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/trade/faq"
+  to = "/es/china-sourcing/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/countries/china"
+  to = "/es/study-in-china/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/countries/japan"
+  to = "/es/china-travel/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/cities/kyoto"
+  to = "/es/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/cities/osaka"
+  to = "/es/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/cities/tokyo"
+  to = "/es/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/guides/japan-travel-guide"
+  to = "/es/guides/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/es/compare/china-vs-japan-travel"
+  to = "/es/compare/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/education"
+  to = "/de/study-in-china/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/education/faq"
+  to = "/de/study-in-china/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/tourism"
+  to = "/de/china-travel/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/tourism/faq"
+  to = "/de/china-travel/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/trade"
+  to = "/de/china-sourcing/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/trade/faq"
+  to = "/de/china-sourcing/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/countries/china"
+  to = "/de/study-in-china/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/countries/japan"
+  to = "/de/china-travel/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/cities/kyoto"
+  to = "/de/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/cities/osaka"
+  to = "/de/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/cities/tokyo"
+  to = "/de/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/guides/japan-travel-guide"
+  to = "/de/guides/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/compare/china-vs-japan-travel"
+  to = "/de/compare/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ja/education"
+  to = "/ja/study-in-china/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ja/education/faq"
+  to = "/ja/study-in-china/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ja/tourism"
+  to = "/ja/china-travel/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ja/tourism/faq"
+  to = "/ja/china-travel/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ja/trade"
+  to = "/ja/china-sourcing/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ja/trade/faq"
+  to = "/ja/china-sourcing/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ja/countries/china"
+  to = "/ja/study-in-china/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ja/countries/japan"
+  to = "/ja/china-travel/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ja/cities/kyoto"
+  to = "/ja/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ja/cities/osaka"
+  to = "/ja/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ja/cities/tokyo"
+  to = "/ja/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ja/guides/japan-travel-guide"
+  to = "/ja/guides/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/ja/compare/china-vs-japan-travel"
+  to = "/ja/compare/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pt/education"
+  to = "/pt/study-in-china/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pt/education/faq"
+  to = "/pt/study-in-china/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pt/tourism"
+  to = "/pt/china-travel/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pt/tourism/faq"
+  to = "/pt/china-travel/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pt/trade"
+  to = "/pt/china-sourcing/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pt/trade/faq"
+  to = "/pt/china-sourcing/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pt/countries/china"
+  to = "/pt/study-in-china/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pt/countries/japan"
+  to = "/pt/china-travel/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pt/cities/kyoto"
+  to = "/pt/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pt/cities/osaka"
+  to = "/pt/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pt/cities/tokyo"
+  to = "/pt/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pt/guides/japan-travel-guide"
+  to = "/pt/guides/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pt/compare/china-vs-japan-travel"
+  to = "/pt/compare/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hi/education"
+  to = "/hi/study-in-china/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hi/education/faq"
+  to = "/hi/study-in-china/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hi/tourism"
+  to = "/hi/china-travel/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hi/tourism/faq"
+  to = "/hi/china-travel/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hi/trade"
+  to = "/hi/china-sourcing/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hi/trade/faq"
+  to = "/hi/china-sourcing/faq/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hi/countries/china"
+  to = "/hi/study-in-china/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hi/countries/japan"
+  to = "/hi/china-travel/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hi/cities/kyoto"
+  to = "/hi/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hi/cities/osaka"
+  to = "/hi/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hi/cities/tokyo"
+  to = "/hi/cities/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hi/guides/japan-travel-guide"
+  to = "/hi/guides/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/hi/compare/china-vs-japan-travel"
+  to = "/hi/compare/"
+  status = 301
+  force = true
+
 # Redirect legacy v1/v2 SPA routes that no longer exist as such.
 [[redirects]]
   from = "/education/mbbs-in-china-complete-guide"
@@ -106,7 +699,7 @@
 
 [[redirects]]
   from = "/trade/textile-sourcing-china-guide"
-  to = "/trade/"
+  to = "/china-sourcing/"
   status = 301
 
 [[redirects]]

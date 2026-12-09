@@ -225,6 +225,7 @@ const seenCans = new Map();
 // link/anchor resolution state
 const pages = []; // { rel, dir, refs: [{ attr, raw, path, hash, hashOnly }] }
 const pageIds = new Map(); // rel -> Set<id|name>
+const redirectRels = new Map(); // redirect stub rel -> target path (from <meta http-equiv="refresh">)
 const linkStats = { checked: 0, broken: 0 };
 const fragStats = { checked: 0, dangling: 0 };
 const slashOffenders = [];
@@ -237,6 +238,20 @@ const pageMeta = new Map(); // rel -> { lang, dirRtl, noindex, canonical, hrefla
 for (const rel of htmlRels) {
   const file = join(DIST, rel);
   const html = readFileSync(file, 'utf8');
+
+  // Redirect stubs (Astro `redirects`, see astro.config.mjs) are not pages:
+  // they carry no title/description/canonical/hreflang of their own. Record
+  // their target (so fragment links through them can still be checked) and
+  // skip every per-page SEO assertion below.
+  const refresh = html.match(
+    /<meta[^>]+http-equiv=["']refresh["'][^>]*content=["'][^"']*url=([^"']+)["']/i
+  );
+  if (refresh) {
+    redirectRels.set(rel, refresh[1].trim());
+    const dir = rel.includes('/') ? rel.slice(0, rel.lastIndexOf('/')) : '';
+    pages.push({ rel, dir, refs: [] });
+    continue;
+  }
 
   // title
   const title = html.match(/<title[^>]*>([^<]*)<\/title>/)?.[1];
@@ -463,6 +478,7 @@ flagDuplicates(seenCans, 'canonical');
 // (English-only, noindex) is the one deliberate exception.
 for (const rel of htmlRels) {
   if (rel === '404.html' || rel.includes('/404/')) continue;
+  if (redirectRels.has(rel)) continue; // redirect stubs have no lang/dir contract
   const meta = pageMeta.get(rel);
   const urlLocale = localeOf(rel);
   if (!meta.lang) {
@@ -570,12 +586,21 @@ for (const page of pages) {
     }
     if (ref.hash) {
       fragStats.checked++;
-      if (target.endsWith('.html')) {
-        const ids = pageIds.get(target);
+      // Follow redirect stubs (e.g. /education#apply -> /study-in-china/#apply):
+      // a 301 keeps the original fragment, so the anchor must exist on the
+      // final target, not on the stub.
+      let finalTarget = target;
+      for (let hops = 0; redirectRels.has(finalTarget) && hops < 5; hops++) {
+        const next = resolveInternal(redirectRels.get(finalTarget).split('#')[0], '');
+        if (!next) break;
+        finalTarget = next;
+      }
+      if (finalTarget.endsWith('.html')) {
+        const ids = pageIds.get(finalTarget);
         if (!ids?.has(ref.hash)) {
           fragStats.dangling++;
           errors.push(
-            `${page.rel}: dangling fragment "#${ref.hash}" — no matching id/name in ${target === page.rel ? 'the same page' : target}`
+            `${page.rel}: dangling fragment "#${ref.hash}" — no matching id/name in ${finalTarget === page.rel ? 'the same page' : finalTarget}`
           );
         }
       }
@@ -626,6 +651,18 @@ const builtUrls = new Set(
 // every locale (a sitemap need not be exhaustive); the root 404 is noindex.
 const EXCLUDED_FROM_SITEMAP = new Set(['privacy', 'terms']);
 
+// Legacy URLs that exist only as redirect stubs must never be in the sitemap.
+const redirectUrls = new Set(
+  [...redirectRels.keys()].map((rel) => {
+    const u = rel.replace(/index\.html$/, '').replace(/\.html$/, '');
+    const withSlash = u === '' || u.endsWith('/') ? u : u + '/';
+    return new URL('/' + withSlash, SITE).href;
+  })
+);
+for (const url of sitemapUrls) {
+  if (redirectUrls.has(url)) errors.push(`sitemap includes legacy redirect URL: ${url}`);
+}
+
 for (const url of sitemapUrls) {
   if (!builtUrls.has(url)) errors.push(`sitemap URL has no built page: ${url}`);
 }
@@ -658,6 +695,7 @@ for (const b of builtUrls) {
       : pathNoRoot.includes('/')
         ? pathNoRoot + '/index.html'
         : pathNoRoot + '.html';
+  if (redirectRels.has(htmlRel)) continue; // redirect stubs are not sitemap pages
   if (!isSourcePageHtml(htmlRel)) continue;
   const inSitemap = sitemapUrls.includes(b);
   if (!inSitemap) errors.push(`built page missing from sitemap: ${path}`);
@@ -685,6 +723,7 @@ for (const [rel, meta] of pageMeta) {
 const bodyLangStats = { measured: 0, failed: 0, allowed: 0, unmeasured: 0 };
 for (const rel of htmlRels) {
   if (rel === '404.html' || rel.includes('/404/')) continue;
+  if (redirectRels.has(rel)) continue; // redirect stubs have no body copy
   const loc = localeOf(rel);
   if (loc === 'en') continue;
   // legal pages: same exclusion list the sitemap check uses
@@ -728,8 +767,137 @@ for (const rel of htmlRels) {
   }
 }
 
+// ---- IA migration expectations -------------------------------------------------
+// The China-only IA renames the pillars, keeps /blog and the per-pillar FAQ
+// pages under their new names, merges /countries/china into /study-in-china,
+// and retires the Japan routes. Required routes must be real pages in every
+// locale; retired routes may only exist as redirect stubs (never real pages,
+// never sitemap entries).
+const localePrefixes = ['', ...LOCALES.filter((l) => l !== 'en').map((l) => l + '/')];
+const REQUIRED_ROUTE_BODIES = [
+  'study-in-china',
+  'study-in-china/faq',
+  'china-travel',
+  'china-travel/faq',
+  'china-sourcing',
+  'china-sourcing/faq',
+  'blog',
+  'guides',
+  'faq',
+  'tools',
+];
+const RETIRED_ROUTE_BODIES = [
+  'education',
+  'education/faq',
+  'tourism',
+  'tourism/faq',
+  'trade',
+  'trade/faq',
+  'countries/china',
+  'countries/japan',
+  'cities/kyoto',
+  'cities/osaka',
+  'cities/tokyo',
+  'guides/japan-travel-guide',
+  'compare/china-vs-japan-travel',
+];
+for (const prefix of localePrefixes) {
+  for (const body of REQUIRED_ROUTE_BODIES) {
+    const rel = `${prefix}${body}/index.html`;
+    if (!fileSet.has(rel)) errors.push(`IA: required route missing: /${prefix}${body}/`);
+  }
+  for (const body of RETIRED_ROUTE_BODIES) {
+    const rel = `${prefix}${body}/index.html`;
+    if (fileSet.has(rel) && !redirectRels.has(rel)) {
+      errors.push(`IA: retired route is still a real page: /${prefix}${body}/ (must 301 from netlify.toml)`);
+    }
+    const url = new URL(`/${prefix}${body}/`, SITE).href;
+    if (sitemapUrls.includes(url)) errors.push(`IA: retired route still in sitemap: /${prefix}${body}/`);
+  }
+}
+
+// Locale parity: every locale tree mirrors the English tree (i18n has no
+// fallback), so each locale must build the same number of real pages as
+// English. Redirect stubs and the root 404 are not pages.
+{
+  const counts = new Map(LOCALES.map((l) => [l, 0]));
+  for (const rel of htmlRels) {
+    if (rel === '404.html' || rel.includes('/404/')) continue;
+    if (redirectRels.has(rel)) continue;
+    counts.set(localeOf(rel), (counts.get(localeOf(rel)) ?? 0) + 1);
+  }
+  const enCount = counts.get('en');
+  for (const [loc, n] of counts) {
+    if (n !== enCount) errors.push(`IA: locale "${loc}" builds ${n} pages but en builds ${enCount} (locale trees must mirror)`);
+  }
+}
+
+// ---- redirect integrity: every rule in netlify.toml must point at a page that
+// exists in dist/, must not loop, and every forced rule must shadow a matching
+// Astro redirect stub (the two redirect maps must agree). Legacy rules are
+// checked the same way now that their targets are maintained here.
+try {
+  const norm = (p) => {
+    const q = p.split('#')[0].split('?')[0];
+    return q.replace(/\/+$/, '') || '/';
+  };
+  const targetExists = (to) => {
+    if (/^https?:\/\//i.test(to)) return true; // external target
+    const path = norm(to);
+    if (path === '/') return fileSet.has('index.html');
+    const clean = path.replace(/^\//, '');
+    return fileSet.has(clean + '/index.html') || fileSet.has(clean + '.html') || fileSet.has(clean);
+  };
+  const tomlSrc = readFileSync(join(ROOT, 'netlify.toml'), 'utf8');
+  const blocks = tomlSrc.split('[[redirects]]').slice(1);
+  const rules = blocks.map((block) => ({
+    from: block.match(/from\s*=\s*"([^"]+)"/)?.[1],
+    to: block.match(/to\s*=\s*"([^"]+)"/)?.[1],
+    status: block.match(/status\s*=\s*(\d+)/)?.[1] ?? '301',
+    force: /force\s*=\s*true/.test(block),
+  }));
+  const stubByPath = new Map();
+  for (const [rel, target] of redirectRels) {
+    const u = rel.replace(/index\.html$/, '').replace(/\.html$/, '');
+    stubByPath.set('/' + u.replace(/\/+$/, ''), target);
+  }
+  const froms = new Set();
+  for (const rule of rules) {
+    if (!rule.from || !rule.to) {
+      errors.push(`netlify.toml: malformed redirect rule ${JSON.stringify(rule)}`);
+      continue;
+    }
+    if (/[:*]/.test(rule.from)) {
+      errors.push(`netlify.toml: dynamic redirect source not supported by this check: ${rule.from}`);
+      continue;
+    }
+    const from = norm(rule.from);
+    if (froms.has(from)) errors.push(`netlify.toml: duplicate redirect source ${from}`);
+    froms.add(from);
+    if (rule.status === '410') continue;
+    if (!targetExists(rule.to)) {
+      errors.push(`netlify.toml: redirect target does not exist in dist: ${rule.from} -> ${rule.to}`);
+    }
+    if (norm(rule.to) === from) errors.push(`netlify.toml: redirect loop ${rule.from} -> ${rule.to}`);
+    if (rule.force) {
+      const stub = stubByPath.get(from);
+      if (!stub) errors.push(`netlify.toml: forced redirect has no Astro stub: ${rule.from}`);
+      else if (norm(stub) !== norm(rule.to)) {
+        errors.push(`netlify.toml: forced redirect ${rule.from} -> ${rule.to} disagrees with Astro stub -> ${stub}`);
+      }
+    }
+  }
+  for (const [from, target] of stubByPath) {
+    if (!targetExists(target)) errors.push(`Astro redirect stub target does not exist in dist: ${from} -> ${target}`);
+    if (!froms.has(from)) errors.push(`Astro redirect stub has no netlify.toml rule: ${from}`);
+  }
+} catch (e) {
+  if (e?.code !== 'ENOENT') throw e; // netlify.toml absent at a validator seam: skip
+}
+
 // ---- report ----
 console.log(`Pages checked: ${htmlRels.length}`);
+console.log(`Redirect stubs: ${redirectRels.size}`);
 console.log(`Sitemap URLs: ${sitemapUrls.length}`);
 console.log('JSON-LD types:', Object.fromEntries([...jsonLdTypes.entries()].sort()));
 console.log(`Internal links: ${linkStats.checked} checked, ${linkStats.broken} broken`);

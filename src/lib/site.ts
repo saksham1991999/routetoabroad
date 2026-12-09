@@ -62,14 +62,15 @@ export const SITE = {
   },
 } as const;
 
+// Primary header nav, in the China-only IA order. Header.astro pairs these
+// positionally with ui.nav in src/i18n/ui.ts, so both lists must change together.
 export const NAV_LINKS = [
-  { href: '/education', label: 'Education' },
-  { href: '/tourism', label: 'Tourism' },
-  { href: '/trade', label: 'Trade' },
+  { href: '/study-in-china', label: 'Study in China' },
+  { href: '/china-travel', label: 'China Travel' },
+  { href: '/china-sourcing', label: 'China Sourcing' },
   { href: '/tools', label: 'Tools' },
-  { href: '/guides', label: 'Guides' },
-  { href: '/blog', label: 'Insights' },
   { href: '/about', label: 'About' },
+  { href: '/contact', label: 'Contact' },
 ] as const;
 
 // Footer navigation lives in src/i18n/ui.ts (ui.footer.groups): canonical
