@@ -55,6 +55,54 @@ faqs:
   - question: 'How cold is Harbin in winter?'
     answer: 'Winters (December–February) are cold (-15°C to -25°C outdoors), though all classrooms, dormitories, and metro stations have strong central heating. The city is famous for its annual Ice and Snow Festival.'
 order: 17
+# --- appended profile fields ---
+cityLine: "Harbin - Heilongjiang Province"
+shortlistFor: "engineering research, cs and ai postgraduate pathways, csc-funded master's and phd planning"
+positioningHeading: "How is Harbin Engineering University positioned for international students?"
+rankingSignals:
+  - "Project 211 and Double First-Class status is listed."
+  - "Highlights marine engineering and control systems strengths."
+programmeHeading: "Which programmes can international students take at Harbin Engineering University?"
+programmeIntro: "These are the main programme clusters commonly available in this route. Final intake lists can change year to year, so always confirm current brochure and admissions notices."
+programmeClusters:
+  - "Marine Engineering"
+  - "Computer Science"
+  - "Control Engineering"
+  - "Applied research tracks"
+  - "Management-related postgraduate options"
+costsHeading: "What are the estimated fees and living costs for Harbin Engineering University?"
+costsIntro: "Fee figures below are planning estimates only. Always request current official fee sheets before making payment decisions."
+feeItems:
+  - "Tuition estimate: RMB 20,000-32,000/year (~US$2,800-4,450/year) (planning estimate)"
+  - "Dormitory estimate: RMB 5,000-8,000/year (~US$700-1,100/year) on campus (planning estimate)"
+  - "Living estimate: US$220-350/month in Harbin (planning estimate)"
+feeNote: "Figures are planning estimates; request the current fee sheet before payment."
+scholarshipsHeading: "Which scholarship paths are listed for Harbin Engineering University?"
+scholarshipIntro: "Scholarships are competitive and never guaranteed. Use these route signals, then verify current eligibility and intake deadlines with the university."
+scholarshipSignals:
+  - "CSC Type A and Type B routes are listed."
+  - "Heilongjiang government and university research fellowship options are referenced."
+intakesHeading: "What intake windows and admission context should you check first?"
+intakeIntro: "Most profiles list September as the main cycle, with selected universities adding March windows. Confirm language of instruction, document timelines, and visa paperwork milestones before committing."
+intakeWindows:
+  - "Intake window: September (main)"
+cityContextHeading: "Is Harbin a practical city for this university route?"
+cityContextParagraphs:
+  - "Harbin Engineering University is outside the six city-guide set in this phase, so shortlist city logistics directly with your advisor while comparing programme fit."
+relatedLinks:
+  - href: "/study-in-china"
+    title: "Study in China route planning"
+    text: "See the full admissions, scholarship, and visa pathway used across these university profiles."
+  - href: "/tools/scholarship-eligibility"
+    title: "Check scholarship route eligibility"
+    text: "Run a first-pass scholarship fit check before preparing documents."
+  - href: "/tools/cost-calculator"
+    title: "Estimate total study costs"
+    text: "Turn tuition and living estimates into a structured monthly and yearly budget range."
+  - href: "/tools/document-checklist"
+    title: "Build your application document list"
+    text: "Prepare passport, academic, and admissions paperwork in the right order."
+
 ---
 
 Harbin Engineering University, founded in 1953, is a national Project 211 and Double First-Class technical university in northeast China. Known for its historic Russian-Chinese campus architecture and state-key laboratories, HEU is a premier destination for international engineers and researchers seeking English-taught postgraduate degrees and CSC scholarships.

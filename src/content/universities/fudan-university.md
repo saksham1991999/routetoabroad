@@ -64,6 +64,57 @@ verify:
   - "Removed until confirmed: cost tuition 'US$4,000–9,000/yr typical; CSC covers 100% for winners'"
   - "Removed until confirmed: cost dorm 'US$1,000–2,000/yr on campus'"
   - "Removed until confirmed: cost living 'US$550–900/month in Shanghai'"
+# --- appended profile fields ---
+cityLine: "Shanghai - Yangpu district"
+shortlistFor: "business and economics, media and communications, moe-listed mbbs pathway"
+positioningHeading: "How is Fudan University positioned for international students?"
+rankingSignals:
+  - "Frequently positioned as a top-5 China institution."
+  - "Positioned strongly for economics, management, journalism, and medicine."
+programmeHeading: "Which programmes can international students take at Fudan University?"
+programmeIntro: "These are the main programme clusters commonly available in this route. Final intake lists can change year to year, so always confirm current brochure and admissions notices."
+programmeClusters:
+  - "MBA and Finance (English-taught master's)"
+  - "Economics (English-taught master's)"
+  - "MBBS (Shanghai Medical College pathway)"
+  - "Chinese Language and Culture"
+  - "International Business"
+  - "Public Health tracks"
+costsHeading: "What are the estimated fees and living costs for Fudan University?"
+costsIntro: "Fee figures below are planning estimates only. Always request current official fee sheets before making payment decisions."
+feeNote: "Fees vary by programme; ask the desk for the current fee sheet before payment."
+scholarshipsHeading: "Which scholarship paths are listed for Fudan University?"
+scholarshipIntro: "Scholarships are competitive and never guaranteed. Use these route signals, then verify current eligibility and intake deadlines with the university."
+scholarshipSignals:
+  - "CSC pathways are referenced for this route."
+  - "Current university and provincial scholarship rules should be reconfirmed with Fudan admissions."
+intakesHeading: "What intake windows and admission context should you check first?"
+intakeIntro: "Most profiles list September as the main cycle, with selected universities adding March windows. Confirm language of instruction, document timelines, and visa paperwork milestones before committing."
+intakeWindows:
+  - "Intake window: September (main)"
+  - "Intake window: March (selected programmes)"
+cityContextHeading: "Is Shanghai a practical city for this university route?"
+cityContextParagraphs:
+  - "Fudan University sits in Shanghai, and the city guide helps compare transport, cost rhythm, and daily-life fit before you finalize your shortlist."
+cityContextLinks:
+  - "Read the Shanghai city guide for route context."
+relatedLinks:
+  - href: "/study-in-china"
+    title: "Study in China route planning"
+    text: "See the full admissions, scholarship, and visa pathway used across these university profiles."
+  - href: "/tools/scholarship-eligibility"
+    title: "Check scholarship route eligibility"
+    text: "Run a first-pass scholarship fit check before preparing documents."
+  - href: "/tools/cost-calculator"
+    title: "Estimate total study costs"
+    text: "Turn tuition and living estimates into a structured monthly and yearly budget range."
+  - href: "/tools/document-checklist"
+    title: "Build your application document list"
+    text: "Prepare passport, academic, and admissions paperwork in the right order."
+  - href: "/cities/shanghai"
+    title: "Read Shanghai city planning notes"
+    text: "Compare living context, transport rhythm, and budget ranges before finalizing your city shortlist."
+
 ---
 
 Fudan's Handan Road campus sits in Yangpu district, a student quarter of Shanghai that also houses Tongji University. The name means "heavenly light spreads over the earth" — confident, like the university. For international students, Fudan balances academic prestige with the practical advantage of Shanghai: everything from part-time work (which requires university permission and, for off-campus roles, additional immigration approval — your student residence permit has conditions) to airport connections is easier here.

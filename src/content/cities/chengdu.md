@@ -31,6 +31,46 @@ faqs:
   - question: 'What is the student budget in Chengdu?'
     answer: 'Expect US$330–600/month including campus dorms, metro, and meals. It is roughly 25–35% cheaper than Shanghai while offering full Tier-1 city amenities.'
 order: 6
+# --- appended profile fields ---
+cityLine: "成都 · China"
+summary: "Chengdu is a relaxed southwest city known for panda tourism, strong food culture, and lower costs than tier-1 coastal hubs. Typical planning ranges place student budgets at US$330-600/month and traveller budgets at US$48-110/day."
+cityFitHeading: "Is Chengdu a good fit for study or travel in China?"
+cityFitParagraphs:
+  - "Chengdu is a relaxed southwest city known for panda tourism, strong food culture, and lower costs than tier-1 coastal hubs. Typical planning ranges place student budgets at US$330-600/month and traveller budgets at US$48-110/day."
+  - "Use this page as a route filter: compare budget, season timing, and purpose before you lock flights or admissions choices."
+costsHeading: "What does it cost to study or travel in Chengdu?"
+costsIntro: "Budget values below are planning estimates and should be reconfirmed against your current travel month, accommodation style, and intake season."
+costItems:
+  - "Student monthly estimate: US$330-600/month (planning estimate)"
+  - "Traveller daily estimate: US$48-110/day (planning estimate)"
+  - "Best season window: March-May and September-November"
+costNote: "All amounts are planning estimates, not fixed offers."
+highlightsHeading: "Why do international students and visitors choose Chengdu?"
+highlightsIntro: "These highlights help you decide if this city matches your purpose."
+universityRoutesHeading: "Which university routes connect to Chengdu?"
+universityRoutesIntro: "Chengdu is presented here mainly as a city planning page, so shortlist university options separately with your advisor."
+cautionsHeading: "What practical cautions should you plan for in Chengdu?"
+cautionsIntro: "These route caveats should be checked against your travel month and trip purpose."
+cautions:
+  - "Humid summer months"
+  - "Sichuan flavor profile can be intense for some visitors"
+relatedLinks:
+  - href: "/china-travel"
+    title: "Plan a China travel route"
+    text: "Build a trip plan for educational tours, delegations, or private groups with one travel desk."
+  - href: "/study-in-china"
+    title: "Connect city choice to study routes"
+    text: "Match your city preference with programme fit, admissions timing, and visa planning."
+  - href: "/universities"
+    title: "Compare all university profiles"
+    text: "Review programme and scholarship notes across all 17 university pages."
+  - href: "/tools/cost-calculator"
+    title: "Estimate your cost range"
+    text: "Turn city and campus assumptions into a practical monthly planning budget."
+  - href: "/tools/timeline-planner"
+    title: "Build a month-by-month timeline"
+    text: "Map intake milestones, documents, and travel preparation into one checklist."
+
 ---
 
 Chengdu sits in the fertile Sichuan Basin and has a reputation across China for knowing how to live well. Behind the teahouses and hotpot alleys, it is also a serious aerospace, electronics, and medical-research centre, with Tianfu International Airport serving direct regional flights across Asia and the Middle East.

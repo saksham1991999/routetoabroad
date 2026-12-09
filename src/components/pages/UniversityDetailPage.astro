@@ -1,412 +1,323 @@
 ---
 /**
- * universities detail page — shared by all five locales. Route shells under
- * src/pages/universities/[slug].astro and src/pages/<locale>/universities/[slug].astro
- * delegate slug generation to src/lib/static-paths.ts and pass `locale` and
- * the locale-resolved collection entry (rendered as-is — entry frontmatter may
- * be English fallback or localized). Template chrome comes from the per-locale
- * dictionary in src/i18n/pages/university-detail.ts; links localize through
- * translatePath and slugs always come from entrySlug, never raw entry.id.
+ * University detail — shared by all nine locales. Implements the new-site
+ * profile template: hero + summary panel + city line, a two-column body with
+ * a sticky TOC aside, question-style sections rendered once as <details>
+ * (mobile accordion, always-open on desktop), related links, two WhatsApp
+ * CTA cards, an FAQ band and a mobile sticky action bar.
+ *
+ * The new per-entry fields (ranking signals, fee items, intake windows,
+ * related links …) are authored on the English base entries and are rendered
+ * on the English page. Other locales render their existing translated fields
+ * under localized labels so a localized page never shows an English body.
  */
-import { render } from 'astro:content';
-import { Picture } from 'astro:assets';
+import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { SITE } from '../../lib/site';
-import Breadcrumbs from '../Breadcrumbs.astro';
-import FaqAccordion from '../FaqAccordion.astro';
-import CtaBand from '../CtaBand.astro';
-import { faqSchema, courseSchema } from '../../lib/schema';
-
-
-import { translatePath, DEFAULT_LOCALE, localizeHtmlLinks, type Locale } from '../../lib/i18n';
-import { entrySlug } from '../../lib/content';
-import { UNIVERSITY_DETAIL } from '../../i18n/pages/university-detail';
+import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
+import { entrySlug, dataWithBaseFallback } from '../../lib/content';
+import { breadcrumbSchema, faqSchema, serviceSchema, articleSchema } from '../../lib/schema';
+import {
+  UNIVERSITY_DETAIL,
+  UNIVERSITY_DETAIL_PROFILE,
+  UNIVERSITY_DETAIL_LABELS,
+} from '../../i18n/pages/university-detail';
 import type { CollectionEntry } from 'astro:content';
+import '../../styles/p5a.css';
 
 interface Props {
   locale?: Locale;
   university: CollectionEntry<'universities'>;
 }
 const { locale = DEFAULT_LOCALE, university } = Astro.props;
-/** Localized page copy. */
+const isEn = locale === 'en';
 const t = UNIVERSITY_DETAIL[locale];
+const p = UNIVERSITY_DETAIL_PROFILE[locale];
+const lp = UNIVERSITY_DETAIL_LABELS[locale];
+const all = await getCollection('universities');
+const data = dataWithBaseFallback(university, all) as CollectionEntry<'universities'>['data'];
 const slug = entrySlug(university);
-const { data } = university;
-const { Content } = await render(university);
+const name = data.name;
+const city = university.data.city;
+const pagePath = translatePath(`/universities/${slug}`, locale);
+const url = `${SITE.url}${pagePath}`;
+const crumbs = [
+  { name: t.crumb, url: translatePath('/universities', locale) },
+  { name, url },
+];
 const faqs = data.faqs ?? [];
-const hasBody = Boolean(university.body && university.body.trim());
+const lastUpdated = '2026-12-07';
+
+const wa = (text: string) => `https://wa.me/919633061109?text=${encodeURIComponent(text)}`;
+const waInline = wa(`Hello RouteToAbroad, Study desk. I want guidance for ${name}. Please help me shortlist programmes and intake routes.`);
+const waBottom = wa(`Hello RouteToAbroad, Study desk. I am planning to apply to ${name}. Please share the next steps for admission and scholarship planning.`);
+const waSticky = wa(`Hello RouteToAbroad, Education desk. I'd like to talk about studying in China.`);
+const tel = 'tel:+919633061109';
+const phoneDisplay = '+91 96330 61109';
+
+const showPositioning = isEn ? Boolean(data.positioningHeading) : true;
+const showProgrammes = isEn ? Boolean(data.programmeHeading) : true;
+const showCosts = isEn ? Boolean(data.costsHeading) : true;
+const showScholarships = isEn ? Boolean(data.scholarshipsHeading) : true;
+const showIntakes = isEn ? Boolean(data.intakesHeading) : true;
+const showCity = isEn ? Boolean(data.cityContextHeading) : true;
+
+const toc = [
+  showPositioning && { id: 'rankings-fit', heading: isEn ? data.positioningHeading : lp.positioning },
+  showProgrammes && { id: 'programmes', heading: isEn ? data.programmeHeading : lp.programmes },
+  showCosts && { id: 'costs', heading: isEn ? data.costsHeading : lp.costs },
+  showScholarships && { id: 'scholarships', heading: isEn ? data.scholarshipsHeading : lp.scholarships },
+  showIntakes && { id: 'intakes', heading: isEn ? data.intakesHeading : lp.intakes },
+  showCity && { id: 'city-context', heading: isEn ? data.cityContextHeading : lp.city },
+].filter((s): s is { id: string; heading: string } => Boolean(s && s.heading));
+
+const jsonLd = [
+  serviceSchema({
+    name: p.serviceName.replace('{name}', name),
+    description: p.serviceDescription.replace('{name}', name),
+    url,
+    serviceType: p.serviceName.replace('{name}', name),
+    areaServed: ['Worldwide'],
+  }),
+  articleSchema({
+    headline: `${name} in China`,
+    description: data.intro,
+    url,
+    image: `${SITE.url}/og.png`,
+    datePublished: lastUpdated,
+    dateModified: lastUpdated,
+    authorName: SITE.name,
+    authorType: 'Organization',
+  }),
+  breadcrumbSchema(crumbs, locale),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollegeOrUniversity',
+    name,
+    location: { '@type': 'Place', name: city },
+  },
+  ...(faqs.length ? [faqSchema(faqs)] : []),
+];
 ---
 
 <BaseLayout
   locale={locale}
-  title={t.metaTitleTemplate.replace('{name}', data.name)}
+  title={t.metaTitleTemplate.replace('{name}', name)}
   description={data.metaDescription ?? data.intro}
   path={`/universities/${slug}`}
-  crumbs={[
-    { name: t.crumb, url: translatePath('/universities', locale) },
-    { name: data.name, url: `${SITE.url}${translatePath(`/universities/${slug}`, locale)}` },
-  ]}
-  jsonLd={[
-    courseSchema({
-      name: t.schemaStudyAtTemplate.replace('{name}', data.name),
-      description: data.intro,
-      url: `${SITE.url}${translatePath(`/universities/${slug}`, locale)}`,
-      // The provider is the university. Its own website is used only when the
-      // owner has set one. RouteToAbroad is never the provider.
-      providerName: data.name,
-      providerUrl: data.website,
-    }),
-    faqSchema(faqs),
-  ]}
+  type="article"
+  crumbs={crumbs}
+  jsonLd={jsonLd}
 >
-  <article>
-    <header class="u-hero">
-      <div class="container">
-        <Breadcrumbs
-          crumbs={[
-            { name: t.crumb, url: translatePath('/universities', locale) },
-            { name: data.name, url: translatePath(`/universities/${slug}`, locale) },
-          ]}
-        />
-        <p class="eyebrow">{data.chineseName}</p>
-        <h1>{data.name}</h1>
-        {data.nickname && <p class="u-nickname">{data.nickname}</p>}
-        <p class="u-intro">{data.intro}</p>
-        {data.recognitions && data.recognitions.length > 0 && (
-          <ul class="u-badges" aria-label="Recognitions and accreditations">
-            {data.recognitions.map((badge) => (
-              <li class="u-badge">{badge}</li>
-            ))}
-          </ul>
-        )}
+  <section class="profile-hero">
+    <div class="wrap">
+      <nav class="crumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href={translatePath('/', locale)}>Home</a><span aria-hidden="true">/</span></li>
+          <li><a href={translatePath('/universities', locale)}>{t.crumb}</a><span aria-hidden="true">/</span></li>
+          <li><span aria-current="page">{name}</span></li>
+        </ol>
+      </nav>
+      <h1 class="h-display hero-h1">{name}</h1>
+      <div class="sky-panel" style="margin-top:20px">
+        <p>{data.intro}</p>
       </div>
-    </header>
+      <p class="hero-lede" style="max-width:56ch">{isEn ? (data.cityLine ?? city) : city}</p>
+      <p class="hero-meta">{p.lastUpdated}: {lastUpdated}</p>
 
-    <div class="u-media">
-      <Picture
-        src={data.image}
-        alt={data.imageAlt}
-        widths={[768, 1280, 1920]}
-        sizes="100vw"
-        formats={['avif', 'webp']}
-        loading="eager"
-        fetchpriority="high"
-      />
+      {toc.length > 0 && (
+        <details class="mobile-toc">
+          <summary>{p.tocLabel}<svg class="rtl-arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12h14" /><path d="M13.5 6.5 19 12l-5.5 5.5" /></svg></summary>
+          <ol class="toc-list">
+            {toc.map((s) => <li><a href={`#${s.id}`}>{s.heading}</a></li>)}
+          </ol>
+        </details>
+      )}
     </div>
+  </section>
 
-    <section class="section">
-      <div class="container u-grid">
-        <div class="u-main">
-          <section aria-labelledby="strengths-h">
-            <h2 id="strengths-h">{t.headings.why}</h2>
-            <div class="strengths">
-              {data.strengths.map((s) => (
-                <div class="strength" data-reveal>
-                  <h3>{s.title}</h3>
-                  <p>{s.text}</p>
-                </div>
+  <section class="section section--flush profile">
+    <div class="wrap profile-grid">
+      <article>
+        {showPositioning && (
+          <details class="sec" id="rankings-fit">
+            <summary><h2 class="sec-h">{isEn ? data.positioningHeading : lp.positioning}</h2><span class="sec-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
+            <div class="sec-body" data-reveal>
+              <div class="sec-intro">
+                <p>{data.intro}</p>
+                {isEn && data.shortlistFor && <p>{p.shortlistPrefix}{data.shortlistFor}.</p>}
+              </div>
+              {isEn
+                ? (data.rankingSignals ?? []).length > 0 && (
+                    <ul class="check-list">
+                      {data.rankingSignals!.map((s) => <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{s}</span></li>)}
+                    </ul>
+                  )
+                : university.data.strengths.length > 0 && (
+                    <ul class="check-list">
+                      {university.data.strengths.map((s) => <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{s.title}: {s.text}</span></li>)}
+                    </ul>
+                  )}
+            </div>
+          </details>
+        )}
+
+        {showProgrammes && (
+          <details class="sec" id="programmes">
+            <summary><h2 class="sec-h">{isEn ? data.programmeHeading : lp.programmes}</h2><span class="sec-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
+            <div class="sec-body" data-reveal>
+              {isEn && data.programmeIntro && <div class="sec-intro"><p>{data.programmeIntro}</p></div>}
+              {(isEn ? (data.programmeClusters ?? data.programmes) : data.programmes).length > 0 && (
+                <ul class="check-list">
+                  {(isEn ? (data.programmeClusters ?? data.programmes) : data.programmes).map((s) => <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{s}</span></li>)}
+                </ul>
+              )}
+            </div>
+          </details>
+        )}
+
+        {showCosts && (
+          <details class="sec" id="costs">
+            <summary><h2 class="sec-h">{isEn ? data.costsHeading : lp.costs}</h2><span class="sec-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
+            <div class="sec-body" data-reveal>
+              {isEn && data.costsIntro && <div class="sec-intro"><p>{data.costsIntro}</p></div>}
+              {isEn ? (
+                <>
+                  {(data.feeItems ?? []).length > 0 && (
+                    <ul class="check-list">
+                      {data.feeItems!.map((s) => <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{s}</span></li>)}
+                    </ul>
+                  )}
+                  {data.feeNote && <p class="note-panel">{data.feeNote}</p>}
+                </>
+              ) : (
+                <ul class="check-list">
+                  <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{t.costs.tuition}: {data.costs.tuition}</span></li>
+                  <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{t.costs.dormitory}: {data.costs.dorm}</span></li>
+                  <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{t.costs.living}: {data.costs.living}</span></li>
+                </ul>
+              )}
+            </div>
+          </details>
+        )}
+
+        <div class="cta-card" data-reveal>
+          <h3>{p.inlineHeading.replace('{name}', name)}</h3>
+          <p>{p.inlineBody}</p>
+          <a class="btn btn-primary" href={waInline} rel="noopener" target="_blank">{p.waStudyDesk}</a>
+          <p class="cta-foot">{p.callPrompt} <a class="link" href={tel}>{phoneDisplay}</a></p>
+        </div>
+
+        {showScholarships && (
+          <details class="sec" id="scholarships">
+            <summary><h2 class="sec-h">{isEn ? data.scholarshipsHeading : lp.scholarships}</h2><span class="sec-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
+            <div class="sec-body" data-reveal>
+              {isEn && data.scholarshipIntro && <div class="sec-intro"><p>{data.scholarshipIntro}</p></div>}
+              {isEn ? (
+                (data.scholarshipSignals ?? []).length > 0 && (
+                  <ul class="check-list">
+                    {data.scholarshipSignals!.map((s) => <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{s}</span></li>)}
+                  </ul>
+                )
+              ) : (
+                data.scholarships && <div class="sec-intro"><p>{data.scholarships}</p></div>
+              )}
+            </div>
+          </details>
+        )}
+
+        {showIntakes && (
+          <details class="sec" id="intakes">
+            <summary><h2 class="sec-h">{isEn ? data.intakesHeading : lp.intakes}</h2><span class="sec-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
+            <div class="sec-body" data-reveal>
+              {isEn && data.intakeIntro && <div class="sec-intro"><p>{data.intakeIntro}</p></div>}
+              {isEn ? (
+                (data.intakeWindows ?? []).length > 0 && (
+                  <ul class="check-list">
+                    {data.intakeWindows!.map((s) => <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{s}</span></li>)}
+                  </ul>
+                )
+              ) : (
+                data.intakes && <div class="sec-intro"><p>{data.intakes}</p></div>
+              )}
+            </div>
+          </details>
+        )}
+
+        {showCity && (
+          <details class="sec" id="city-context">
+            <summary><h2 class="sec-h">{isEn ? data.cityContextHeading : lp.city}</h2><span class="sec-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
+            <div class="sec-body" data-reveal>
+              {isEn ? (
+                <>
+                  {(data.cityContextParagraphs ?? []).length > 0 && (
+                    <div class="sec-intro">{data.cityContextParagraphs!.map((s) => <p>{s}</p>)}</div>
+                  )}
+                  {(data.cityContextLinks ?? []).length > 0 && (
+                    <ul class="check-list">{data.cityContextLinks!.map((s) => <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{s}</span></li>)}</ul>
+                  )}
+                </>
+              ) : (
+                <div class="sec-intro"><p>{lp.cityContext.replace('{city}', city)}</p></div>
+              )}
+            </div>
+          </details>
+        )}
+
+        {isEn && (data.relatedLinks ?? []).length > 0 && (
+          <section class="related-block" data-reveal>
+            <h2 class="related-heading">{p.relatedHeading}</h2>
+            <div class="related-grid">
+              {data.relatedLinks!.map((l) => (
+                <a class="related-card" href={translatePath(l.href, locale)}>
+                  <p class="rt">{l.title}</p>
+                  <p class="rx">{l.text}</p>
+                </a>
               ))}
             </div>
           </section>
+        )}
 
-          <section aria-labelledby="prog-h" class="u-section">
-            <h2 id="prog-h">{t.headings.programmes}</h2>
-            <ul class="prog-list">
-              {data.programmes.map((p) => <li>{p}</li>)}
-            </ul>
-          </section>
-
-          {hasBody && (
-            <section class="prose u-section">{university.rendered?.html ? <Fragment set:html={localizeHtmlLinks(university.rendered.html, locale)} /> : <Content />}</section>
-          )}
-
-          {faqs.length > 0 && (
-            <section class="u-section" aria-labelledby="faq-h">
-              <h2 id="faq-h">{t.headings.faqTemplate.replace('{name}', data.name)}</h2>
-              <FaqAccordion faqs={faqs} />
-            </section>
-          )}
+        <div class="cta-card bottom-cta" data-reveal>
+          <h3>{p.bottomHeading}</h3>
+          <p>{p.bottomBody}</p>
+          <a class="btn btn-primary" href={waBottom} rel="noopener" target="_blank">{p.waStudyDesk}</a>
+          <p class="cta-foot">{p.callPrompt} <a class="link" href={tel}>{phoneDisplay}</a></p>
         </div>
+      </article>
 
-        <aside class="u-side">
-          <div class="u-card card card-pad" data-reveal>
-            <h2>{t.costs.title}</h2>
-            <dl class="costs">
-              <div><dt>{t.costs.tuition}</dt><dd>{data.costs.tuition}</dd></div>
-              <div><dt>{t.costs.dormitory}</dt><dd>{data.costs.dorm}</dd></div>
-              <div><dt>{t.costs.living}</dt><dd>{data.costs.living}</dd></div>
-            </dl>
-            <a href={translatePath('/tools/cost-calculator', locale)} class="btn btn-outline btn-sm">{t.costs.estimateCta}</a>
-            <button type="button" class="btn btn-ghost btn-sm u-print-btn" data-print-sheet>
-              {t.costs.printSheet}
-            </button>
-          </div>
+      <aside class="toc-aside">
+        <div class="toc-sticky">
+          <h2 class="toc-title">{p.tocLabel}</h2>
+          <ol class="toc-list">
+            {toc.map((s) => <li><a href={`#${s.id}`}>{s.heading}</a></li>)}
+          </ol>
+          <a class="btn btn-primary" href={waBottom} rel="noopener" target="_blank">{p.waStudyDesk}</a>
+        </div>
+      </aside>
+    </div>
+  </section>
 
-          <div class="u-card u-facts-card card card-pad" data-reveal>
-            <h2>{t.facts.title}</h2>
-            <dl class="facts">
-              {data.facts.map((f) => (
-                <div><dt>{f.label}</dt><dd>{f.value}</dd></div>
-              ))}
-              {data.intakes && !data.facts.some((f) => f.label.toLowerCase() === 'intakes' || f.label === t.facts.intakes) && (
-                <div><dt>{t.facts.intakes}</dt><dd>{data.intakes}</dd></div>
-              )}
-              {data.taughtLanguages && data.taughtLanguages.length > 0 && (
-                <div><dt>{t.facts.taughtIn}</dt><dd>{data.taughtLanguages.join(' / ')}</dd></div>
-              )}
-              {data.hskRequirement && (
-                <div><dt>{t.facts.hsk}</dt><dd>{data.hskRequirement}</dd></div>
-              )}
-              {data.scholarships && (
-                <div><dt>{t.facts.scholarships}</dt><dd>{data.scholarships}</dd></div>
-              )}
-            </dl>
-          </div>
-
-          <div class="u-cta card card-pad" data-reveal>
-            <h2>{t.cta.title}</h2>
-            <p>{t.cta.text}</p>
-            <a href={translatePath('/education#apply', locale)} class="btn btn-primary btn-sm">{t.cta.button}</a>
-          </div>
-        </aside>
+  {faqs.length > 0 && (
+    <section class="section faq-band" aria-labelledby="faq-h">
+      <div class="wrap faq-grid">
+        <div class="faq-left">
+          <h2 class="h-section" id="faq-h">{t.headings.faqTemplate.replace('{name}', name)}</h2>
+        </div>
+        <div class="faq-right" data-reveal>
+          {faqs.map((f) => (
+            <details class="faq-item">
+              <summary>{f.question}<span class="faq-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
+              <p class="faq-answer">{f.answer}</p>
+            </details>
+          ))}
+        </div>
       </div>
     </section>
+  )}
 
-    <CtaBand locale={locale} />
-  </article>
+  <div class="mobile-bar">
+    <a class="btn btn-primary" href={waSticky} rel="noopener" target="_blank">{p.stickyWhatsapp}</a>
+    <a class="btn btn-quiet" href={tel}>{p.stickyCall}</a>
+  </div>
 </BaseLayout>
-
-<script>
-  document.querySelectorAll<HTMLButtonElement>('[data-print-sheet]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      window.print();
-    });
-  });
-</script>
-
-<style>
-  .u-hero {
-    padding-block: clamp(3rem, 7vw, 5.5rem) clamp(2rem, 4vw, 3rem);
-  }
-
-  .u-hero h1 {
-    margin-top: 1rem;
-    font-size: clamp(2.6rem, 6vw, 4.5rem);
-    font-weight: 500;
-    letter-spacing: -0.03em;
-    line-height: 1.02;
-  }
-
-  .u-nickname {
-    margin-top: 0.7rem;
-    font-size: var(--step-1);
-    font-weight: 500;
-    letter-spacing: -0.015em;
-    color: var(--accent-text);
-  }
-
-  .u-intro {
-    margin-top: 1.2rem;
-    max-width: 42rem;
-    font-size: var(--step-1);
-    line-height: 1.6;
-    color: var(--ink-soft);
-    text-wrap: pretty;
-  }
-
-  .u-badges {
-    list-style: none;
-    padding: 0;
-    margin: 1.35rem 0 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.45rem;
-  }
-
-  .u-badge {
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    padding: 0.3rem 0.65rem;
-    border: 1px solid var(--line);
-    border-radius: var(--radius-s);
-    background: var(--paper-raised);
-    color: var(--accent-text);
-  }
-
-  .u-media {
-    max-height: 56vh;
-    overflow: hidden;
-  }
-
-  .u-media :global(img) {
-    width: 100%;
-    height: 100%;
-    max-height: 56vh;
-    object-fit: cover;
-    filter: grayscale(15%) contrast(1.05);
-  }
-
-  .u-grid {
-    display: grid;
-    grid-template-columns: 1.5fr 1fr;
-    gap: clamp(2rem, 5vw, 4rem);
-    align-items: start;
-  }
-
-  .u-main h2 {
-    font-size: var(--step-3);
-    margin-bottom: 1.4rem;
-  }
-
-  .u-section {
-    margin-top: 3rem;
-  }
-
-  .strengths {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1.3rem;
-  }
-
-  .strength {
-    padding: 1.3rem 1.4rem;
-    background: var(--paper-raised);
-    border: 1px solid var(--line);
-    border-radius: var(--radius-m);
-  }
-
-  .strength h3 {
-    font-size: 1.08rem;
-    font-weight: 500;
-    letter-spacing: -0.01em;
-  }
-
-  .strength p {
-    margin-top: 0.45rem;
-    font-size: 0.9rem;
-    color: var(--ink-soft);
-    line-height: 1.6;
-  }
-
-  .prog-list {
-    padding-left: 1.3em;
-    display: grid;
-    gap: 0.5rem;
-  }
-
-  .prog-list li::marker {
-    color: var(--accent-text);
-    font-weight: 700;
-  }
-
-  .u-side {
-    position: sticky;
-    top: 6rem;
-    display: grid;
-    gap: 1.2rem;
-  }
-
-  .u-card h2,
-  .u-cta h2 {
-    font-size: 1rem;
-    font-weight: 500;
-    letter-spacing: -0.01em;
-  }
-
-  .costs div,
-  .facts div {
-    display: flex;
-    justify-content: space-between;
-    gap: 1rem;
-    padding: 0.6rem 0;
-    border-bottom: 1px solid var(--line);
-    font-size: 0.9rem;
-  }
-
-  .costs div:last-child,
-  .facts div:last-child {
-    border-bottom: 0;
-  }
-
-  .costs dd,
-  .facts dd {
-    margin: 0;
-    text-align: right;
-    font-size: 0.88rem;
-    color: var(--ink-soft);
-  }
-
-  .u-card .btn {
-    margin-top: 0.9rem;
-    width: 100%;
-  }
-
-  .u-print-btn {
-    margin-top: 0.55rem !important;
-    border: 1px solid var(--line);
-    background: transparent;
-    color: var(--ink-soft);
-    cursor: pointer;
-  }
-
-  .u-print-btn:hover {
-    border-color: var(--ink-soft);
-    color: var(--ink);
-  }
-
-  @media print {
-    .u-hero {
-      padding-block: 0 1rem;
-    }
-    .u-hero :global(nav),
-    .u-hero .eyebrow,
-    .u-hero .u-nickname,
-    .u-hero .u-intro,
-    .u-hero .u-badges,
-    .u-media,
-    .u-main,
-    .prose,
-    .u-facts-card,
-    .u-cta,
-    .u-print-btn,
-    .u-card .btn,
-    :global(.cta-band) {
-      display: none !important;
-    }
-    .u-grid {
-      grid-template-columns: 1fr;
-    }
-    .u-side {
-      position: static;
-    }
-  }
-
-  .u-cta {
-    background: var(--paper-sunken);
-  }
-
-  :global([data-theme='dark']) .u-cta {
-    background: var(--paper-sunken);
-  }
-
-  .u-cta p {
-    margin: 0.5rem 0 1rem;
-    font-size: 0.92rem;
-    color: var(--ink-soft);
-    line-height: 1.55;
-  }
-
-  @media (max-width: 64rem) {
-    .u-grid {
-      grid-template-columns: 1fr;
-    }
-    .u-side {
-      position: static;
-    }
-    .strengths {
-      grid-template-columns: 1fr;
-    }
-  }
-</style>

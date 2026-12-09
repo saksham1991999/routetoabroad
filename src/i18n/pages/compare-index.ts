@@ -191,3 +191,142 @@ export const COMPARE_INDEX: Record<Locale, CompareIndexStrings> = {
     },
   },
 };
+
+/* Profile-template copy for the new-site directory design (see
+   universities-index.ts for the rationale). */
+export interface CompareIndexProfileStrings {
+  explainer: string;
+  lastUpdated: string;
+  directoryHeading: string;
+  laneStudy: string;
+  laneTrade: string;
+  laneTravel: string;
+  cardCta: string;
+  ctaHeading: string;
+  ctaBody: string;
+  ctaButton: string;
+}
+
+export const COMPARE_INDEX_PROFILE: Record<Locale, CompareIndexProfileStrings> = {
+  en: {
+    explainer:
+      'These compare pages are built for decision moments where two routes both seem plausible. Each page gives a direct answer first, then a factor-by-factor table so you can decide on fit, cost rhythm, and risk trade-offs without guesswork.',
+    lastUpdated: 'Last updated',
+    directoryHeading: 'Which comparison page matches your decision right now?',
+    laneStudy: 'Study',
+    laneTrade: 'Trade',
+    laneTravel: 'Travel',
+    cardCta: 'Open comparison',
+    ctaHeading: 'Want a route recommendation instead of more tabs?',
+    ctaBody: 'Share your decision and timeline. Route to Abroad will suggest the next step that fits your context.',
+    ctaButton: 'WhatsApp Route to Abroad',
+  },
+  zh: {
+    explainer:
+      '这些对比页面专为两条路径都看似可行的决策时刻而设。每页先给出直接答案，再附逐项对照表，让你在适合度、成本节奏和风险权衡上无需猜测。',
+    lastUpdated: '最后更新',
+    directoryHeading: '现在哪一个对比页面最符合你的决策？',
+    laneStudy: '留学',
+    laneTrade: '贸易',
+    laneTravel: '旅行',
+    cardCta: '打开对比',
+    ctaHeading: '想要路线建议，而不是更多标签页？',
+    ctaBody: '分享你的决策和时间线。Route to Abroad 会建议符合你情况的下一步。',
+    ctaButton: '通过 WhatsApp 联系 Route to Abroad',
+  },
+  fr: {
+    explainer:
+      'Ces pages de comparaison sont conçues pour les moments de décision où deux parcours semblent plausibles. Chaque page donne d’abord une réponse directe, puis un tableau facteur par facteur pour décider de l’adéquation, du rythme des coûts et des compromis de risque sans deviner.',
+    lastUpdated: 'Dernière mise à jour',
+    directoryHeading: 'Quelle page de comparaison correspond à votre décision maintenant ?',
+    laneStudy: 'Études',
+    laneTrade: 'Commerce',
+    laneTravel: 'Voyage',
+    cardCta: 'Ouvrir la comparaison',
+    ctaHeading: 'Vous voulez une recommandation de parcours plutôt que d’autres onglets ?',
+    ctaBody:
+      'Partagez votre décision et votre calendrier. Route to Abroad proposera l’étape suivante adaptée à votre contexte.',
+    ctaButton: 'WhatsApp Route to Abroad',
+  },
+  ar: {
+    explainer:
+      'صُممت صفحات المقارنة هذه لحظات القرار حيث يبدو المسارَان معقولين. تمنح كل صفحة إجابة مباشرة أولًا، ثم جدولًا عاملًا بعامل حتى تقرر الملاءمة وإيقاع التكلفة والمقايضات دون تخمين.',
+    lastUpdated: 'آخر تحديث',
+    directoryHeading: 'أي صفحة مقارنة تناسب قرارك الآن؟',
+    laneStudy: 'الدراسة',
+    laneTrade: 'التجارة',
+    laneTravel: 'السفر',
+    cardCta: 'افتح المقارنة',
+    ctaHeading: 'تريد توصية بمسار بدلًا من مزيد من التبويبات؟',
+    ctaBody: 'شارك قرارك والجدول الزمني. سيقترح Route to Abroad الخطوة التالية المناسبة لسياقك.',
+    ctaButton: 'واتساب Route to Abroad',
+  },
+  es: {
+    explainer:
+      'Estas páginas de comparación están pensadas para momentos de decisión en los que dos rutas parecen viables. Cada página da primero una respuesta directa y luego una tabla factor por factor para decidir sobre ajuste, ritmo de costes y riesgos sin adivinar.',
+    lastUpdated: 'Última actualización',
+    directoryHeading: '¿Qué página de comparación corresponde a tu decisión ahora?',
+    laneStudy: 'Estudios',
+    laneTrade: 'Comercio',
+    laneTravel: 'Viaje',
+    cardCta: 'Abrir comparación',
+    ctaHeading: '¿Quieres una recomendación de ruta en lugar de más pestañas?',
+    ctaBody:
+      'Comparte tu decisión y tu calendario. Route to Abroad sugerirá el siguiente paso que encaje con tu contexto.',
+    ctaButton: 'WhatsApp Route to Abroad',
+  },
+  de: {
+    explainer:
+      'Diese Vergleichsseiten sind für Entscheidungsmomente gedacht, in denen zwei Wege plausibel erscheinen. Jede Seite liefert zuerst eine direkte Antwort und dann eine Faktor-für-Faktor-Tabelle, damit Sie Passung, Kostenrhythmus und Risikoabwägungen ohne Raten entscheiden können.',
+    lastUpdated: 'Zuletzt aktualisiert',
+    directoryHeading: 'Welche Vergleichsseite passt gerade zu Ihrer Entscheidung?',
+    laneStudy: 'Studium',
+    laneTrade: 'Handel',
+    laneTravel: 'Reise',
+    cardCta: 'Vergleich öffnen',
+    ctaHeading: 'Möchten Sie eine Routenempfehlung statt weiterer Tabs?',
+    ctaBody:
+      'Teilen Sie Ihre Entscheidung und Ihren Zeitplan. Route to Abroad schlägt den nächsten passenden Schritt vor.',
+    ctaButton: 'WhatsApp Route to Abroad',
+  },
+  ja: {
+    explainer:
+      'これらの比較ページは、二つのルートがどちらも妥当に見える意思決定の場面のために作られています。各ページはまず直接の答えを示し、次に要因ごとの表で、適合度・コストのリズム・リスクのトレードオフを推測なしで判断できます。',
+    lastUpdated: '最終更新',
+    directoryHeading: '今のあなたの判断に合う比較ページはどれですか？',
+    laneStudy: '留学',
+    laneTrade: '貿易',
+    laneTravel: '旅行',
+    cardCta: '比較を開く',
+    ctaHeading: 'さらにタブを開くより、ルートの提案が欲しいですか？',
+    ctaBody: 'あなたの判断とスケジュールを共有してください。Route to Abroad が状況に合う次の一歩を提案します。',
+    ctaButton: 'Route to Abroad に WhatsApp',
+  },
+  pt: {
+    explainer:
+      'Estas páginas de comparação foram feitas para momentos de decisão em que duas rotas parecem plausíveis. Cada página dá primeiro uma resposta direta e depois uma tabela fator a fator para decidir sobre adequação, ritmo de custos e riscos sem adivinhar.',
+    lastUpdated: 'Última atualização',
+    directoryHeading: 'Qual página de comparação corresponde à sua decisão agora?',
+    laneStudy: 'Estudo',
+    laneTrade: 'Comércio',
+    laneTravel: 'Viagem',
+    cardCta: 'Abrir comparação',
+    ctaHeading: 'Quer uma recomendação de rota em vez de mais abas?',
+    ctaBody:
+      'Compartilhe sua decisão e seu cronograma. A Route to Abroad sugerirá o próximo passo adequado ao seu contexto.',
+    ctaButton: 'WhatsApp Route to Abroad',
+  },
+  hi: {
+    explainer:
+      'ये तुलना पेज उन निर्णय क्षणों के लिए बनाए गए हैं जहाँ दो मार्ग दोनों संभावित लगते हैं। प्रत्येक पेज पहले सीधा उत्तर देता है, फिर कारक-दर-कारक तालिका, ताकि आप उपयुक्तता, लागत की लय और जोखिम के समझौतों पर अनुमान के बिना निर्णय ले सकें।',
+    lastUpdated: 'अंतिम अद्यतन',
+    directoryHeading: 'अभी आपके निर्णय से कौन-सा तुलना पेज मेल खाता है?',
+    laneStudy: 'अध्ययन',
+    laneTrade: 'व्यापार',
+    laneTravel: 'यात्रा',
+    cardCta: 'तुलना खोलें',
+    ctaHeading: 'और टैब के बजाय मार्ग की सिफ़ारिश चाहिए?',
+    ctaBody: 'अपना निर्णय और समय-रेखा साझा करें। Route to Abroad आपकी स्थिति के अनुसार अगला कदम सुझाएगा।',
+    ctaButton: 'Route to Abroad को WhatsApp करें',
+  },
+};

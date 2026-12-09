@@ -379,3 +379,135 @@ export const COMPARE_DETAIL: Record<Locale, CompareDetailStrings> = {
     },
   },
 };
+
+/* Profile-template copy for the new-site detail design (see
+   universities-index.ts for the rationale). */
+export interface CompareDetailProfileStrings {
+  lastUpdated: string;
+  tocLabel: string;
+  analysisHeading: string;
+  relatedHeading: string;
+  faqHeading: string;
+  ctaHeading: string;
+  ctaBody: string;
+  waStudyDesk: string;
+  stickyWhatsapp: string;
+  stickyCall: string;
+}
+
+export const COMPARE_DETAIL_PROFILE: Record<Locale, CompareDetailProfileStrings> = {
+  en: {
+    lastUpdated: 'Last updated',
+    tocLabel: 'On this page',
+    analysisHeading: 'The trade-offs in detail',
+    relatedHeading: 'Related next steps',
+    faqHeading: 'Asked about {name}',
+    ctaHeading: 'Need a route recommendation for your case?',
+    ctaBody: 'Share your timeline and target. Route to Abroad will help you pick the practical route and next action.',
+    waStudyDesk: 'WhatsApp the Study Desk',
+    stickyWhatsapp: 'WhatsApp',
+    stickyCall: 'Call',
+  },
+  zh: {
+    lastUpdated: '最后更新',
+    tocLabel: '本页内容',
+    analysisHeading: '权衡详解',
+    relatedHeading: '相关下一步',
+    faqHeading: '关于 {name} 的常见问题',
+    ctaHeading: '需要针对你的情况的路线建议？',
+    ctaBody: '分享你的时间线和目标。Route to Abroad 会帮你选出切实可行的路线和下一步行动。',
+    waStudyDesk: '通过 WhatsApp 联系学习顾问',
+    stickyWhatsapp: 'WhatsApp',
+    stickyCall: '电话',
+  },
+  fr: {
+    lastUpdated: 'Dernière mise à jour',
+    tocLabel: 'Sur cette page',
+    analysisHeading: 'Les compromis en détail',
+    relatedHeading: 'Étapes suivantes',
+    faqHeading: 'Questions sur {name}',
+    ctaHeading: 'Besoin d’une recommandation de parcours pour votre cas ?',
+    ctaBody:
+      'Partagez votre calendrier et votre objectif. Route to Abroad vous aidera à choisir le parcours pratique et l’action suivante.',
+    waStudyDesk: 'WhatsApp du desk études',
+    stickyWhatsapp: 'WhatsApp',
+    stickyCall: 'Appeler',
+  },
+  ar: {
+    lastUpdated: 'آخر تحديث',
+    tocLabel: 'في هذه الصفحة',
+    analysisHeading: 'المقايضات بالتفصيل',
+    relatedHeading: 'الخطوات التالية ذات الصلة',
+    faqHeading: 'أسئلة عن {name}',
+    ctaHeading: 'تحتاج توصية بمسار لحالتك؟',
+    ctaBody: 'شارك جدولك الزمني وهدفك. سيساعدك Route to Abroad على اختيار المسار العملي والخطوة التالية.',
+    waStudyDesk: 'واتساب مكتب الدراسة',
+    stickyWhatsapp: 'واتساب',
+    stickyCall: 'اتصال',
+  },
+  es: {
+    lastUpdated: 'Última actualización',
+    tocLabel: 'En esta página',
+    analysisHeading: 'Los compromisos en detalle',
+    relatedHeading: 'Siguientes pasos',
+    faqHeading: 'Preguntas sobre {name}',
+    ctaHeading: '¿Necesitas una recomendación de ruta para tu caso?',
+    ctaBody:
+      'Comparte tu calendario y objetivo. Route to Abroad te ayudará a elegir la ruta práctica y la siguiente acción.',
+    waStudyDesk: 'WhatsApp del equipo de estudios',
+    stickyWhatsapp: 'WhatsApp',
+    stickyCall: 'Llamar',
+  },
+  de: {
+    lastUpdated: 'Zuletzt aktualisiert',
+    tocLabel: 'Auf dieser Seite',
+    analysisHeading: 'Die Abwägungen im Detail',
+    relatedHeading: 'Nächste Schritte',
+    faqHeading: 'Fragen zu {name}',
+    ctaHeading: 'Brauchen Sie eine Routenempfehlung für Ihren Fall?',
+    ctaBody:
+      'Teilen Sie Zeitplan und Ziel. Route to Abroad hilft Ihnen, die praktische Route und den nächsten Schritt zu wählen.',
+    waStudyDesk: 'WhatsApp an das Studien-Desk',
+    stickyWhatsapp: 'WhatsApp',
+    stickyCall: 'Anrufen',
+  },
+  ja: {
+    lastUpdated: '最終更新',
+    tocLabel: 'このページの内容',
+    analysisHeading: 'トレードオフの詳細',
+    relatedHeading: '関連する次のステップ',
+    faqHeading: '{name} についての質問',
+    ctaHeading: 'あなたのケースに合うルート提案が必要ですか？',
+    ctaBody:
+      'スケジュールと目標を共有してください。Route to Abroad が実用的なルートと次の行動を選ぶお手伝いをします。',
+    waStudyDesk: '学習デスクに WhatsApp',
+    stickyWhatsapp: 'WhatsApp',
+    stickyCall: '電話',
+  },
+  pt: {
+    lastUpdated: 'Última atualização',
+    tocLabel: 'Nesta página',
+    analysisHeading: 'Os trade-offs em detalhe',
+    relatedHeading: 'Próximos passos',
+    faqHeading: 'Perguntas sobre {name}',
+    ctaHeading: 'Precisa de uma recomendação de rota para o seu caso?',
+    ctaBody:
+      'Compartilhe seu cronograma e objetivo. A Route to Abroad ajudará você a escolher a rota prática e a próxima ação.',
+    waStudyDesk: 'WhatsApp para o desk de estudos',
+    stickyWhatsapp: 'WhatsApp',
+    stickyCall: 'Ligar',
+  },
+  hi: {
+    lastUpdated: 'अंतिम अद्यतन',
+    tocLabel: 'इस पेज पर',
+    analysisHeading: 'समझौतों का विस्तार',
+    relatedHeading: 'संबंधित अगले कदम',
+    faqHeading: '{name} के बारे में पूछे गए प्रश्न',
+    ctaHeading: 'अपने मामले के लिए मार्ग की सिफ़ारिश चाहिए?',
+    ctaBody:
+      'अपनी समय-रेखा और लक्ष्य साझा करें। Route to Abroad व्यावहारिक मार्ग और अगला कदम चुनने में मदद करेगा।',
+    waStudyDesk: 'स्टडी डेस्क को WhatsApp करें',
+    stickyWhatsapp: 'WhatsApp',
+    stickyCall: 'कॉल',
+  },
+};

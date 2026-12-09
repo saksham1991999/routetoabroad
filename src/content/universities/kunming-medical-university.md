@@ -59,6 +59,51 @@ order: 9
 verify:
   - "Pending confirmation: current-year intake status for MOE listing"
   - "Pending confirmation: international student nationality count ('over 40 countries' in strengths)"
+# --- appended profile fields ---
+cityLine: "Kunming - Yunnan Province"
+shortlistFor: "affordable mbbs planning, students preferring milder year-round climate"
+positioningHeading: "How is Kunming Medical University positioned for international students?"
+rankingSignals:
+  - "Presented as one of Yunnan's largest and highest-ranked medical institutions."
+  - "MOE and WDOMS listing notes are included."
+programmeHeading: "Which programmes can international students take at Kunming Medical University?"
+programmeIntro: "These are the main programme clusters commonly available in this route. Final intake lists can change year to year, so always confirm current brochure and admissions notices."
+programmeClusters:
+  - "MBBS (English-medium)"
+  - "Hospital-linked medical pathways"
+costsHeading: "What are the estimated fees and living costs for Kunming Medical University?"
+costsIntro: "Fee figures below are planning estimates only. Always request current official fee sheets before making payment decisions."
+feeItems:
+  - "Tuition estimate: RMB 28,000-32,000/year (~US$3,900-4,400/year) (planning estimate)"
+  - "Dormitory estimate: RMB 4,000-6,000/year (~US$550-830/year) on campus (planning estimate)"
+  - "Living estimate: US$220-350/month in Kunming (planning estimate)"
+feeNote: "Figures are planning estimates; request the current fee sheet before payment."
+scholarshipsHeading: "Which scholarship paths are listed for Kunming Medical University?"
+scholarshipIntro: "Scholarships are competitive and never guaranteed. Use these route signals, then verify current eligibility and intake deadlines with the university."
+scholarshipSignals:
+  - "Yunnan Provincial Government Scholarship is listed."
+  - "University merit awards for international students are referenced."
+intakesHeading: "What intake windows and admission context should you check first?"
+intakeIntro: "Most profiles list September as the main cycle, with selected universities adding March windows. Confirm language of instruction, document timelines, and visa paperwork milestones before committing."
+intakeWindows:
+  - "Intake window: September (main MBBS intake)"
+cityContextHeading: "Is Kunming a practical city for this university route?"
+cityContextParagraphs:
+  - "Kunming Medical University is outside the six city-guide set in this phase, so shortlist city logistics directly with your advisor while comparing programme fit."
+relatedLinks:
+  - href: "/study-in-china"
+    title: "Study in China route planning"
+    text: "See the full admissions, scholarship, and visa pathway used across these university profiles."
+  - href: "/tools/scholarship-eligibility"
+    title: "Check scholarship route eligibility"
+    text: "Run a first-pass scholarship fit check before preparing documents."
+  - href: "/tools/cost-calculator"
+    title: "Estimate total study costs"
+    text: "Turn tuition and living estimates into a structured monthly and yearly budget range."
+  - href: "/tools/document-checklist"
+    title: "Build your application document list"
+    text: "Prepare passport, academic, and admissions paperwork in the right order."
+
 ---
 
 Kunming Medical University, founded in 1933, anchors medical education in southwest China from its modern Chenggong university town campus. Known across the region as a welcoming, affordable destination for English-medium MBBS, KMU pairs straightforward living costs with Yunnan's largest network of teaching hospitals.
