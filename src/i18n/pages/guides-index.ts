@@ -34,7 +34,7 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
     meta: {
       title: 'Guides — Studying, Visas, Travel & Sourcing Explained',
       description:
-        'In-depth guides for the East Asia corridor: MBBS in China, CSC scholarships, student visas, HSK preparation, China and Japan travel, and China sourcing — answer-first and regularly updated.',
+        'In-depth guides for the China corridor: MBBS in China, CSC scholarships, student visas, HSK preparation, China travel, and China sourcing — answer-first and regularly updated.',
     },
     crumb: 'Guides',
     hero: {
@@ -52,7 +52,7 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
     meta: {
       title: '指南 — 留学、签证、旅行与采购详解',
       description:
-        '针对东亚走廊的深度指南：中国 MBBS、CSC 奖学金、学生签证、HSK 备考、中国与日本旅行、中国采购——答案先行，持续更新。',
+        '针对中国走廊的深度指南：中国 MBBS、CSC 奖学金、学生签证、HSK 备考、中国与日本旅行、中国采购——答案先行，持续更新。',
     },
     crumb: '指南',
     hero: {
@@ -70,7 +70,7 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
     meta: {
       title: 'Guides — Études, visas, voyages et sourcing expliqués',
       description:
-        'Guides approfondis pour le corridor Asie de l’Est : MBBS en Chine, bourses CSC, visas étudiants, préparation HSK, voyages en Chine et au Japon, sourcing en Chine — la réponse d’abord, mis à jour régulièrement.',
+        'Guides approfondis pour le corridor chinois : MBBS en Chine, bourses CSC, visas étudiants, préparation HSK, voyages en en Chine, sourcing en Chine — la réponse d’abord, mis à jour régulièrement.',
     },
     crumb: 'Guides',
     hero: {
@@ -88,7 +88,7 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
     meta: {
       title: 'الأدلة — الدراسة والتأشيرات والسفر والتوريد بوضوح',
       description:
-        'أدلة معمّقة لممر شرق آسيا: MBBS في الصين، منح CSC، تأشيرات الطلاب، التحضير لاختبار HSK، السفر إلى الصين واليابان، والتوريد من الصين — الإجابة أولاً وتحديث مستمر.',
+        'أدلة معمّقة لممر الصين: MBBS في الصين، منح CSC، تأشيرات الطلاب، التحضير لاختبار HSK، السفر إلى الصين، والتوريد من الصين — الإجابة أولاً وتحديث مستمر.',
     },
     crumb: 'الأدلة',
     hero: {
@@ -106,7 +106,7 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
     meta: {
       title: 'Guías — Estudios, visados, viajes y sourcing explicados',
       description:
-        'Guías en profundidad para el corredor de Asia Oriental: MBBS en China, becas CSC, visados de estudiante, preparación HSK, viajes a China y Japón, y sourcing en China — primero la respuesta y actualizadas con regularidad.',
+        'Guías en profundidad para el corredor de China: MBBS en China, becas CSC, visados de estudiante, preparación HSK, viajes a China, y sourcing en China — primero la respuesta y actualizadas con regularidad.',
     },
     crumb: 'Guías',
     hero: {
@@ -124,7 +124,7 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
     meta: {
       title: 'Guides — Studieren, Visa, Reisen & Beschaffung erklärt',
       description:
-        'Ausführliche Guides für den Ostasien-Korridor: MBBS in China, CSC-Stipendien, Studentenvisa, HSK-Vorbereitung, Reisen durch China und Japan, Beschaffung in China — Antwort zuerst, regelmäßig aktualisiert.',
+        'Ausführliche Guides für den China-Korridor: MBBS in China, CSC-Stipendien, Studentenvisa, HSK-Vorbereitung, Reisen durch China, Beschaffung in China — Antwort zuerst, regelmäßig aktualisiert.',
     },
     crumb: 'Guides',
     hero: {
@@ -142,7 +142,7 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
     meta: {
       title: 'ガイド — 留学・ビザ・旅行・調達を解説',
       description:
-        '東アジア回廊のための詳解ガイド：中国での MBBS、CSC 奨学金、学生ビザ、HSK 対策、中国・日本旅行、中国調達 — 答えから始め、随時更新。',
+        '中国回廊のための詳解ガイド：中国での MBBS、CSC 奨学金、学生ビザ、HSK 対策、中国・日本旅行、中国調達 — 答えから始め、随時更新。',
     },
     crumb: 'ガイド',
     hero: {
@@ -178,7 +178,7 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
     meta: {
       title: 'गाइड — पढ़ाई, वीज़ा, यात्रा और सोर्सिंग समझाए गए',
       description:
-        'पूर्वी एशिया गलियारे के लिए गहन गाइड: चीन में MBBS, CSC छात्रवृत्तियाँ, छात्र वीज़ा, HSK तैयारी, चीन और जापान यात्रा, चीन सोर्सिंग — जवाब पहले, नियमित अपडेट।',
+        'चीन गलियारे के लिए गहन गाइड: चीन में MBBS, CSC छात्रवृत्तियाँ, छात्र वीज़ा, HSK तैयारी, चीन यात्रा, चीन सोर्सिंग — जवाब पहले, नियमित अपडेट।',
     },
     crumb: 'गाइड',
     hero: {

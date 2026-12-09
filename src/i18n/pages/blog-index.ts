@@ -260,7 +260,7 @@ export const BLOG_INDEX: Record<Locale, BlogIndexStrings> = {
 
   ja: {
     meta: {
-      title: 'インサイト — 東アジアでの学び・旅・貿易の現場記録',
+      title: 'インサイト — 中国での学び・旅・貿易の現場記録',
       description:
         'RouteToAbroad のデスクブログ：MBBS の意思決定、CSC 奨学金ガイド、北京と京都の旅、インド–中国貿易の実務 — 実際に働く人々が執筆しています。',
     },

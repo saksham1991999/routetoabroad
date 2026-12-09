@@ -27,9 +27,9 @@ export interface GlossaryStrings {
 export const GLOSSARY_PAGE: Record<Locale, GlossaryStrings> = {
   en: {
     meta: {
-      title: 'Glossary — CSC, JW202, HSK, AQL & East Asia Terms Explained',
+      title: 'Glossary — CSC, JW202, HSK, AQL & China Terms Explained',
       description:
-        'Plain-English definitions for the terms of studying, travelling and trading across East Asia: CSC scholarship, JW202, X1 visa, HSK, AQL, Bill of Lading, Canton Fair and more.',
+        'Plain-English definitions for the terms of studying, travelling and trading across China: CSC scholarship, JW202, X1 visa, HSK, AQL, Bill of Lading, Canton Fair and more.',
     },
     crumb: 'Glossary',
     hero: {
@@ -52,8 +52,8 @@ export const GLOSSARY_PAGE: Record<Locale, GlossaryStrings> = {
 
   zh: {
     meta: {
-      title: '术语表 — CSC、JW202、HSK、AQL 与东亚术语详解',
-      description: '用平实语言解释跨越东亚的留学、旅行与贸易术语：CSC 奖学金、JW202、X1 签证、HSK、AQL、提单、广交会等。',
+      title: '术语表 — CSC、JW202、HSK、AQL 与中国术语详解',
+      description: '用平实语言解释跨越中国的留学、旅行与贸易术语：CSC 奖学金、JW202、X1 签证、HSK、AQL、提单、广交会等。',
     },
     crumb: '术语表',
     hero: {
@@ -76,9 +76,9 @@ export const GLOSSARY_PAGE: Record<Locale, GlossaryStrings> = {
 
   fr: {
     meta: {
-      title: 'Glossaire — CSC, JW202, HSK, AQL et les termes de l’Asie de l’Est expliqués',
+      title: 'Glossaire — CSC, JW202, HSK, AQL et les termes de l’Chine expliqués',
       description:
-        'Définitions en clair des termes des études, voyages et commerce en Asie de l’Est : bourse CSC, JW202, visa X1, HSK, AQL, Bill of Lading, Canton Fair et plus.',
+        'Définitions en clair des termes des études, voyages et commerce en Chine : bourse CSC, JW202, visa X1, HSK, AQL, Bill of Lading, Canton Fair et plus.',
     },
     crumb: 'Glossaire',
     hero: {
@@ -101,9 +101,9 @@ export const GLOSSARY_PAGE: Record<Locale, GlossaryStrings> = {
 
   ar: {
     meta: {
-      title: 'المصطلحات — شرح CSC وJW202 وHSK وAQL ومصطلحات شرق آسيا',
+      title: 'المصطلحات — شرح CSC وJW202 وHSK وAQL ومصطلحات الصين',
       description:
-        'تعريفات مبسطة لمصطلحات الدراسة والسفر والتجارة عبر شرق آسيا: منحة CSC، نموذج JW202، تأشيرة X1، HSK، AQL، بوليصة الشحن، معرض كانتون وغيرها.',
+        'تعريفات مبسطة لمصطلحات الدراسة والسفر والتجارة عبر الصين: منحة CSC، نموذج JW202، تأشيرة X1، HSK، AQL، بوليصة الشحن، معرض كانتون وغيرها.',
     },
     crumb: 'المصطلحات',
     hero: {
@@ -126,9 +126,9 @@ export const GLOSSARY_PAGE: Record<Locale, GlossaryStrings> = {
 
   es: {
     meta: {
-      title: 'Glosario — CSC, JW202, HSK, AQL y términos de Asia Oriental explicados',
+      title: 'Glosario — CSC, JW202, HSK, AQL y términos de China explicados',
       description:
-        'Definiciones en lenguaje claro de los términos de estudiar, viajar y comerciar en Asia Oriental: beca CSC, JW202, visado X1, HSK, AQL, Bill of Lading, Feria de Cantón y más.',
+        'Definiciones en lenguaje claro de los términos de estudiar, viajar y comerciar en China: beca CSC, JW202, visado X1, HSK, AQL, Bill of Lading, Feria de Cantón y más.',
     },
     crumb: 'Glosario',
     hero: {
@@ -151,9 +151,9 @@ export const GLOSSARY_PAGE: Record<Locale, GlossaryStrings> = {
 
   de: {
     meta: {
-      title: 'Glossar — CSC, JW202, HSK, AQL & Ostasien-Begriffe erklärt',
+      title: 'Glossar — CSC, JW202, HSK, AQL & China-Begriffe erklärt',
       description:
-        'Verständliche Definitionen der Begriffe rund um Studieren, Reisen und Handeln in Ostasien: CSC-Stipendium, JW202, X1-Visum, HSK, AQL, Bill of Lading, Canton Fair und mehr.',
+        'Verständliche Definitionen der Begriffe rund um Studieren, Reisen und Handeln in China: CSC-Stipendium, JW202, X1-Visum, HSK, AQL, Bill of Lading, Canton Fair und mehr.',
     },
     crumb: 'Glossar',
     hero: {
@@ -176,8 +176,8 @@ export const GLOSSARY_PAGE: Record<Locale, GlossaryStrings> = {
 
   ja: {
     meta: {
-      title: '用語集 — CSC、JW202、HSK、AQL と東アジアの用語解説',
-      description: '東アジアでの学び・旅・貿易の用語をわかりやすく解説：CSC 奨学金、JW202、X1 ビザ、HSK、AQL、船荷証券、カントンフェアなど。',
+      title: '用語集 — CSC、JW202、HSK、AQL と中国の用語解説',
+      description: '中国での学び・旅・貿易の用語をわかりやすく解説：CSC 奨学金、JW202、X1 ビザ、HSK、AQL、船荷証券、カントンフェアなど。',
     },
     crumb: '用語集',
     hero: {
@@ -225,9 +225,9 @@ export const GLOSSARY_PAGE: Record<Locale, GlossaryStrings> = {
 
   hi: {
     meta: {
-      title: 'शब्दावली — CSC, JW202, HSK, AQL और पूर्वी एशिया के शब्द समझाए गए',
+      title: 'शब्दावली — CSC, JW202, HSK, AQL और चीन के शब्द समझाए गए',
       description:
-        'पूर्वी एशिया में पढ़ाई, यात्रा और व्यापार के शब्दों की सरल परिभाषाएँ: CSC छात्रवृत्ति, JW202, X1 वीज़ा, HSK, AQL, बिल ऑफ़ लेडिंग, कैंटन फेयर और अधिक।',
+        'चीन में पढ़ाई, यात्रा और व्यापार के शब्दों की सरल परिभाषाएँ: CSC छात्रवृत्ति, JW202, X1 वीज़ा, HSK, AQL, बिल ऑफ़ लेडिंग, कैंटन फेयर और अधिक।',
     },
     crumb: 'शब्दावली',
     hero: {

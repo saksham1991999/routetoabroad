@@ -86,7 +86,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
       eyebrow: 'About us',
       index: 'ABT / 07',
       title: "We don't just connect countries. We connect people.",
-      lede: 'A founder-led consultancy working one corridor deeply — India and East Asia — with offices in both and something to lose in both.',
+      lede: 'A founder-led consultancy working one corridor deeply — India and China — with offices in both and something to lose in both.',
       facts: [
         { label: 'Offices', value: 'Delhi · Guangzhou' },
         { label: 'Practice', value: 'Edu · Travel · Trade' },
@@ -98,7 +98,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
       jumps: ['Story', 'Values', 'Team'],
     },
     story: {
-      lead: 'RouteToAbroad began with a simple observation: the India–East Asia corridor was full of brokers, and short on accountable operators. Students were sold universities no one had visited. Importers wired deposits to factories no one had audited. Travellers saw the wall but not the country.',
+      lead: 'RouteToAbroad began with a simple observation: the India–China corridor was full of brokers, and short on accountable operators. Students were sold universities no one had visited. Importers wired deposits to factories no one had audited. Travellers saw the wall but not the country.',
       built:
         'So we built the firm we wished existed — one team that works <em>both</em> sides of the corridor professionally, with offices in New Delhi and Guangzhou, and staff who answer their phones on Saturday. Education led the way; the travel and trade desks grew out of the same network, the same standard, and the same families asking for one more kind of help.',
       quote:
@@ -162,7 +162,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
       eyebrow: '关于我们',
       index: 'ABT / 07',
       title: '我们连接的不只是国家，更是人。',
-      lede: '一家创始人主导的咨询公司，深耕一条走廊——印度与东亚——两侧均设办公室，两侧都有投入。',
+      lede: '一家创始人主导的咨询公司，深耕一条走廊——印度与中国——两侧均设办公室，两侧都有投入。',
       facts: [
         { label: '办公室', value: '德里 · 广州' },
         { label: '业务', value: '教育 · 旅游 · 贸易' },
@@ -174,7 +174,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
       jumps: ['故事', '价值观', '团队'],
     },
     story: {
-      lead: 'RouteToAbroad 源于一个简单的观察：印度—东亚走廊上中介很多，真正负责任的运营者很少。学生被推销进没人实地考察过的大学；进口商把定金打给没人审计过的工厂；旅行者看到了长城，却没看到这个国家。',
+      lead: 'RouteToAbroad 源于一个简单的观察：印度—中国走廊上中介很多，真正负责任的运营者很少。学生被推销进没人实地考察过的大学；进口商把定金打给没人审计过的工厂；旅行者看到了长城，却没看到这个国家。',
       built:
         '于是我们建成了我们希望存在的那家公司——一个团队以专业身份同时运营走廊<em>两侧</em>，在新德里和广州设有办公室，员工周六也会接电话。教育业务先行；旅游与贸易板块生长自同一网络、同一标准，以及同一批家庭提出的又一种需求。',
       quote: '“今天的学生，就是明天的贸易伙伴。今天的游客，就是明天的投资者。”',
@@ -237,7 +237,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
       eyebrow: 'À propos',
       index: 'ABT / 07',
       title: 'Nous ne connectons pas seulement des pays. Nous connectons des personnes.',
-      lede: 'Un conseil mené par son fondateur, qui travaille un seul corridor en profondeur — l’Inde et l’Asie de l’Est — avec des bureaux des deux côtés et quelque chose à perdre des deux côtés.',
+      lede: 'Un conseil mené par son fondateur, qui travaille un seul corridor en profondeur — l’Inde et l’Chine — avec des bureaux des deux côtés et quelque chose à perdre des deux côtés.',
       facts: [
         { label: 'Bureaux', value: 'Delhi · Canton' },
         { label: 'Pratique', value: 'Études · Voyages · Commerce' },
@@ -249,7 +249,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
       jumps: ['Histoire', 'Valeurs', 'Équipe'],
     },
     story: {
-      lead: 'RouteToAbroad est née d’une observation simple : le corridor Inde–Asie de l’Est débordait d’intermédiaires et manquait d’opérateurs responsables. On a vendu à des étudiants des universités que personne n’avait visitées. Des importateurs ont viré des acomptes à des usines que personne n’avait auditées. Les voyageurs voyaient la Muraille, pas le pays.',
+      lead: 'RouteToAbroad est née d’une observation simple : le corridor Inde–Chine débordait d’intermédiaires et manquait d’opérateurs responsables. On a vendu à des étudiants des universités que personne n’avait visitées. Des importateurs ont viré des acomptes à des usines que personne n’avait auditées. Les voyageurs voyaient la Muraille, pas le pays.',
       built:
         'Alors nous avons bâti la société que nous aurions voulu exister — une seule équipe qui travaille <em>les deux</em> côtés du corridor professionnellement, avec des bureaux à New Delhi et Canton, et des collaborateurs qui décrochent le samedi. Les études ont ouvert la voie ; les pôles voyage et commerce ont grandi du même réseau, du même standard et des mêmes familles qui demandaient un type d’aide de plus.',
       quote:
@@ -313,7 +313,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
       eyebrow: 'من نحن',
       index: 'ABT / 07',
       title: 'نحن لا نربط الدول فقط، بل نربط الناس.',
-      lede: 'شركة استشارات يقودها مؤسسها، تعمل على ممر واحد بعمق — الهند وشرق آسيا — بمكتبين على الجانبين واهتمام حقيقي في كليهما.',
+      lede: 'شركة استشارات يقودها مؤسسها، تعمل على ممر واحد بعمق — الهند والصين — بمكتبين على الجانبين واهتمام حقيقي في كليهما.',
       facts: [
         { label: 'المكاتب', value: 'دلهي · قوانغتشو' },
         { label: 'المجال', value: 'تعليم · سفر · تجارة' },
@@ -325,7 +325,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
       jumps: ['القصة', 'القيم', 'الفريق'],
     },
     story: {
-      lead: 'بدأت RouteToAbroad بملاحظة بسيطة: ممر الهند وشرق آسيا كان مليئًا بالوسطاء وشحيحًا في المشغّلين المسؤولين. بِيع للطلاب جامعات لم يزرها أحد. حوّل المستوردون ودائع إلى مصانع لم يدققها أحد. ورأى المسافرون السور لا البلد.',
+      lead: 'بدأت RouteToAbroad بملاحظة بسيطة: ممر الهند والصين كان مليئًا بالوسطاء وشحيحًا في المشغّلين المسؤولين. بِيع للطلاب جامعات لم يزرها أحد. حوّل المستوردون ودائع إلى مصانع لم يدققها أحد. ورأى المسافرون السور لا البلد.',
       built:
         'لذلك بنينا الشركة التي تمنينا وجودها — فريق واحد يعمل <em>الجانبين</em> من الممر باحترافية، بمكاتب في نيودلهي وقوانغتشو، وموظفين يردّون على هواتفهم يوم السبت. قاد التعليم الطريق؛ ونما مكتبا السفر والتجارة من الشبكة نفسها والمعيار نفسه والعائلات نفسها التي تطلب نوعًا إضافيًا من المساعدة.',
       quote: '«الطالب اليوم شريك تجارة غدًا. والسائح اليوم مستثمر غدًا.»',
@@ -388,7 +388,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
       eyebrow: 'Nosotros',
       index: 'ABT / 07',
       title: 'No solo conectamos países. Conectamos personas.',
-      lede: 'Una consultoría liderada por su fundador que trabaja a fondo un solo corredor — India y Asia Oriental — con oficinas en ambos lados y algo que perder en ambos.',
+      lede: 'Una consultoría liderada por su fundador que trabaja a fondo un solo corredor — India y China — con oficinas en ambos lados y algo que perder en ambos.',
       facts: [
         { label: 'Oficinas', value: 'Delhi · Cantón' },
         { label: 'Práctica', value: 'Educación · Viajes · Comercio' },
@@ -400,7 +400,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
       jumps: ['Historia', 'Valores', 'Equipo'],
     },
     story: {
-      lead: 'RouteToAbroad nació de una observación simple: el corredor India–Asia Oriental estaba lleno de intermediarios y escaso de operadores responsables. Les vendieron a estudiantes universidades que nadie había visitado. Importadores transfirieron anticipos a fábricas que nadie había auditado. Los viajeros veían la muralla, no el país.',
+      lead: 'RouteToAbroad nació de una observación simple: el corredor India–China estaba lleno de intermediarios y escaso de operadores responsables. Les vendieron a estudiantes universidades que nadie había visitado. Importadores transfirieron anticipos a fábricas que nadie había auditado. Los viajeros veían la muralla, no el país.',
       built:
         'Así que construimos la empresa que habíamos querido que existiera — un solo equipo que trabaja <em>ambos</em> lados del corredor profesionalmente, con oficinas en Nueva Delhi y Cantón, y personal que contesta el teléfono los sábados. La educación abrió el camino; las mesas de viajes y comercio crecieron de la misma red, el mismo estándar y las mismas familias que pedían un tipo más de ayuda.',
       quote:
@@ -464,7 +464,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
       eyebrow: 'Über uns',
       index: 'ABT / 07',
       title: 'Wir verbinden nicht nur Länder. Wir verbinden Menschen.',
-      lede: 'Eine gründergeführte Beratung, die einen einzigen Korridor tief bearbeitet — Indien und Ostasien — mit Büros auf beiden Seiten und etwas zu verlieren auf beiden Seiten.',
+      lede: 'Eine gründergeführte Beratung, die einen einzigen Korridor tief bearbeitet — Indien und China — mit Büros auf beiden Seiten und etwas zu verlieren auf beiden Seiten.',
       facts: [
         { label: 'Büros', value: 'Delhi · Guangzhou' },
         { label: 'Tätigkeit', value: 'Bildung · Reisen · Handel' },
@@ -476,7 +476,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
       jumps: ['Geschichte', 'Werte', 'Team'],
     },
     story: {
-      lead: 'RouteToAbroad begann mit einer einfachen Beobachtung: Der Korridor zwischen Indien und Ostasien war voller Vermittler und arm an verantwortlichen Betreibern. Studierende wurden an Universitäten vermittelt, die niemand besucht hatte. Importeure überwiesen Anzahlungen an Fabriken, die niemand geprüft hatte. Reisende sahen die Mauer, nicht das Land.',
+      lead: 'RouteToAbroad begann mit einer einfachen Beobachtung: Der Korridor zwischen Indien und China war voller Vermittler und arm an verantwortlichen Betreibern. Studierende wurden an Universitäten vermittelt, die niemand besucht hatte. Importeure überwiesen Anzahlungen an Fabriken, die niemand geprüft hatte. Reisende sahen die Mauer, nicht das Land.',
       built:
         'Also bauten wir das Unternehmen, das wir uns gewünscht hätten — ein Team, das <em>beide</em> Seiten des Korridors professionell betreut, mit Büros in Neu-Delhi und Guangzhou und Mitarbeitenden, die auch am Samstag ans Telefon gehen. Die Bildung hat den Weg gewiesen; die Reise- und Handelsdesks wuchsen aus demselben Netzwerk, demselben Anspruch und denselben Familien, die noch eine weitere Art von Hilfe suchten.',
       quote:
@@ -540,7 +540,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
       eyebrow: '私たちについて',
       index: 'ABT / 07',
       title: '私たちがつなぐのは国だけでなく、人です。',
-      lede: '創業者主導のコンサルティング企業。ひとつの回廊 — インドと東アジア — に深く取り組み、両側に事務所を構え、両側に守るべきものを持っています。',
+      lede: '創業者主導のコンサルティング企業。ひとつの回廊 — インドと中国 — に深く取り組み、両側に事務所を構え、両側に守るべきものを持っています。',
       facts: [
         { label: '事務所', value: 'デリー · 広州' },
         { label: '事業', value: '教育 · 旅行 · 貿易' },
@@ -552,7 +552,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
       jumps: ['私たちの歩み', '価値観', 'チーム'],
     },
     story: {
-      lead: 'RouteToAbroad は、ひとつのシンプルな気づきから始まりました。インド–東アジア回廊には仲介業者は多いのに、責任を持って運営する担い手が少なかったのです。誰も足を運んだことのない大学が学生に売られていました。誰も監査したことのない工場に輸入業者が手付金を送金していました。旅行者が見ていたのは壁であって、国ではありませんでした。',
+      lead: 'RouteToAbroad は、ひとつのシンプルな気づきから始まりました。インド–中国回廊には仲介業者は多いのに、責任を持って運営する担い手が少なかったのです。誰も足を運んだことのない大学が学生に売られていました。誰も監査したことのない工場に輸入業者が手付金を送金していました。旅行者が見ていたのは壁であって、国ではありませんでした。',
       built:
         'そこで私たちは、こういう会社があればいいのに、と願っていた会社をつくりました — 回廊の<em>両側</em>をプロとして担当するひとつのチーム。ニューデリーと広州に事務所を構え、土曜日でも電話に出るスタッフ。教育が先導し、旅行と貿易のデスクは同じネットワーク、同じ基準、そしてもうひとつの助けを求める同じ家族たちから育ちました。',
       quote: '「今日の学生は、明日の貿易パートナー。今日の旅行者は、明日の投資家。」',
@@ -691,7 +691,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
       eyebrow: 'हमारे बारे में',
       index: 'ABT / 07',
       title: 'हम सिर्फ़ देश नहीं जोड़ते। हम लोगों को जोड़ते हैं।',
-      lede: 'संस्थापक-नेतृत्व वाली सलाहकार कंपनी, जो एक ही गलियारे — भारत और पूर्वी एशिया — पर गहराई से काम करती है, दोनों ओर कार्यालय और दोनों ओर खोने के लिए कुछ है।',
+      lede: 'संस्थापक-नेतृत्व वाली सलाहकार कंपनी, जो एक ही गलियारे — भारत और चीन — पर गहराई से काम करती है, दोनों ओर कार्यालय और दोनों ओर खोने के लिए कुछ है।',
       facts: [
         { label: 'कार्यालय', value: 'दिल्ली · ग्वांगज़ू' },
         { label: 'कार्यक्षेत्र', value: 'शिक्षा · यात्रा · व्यापार' },
@@ -703,7 +703,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
       jumps: ['कहानी', 'मूल्य', 'टीम'],
     },
     story: {
-      lead: 'RouteToAbroad की शुरुआत एक सीधे अवलोकन से हुई: भारत–पूर्वी एशिया गलियारे में दलाल बहुत थे, लेकिन ज़िम्मेदार संचालक कम। विद्यार्थियों को ऐसे विश्वविद्यालय बेचे गए जहाँ कभी कोई गया ही नहीं। आयातकों ने ऐसी फ़ैक्टरियों में अग्रिम राशि भेजी जिनका ऑडिट किसी ने नहीं किया। यात्रियों ने दीवार देखी, देश नहीं।',
+      lead: 'RouteToAbroad की शुरुआत एक सीधे अवलोकन से हुई: भारत–चीन गलियारे में दलाल बहुत थे, लेकिन ज़िम्मेदार संचालक कम। विद्यार्थियों को ऐसे विश्वविद्यालय बेचे गए जहाँ कभी कोई गया ही नहीं। आयातकों ने ऐसी फ़ैक्टरियों में अग्रिम राशि भेजी जिनका ऑडिट किसी ने नहीं किया। यात्रियों ने दीवार देखी, देश नहीं।',
       built:
         'इसलिए हमने वह कंपनी खड़ी की जो हम चाहते थे कि होती — एक ही टीम जो गलियारे के <em>दोनों</em> ओर पेशेवर रूप से काम करती है, नई दिल्ली और ग्वांगज़ू में कार्यालय के साथ, और शनिवार को भी फ़ोन उठाने वाले स्टाफ़ के साथ। शिक्षा ने रास्ता दिखाया; यात्रा और व्यापार डेस्क उसी नेटवर्क, उसी मानक और उन्हीं परिवारों से बढ़े जो एक और तरह की मदद माँग रहे थे।',
       quote: '"आज का विद्यार्थी कल का व्यापारिक साझेदार है। आज का पर्यटक कल का निवेशक है।"',
