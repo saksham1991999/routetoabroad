@@ -2,13 +2,13 @@
 /**
  * Trade pillar page — shared by all five locales (route shells under
  * src/pages/trade/ and src/pages/<locale>/trade/ pass `locale`). All
- * copy comes from the per-locale dictionary in src/i18n/pages/trade.ts;
+ * copy comes from the per-locale dictionary in src/i18n/pages/china-sourcing.ts;
  * internal links are localized through translatePath and forms/CTA take the
  * locale prop.
  */
 import { Picture } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../PageHero.astro';
+import DeskHero from './DeskHero.astro';
 import SectionHead from '../SectionHead.astro';
 import FaqAccordion from '../FaqAccordion.astro';
 import CtaBand from '../CtaBand.astro';
@@ -22,7 +22,8 @@ import {
 } from '../../data/trade-catalog';
 import { faqSchema, serviceSchema, tradeOfferCatalogSchema } from '../../lib/schema';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
-import { TRADE } from '../../i18n/pages/trade';
+import { TRADE } from '../../i18n/pages/china-sourcing';
+import '../../styles/desks.css';
 
 interface Props {
   locale?: Locale;
@@ -46,14 +47,14 @@ const process = t.process.steps;
   locale={locale}
   title={t.meta.title}
   description={t.meta.description}
-  path="/trade"
+  path="/china-sourcing"
   image="/og/trade.jpg"
-  crumbs={[{ name: t.crumb, url: translatePath('/trade', locale) }]}
+  crumbs={[{ name: t.crumb, url: translatePath('/china-sourcing', locale) }]}
   jsonLd={[
     serviceSchema({
       name: t.schema.serviceName,
       description: t.schema.serviceDescription,
-      url: translatePath('/trade', locale),
+      url: translatePath('/china-sourcing', locale),
       serviceType: t.schema.serviceType,
       areaServed: ['US', 'IN', 'CN', 'AE', 'SA', 'NG', 'KE', 'GB', 'DE'],
     }),
@@ -64,29 +65,21 @@ const process = t.process.steps;
         category: s.category,
         description: `${s.moq} · ${s.fobRange} · ${s.port}`,
       })),
-      translatePath('/trade', locale)
+      translatePath('/china-sourcing', locale)
     ),
     faqSchema(pageFaqs),
   ]}
 >
-  <PageHero
-    eyebrow={t.hero.eyebrow}
-    index={t.hero.index}
+  <DeskHero
+    locale={locale}
+    deskId="sourcing"
+    crumb={t.crumb}
     title={t.hero.title}
     lede={t.hero.lede}
-    crumbs={[{ name: t.crumb, url: translatePath('/trade', locale) }]}
-    facts={t.hero.facts}
-    actions={[
-      { href: '#enquire', label: t.hero.primaryCta },
-      { href: '#disciplines', label: t.hero.secondaryCta, variant: 'outline' },
-    ]}
-    jumps={[
-      { href: '#disciplines', label: t.hero.jumps[0] },
-      { href: '#process', label: t.hero.jumps[1] },
-      { href: '#industries', label: t.hero.jumps[2] },
-      { href: '#enquire', label: t.hero.jumps[3] },
-      { href: '#faq', label: t.hero.jumps[4] },
-    ]}
+    stepTotal={4}
+    enquiryHref="#enquire"
+    destLabel="China"
+    showOrigin={false}
   />
 
   <section class="hero-band">
@@ -104,7 +97,7 @@ const process = t.process.steps;
 
   <!-- Disciplines -->
   <section class="section" id="disciplines">
-    <div class="container">
+    <div class="wrap">
       <SectionHead
         eyebrow={t.disciplines.eyebrow}
         index={t.disciplines.index}
@@ -125,8 +118,8 @@ const process = t.process.steps;
   </section>
 
   <!-- Process -->
-  <section class="section section-sunken" id="process">
-    <div class="container-text">
+  <section class="section desk-band" id="process">
+    <div class="wrap desk-narrow">
       <SectionHead
         eyebrow={t.process.eyebrow}
         index={t.process.index}
@@ -149,7 +142,7 @@ const process = t.process.steps;
 
   <!-- Industries -->
   <section class="section" id="industries">
-    <div class="container">
+    <div class="wrap">
       <SectionHead
         eyebrow={t.industries.eyebrow}
         index={t.industries.index}
@@ -172,8 +165,8 @@ const process = t.process.steps;
   </section>
 
   <!-- Sourcing Catalog -->
-  <section class="section section-sunken" id="catalog">
-    <div class="container">
+  <section class="section desk-band" id="catalog">
+    <div class="wrap">
       <SectionHead
         eyebrow={t.catalog.eyebrow}
         index={t.catalog.index}
@@ -285,7 +278,7 @@ const process = t.process.steps;
 
   <!-- Sourcing Clusters -->
   <section class="section" id="clusters">
-    <div class="container">
+    <div class="wrap">
       <SectionHead
         eyebrow={t.clusters.eyebrow}
         index={t.clusters.index}
@@ -310,8 +303,8 @@ const process = t.process.steps;
   </section>
 
   <!-- Compliance Matrix -->
-  <section class="section section-sunken" id="compliance">
-    <div class="container">
+  <section class="section desk-band" id="compliance">
+    <div class="wrap">
       <SectionHead
         eyebrow={t.compliance.eyebrow}
         index={t.compliance.index}
@@ -349,7 +342,7 @@ const process = t.process.steps;
 
   <!-- Form -->
   <section class="section" id="enquire">
-    <div class="container form-split">
+    <div class="wrap form-split">
       <div data-reveal>
         <SectionHead
           eyebrow={t.enquire.eyebrow}
@@ -369,11 +362,11 @@ const process = t.process.steps;
   </section>
 
   <!-- FAQ -->
-  <section class="section section-sunken" id="faq">
-    <div class="container-text">
+  <section class="section desk-band" id="faq">
+    <div class="wrap desk-narrow">
       <SectionHead center eyebrow={t.faq.eyebrow} index={t.faq.index} title={t.faq.title} />
       <FaqAccordion faqs={pageFaqs} />
-      <p class="faq-more"><a href={translatePath('/trade/faq', locale)} class="arrow-link">{t.faq.more}</a></p>
+      <p class="faq-more"><a href={translatePath('/china-sourcing/faq', locale)} class="link">{t.faq.more}</a></p>
     </div>
   </section>
 

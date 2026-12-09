@@ -15,6 +15,7 @@ import { EDUCATION_FAQS, TOURISM_FAQS, TRADE_FAQS } from '../../data/faqs';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { faqSchema } from '../../lib/schema';
 import { PILLAR_FAQ, type FaqPillar } from '../../i18n/pages/pillar-faq';
+import '../../styles/desks.css';
 
 interface Props {
   locale?: Locale;
@@ -22,10 +23,10 @@ interface Props {
 }
 const { locale = DEFAULT_LOCALE, pillar } = Astro.props;
 
-const COLORS: Record<FaqPillar, string> = {
-  education: 'var(--edu)',
-  tourism: 'var(--tourism)',
-  trade: 'var(--trade)',
+const ROUTES: Record<FaqPillar, string> = {
+  education: '/study-in-china',
+  tourism: '/china-travel',
+  trade: '/china-sourcing',
 };
 
 const FAQ_SETS: Record<FaqPillar, typeof EDUCATION_FAQS> = {
@@ -37,27 +38,27 @@ const FAQ_SETS: Record<FaqPillar, typeof EDUCATION_FAQS> = {
 const t = PILLAR_FAQ[locale].pillars[pillar];
 const { crumb, heroTitle } = PILLAR_FAQ[locale];
 const faqs = FAQ_SETS[pillar][locale];
-const color = COLORS[pillar];
+const route = ROUTES[pillar];
 ---
 
 <BaseLayout
   title={t.title}
   description={t.description}
-  path={`/${pillar}/faq`}
+  path={`${route}/faq`}
   locale={locale}
-  crumbs={[{ name: t.eyebrow, url: translatePath(`/${pillar}`, locale) }, { name: crumb, url: translatePath(`/${pillar}/faq`, locale) }]}
+  crumbs={[{ name: t.eyebrow, url: translatePath(route, locale) }, { name: crumb, url: translatePath(`${route}/faq`, locale) }]}
   jsonLd={[faqSchema(faqs)]}
 >
   <PageHero
     eyebrow={t.eyebrow}
     title={heroTitle}
     lede={t.description}
-    crumbs={[{ name: t.eyebrow, url: translatePath(`/${pillar}`, locale) }, { name: crumb, url: translatePath(`/${pillar}/faq`, locale) }]}
+    crumbs={[{ name: t.eyebrow, url: translatePath(route, locale) }, { name: crumb, url: translatePath(`${route}/faq`, locale) }]}
   />
 
   <section class="section">
     <div class="container-text">
-      <div class="faq-topline" style={`border-color: ${color}`}></div>
+      <div class="pillar-faq-topline"></div>
       <FaqAccordion faqs={faqs} />
     </div>
   </section>
@@ -65,9 +66,3 @@ const color = COLORS[pillar];
   <CtaBand locale={locale} ctaKey="pillarFaq" />
 </BaseLayout>
 
-<style>
-  .faq-topline {
-    border-top: 3px solid;
-    margin-bottom: 2.2rem;
-  }
-</style>

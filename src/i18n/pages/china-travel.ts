@@ -1,6 +1,6 @@
 /**
  * Tourism pillar page copy — every user-visible string on the shared
- * TourismPage component, keyed by locale. English is the source of truth;
+ * ChinaTravelPage component, keyed by locale. English is the source of truth;
  * zh/fr/ar/es are machine-assisted translations that follow the terminology
  * already established in src/i18n/ui.ts and still need native-speaker review.
  *
@@ -47,7 +47,7 @@ export interface TourismStrings {
     lede: string;
     /** Label above the city chips row. */
     cityGuides: string;
-    /** Card order is fixed by the component (China first, then Japan). */
+    /** Card order is fixed by the component (China only). */
     cards: { name: string; alt: string; circuits: TourismCircuit[] }[];
   };
   modes: {
@@ -77,24 +77,24 @@ export interface TourismStrings {
 export const TOURISM: Record<Locale, TourismStrings> = {
   en: {
     meta: {
-      title: 'China & Japan Tours — Private, Group & Business Travel',
+      title: 'China Tours — Private, Group & Business Travel',
       description:
-        'Curated journeys through China and Japan: imperial circuits, Li River scenery, Kyoto in spring, Canton Fair trips and educational group tours — with visa concierge and a 24/7 travel desk.',
+        'Curated journeys through China: imperial circuits, Li River scenery, Canton Fair trips and educational group tours — with visa concierge and a 24/7 travel desk.',
     },
     crumb: 'Tourism',
     schema: {
-      serviceName: 'China & Japan tours',
+      serviceName: 'China tours',
       serviceDescription:
-        'Private, group and business travel design across China and Japan with visa concierge, bilingual guides and 24/7 support.',
+        'Private, group and business travel design across China with visa concierge, bilingual guides and 24/7 support.',
       serviceType: 'Tourism services',
     },
     hero: {
       eyebrow: 'Tourism',
       index: 'TRV / 02',
-      title: 'Discover East Asia. Your way.',
-      lede: 'Private journeys, educational group tours and business delegations through China and Japan — designed by people who live there, briefed on your diet, and supported 24/7 while you travel.',
+      title: 'Discover China. Your way.',
+      lede: 'Private journeys, educational group tours and business delegations through China — designed by people who live there, briefed on your diet, and supported 24/7 while you travel.',
       facts: [
-        { label: 'Countries', value: 'China · Japan' },
+        { label: 'Countries', value: 'China' },
         { label: 'Style', value: 'Private · groups' },
         { label: 'Support', value: '24/7 desk' },
         { label: 'Visas', value: 'L · M · F handled' },
@@ -121,15 +121,6 @@ export const TOURISM: Record<Locale, TourismStrings> = {
             { title: 'Imperial Heritage', text: 'Beijing & Xi\'an — Great Wall, Forbidden City, Terracotta Army, 8 days.' },
             { title: 'Li River & Guilin', text: 'Karst peaks, bamboo rafts, Yangshuo villages, 5 days.' },
             { title: 'Greater Bay Area', text: 'Guangzhou, Shenzhen, Hong Kong connection, business-add-on friendly.' },
-          ],
-        },
-        {
-          name: 'Japan — Nippon Traditions',
-          alt: 'A pagoda framed by cherry blossoms in Kyoto',
-          circuits: [
-            { title: 'Golden Route', text: 'Tokyo → Kyoto → Osaka, temples and street food, 8–10 days.' },
-            { title: 'Kyoto Zen', text: 'Temples, tea ceremony, Arashiyama, Nara day trip, 4 days.' },
-            { title: 'Tokyo Tech', text: 'Shibuya, teamLab, Akihabara, day trips to Nikko or Kamakura.' },
           ],
         },
       ],
@@ -186,23 +177,23 @@ export const TOURISM: Record<Locale, TourismStrings> = {
 
   zh: {
     meta: {
-      title: '中国和日本旅游 — 私人、团体与商务行程',
+      title: '中国旅游 — 私人、团体与商务行程',
       description:
-        '精心策划的中国与日本之旅：帝国古迹线路、漓江山水、春日京都、广交会商务行与教育团体游——配签证代办与 24/7 旅行服务台。',
+        '精心策划的中国之旅：帝国古迹线路、漓江山水、广交会商务行与教育团体游——配签证代办与 24/7 旅行服务台。',
     },
     crumb: '旅游',
     schema: {
-      serviceName: '中国和日本旅游',
-      serviceDescription: '覆盖中国和日本的私人、团体与商务旅行设计，含签证代办、双语导游与 24/7 支持。',
+      serviceName: '中国旅游',
+      serviceDescription: '覆盖中国的私人、团体与商务旅行设计，含签证代办、双语导游与 24/7 支持。',
       serviceType: '旅游服务',
     },
     hero: {
       eyebrow: '旅游',
       index: 'TRV / 02',
-      title: '探索东亚。按你的方式。',
-      lede: '贯穿中国和日本的私人行程、教育团体游与商务考察——由当地人设计、按你的饮食习惯准备，旅途中 24/7 全程支持。',
+      title: '探索中国。按你的方式。',
+      lede: '贯穿中国的私人行程、教育团体游与商务考察——由当地人设计、按你的饮食习惯准备，旅途中 24/7 全程支持。',
       facts: [
-        { label: '国家', value: '中国 · 日本' },
+        { label: '国家', value: '中国' },
         { label: '形式', value: '私人 · 团体' },
         { label: '支持', value: '24/7 服务台' },
         { label: '签证', value: 'L · M · F 全代办' },
@@ -229,15 +220,6 @@ export const TOURISM: Record<Locale, TourismStrings> = {
             { title: '帝国古迹', text: '北京与西安——长城、故宫、兵马俑，8 天。' },
             { title: '漓江与桂林', text: '喀斯特峰林、竹筏漂流、阳朔村落，5 天。' },
             { title: '大湾区', text: '广州、深圳，可衔接香港，也适合叠加商务行程。' },
-          ],
-        },
-        {
-          name: '日本 — 和风传统',
-          alt: '京都樱花掩映下的宝塔',
-          circuits: [
-            { title: '黄金路线', text: '东京 → 京都 → 大阪，寺庙与街头美食，8–10 天。' },
-            { title: '京都禅意', text: '寺庙、茶道、岚山、奈良一日游，4 天。' },
-            { title: '东京科技', text: '涩谷、teamLab、秋叶原，日光或镰仓一日游。' },
           ],
         },
       ],
@@ -294,24 +276,24 @@ export const TOURISM: Record<Locale, TourismStrings> = {
 
   fr: {
     meta: {
-      title: 'Tours Chine & Japon — Voyages privés, groupes et affaires',
+      title: 'Tours Chine — Voyages privés, groupes et affaires',
       description:
-        'Voyages choisis en Chine et au Japon : circuits impériaux, paysages de la rivière Li, Kyoto au printemps, séjours Canton Fair et tours de groupes éducatifs — avec conciergerie de visas et assistance voyage 24/7.',
+        'Voyages choisis en Chine : circuits impériaux, paysages de la rivière Li, séjours Canton Fair et tours de groupes éducatifs — avec conciergerie de visas et assistance voyage 24/7.',
     },
     crumb: 'Tourisme',
     schema: {
-      serviceName: 'Tours Chine & Japon',
+      serviceName: 'Tours Chine',
       serviceDescription:
-        'Conception de voyages privés, en groupe et d’affaires en Chine et au Japon, avec conciergerie de visas, guides bilingues et assistance 24/7.',
+        'Conception de voyages privés, en groupe et d’affaires en Chine, avec conciergerie de visas, guides bilingues et assistance 24/7.',
       serviceType: 'Services touristiques',
     },
     hero: {
       eyebrow: 'Tourisme',
       index: 'TRV / 02',
-      title: 'Découvrir l’Asie de l’Est. À votre façon.',
-      lede: 'Voyages privés, tours de groupes éducatifs et délégations d’affaires en Chine et au Japon — conçus par des gens qui y vivent, informés de votre régime alimentaire, avec une assistance 24/7 pendant le voyage.',
+      title: 'Découvrir la Chine. À votre façon.',
+      lede: 'Voyages privés, tours de groupes éducatifs et délégations d’affaires en Chine — conçus par des gens qui y vivent, informés de votre régime alimentaire, avec une assistance 24/7 pendant le voyage.',
       facts: [
-        { label: 'Pays', value: 'Chine · Japon' },
+        { label: 'Pays', value: 'Chine' },
         { label: 'Style', value: 'Privé · groupes' },
         { label: 'Assistance', value: 'Desk 24/7' },
         { label: 'Visas', value: 'L · M · F gérés' },
@@ -338,15 +320,6 @@ export const TOURISM: Record<Locale, TourismStrings> = {
             { title: 'Héritage impérial', text: 'Pékin & Xi’an — Grande Muraille, Cité Interdite, armée en terre cuite, 8 jours.' },
             { title: 'Rivière Li & Guilin', text: 'Pitons karstiques, radeaux en bambou, villages de Yangshuo, 5 jours.' },
             { title: 'Grande Baie', text: 'Canton, Shenzhen, connexion Hong Kong, idéal avec un volet professionnel.' },
-          ],
-        },
-        {
-          name: 'Japon — Traditions du Nippon',
-          alt: 'Une pagode encadrée de cerisiers en fleurs à Kyoto',
-          circuits: [
-            { title: 'Route dorée', text: 'Tokyo → Kyoto → Osaka, temples et street food, 8–10 jours.' },
-            { title: 'Kyoto zen', text: 'Temples, cérémonie du thé, Arashiyama, excursion à Nara, 4 jours.' },
-            { title: 'Tokyo tech', text: 'Shibuya, teamLab, Akihabara, excursions à Nikko ou Kamakura.' },
           ],
         },
       ],
@@ -403,23 +376,23 @@ export const TOURISM: Record<Locale, TourismStrings> = {
 
   ar: {
     meta: {
-      title: 'جولات الصين واليابان — سفر خاص وجماعي ورحلات أعمال',
+      title: 'جولات الصين — سفر خاص وجماعي ورحلات أعمال',
       description:
-        'رحلات منتقاة عبر الصين واليابان: مسارات إمبراطورية، مناظر نهر Li، كيوتو في الربيع، رحلات معرض كانتن وجولات مجموعات تعليمية — مع خدمة تأشيرات ومكتب سفر على مدار الساعة.',
+        'رحلات منتقاة عبر الصين: مسارات إمبراطورية، مناظر نهر Li، رحلات معرض كانتن وجولات مجموعات تعليمية — مع خدمة تأشيرات ومكتب سفر على مدار الساعة.',
     },
     crumb: 'السياحة',
     schema: {
-      serviceName: 'جولات الصين واليابان',
-      serviceDescription: 'تصميم سفر خاص وجماعي وفعاليات أعمال في الصين واليابان مع خدمة تأشيرات ومرشدين ثنائيي اللغة ودعم على مدار الساعة.',
+      serviceName: 'جولات الصين',
+      serviceDescription: 'تصميم سفر خاص وجماعي وفعاليات أعمال في الصين مع خدمة تأشيرات ومرشدين ثنائيي اللغة ودعم على مدار الساعة.',
       serviceType: 'خدمات سياحية',
     },
     hero: {
       eyebrow: 'السياحة',
       index: 'TRV / 02',
-      title: 'اكتشف شرق آسيا. بطريقتك.',
-      lede: 'رحلات خاصة وجولات مجموعات تعليمية ووفود أعمال عبر الصين واليابان — تصممها أشخاص يعيشون هناك، ويُبلَّغون عن احتياجاتك الغذائية، وبدعم على مدار الساعة أثناء السفر.',
+      title: 'اكتشف الصين. بطريقتك.',
+      lede: 'رحلات خاصة وجولات مجموعات تعليمية ووفود أعمال عبر الصين — تصممها أشخاص يعيشون هناك، ويُبلَّغون عن احتياجاتك الغذائية، وبدعم على مدار الساعة أثناء السفر.',
       facts: [
-        { label: 'الدول', value: 'الصين · اليابان' },
+        { label: 'الدول', value: 'الصين' },
         { label: 'الأسلوب', value: 'خاص · مجموعات' },
         { label: 'الدعم', value: 'مكتب 24/7' },
         { label: 'التأشيرات', value: 'L · M · F ننجزها' },
@@ -446,15 +419,6 @@ export const TOURISM: Record<Locale, TourismStrings> = {
             { title: 'الإرث الإمبراطوري', text: 'بكين وشيآن — سور الصين والمدينة المحرمة وجيش التراكوتا، 8 أيام.' },
             { title: 'نهر Li وغويلين', text: 'قمم كارستية وقوارب بامبو وقرى يانغشو، 5 أيام.' },
             { title: 'دلتا الخليج الكبرى', text: 'قوانغتشو وشنتجن وربط هونغ كونغ، مناسبة لإضافة برنامج أعمال.' },
-          ],
-        },
-        {
-          name: 'اليابان — تقاليد نيبن',
-          alt: 'معبد بوذي محاط بأزهار الكرز في كيوتو',
-          circuits: [
-            { title: 'الطريق الذهبي', text: 'طوكيو → كيوتو → أوساكا، معابد وطعام الشارع، 8–10 أيام.' },
-            { title: 'كيوتو الزن', text: 'معابد وحفل شاي وأراشياما ورحلة نهارية إلى نارا، 4 أيام.' },
-            { title: 'طوكيو التقنية', text: 'شيبويا وteamLab وأكيهابارا ورحلات نهارية إلى نيكو أو كاماكورا.' },
           ],
         },
       ],
@@ -511,24 +475,24 @@ export const TOURISM: Record<Locale, TourismStrings> = {
 
   es: {
     meta: {
-      title: 'Tours de China y Japón — Viajes privados, grupos y negocios',
+      title: 'Tours de China — Viajes privados, grupos y negocios',
       description:
-        'Viajes seleccionados por China y Japón: circuitos imperiales, paisaje del río Li, Kioto en primavera, viajes a la Canton Fair y tours grupales educativos — con gestión de visados y mesa de viajes 24/7.',
+        'Viajes seleccionados por China: circuitos imperiales, paisaje del río Li, viajes a la Canton Fair y tours grupales educativos — con gestión de visados y mesa de viajes 24/7.',
     },
     crumb: 'Turismo',
     schema: {
-      serviceName: 'Tours de China y Japón',
+      serviceName: 'Tours de China',
       serviceDescription:
-        'Diseño de viajes privados, grupales y de negocios por China y Japón con gestión de visados, guías bilingües y soporte 24/7.',
+        'Diseño de viajes privados, grupales y de negocios por China con gestión de visados, guías bilingües y soporte 24/7.',
       serviceType: 'Servicios turísticos',
     },
     hero: {
       eyebrow: 'Turismo',
       index: 'TRV / 02',
-      title: 'Descubre Asia Oriental. A tu manera.',
-      lede: 'Viajes privados, tours grupales educativos y delegaciones de negocios por China y Japón — diseñados por gente que vive allí, informados de tu alimentación y con soporte 24/7 mientras viajas.',
+      title: 'Descubre China. A tu manera.',
+      lede: 'Viajes privados, tours grupales educativos y delegaciones de negocios por China — diseñados por gente que vive allí, informados de tu alimentación y con soporte 24/7 mientras viajas.',
       facts: [
-        { label: 'Países', value: 'China · Japón' },
+        { label: 'Países', value: 'China' },
         { label: 'Estilo', value: 'Privado · grupos' },
         { label: 'Soporte', value: 'Mesa 24/7' },
         { label: 'Visados', value: 'L · M · F gestionados' },
@@ -555,15 +519,6 @@ export const TOURISM: Record<Locale, TourismStrings> = {
             { title: 'Herencia imperial', text: 'Pekín y Xi\'an — Gran Muralla, Ciudad Prohibida, Ejército de Terracota, 8 días.' },
             { title: 'Río Li y Guilin', text: 'Picos kársticos, balsas de bambú, pueblos de Yangshuo, 5 días.' },
             { title: 'Gran Área de la Bahía', text: 'Cantón, Shenzhen, conexión con Hong Kong, compatible con un añadido de negocios.' },
-          ],
-        },
-        {
-          name: 'Japón — Tradiciones de Nippon',
-          alt: 'Una pagoda enmarcada por cerezos en flor en Kioto',
-          circuits: [
-            { title: 'Ruta dorada', text: 'Tokio → Kioto → Osaka, templos y comida callejera, 8–10 días.' },
-            { title: 'Kioto zen', text: 'Templos, ceremonia del té, Arashiyama, excursión a Nara, 4 días.' },
-            { title: 'Tokio tech', text: 'Shibuya, teamLab, Akihabara, excursiones a Nikko o Kamakura.' },
           ],
         },
       ],
@@ -620,24 +575,24 @@ export const TOURISM: Record<Locale, TourismStrings> = {
 
   de: {
     meta: {
-      title: 'China- & Japan-Reisen — privat, in Gruppen & auf Geschäftsreise',
+      title: 'China-Reisen — privat, in Gruppen & auf Geschäftsreise',
       description:
-        'Kuratierte Reisen durch China und Japan: kaiserliche Rundreisen, Li-Fluss-Landschaft, Kyoto im Frühling, Canton-Fair-Trips und pädagogische Gruppenreisen — mit Visa-Service und 24/7-Reisedesk.',
+        'Kuratierte Reisen durch China: kaiserliche Rundreisen, Li-Fluss-Landschaft, Canton-Fair-Trips und pädagogische Gruppenreisen — mit Visa-Service und 24/7-Reisedesk.',
     },
     crumb: 'Tourismus',
     schema: {
-      serviceName: 'China- & Japan-Reisen',
+      serviceName: 'China-Reisen',
       serviceDescription:
-        'Private, Gruppen- und Geschäftsreisen durch China und Japan mit Visa-Service, zweisprachigen Reiseleitern und 24/7-Support.',
+        'Private, Gruppen- und Geschäftsreisen durch China mit Visa-Service, zweisprachigen Reiseleitern und 24/7-Support.',
       serviceType: 'Tourismusdienstleistungen',
     },
     hero: {
       eyebrow: 'Tourismus',
       index: 'TRV / 02',
-      title: 'Ostasien entdecken. Auf Ihre Art.',
-      lede: 'Private Reisen, pädagogische Gruppenreisen und Geschäftsdelegationen durch China und Japan — gestaltet von Menschen, die dort leben, über Ihre Ernährung informiert und mit 24/7-Support während der Reise.',
+      title: 'China entdecken. Auf Ihre Art.',
+      lede: 'Private Reisen, pädagogische Gruppenreisen und Geschäftsdelegationen durch China — gestaltet von Menschen, die dort leben, über Ihre Ernährung informiert und mit 24/7-Support während der Reise.',
       facts: [
-        { label: 'Länder', value: 'China · Japan' },
+        { label: 'Länder', value: 'China' },
         { label: 'Stil', value: 'Privat · Gruppen' },
         { label: 'Support', value: '24/7-Desk' },
         { label: 'Visa', value: 'L · M · F inklusive' },
@@ -664,15 +619,6 @@ export const TOURISM: Record<Locale, TourismStrings> = {
             { title: 'Kaiserliches Erbe', text: 'Peking & Xi’an — Chinesische Mauer, Verbotene Stadt, Terrakotta-Armee, 8 Tage.' },
             { title: 'Li-Fluss & Guilin', text: 'Karstgipfel, Bambusflöße, Dörfer von Yangshuo, 5 Tage.' },
             { title: 'Greater Bay Area', text: 'Guangzhou, Shenzhen, Anschluss nach Hongkong — gut mit einem geschäftlichen Baustein kombinierbar.' },
-          ],
-        },
-        {
-          name: 'Japan — Nippon-Traditionen',
-          alt: 'Eine Pagode, gerahmt von Kirschblüten in Kyoto',
-          circuits: [
-            { title: 'Goldene Route', text: 'Tokio → Kyoto → Osaka, Tempel und Streetfood, 8–10 Tage.' },
-            { title: 'Kyoto Zen', text: 'Tempel, Teezeremonie, Arashiyama, Tagesausflug nach Nara, 4 Tage.' },
-            { title: 'Tokio Tech', text: 'Shibuya, teamLab, Akihabara, Tagesausflüge nach Nikko oder Kamakura.' },
           ],
         },
       ],
@@ -729,23 +675,23 @@ export const TOURISM: Record<Locale, TourismStrings> = {
 
   ja: {
     meta: {
-      title: '中国・日本ツアー — 個人・グループ・ビジネス旅行',
+      title: '中国ツアー — 個人・グループ・ビジネス旅行',
       description:
-        '中国と日本の厳選された旅：皇帝ゆかりのルート、漓江の風景、春の京都、カントンフェア視察、教育グループツアー — ビザ代行と 24/7 旅行デスク付き。',
+        '中国の厳選された旅：皇帝ゆかりのルート、漓江の風景、カントンフェア視察、教育グループツアー — ビザ代行と 24/7 旅行デスク付き。',
     },
     crumb: '観光',
     schema: {
-      serviceName: '中国・日本ツアー',
-      serviceDescription: '中国と日本を対象とした個人・グループ・ビジネス旅行の企画。ビザ代行、バイリンガルガイド、24/7 サポート付き。',
+      serviceName: '中国ツアー',
+      serviceDescription: '中国を対象とした個人・グループ・ビジネス旅行の企画。ビザ代行、バイリンガルガイド、24/7 サポート付き。',
       serviceType: '観光サービス',
     },
     hero: {
       eyebrow: '観光',
       index: 'TRV / 02',
-      title: '東アジアを発見。あなたのスタイルで。',
-      lede: '中国と日本をめぐる個人旅行、教育グループツアー、ビジネス視察 — その土地に暮らす人々が企画し、食事の希望も共有済み、旅の間は 24/7 サポート。',
+      title: '中国を発見。あなたのスタイルで。',
+      lede: '中国をめぐる個人旅行、教育グループツアー、ビジネス視察 — その土地に暮らす人々が企画し、食事の希望も共有済み、旅の間は 24/7 サポート。',
       facts: [
-        { label: '国', value: '中国 · 日本' },
+        { label: '国', value: '中国' },
         { label: 'スタイル', value: '個人 · グループ' },
         { label: 'サポート', value: '24/7 デスク' },
         { label: 'ビザ', value: 'L · M · F 対応' },
@@ -772,15 +718,6 @@ export const TOURISM: Record<Locale, TourismStrings> = {
             { title: '帝国の遺産', text: '北京と西安 — 万里の長城、故宮、兵馬俑、8 日間。' },
             { title: '漓江と桂林', text: 'カルスト峰々、竹筏、陽朔の村々、5 日間。' },
             { title: '大湾区', text: '広州、深圳、香港への接続。ビジネスアドオンにも対応。' },
-          ],
-        },
-        {
-          name: '日本 — 日本の伝統',
-          alt: '京都、桜に囲まれた五重塔',
-          circuits: [
-            { title: 'ゴールデンルート', text: '東京 → 京都 → 大阪、お寺と屋台グルメ、8〜10 日間。' },
-            { title: '京都禅', text: 'お寺、茶道、嵐山、奈良へ日帰り、4 日間。' },
-            { title: '東京テック', text: '渋谷、チームラボ、秋葉原、日光や鎌倉への日帰りも。' },
           ],
         },
       ],
@@ -837,24 +774,24 @@ export const TOURISM: Record<Locale, TourismStrings> = {
 
   pt: {
     meta: {
-      title: 'Viagens pela China e pelo Japão — privadas, em grupo e a negócios',
+      title: 'Viagens pela China — privadas, em grupo e a negócios',
       description:
-        'Jornadas selecionadas pela China e pelo Japão: circuitos imperiais, cenário do Rio Li, Quioto na primavera, viagens à Canton Fair e excursões educativas em grupo — com assessoria de vistos e suporte 24/7.',
+        'Jornadas selecionadas pela China: circuitos imperiais, cenário do Rio Li, viagens à Canton Fair e excursões educativas em grupo — com assessoria de vistos e suporte 24/7.',
     },
     crumb: 'Turismo',
     schema: {
-      serviceName: 'Viagens pela China e pelo Japão',
+      serviceName: 'Viagens pela China',
       serviceDescription:
-        'Planejamento de viagens privadas, em grupo e a negócios pela China e pelo Japão, com assessoria de vistos, guias bilíngues e suporte 24/7.',
+        'Planejamento de viagens privadas, em grupo e a negócios pela China, com assessoria de vistos, guias bilíngues e suporte 24/7.',
       serviceType: 'Serviços de turismo',
     },
     hero: {
       eyebrow: 'Turismo',
       index: 'TRV / 02',
-      title: 'Descubra a Ásia Oriental. Do seu jeito.',
-      lede: 'Jornadas privadas, excursões educativas em grupo e delegações de negócios pela China e pelo Japão — desenhadas por quem vive lá, cientes das suas restrições alimentares e com suporte 24/7 durante a viagem.',
+      title: 'Descubra a China. Do seu jeito.',
+      lede: 'Jornadas privadas, excursões educativas em grupo e delegações de negócios pela China — desenhadas por quem vive lá, cientes das suas restrições alimentares e com suporte 24/7 durante a viagem.',
       facts: [
-        { label: 'Países', value: 'China · Japão' },
+        { label: 'Países', value: 'China' },
         { label: 'Estilo', value: 'Privado · grupos' },
         { label: 'Suporte', value: 'Mesa 24/7' },
         { label: 'Vistos', value: 'L · M · F tratados' },
@@ -881,15 +818,6 @@ export const TOURISM: Record<Locale, TourismStrings> = {
             { title: 'Herança imperial', text: 'Pequim e Xi’an — Grande Muralha, Cidade Proibida, Exército de Terracota, 8 dias.' },
             { title: 'Rio Li e Guilin', text: 'Picos cársticos, balsas de bambu, vilas de Yangshuo, 5 dias.' },
             { title: 'Grande Baía', text: 'Guangzhou, Shenzhen, conexão com Hong Kong — combina bem com um módulo de negócios.' },
-          ],
-        },
-        {
-          name: 'Japão — Tradições do Japão',
-          alt: 'Uma pagoda emoldurada por cerejeiras em flor em Quioto',
-          circuits: [
-            { title: 'Rota dourada', text: 'Tóquio → Quioto → Osaka, templos e comida de rua, 8–10 dias.' },
-            { title: 'Quioto zen', text: 'Templos, cerimônia do chá, Arashiyama, passeio a Nara, 4 dias.' },
-            { title: 'Tóquio tech', text: 'Shibuya, teamLab, Akihabara, passeios a Nikko ou Kamakura.' },
           ],
         },
       ],
@@ -946,23 +874,23 @@ export const TOURISM: Record<Locale, TourismStrings> = {
 
   hi: {
     meta: {
-      title: 'चीन और जापान यात्राएँ — निजी, समूह और व्यावसायिक',
+      title: 'चीन यात्राएँ — निजी, समूह और व्यावसायिक',
       description:
-        'चीन और जापान की चुनिंदा यात्राएँ: शाही धरोहर रूट, ली नदी के दृश्य, बसंत में क्योटो, कैंटन फेयर यात्राएँ और शैक्षिक समूह टूर — वीज़ा सहायता और 24/7 यात्रा डेस्क के साथ।',
+        'चीन की चुनिंदा यात्राएँ: शाही धरोहर रूट, ली नदी के दृश्य, कैंटन फेयर यात्राएँ और शैक्षिक समूह टूर — वीज़ा सहायता और 24/7 यात्रा डेस्क के साथ।',
     },
     crumb: 'पर्यटन',
     schema: {
-      serviceName: 'चीन और जापान यात्राएँ',
-      serviceDescription: 'चीन और जापान में निजी, समूह और व्यावसायिक यात्रा-डिज़ाइन — वीज़ा सहायता, द्विभाषी गाइड और 24/7 समर्थन के साथ।',
+      serviceName: 'चीन यात्राएँ',
+      serviceDescription: 'चीन में निजी, समूह और व्यावसायिक यात्रा-डिज़ाइन — वीज़ा सहायता, द्विभाषी गाइड और 24/7 समर्थन के साथ।',
       serviceType: 'पर्यटन सेवाएँ',
     },
     hero: {
       eyebrow: 'पर्यटन',
       index: 'TRV / 02',
-      title: 'पूर्वी एशिया खोजें। अपने तरीके से।',
-      lede: 'चीन और जापान में निजी यात्राएँ, शैक्षिक समूह टूर और व्यावसायिक शिष्ट मंडल — वहीं रहने वाले लोगों द्वारा डिज़ाइन, आपके भोजन की जानकारी सहित, और यात्रा के दौरान 24/7 समर्थन।',
+      title: 'चीन खोजें। अपने तरीके से।',
+      lede: 'चीन में निजी यात्राएँ, शैक्षिक समूह टूर और व्यावसायिक शिष्ट मंडल — वहीं रहने वाले लोगों द्वारा डिज़ाइन, आपके भोजन की जानकारी सहित, और यात्रा के दौरान 24/7 समर्थन।',
       facts: [
-        { label: 'देश', value: 'चीन · जापान' },
+        { label: 'देश', value: 'चीन' },
         { label: 'शैली', value: 'निजी · समूह' },
         { label: 'समर्थन', value: '24/7 डेस्क' },
         { label: 'वीज़ा', value: 'L · M · F पूरे किए' },
@@ -989,15 +917,6 @@ export const TOURISM: Record<Locale, TourismStrings> = {
             { title: 'शाही धरोहर', text: 'बीजिंग और शीआन — महान दीवार, वर्जिन शहर, टेराकोटा सेना, 8 दिन।' },
             { title: 'ली नदी और गुइलिन', text: 'कार्स्ट चोटियाँ, बाँस की बेड़ियाँ, यांगशुओ के गाँव, 5 दिन।' },
             { title: 'ग्रेटर बे एरिया', text: 'ग्वांगज़ू, शेनज़ें, हांगकांग कनेक्शन — व्यावसायिक जोड़ के साथ उपयुक्त।' },
-          ],
-        },
-        {
-          name: 'जापान — निप्पॉन परंपराएँ',
-          alt: 'क्योटो में चेरी ब्लॉसम से घिरा पैगोडा',
-          circuits: [
-            { title: 'गोल्डन रूट', text: 'टोक्यो → क्योटो → ओसाका, मंदिर और स्ट्रीट फ़ूड, 8–10 दिन।' },
-            { title: 'क्योटो ज़ेन', text: 'मंदिर, चाय समारोह, अराशियामा, नारा दिन-यात्रा, 4 दिन।' },
-            { title: 'टोक्यो टेक', text: 'शिबुया, टीमलैब, अकिहाबारा, निक्को या कामाकुरा दिन-यात्राएँ।' },
           ],
         },
       ],

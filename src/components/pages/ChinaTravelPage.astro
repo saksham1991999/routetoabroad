@@ -2,7 +2,7 @@
 /**
  * Tourism pillar page — shared by all five locales (route shells under
  * src/pages/tourism/ and src/pages/<locale>/tourism/ pass `locale`). All
- * copy comes from the per-locale dictionary in src/i18n/pages/tourism.ts;
+ * copy comes from the per-locale dictionary in src/i18n/pages/china-travel.ts;
  * internal links are localized through translatePath and forms/CTA take the
  * locale prop.
  */
@@ -10,7 +10,7 @@ import { getCollection } from 'astro:content';
 import { localizedEntries, entrySlug } from '../../lib/content';
 import { Picture } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../PageHero.astro';
+import DeskHero from './DeskHero.astro';
 import SectionHead from '../SectionHead.astro';
 import FaqAccordion from '../FaqAccordion.astro';
 import CtaBand from '../CtaBand.astro';
@@ -18,7 +18,8 @@ import TourismForm from '../forms/TourismForm.astro';
 import { TOURISM_FAQS } from '../../data/faqs';
 import { faqSchema, serviceSchema } from '../../lib/schema';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
-import { TOURISM } from '../../i18n/pages/tourism';
+import { TOURISM } from '../../i18n/pages/china-travel';
+import '../../styles/desks.css';
 
 interface Props {
   locale?: Locale;
@@ -29,15 +30,15 @@ const t = TOURISM[locale];
 
 const heroImg = (await import('../../assets/images/hero-tourism.jpg')).default;
 const liRiver = (await import('../../assets/images/guide-li-river.jpg')).default;
-const kyoto = (await import('../../assets/images/country-japan.jpg')).default;
 
-const cities = localizedEntries(await getCollection('cities'), locale).sort((a, b) => a.data.order - b.data.order);
+const cities = localizedEntries(await getCollection('cities'), locale)
+  .filter((c) => c.data.country === 'China')
+  .sort((a, b) => a.data.order - b.data.order);
 const pageFaqs = TOURISM_FAQS[locale].slice(0, 6);
 
 /* Card imagery stays in the component; names/alts/circuits come from the
-   dictionary (card order fixed: China first, then Japan). */
-const destinationImages = [liRiver, kyoto];
-const destinations = t.destinations.cards.map((d, i) => ({ ...d, image: destinationImages[i] }));
+   dictionary. The travel desk covers China only. */
+const destinations = t.destinations.cards.map((d) => ({ ...d, image: liRiver }));
 
 const modes = t.modes.items;
 const care = t.care.items;
@@ -47,38 +48,29 @@ const care = t.care.items;
   locale={locale}
   title={t.meta.title}
   description={t.meta.description}
-  path="/tourism"
+  path="/china-travel"
   image="/og/tourism.jpg"
-  crumbs={[{ name: t.crumb, url: translatePath('/tourism', locale) }]}
+  crumbs={[{ name: t.crumb, url: translatePath('/china-travel', locale) }]}
   jsonLd={[
     serviceSchema({
       name: t.schema.serviceName,
       description: t.schema.serviceDescription,
-      url: translatePath('/tourism', locale),
+      url: translatePath('/china-travel', locale),
       serviceType: t.schema.serviceType,
-      areaServed: ['IN', 'CN', 'JP'],
+      areaServed: ['IN', 'CN'],
     }),
     faqSchema(pageFaqs),
   ]}
 >
-  <PageHero
-    eyebrow={t.hero.eyebrow}
-    index={t.hero.index}
+  <DeskHero
+    locale={locale}
+    deskId="travel"
+    crumb={t.crumb}
     title={t.hero.title}
     lede={t.hero.lede}
-    crumbs={[{ name: t.crumb, url: translatePath('/tourism', locale) }]}
-    facts={t.hero.facts}
-    actions={[
-      { href: '#plan', label: t.hero.primaryCta },
-      { href: '#destinations', label: t.hero.secondaryCta, variant: 'outline' },
-    ]}
-    jumps={[
-      { href: '#destinations', label: t.hero.jumps[0] },
-      { href: '#modes', label: t.hero.jumps[1] },
-      { href: '#care', label: t.hero.jumps[2] },
-      { href: '#plan', label: t.hero.jumps[3] },
-      { href: '#faq', label: t.hero.jumps[4] },
-    ]}
+    stepTotal={4}
+    enquiryHref="#enquiry"
+    destLabel="Chongqing"
   />
 
   <!-- Hero image band -->
@@ -97,7 +89,7 @@ const care = t.care.items;
 
   <!-- Destinations -->
   <section class="section" id="destinations">
-    <div class="container">
+    <div class="wrap">
       <SectionHead
         eyebrow={t.destinations.eyebrow}
         index={t.destinations.index}
@@ -135,8 +127,8 @@ const care = t.care.items;
   </section>
 
   <!-- Travel modes -->
-  <section class="section section-sunken" id="modes">
-    <div class="container">
+  <section class="section desk-band" id="modes">
+    <div class="wrap">
       <SectionHead
         eyebrow={t.modes.eyebrow}
         index={t.modes.index}
@@ -159,7 +151,7 @@ const care = t.care.items;
 
   <!-- Care -->
   <section class="section" id="care">
-    <div class="container">
+    <div class="wrap">
       <SectionHead
         eyebrow={t.care.eyebrow}
         index={t.care.index}
@@ -181,8 +173,8 @@ const care = t.care.items;
   </section>
 
   <!-- Form -->
-  <section class="section section-sunken" id="plan">
-    <div class="container form-split">
+  <section class="section desk-band" id="enquiry">
+    <div class="wrap form-split">
       <div data-reveal>
         <SectionHead
           eyebrow={t.plan.eyebrow}
@@ -190,7 +182,7 @@ const care = t.care.items;
           lede={t.plan.lede}
         />
         <div class="guarantee card card-pad">
-          <p class="eyebrow">{t.plan.promise.eyebrow}</p>
+          <p class="kicker">{t.plan.promise.eyebrow}</p>
           <p>
             <strong>{t.plan.promise.strong}</strong> {t.plan.promise.rest}
           </p>
@@ -204,10 +196,10 @@ const care = t.care.items;
 
   <!-- FAQ -->
   <section class="section" id="faq">
-    <div class="container-text">
+    <div class="wrap desk-narrow">
       <SectionHead center eyebrow={t.faq.eyebrow} index={t.faq.index} title={t.faq.title} />
       <FaqAccordion faqs={pageFaqs} />
-      <p class="faq-more"><a href={translatePath('/tourism/faq', locale)} class="arrow-link">{t.faq.more}</a></p>
+      <p class="faq-more"><a href={translatePath('/china-travel/faq', locale)} class="link">{t.faq.more}</a></p>
     </div>
   </section>
 

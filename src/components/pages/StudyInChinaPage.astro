@@ -2,7 +2,7 @@
 /**
  * Education pillar page — shared by all five locales (route shells under
  * src/pages/education/ and src/pages/<locale>/education/ pass `locale`). All
- * copy comes from the per-locale dictionary in src/i18n/pages/education.ts;
+ * copy comes from the per-locale dictionary in src/i18n/pages/study-in-china.ts;
  * internal links are localized through translatePath and forms/CTA take the
  * locale prop.
  */
@@ -10,7 +10,7 @@ import { getCollection } from 'astro:content';
 import { localizedEntries, entrySlug } from '../../lib/content';
 import { Picture } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../PageHero.astro';
+import DeskHero from './DeskHero.astro';
 import SectionHead from '../SectionHead.astro';
 import FaqAccordion from '../FaqAccordion.astro';
 import CtaBand from '../CtaBand.astro';
@@ -18,7 +18,8 @@ import EducationForm from '../forms/EducationForm.astro';
 import { EDUCATION_FAQS } from '../../data/faqs';
 import { faqSchema, serviceSchema, howToSchema } from '../../lib/schema';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
-import { EDUCATION, type ProgrammeIconKey } from '../../i18n/pages/education';
+import { EDUCATION, type ProgrammeIconKey } from '../../i18n/pages/study-in-china';
+import '../../styles/desks.css';
 
 interface Props {
   locale?: Locale;
@@ -26,8 +27,6 @@ interface Props {
 const { locale = DEFAULT_LOCALE } = Astro.props;
 /** Localized page copy. */
 const t = EDUCATION[locale];
-
-const heroImg = (await import('../../assets/images/hero-education.jpg')).default;
 
 const universities = localizedEntries(await getCollection('universities'), locale).sort(
   (a, b) => a.data.order - b.data.order
@@ -56,14 +55,14 @@ const process = t.process.steps;
   locale={locale}
   title={t.meta.title}
   description={t.meta.description}
-  path="/education"
+  path="/study-in-china"
   image="/og/education.jpg"
-  crumbs={[{ name: t.crumb, url: translatePath('/education', locale) }]}
+  crumbs={[{ name: t.crumb, url: translatePath('/study-in-china', locale) }]}
   jsonLd={[
     serviceSchema({
       name: t.schema.serviceName,
       description: t.schema.serviceDescription,
-      url: translatePath('/education', locale),
+      url: translatePath('/study-in-china', locale),
       serviceType: t.schema.serviceType,
       areaServed: ['IN', 'CN', 'SA', 'AE', 'NG', 'KE'],
     }),
@@ -75,53 +74,21 @@ const process = t.process.steps;
     faqSchema(pageFaqs),
   ]}
 >
-  <PageHero
-    eyebrow={t.hero.eyebrow}
-    index={t.hero.index}
+  <DeskHero
+    locale={locale}
+    deskId="study"
+    crumb={t.crumb}
     title={t.hero.title}
     lede={t.hero.lede}
-    crumbs={[{ name: t.crumb, url: translatePath('/education', locale) }]}
-    facts={t.hero.facts}
-    actions={[
-      { href: translatePath('/tools/fit-check', locale), label: t.hero.primaryCta },
-      { href: '#programmes', label: t.hero.secondaryCta, variant: 'outline' },
-    ]}
-    jumps={[
-      { href: '#programmes', label: t.hero.jumps[0] },
-      { href: '#process', label: t.hero.jumps[1] },
-      { href: '#visas', label: t.hero.jumps[2] },
-      { href: '#scholarships', label: t.hero.jumps[3] },
-      { href: '#universities', label: t.hero.jumps[4] },
-      { href: '#apply', label: t.hero.jumps[5] },
-      { href: '#faq', label: t.hero.jumps[6] },
-    ]}
+    qa={{ strong: t.qa.strong, rest: t.qa.rest }}
+    stepTotal={3}
+    enquiryHref="#apply"
+    destLabel="Beijing"
   />
 
-  <section class="section">
-    <div class="container edu-intro">
-      <div class="quick-answer" data-reveal>
-        <p class="qa-label">{t.qa.label}</p>
-        <p>
-          <strong>{t.qa.strong}</strong>{t.qa.rest}
-        </p>
-      </div>
-      <figure class="edu-photo" data-reveal="right">
-        <Picture
-          src={heroImg}
-          alt={t.photo.alt}
-          widths={[640, 1024, 1600]}
-          sizes="(max-width: 64rem) 100vw, 50vw"
-          formats={['avif', 'webp']}
-          loading="lazy"
-        />
-        <figcaption>{t.photo.caption}</figcaption>
-      </figure>
-    </div>
-  </section>
-
   <!-- Programmes -->
-  <section class="section section-sunken" id="programmes">
-    <div class="container">
+  <section class="section desk-band" id="programmes">
+    <div class="wrap">
       <SectionHead
         eyebrow={t.programmes.eyebrow}
         index={t.programmes.index}
@@ -142,9 +109,36 @@ const process = t.process.steps;
     </div>
   </section>
 
+  <!-- Universities -->
+  <section class="section" id="universities">
+    <div class="wrap">
+      <SectionHead
+        eyebrow={t.unis.eyebrow}
+        index={t.unis.index}
+        title={t.unis.title}
+        lede={t.unis.lede}
+      />
+      <div class="uni-grid">
+        {universities.map((u, i) => (
+          <a href={translatePath(`/universities/${entrySlug(u)}`, locale)} class="uni-card card" data-reveal style={`--reveal-delay: ${(i % 3) * 80}ms`}>
+            <div class="uni-media">
+              <Picture src={u.data.image} alt={u.data.imageAlt} widths={[480, 800]} sizes="(max-width: 64rem) 100vw, 33vw" formats={['avif', 'webp']} loading="lazy" />
+            </div>
+            <div class="uni-body">
+              <h3>{u.data.name}</h3>
+              <p class="uni-city num">{u.data.city} · {t.unis.est} {u.data.founded}</p>
+              <p>{u.data.nickname}</p>
+              <span class="link">{t.unis.profile}</span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
   <!-- Process -->
   <section class="section" id="process">
-    <div class="container-text">
+    <div class="wrap desk-narrow">
       <SectionHead
         eyebrow={t.process.eyebrow}
         index={t.process.index}
@@ -168,7 +162,7 @@ const process = t.process.steps;
 
   <!-- Visa pathways -->
   <section class="section" id="visas">
-    <div class="container">
+    <div class="wrap">
       <SectionHead
         eyebrow={t.visas.eyebrow}
         index={t.visas.index}
@@ -191,11 +185,11 @@ const process = t.process.steps;
   </section>
 
   <!-- Scholarship calculator teaser -->
-  <section class="section section-sunken" id="scholarships">
-    <div class="container">
+  <section class="section desk-band" id="scholarships">
+    <div class="wrap">
       <div class="calc-teaser card" data-reveal>
         <div>
-          <p class="eyebrow">{t.scholarship.eyebrow}</p>
+          <p class="kicker">{t.scholarship.eyebrow}</p>
           <h2>{t.scholarship.title}</h2>
           <p>
             {t.scholarship.text}
@@ -209,36 +203,9 @@ const process = t.process.steps;
     </div>
   </section>
 
-  <!-- Universities -->
-  <section class="section" id="universities">
-    <div class="container">
-      <SectionHead
-        eyebrow={t.unis.eyebrow}
-        index={t.unis.index}
-        title={t.unis.title}
-        lede={t.unis.lede}
-      />
-      <div class="uni-grid">
-        {universities.map((u, i) => (
-          <a href={translatePath(`/universities/${entrySlug(u)}`, locale)} class="uni-card card" data-reveal style={`--reveal-delay: ${(i % 3) * 80}ms`}>
-            <div class="uni-media">
-              <Picture src={u.data.image} alt={u.data.imageAlt} widths={[480, 800]} sizes="(max-width: 64rem) 100vw, 33vw" formats={['avif', 'webp']} loading="lazy" />
-            </div>
-            <div class="uni-body">
-              <h3>{u.data.name}</h3>
-              <p class="uni-city num">{u.data.city} · {t.unis.est} {u.data.founded}</p>
-              <p>{u.data.nickname}</p>
-              <span class="arrow-link">{t.unis.profile}</span>
-            </div>
-          </a>
-        ))}
-      </div>
-    </div>
-  </section>
-
   <!-- Form -->
-  <section class="section section-sunken" id="apply" aria-labelledby="apply-title">
-    <div class="container form-split">
+  <section class="section desk-band" id="apply" aria-labelledby="apply-title">
+    <div class="wrap form-split">
       <div class="form-side" data-reveal>
         <SectionHead
           eyebrow={t.apply.eyebrow}
@@ -259,10 +226,10 @@ const process = t.process.steps;
 
   <!-- FAQ -->
   <section class="section" id="faq">
-    <div class="container-text">
+    <div class="wrap desk-narrow">
       <SectionHead center eyebrow={t.faq.eyebrow} index={t.faq.index} title={t.faq.title} />
       <FaqAccordion faqs={pageFaqs} />
-      <p class="faq-more"><a href={translatePath('/education/faq', locale)} class="arrow-link">{t.faq.more}</a></p>
+      <p class="faq-more"><a href={translatePath('/study-in-china/faq', locale)} class="link">{t.faq.more}</a></p>
     </div>
   </section>
 
@@ -488,7 +455,7 @@ const process = t.process.steps;
     color: var(--ink-soft);
   }
 
-  .uni-body .arrow-link {
+  .uni-body .link {
     display: inline-block;
     margin-top: 0.9rem;
     font-size: 0.9rem;

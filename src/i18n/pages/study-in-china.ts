@@ -1,6 +1,6 @@
 /**
  * Education pillar page copy — every user-visible string on the shared
- * EducationPage component, keyed by locale. English is the source of truth;
+ * StudyInChinaPage component, keyed by locale. English is the source of truth;
  * zh/fr/ar/es are machine-assisted translations that follow the terminology
  * already established in src/i18n/ui.ts and still need native-speaker review.
  *
