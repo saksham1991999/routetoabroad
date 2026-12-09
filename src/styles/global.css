@@ -156,17 +156,17 @@ h1 {
 }
 
 h2 {
-  font-size: var(--step-4);
+  font-size: clamp(1.8rem, 1.44rem + 1.6vw, 2.9rem);
   line-height: 1.02;
 }
 
 h3 {
-  font-size: var(--step-2);
+  font-size: clamp(1.25rem, 1.14rem + 0.55vw, 1.55rem);
   line-height: 1.1;
 }
 
 h4 {
-  font-size: var(--step-1);
+  font-size: clamp(1.05rem, 1rem + 0.3vw, 1.25rem);
   line-height: 1.2;
 }
 
@@ -1024,12 +1024,12 @@ details.faq[open] summary .faq-icon:empty::after {
 }
 
 .prose h2 {
-  font-size: var(--step-3);
+  font-size: clamp(1.5rem, 1.3rem + 0.95vw, 2.1rem);
   line-height: 1.05;
 }
 
 .prose h3 {
-  font-size: var(--step-2);
+  font-size: clamp(1.25rem, 1.14rem + 0.55vw, 1.55rem);
   line-height: 1.15;
 }
 
@@ -1067,7 +1067,7 @@ details.faq[open] summary .faq-icon:empty::after {
 .prose blockquote {
   border-left: 2px solid var(--color-blue);
   padding-left: 1.4rem;
-  font-size: var(--step-1);
+  font-size: clamp(1.05rem, 1rem + 0.3vw, 1.25rem);
   font-weight: 600;
   letter-spacing: -0.015em;
   color: var(--color-ink);
@@ -1099,7 +1099,7 @@ details.faq[open] summary .faq-icon:empty::after {
 .quick-answer {
   border-inline-start: 2px solid var(--color-blue);
   background: var(--color-card);
-  border-radius: 0 var(--radius-m) var(--radius-m) 0;
+  border-radius: 0 14px 14px 0;
   padding: 1.2rem 1.5rem;
   margin: 2rem 0;
 }
@@ -1131,7 +1131,7 @@ table.compare {
   border-collapse: collapse;
   background: var(--color-card);
   border: 1px solid var(--color-line);
-  border-radius: var(--radius-m);
+  border-radius: 14px;
   font-size: 0.95rem;
 }
 
