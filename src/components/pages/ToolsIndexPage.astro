@@ -4,6 +4,7 @@
  * Layout follows the new site's tools hub (hero, answer-first note, tool grid).
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import CtaBand from '../CtaBand.astro';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { TOOLS_INDEX_STRINGS } from '../../i18n/tools/index';
 
@@ -66,6 +67,7 @@ const crumb = [{ name: t.crumb, url: translatePath('/tools', locale) }];
         </div>
       </div>
     </section>
+    <CtaBand locale={locale} />
   </main>
 </BaseLayout>
 

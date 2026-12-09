@@ -5,6 +5,7 @@
  * script through the data-i18n attribute.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import CtaBand from '../CtaBand.astro';
 import '../../styles/tools.css';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { SCHOLARSHIP_STRINGS } from '../../i18n/tools/scholarship-eligibility';
@@ -98,6 +99,7 @@ const t = SCHOLARSHIP_STRINGS[locale];
       </div>
     </div>
     </section>
+    <CtaBand locale={locale} />
   </main>
 </BaseLayout>
 
@@ -119,7 +121,7 @@ const t = SCHOLARSHIP_STRINGS[locale];
   }
 
   .calc-result {
-    border-top: 1px solid var(--line);
+    border-top: 1px solid var(--color-line);
     margin-top: 1.6rem;
     padding-top: 1.6rem;
   }
@@ -142,7 +144,7 @@ const t = SCHOLARSHIP_STRINGS[locale];
 
   .band-body {
     margin-top: 0.8rem;
-    color: var(--ink-soft);
+    color: var(--color-ink-2);
     line-height: 1.65;
   }
 
@@ -212,7 +214,7 @@ const t = SCHOLARSHIP_STRINGS[locale];
       sel.closest('.field')?.classList.remove('invalid');
     });
 
-    let color = 'var(--warn)';
+    let color = 'var(--color-warn-ink)';
     let band: { label: string; title: string; body: string } = T.bachLow;
 
     const strong = marks === '90';
@@ -221,42 +223,42 @@ const t = SCHOLARSHIP_STRINGS[locale];
 
     if (level === 'phd') {
       if (strong || good) {
-        color = 'var(--ok)';
+        color = 'var(--color-ok-ink)';
         band = T.phdStrong;
       } else if (mid) {
-        color = 'var(--warn)';
+        color = 'var(--color-warn-ink)';
         band = T.phdMid;
       } else {
-        color = 'var(--err)';
+        color = 'var(--color-err-ink)';
         band = T.phdLow;
       }
     } else if (level === 'master') {
       if (strong) {
-        color = 'var(--ok)';
+        color = 'var(--color-ok-ink)';
         band = T.masterStrong;
       } else if (good) {
-        color = 'var(--ok)';
+        color = 'var(--color-ok-ink)';
         band = T.masterGood;
       } else if (mid) {
-        color = 'var(--warn)';
+        color = 'var(--color-warn-ink)';
         band = T.masterMid;
       } else {
-        color = 'var(--err)';
+        color = 'var(--color-err-ink)';
         band = T.masterLow;
       }
     } else {
       // bachelor
       if (strong) {
-        color = 'var(--ok)';
+        color = 'var(--color-ok-ink)';
         band = T.bachStrong;
       } else if (good) {
-        color = 'var(--warn)';
+        color = 'var(--color-warn-ink)';
         band = T.bachGood;
       } else if (mid) {
-        color = 'var(--warn)';
+        color = 'var(--color-warn-ink)';
         band = T.bachMid;
       } else {
-        color = 'var(--err)';
+        color = 'var(--color-err-ink)';
         band = T.bachLow;
       }
     }

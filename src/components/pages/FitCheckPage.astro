@@ -5,6 +5,7 @@
  * the data-i18n attribute and localizes its CTA links via i18n-client.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import CtaBand from '../CtaBand.astro';
 import '../../styles/tools.css';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { FIT_STRINGS } from '../../i18n/tools/fit-check';
@@ -110,6 +111,7 @@ const t = FIT_STRINGS[locale];
       </p>
     </div>
     </section>
+    <CtaBand locale={locale} />
   </main>
 </BaseLayout>
 

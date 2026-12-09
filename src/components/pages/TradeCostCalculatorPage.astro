@@ -5,6 +5,7 @@
  * script reads its strings from data-i18n and formats USD with Intl.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import CtaBand from '../CtaBand.astro';
 import '../../styles/tools.css';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { TRADE_COST_STRINGS } from '../../i18n/tools/trade-cost-calculator';
@@ -131,6 +132,7 @@ const t = TRADE_COST_STRINGS[locale];
       </div>
     </div>
     </section>
+    <CtaBand locale={locale} />
   </main>
 </BaseLayout>
 
@@ -159,7 +161,7 @@ const t = TRADE_COST_STRINGS[locale];
   }
 
   .calc-result {
-    border-top: 1px solid var(--line);
+    border-top: 1px solid var(--color-line);
     margin-top: 1.8rem;
     padding-top: 1.8rem;
   }
@@ -180,13 +182,13 @@ const t = TRADE_COST_STRINGS[locale];
 
   .cost-total-label {
     font-size: 0.85rem;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   .tcalc-transit {
     margin-top: 0.6rem;
     font-size: 0.82rem;
-    color: var(--accent-text);
+    color: var(--color-blue);
     letter-spacing: 0.04em;
   }
 
@@ -201,7 +203,7 @@ const t = TRADE_COST_STRINGS[locale];
   table.cost-table td {
     text-align: start;
     padding: 0.65rem 0.5rem;
-    border-bottom: 1px solid var(--line);
+    border-bottom: 1px solid var(--color-line);
   }
 
   table.cost-table th {
@@ -209,7 +211,7 @@ const t = TRADE_COST_STRINGS[locale];
     font-size: 0.72rem;
     letter-spacing: 0.1em;
     text-transform: uppercase;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   table.cost-table td:last-child {
@@ -226,7 +228,7 @@ const t = TRADE_COST_STRINGS[locale];
   .cost-note {
     margin-top: 1.2rem;
     font-size: 0.85rem;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
     line-height: 1.6;
   }
 
@@ -243,13 +245,13 @@ const t = TRADE_COST_STRINGS[locale];
   }
 
   .field.field-missing label {
-    color: var(--err);
+    color: var(--color-err-ink);
   }
 
   .field.field-missing select,
   .field.field-missing input {
-    border-color: var(--err);
-    animation: field-nudge 0.35s var(--ease-out);
+    border-color: var(--color-err-ink);
+    animation: field-nudge 0.35s var(--ease-out-soft);
   }
 
   @keyframes field-nudge {
@@ -273,7 +275,7 @@ const t = TRADE_COST_STRINGS[locale];
   }
 
   .calc-result.is-revealed {
-    animation: result-in 0.5s var(--ease-out);
+    animation: result-in 0.5s var(--ease-out-soft);
   }
 
   @keyframes result-in {
