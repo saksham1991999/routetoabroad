@@ -12,6 +12,8 @@ export interface PrivacyStrings {
   meta: { title: string; description: string };
   hero: { eyebrow: string; title: string; lede: string };
   updated: string;
+  /** Sticky table-of-contents title. */
+  tocTitle: string;
   sections: {
     collect: { h: string; p: string };
     never: { h: string; p: string };
@@ -38,6 +40,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
       lede: 'Short, because the practice is short: we collect what your enquiry needs, and nothing else.',
     },
     updated: 'Last updated: November 2026',
+    tocTitle: 'On this page',
     sections: {
       collect: {
         h: '1. What we collect',
@@ -82,6 +85,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
       lede: '篇幅很短，因为做法很简单：我们只收集你的咨询所需要的信息，除此之外一概不收。',
     },
     updated: '最后更新：2026 年 11 月',
+    tocTitle: '本页内容',
     sections: {
       collect: {
         h: '1. 我们收集什么',
@@ -127,6 +131,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
       lede: 'Courte, parce que la pratique est courte : nous collectons ce que votre demande exige, et rien d’autre.',
     },
     updated: 'Dernière mise à jour : novembre 2026',
+    tocTitle: 'Sur cette page',
     sections: {
       collect: {
         h: '1. Ce que nous collectons',
@@ -171,6 +176,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
       lede: 'قصيرة لأن الممارسة قصيرة: نجمع ما يحتاجه استفسارك، ولا شيء غير ذلك.',
     },
     updated: 'آخر تحديث: نوفمبر 2026',
+    tocTitle: 'في هذه الصفحة',
     sections: {
       collect: {
         h: '1. ما نجمعه',
@@ -216,6 +222,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
       lede: 'Corta, porque la práctica es corta: recopilamos lo que tu consulta necesita, y nada más.',
     },
     updated: 'Última actualización: noviembre de 2026',
+    tocTitle: 'En esta página',
     sections: {
       collect: {
         h: '1. Qué recopilamos',
@@ -261,6 +268,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
       lede: 'Kurz, weil die Praxis kurz ist: Wir sammeln, was Ihre Anfrage benötigt — und nichts weiter.',
     },
     updated: 'Zuletzt aktualisiert: November 2026',
+    tocTitle: 'Auf dieser Seite',
     sections: {
       collect: {
         h: '1. Was wir sammeln',
@@ -305,6 +313,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
       lede: '短いのは、運用が短いからです。お問い合わせに必要な情報だけを収集し、それ以上は何も取りません。',
     },
     updated: '最終更新：2026 年 11 月',
+    tocTitle: 'このページ',
     sections: {
       collect: {
         h: '1. 収集する情報',
@@ -350,6 +359,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
       lede: 'Curta, porque a prática é curta: coletamos o que a sua consulta exige — e nada mais.',
     },
     updated: 'Última atualização: novembro de 2026',
+    tocTitle: 'Nesta página',
     sections: {
       collect: {
         h: '1. O que coletamos',
@@ -395,6 +405,7 @@ export const PRIVACY: Record<Locale, PrivacyStrings> = {
       lede: 'छोटी, क्योंकि प्रथा छोटी है: हम आपकी पूछताछ की आवश्यकता की चीज़ें एकत्र करते हैं — और उससे अधिक कुछ नहीं।',
     },
     updated: 'अंतिम अपडेट: नवंबर 2026',
+    tocTitle: 'इस पृष्ठ पर',
     sections: {
       collect: {
         h: '1. हम क्या एकत्र करते हैं',

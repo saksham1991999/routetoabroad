@@ -1,14 +1,15 @@
 ---
 /**
- * Privacy policy page — shared by all five locales (route shells under
- * src/pages/ and src/pages/<locale>/ pass `locale`). All copy comes from the
- * per-locale dictionary in src/i18n/pages/privacy.ts; facts (email, phone,
- * office address) are interpolated from src/lib/site.ts, never inlined.
+ * Privacy policy page — shared by all nine locales. Copy comes from
+ * src/i18n/pages/privacy.ts; facts (email, phone, office address) are
+ * interpolated from src/lib/site.ts. Layout follows the new site: hero,
+ * two-column TOC aside + article rendered as mobile accordions and desktop
+ * sections (no duplicate DOM ids).
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { SITE, CURRENT_YEAR } from '../../lib/site';
-import { DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
-import PageHero from '../PageHero.astro';
+import { DEFAULT_LOCALE, translatePath, type Locale } from '../../lib/i18n';
+import { uiFor } from '../../i18n/ui';
 import { PRIVACY } from '../../i18n/pages/privacy';
 
 interface Props {
@@ -16,7 +17,18 @@ interface Props {
 }
 const { locale = DEFAULT_LOCALE } = Astro.props;
 const t = PRIVACY[locale];
+const ui = uiFor(locale);
 const s = t.sections;
+
+const sections = [
+  { id: 'collect', h: s.collect.h },
+  { id: 'never', h: s.never.h },
+  { id: 'storage', h: s.storage.h },
+  { id: 'forms', h: s.forms.h },
+  { id: 'retention', h: s.retention.h },
+  { id: 'rights', h: s.rights.h },
+  { id: 'contact', h: s.contact.h },
+];
 ---
 
 <BaseLayout
@@ -26,70 +38,283 @@ const s = t.sections;
   locale={locale}
   noindex={false}
 >
-  <PageHero eyebrow={t.hero.eyebrow} title={t.hero.title} lede={t.hero.lede} />
+  <section class="section hero">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label={ui.breadcrumbsAria}>
+        <a href={translatePath('/', locale)}>{ui.breadcrumbsHome}</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{t.hero.title}</span>
+      </nav>
+      <h1 class="h-display">{t.hero.title}</h1>
+      <p class="lead hero-lede">{t.hero.lede}</p>
+      <p class="updated">{t.updated}</p>
+    </div>
+  </section>
 
-  <section class="section">
-    <div class="container-text legal">
-      <p class="legal-updated num">{t.updated}</p>
+  <section class="section body">
+    <div class="wrap grid">
+      <aside class="aside">
+        <div class="sticky">
+          <details class="card toc-mobile">
+            <summary>{t.tocTitle}<span class="plus" aria-hidden="true">+</span></summary>
+            <ul>{sections.map((x) => <li><a href={`#${x.id}-mobile`}>{x.h}</a></li>)}</ul>
+          </details>
+          <nav class="card toc" aria-label={t.tocTitle}>
+            <p class="toc-title">{t.tocTitle}</p>
+            <ul>{sections.map((x) => <li><a href={`#${x.id}`}>{x.h}</a></li>)}</ul>
+          </nav>
+        </div>
+      </aside>
 
-      <h2>{s.collect.h}</h2>
-      <p>{s.collect.p}</p>
+      <article class="article">
+        <div class="mobile">
+          <details class="group card acc" id="collect-mobile" open>
+            <summary>{s.collect.h}<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="acc-body"><p>{s.collect.p}</p></div>
+          </details>
+          <details class="group card acc" id="never-mobile">
+            <summary>{s.never.h}<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="acc-body"><p>{s.never.p}</p></div>
+          </details>
+          <details class="group card acc" id="storage-mobile">
+            <summary>{s.storage.h}<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="acc-body"><p>{s.storage.p}</p></div>
+          </details>
+          <details class="group card acc" id="forms-mobile">
+            <summary>{s.forms.h}<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="acc-body"><p>{s.forms.p}</p></div>
+          </details>
+          <details class="group card acc" id="retention-mobile">
+            <summary>{s.retention.h}<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="acc-body"><p>{s.retention.p}</p></div>
+          </details>
+          <details class="group card acc" id="rights-mobile">
+            <summary>{s.rights.h}<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="acc-body"><p>{s.rights.pre}<a href={`mailto:${SITE.email}`}>{SITE.email}</a>{s.rights.post}</p></div>
+          </details>
+          <details class="group card acc" id="contact-mobile">
+            <summary>{s.contact.h}<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="acc-body"><p>{s.contact.label} {SITE.email} · {SITE.phoneIndia}</p></div>
+          </details>
+        </div>
 
-      <h2>{s.never.h}</h2>
-      <p>{s.never.p}</p>
+        <div class="desktop">
+          <section id="collect" class="legal-section"><h2>{s.collect.h}</h2><p>{s.collect.p}</p></section>
+          <section id="never" class="legal-section"><h2>{s.never.h}</h2><p>{s.never.p}</p></section>
+          <section id="storage" class="legal-section"><h2>{s.storage.h}</h2><p>{s.storage.p}</p></section>
+          <section id="forms" class="legal-section"><h2>{s.forms.h}</h2><p>{s.forms.p}</p></section>
+          <section id="retention" class="legal-section"><h2>{s.retention.h}</h2><p>{s.retention.p}</p></section>
+          <section id="rights" class="legal-section"><h2>{s.rights.h}</h2><p>{s.rights.pre}<a class="link" href={`mailto:${SITE.email}`}>{SITE.email}</a>{s.rights.post}</p></section>
+          <section id="contact" class="legal-section">
+            <h2>{s.contact.h}</h2>
+            <p>{s.contact.label} {SITE.email} · {SITE.phoneIndia}</p>
+            <div class="contact-actions">
+              <a href={SITE.whatsapp} class="btn btn-quiet" rel="noopener">WhatsApp</a>
+              <a href={SITE.phoneIndiaHref} class="btn btn-ghost"><bdi>{SITE.phoneIndia}</bdi></a>
+            </div>
+          </section>
+        </div>
 
-      <h2>{s.storage.h}</h2>
-      <p>{s.storage.p}</p>
-
-      <h2>{s.forms.h}</h2>
-      <p>{s.forms.p}</p>
-
-      <h2>{s.retention.h}</h2>
-      <p>{s.retention.p}</p>
-
-      <h2>{s.rights.h}</h2>
-      <p>
-        {s.rights.pre}<a href={`mailto:${SITE.email}`}>{SITE.email}</a>{s.rights.post}
-      </p>
-
-      <h2>{s.contact.h}</h2>
-      <p>
-        {s.contact.label} {SITE.email} · {SITE.phoneIndia} · {SITE.offices[0].street}, {SITE.offices[0].city}.
-      </p>
-
-      <p class="legal-foot">© {CURRENT_YEAR} {SITE.name}</p>
+        <p class="legal-foot">© {CURRENT_YEAR} {SITE.name}</p>
+      </article>
     </div>
   </section>
 </BaseLayout>
 
 <style>
-  .legal h2 {
-    font-size: var(--step-2);
-    font-weight: 500;
+  .hero {
+    border-bottom: 1px solid var(--color-line);
+  }
+
+  .hero-lede {
+    margin-top: 1.25rem;
+    max-width: 62ch;
+  }
+
+  .updated {
+    margin-top: 1.25rem;
+    font-size: 0.875rem;
+    color: var(--color-ink-3);
+  }
+
+  .body {
+    padding-block: 2rem 4rem;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+
+  .sticky {
+    display: grid;
+    gap: 1.25rem;
+  }
+
+  .toc {
+    padding: 1.25rem;
+  }
+
+  .toc-title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-ink-3);
+  }
+
+  .toc ul {
+    margin: 0.75rem 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 0.25rem;
+    font-size: 0.9375rem;
+  }
+
+  .toc a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--color-ink-2);
+    text-decoration: none;
+  }
+
+  .toc a:hover {
+    color: var(--color-blue);
+  }
+
+  .toc-mobile {
+    padding: 0.5rem 1rem;
+  }
+
+  .toc-mobile summary,
+  .acc summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    min-height: 44px;
+    cursor: pointer;
+    list-style: none;
+    font-weight: 600;
+  }
+
+  .toc-mobile summary::-webkit-details-marker,
+  .acc summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .plus {
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 999px;
+    background: var(--color-paper-2);
+    color: var(--color-blue);
+    transition: transform 0.3s;
+  }
+
+  .acc[open] .plus {
+    transform: rotate(45deg);
+  }
+
+  .toc-mobile ul {
+    margin: 0;
+    padding: 0 0 0.75rem;
+    list-style: none;
+    display: grid;
+    gap: 0.25rem;
+    font-size: 0.9375rem;
+  }
+
+  .toc-mobile a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--color-ink-2);
+    text-decoration: none;
+  }
+
+  .mobile {
+    display: grid;
+    gap: 0.75rem;
+  }
+
+  .acc {
+    padding-inline: 1.25rem;
+  }
+
+  .acc-body {
+    padding-bottom: 1.25rem;
+    color: var(--color-ink-2);
+    line-height: 1.625;
+  }
+
+  .acc-body p {
+    margin-top: 0.75rem;
+    font-size: 1rem;
+  }
+
+  .desktop {
+    display: none;
+  }
+
+  .legal-section {
+    scroll-margin-top: 7rem;
+    border-top: 1px solid var(--color-line);
+    padding-block: 2rem;
+  }
+
+  .legal-section h2 {
+    font-size: clamp(1.8rem, 3vw, 2rem);
+    line-height: 1.1;
     letter-spacing: -0.02em;
-    margin-top: 2.2rem;
   }
 
-  .legal p {
-    margin-top: 0.8rem;
-    color: var(--ink-soft);
+  .legal-section p {
+    margin-top: 1rem;
+    font-size: 1.0625rem;
     line-height: 1.7;
+    color: var(--color-ink-2);
   }
 
-  .legal a {
-    color: var(--accent-text);
-  }
-
-  .legal-updated {
-    font-size: 0.6875rem;
-    color: var(--ink-faint);
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+  .contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
   }
 
   .legal-foot {
     margin-top: 3rem;
-    font-size: 0.85rem;
-    color: var(--ink-faint);
+    font-size: 0.875rem;
+    color: var(--color-ink-3);
+  }
+
+  @media (min-width: 768px) {
+    .toc-mobile {
+      display: none;
+    }
+
+    .mobile {
+      display: none;
+    }
+
+    .desktop {
+      display: block;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .grid {
+      grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+      gap: 2.5rem;
+    }
+
+    .sticky {
+      position: sticky;
+      top: 7rem;
+    }
   }
 </style>

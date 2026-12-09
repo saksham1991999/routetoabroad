@@ -16,6 +16,8 @@ export interface GlossaryStrings {
   hero: { eyebrow: string; title: string; lede: string };
   /** aria-label of the category chip nav. */
   tocAria: string;
+  /** Heading above the A–Z index. */
+  indexHeading: string;
   /** Category display labels, keyed by the GlossaryTerm category enum. */
   categories: Record<'education' | 'visas' | 'exams' | 'travel' | 'trade', string>;
   /** Footer note split around the /contact inline link. */
@@ -38,6 +40,7 @@ export const GLOSSARY_PAGE: Record<Locale, GlossaryStrings> = {
       lede: 'The vocabulary of the corridor — defined the way we explain them on calls. Anchors below; link straight to any term.',
     },
     tocAria: 'Glossary categories',
+    indexHeading: 'Which China route terms matter most for your decision?',
     categories: {
       education: 'Education',
       visas: 'Visas',
@@ -62,6 +65,7 @@ export const GLOSSARY_PAGE: Record<Locale, GlossaryStrings> = {
       lede: '走廊上的词汇——按我们电话里解释的方式定义。下方有锚点；可直接链接到任意术语。',
     },
     tocAria: '术语表分类',
+    indexHeading: '哪些中国路线术语对你的决定最重要？',
     categories: {
       education: '教育',
       visas: '签证',
@@ -87,6 +91,7 @@ export const GLOSSARY_PAGE: Record<Locale, GlossaryStrings> = {
       lede: 'Le vocabulaire du corridor — défini comme nous l’expliquons au téléphone. Ancres ci-dessous ; lien direct vers chaque terme.',
     },
     tocAria: 'Catégories du glossaire',
+    indexHeading: 'Quels termes de la route Chine comptent le plus pour votre décision ?',
     categories: {
       education: 'Études',
       visas: 'Visas',
@@ -112,6 +117,7 @@ export const GLOSSARY_PAGE: Record<Locale, GlossaryStrings> = {
       lede: 'مفردات الممر — معرّفة كما نشرحها على الهاتف. روابط أدناه؛ اربط مباشرة إلى أي مصطلح.',
     },
     tocAria: 'فئات المصطلحات',
+    indexHeading: 'أي مصطلحات الطريق إلى الصين تهم قرارك أكثر؟',
     categories: {
       education: 'التعليم',
       visas: 'التأشيرات',
@@ -137,6 +143,7 @@ export const GLOSSARY_PAGE: Record<Locale, GlossaryStrings> = {
       lede: 'El vocabulario del corredor — definido como lo explicamos por teléfono. Anclas abajo; enlaza directo a cualquier término.',
     },
     tocAria: 'Categorías del glosario',
+    indexHeading: '¿Qué términos de la ruta a China importan más para tu decisión?',
     categories: {
       education: 'Estudios',
       visas: 'Visados',
@@ -162,6 +169,7 @@ export const GLOSSARY_PAGE: Record<Locale, GlossaryStrings> = {
       lede: 'Der Wortschatz des Korridors — definiert so, wie wir ihn am Telefon erklären. Anker unten; verlinken Sie direkt zu jedem Begriff.',
     },
     tocAria: 'Glossar-Kategorien',
+    indexHeading: 'Welche China-Routen-Begriffe sind für Ihre Entscheidung am wichtigsten?',
     categories: {
       education: 'Bildung',
       visas: 'Visa',
@@ -186,6 +194,7 @@ export const GLOSSARY_PAGE: Record<Locale, GlossaryStrings> = {
       lede: '回廊の語彙 — 電話での説明と同じ言葉で定義しています。下にアンカーがあります。どの用語にも直接リンクできます。',
     },
     tocAria: '用語集のカテゴリー',
+    indexHeading: 'あなたの判断に最も重要な中国ルート用語は？',
     categories: {
       education: '教育',
       visas: 'ビザ',
@@ -211,6 +220,7 @@ export const GLOSSARY_PAGE: Record<Locale, GlossaryStrings> = {
       lede: 'O vocabulário do corredor — definido como explicamos ao telefone. Âncoras abaixo; link direto para qualquer termo.',
     },
     tocAria: 'Categorias do glossário',
+    indexHeading: 'Que termos da rota para a China mais importam para a sua decisão?',
     categories: {
       education: 'Educação',
       visas: 'Vistos',
@@ -236,6 +246,7 @@ export const GLOSSARY_PAGE: Record<Locale, GlossaryStrings> = {
       lede: 'गलियारे की शब्दावली — वैसे परिभाषित जैसे हम कॉल पर समझाते हैं। नीचे एंकर हैं; किसी भी शब्द से सीधे जोड़ें।',
     },
     tocAria: 'शब्दावली श्रेणियाँ',
+    indexHeading: 'आपके निर्णय के लिए चीन मार्ग के कौन-से शब्द सबसे ज़रूरी हैं?',
     categories: {
       education: 'शिक्षा',
       visas: 'वीज़ा',

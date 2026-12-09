@@ -15,6 +15,8 @@ export interface FaqStrings {
   meta: { title: string; description: string };
   /** Breadcrumb + hero crumb label. */
   crumb: string;
+  /** Sticky chip nav / TOC labels. */
+  toc: { title: string; aria: string };
   hero: { eyebrow: string; title: string; lede: string };
   groups: {
     general: { heading: string };
@@ -32,6 +34,7 @@ export const FAQ: Record<Locale, FaqStrings> = {
         'Every question we hear, answered straight: recognition, scholarships, visas, costs, tours, sourcing and payments — the RouteToAbroad FAQ hub.',
     },
     crumb: 'FAQ',
+    toc: { title: 'On this page', aria: 'FAQ sections' },
     hero: {
       eyebrow: 'FAQ hub',
       title: 'The answers, with the awkward ones kept in.',
@@ -52,6 +55,7 @@ export const FAQ: Record<Locale, FaqStrings> = {
         '我们听到的每一个问题，都直率作答：认证、奖学金、签证、费用、旅行、采购与付款——RouteToAbroad 常见问题中心。',
     },
     crumb: '常见问题',
+    toc: { title: '本页内容', aria: '常见问题分区' },
     hero: {
       eyebrow: '常见问题中心',
       title: '所有答案，连难回答的也保留在内。',
@@ -72,6 +76,7 @@ export const FAQ: Record<Locale, FaqStrings> = {
         'Toutes les questions qu’on nous pose, auxquelles on répond sans détour : reconnaissance, bourses, visas, coûts, voyages, sourcing et paiements — le hub FAQ de RouteToAbroad.',
     },
     crumb: 'FAQ',
+    toc: { title: 'Sur cette page', aria: 'Sections de la FAQ' },
     hero: {
       eyebrow: 'Hub FAQ',
       title: 'Les réponses, y compris les plus inconfortables.',
@@ -92,6 +97,7 @@ export const FAQ: Record<Locale, FaqStrings> = {
         'كل سؤال نسمعه، بإجابة مباشرة: الاعتراف، المنح، التأشيرات، التكاليف، الرحلات، التوريد والمدفوعات — مركز الأسئلة الشائعة في RouteToAbroad.',
     },
     crumb: 'الأسئلة الشائعة',
+    toc: { title: 'في هذه الصفحة', aria: 'أقسام الأسئلة الشائعة' },
     hero: {
       eyebrow: 'مركز الأسئلة الشائعة',
       title: 'الإجابات، مع الإبقاء على الأسئلة المحرجة.',
@@ -112,6 +118,7 @@ export const FAQ: Record<Locale, FaqStrings> = {
         'Cada pregunta que oímos, respondida sin rodeos: reconocimiento, becas, visados, costes, viajes, sourcing y pagos — el centro de FAQ de RouteToAbroad.',
     },
     crumb: 'FAQ',
+    toc: { title: 'En esta página', aria: 'Secciones de FAQ' },
     hero: {
       eyebrow: 'Centro de FAQ',
       title: 'Las respuestas, con las incómodas incluidas.',
@@ -132,6 +139,7 @@ export const FAQ: Record<Locale, FaqStrings> = {
         'Jede Frage, die wir hören, geradeheraus beantwortet: Anerkennung, Stipendien, Visa, Kosten, Reisen, Beschaffung und Zahlungen — das FAQ-Zentrum von RouteToAbroad.',
     },
     crumb: 'FAQ',
+    toc: { title: 'Auf dieser Seite', aria: 'FAQ-Bereiche' },
     hero: {
       eyebrow: 'FAQ-Zentrum',
       title: 'Die Antworten — auch die unbequemen bleiben drin.',
@@ -152,6 +160,7 @@ export const FAQ: Record<Locale, FaqStrings> = {
         '寄せられるすべての質問に率直に回答：認可、奨学金、ビザ、費用、旅行、調達、支払い — RouteToAbroad の FAQ ハブ。',
     },
     crumb: 'よくある質問',
+    toc: { title: 'このページ', aria: 'FAQ セクション' },
     hero: {
       eyebrow: 'FAQ ハブ',
       title: '答えはそのままに — 答えにくい質問も含めて。',
@@ -172,6 +181,7 @@ export const FAQ: Record<Locale, FaqStrings> = {
         'Cada pergunta que ouvimos, respondida sem rodeios: reconhecimento, bolsas, vistos, custos, viagens, suprimentos e pagamentos — o hub de FAQ da RouteToAbroad.',
     },
     crumb: 'FAQ',
+    toc: { title: 'Nesta página', aria: 'Secções de FAQ' },
     hero: {
       eyebrow: 'Hub de FAQ',
       title: 'As respostas — inclusive as desconfortáveis.',
@@ -192,6 +202,7 @@ export const FAQ: Record<Locale, FaqStrings> = {
         'हर सवाल जो हम सुनते हैं, सीधा जवाब: मान्यता, छात्रवृत्तियाँ, वीज़ा, लागत, यात्राएँ, सोर्सिंग और भुगतान — RouteToAbroad FAQ केंद्र।',
     },
     crumb: 'सामान्य प्रश्न',
+    toc: { title: 'इस पृष्ठ पर', aria: 'FAQ अनुभाग' },
     hero: {
       eyebrow: 'FAQ केंद्र',
       title: 'जवाब — असहज करने वाले सवाल भी शामिल।',

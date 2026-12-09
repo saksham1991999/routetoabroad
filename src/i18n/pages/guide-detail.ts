@@ -24,6 +24,8 @@ export interface GuideDetailStrings {
   readTime: string;
   /** In-page FAQ section heading. */
   faqHeading: string;
+  /** Sticky table-of-contents title. */
+  tocTitle: string;
   cta: { eyebrow: string; text: string; primary: string; secondary: string };
 }
 
@@ -34,6 +36,7 @@ export const GUIDE_DETAIL: Record<Locale, GuideDetailStrings> = {
     updated: 'Updated {date}',
     readTime: '{n} min read',
     faqHeading: 'Quick answers',
+    tocTitle: 'On this page',
     cta: {
       eyebrow: 'Next step',
       text: 'Want this guide applied to your case? The fit check takes four questions — or talk to the desk directly.',
@@ -48,6 +51,7 @@ export const GUIDE_DETAIL: Record<Locale, GuideDetailStrings> = {
     updated: '更新于 {date}',
     readTime: '阅读约 {n} 分钟',
     faqHeading: '快速回答',
+    tocTitle: '本页内容',
     cta: {
       eyebrow: '下一步',
       text: '想让这篇指南应用到你的情况？适配检查只要四个问题——或直接与案头团队聊聊。',
@@ -62,6 +66,7 @@ export const GUIDE_DETAIL: Record<Locale, GuideDetailStrings> = {
     updated: 'Mis à jour {date}',
     readTime: '{n} min de lecture',
     faqHeading: 'Réponses rapides',
+    tocTitle: 'Sur cette page',
     cta: {
       eyebrow: 'Étape suivante',
       text: 'Vous voulez ce guide appliqué à votre cas ? Le test de compatibilité tient en quatre questions — ou parlez directement au bureau.',
@@ -76,6 +81,7 @@ export const GUIDE_DETAIL: Record<Locale, GuideDetailStrings> = {
     updated: 'حُدّث {date}',
     readTime: '{n} دقيقة قراءة',
     faqHeading: 'إجابات سريعة',
+    tocTitle: 'في هذه الصفحة',
     cta: {
       eyebrow: 'الخطوة التالية',
       text: 'تريد تطبيق هذا الدليل على حالتك؟ فحص الملاءمة أربعة أسئلة — أو تحدث مع المكتب مباشرة.',
@@ -90,6 +96,7 @@ export const GUIDE_DETAIL: Record<Locale, GuideDetailStrings> = {
     updated: 'Actualizada {date}',
     readTime: '{n} min de lectura',
     faqHeading: 'Respuestas rápidas',
+    tocTitle: 'En esta página',
     cta: {
       eyebrow: 'Siguiente paso',
       text: '¿Quiere esta guía aplicada a su caso? La prueba de compatibilidad son cuatro preguntas — o hable directamente con el escritorio.',
@@ -104,6 +111,7 @@ export const GUIDE_DETAIL: Record<Locale, GuideDetailStrings> = {
     updated: 'Aktualisiert {date}',
     readTime: '{n} Min. Lesezeit',
     faqHeading: 'Kurze Antworten',
+    tocTitle: 'Auf dieser Seite',
     cta: {
       eyebrow: 'Nächster Schritt',
       text: 'Soll dieser Guide auf Ihren Fall angewandt werden? Der Eignungscheck umfasst vier Fragen — oder sprechen Sie direkt mit dem Desk.',
@@ -118,6 +126,7 @@ export const GUIDE_DETAIL: Record<Locale, GuideDetailStrings> = {
     updated: '{date} 更新',
     readTime: '読了時間 約 {n} 分',
     faqHeading: 'クイック回答',
+    tocTitle: 'このページ',
     cta: {
       eyebrow: '次のステップ',
       text: 'このガイドをご自身のケースに当てはめたいですか？マッチング診断は質問 4 つ — または直接デスクにご相談ください。',
@@ -132,6 +141,7 @@ export const GUIDE_DETAIL: Record<Locale, GuideDetailStrings> = {
     updated: 'Atualizado {date}',
     readTime: 'leitura de {n} min',
     faqHeading: 'Respostas rápidas',
+    tocTitle: 'Nesta página',
     cta: {
       eyebrow: 'Próximo passo',
       text: 'Quer este guia aplicado ao seu caso? A avaliação de perfil tem quatro perguntas — ou fale diretamente com a mesa.',
@@ -146,6 +156,7 @@ export const GUIDE_DETAIL: Record<Locale, GuideDetailStrings> = {
     updated: 'अपडेट {date}',
     readTime: '{n} मिनट पठन',
     faqHeading: 'त्वरित जवाब',
+    tocTitle: 'इस पृष्ठ पर',
     cta: {
       eyebrow: 'अगला क़दम',
       text: 'चाहते हैं कि यह गाइड आपके मामले पर लागू हो? फ़िट जाँच में चार सवाल हैं — या सीधे डेस्क से बात करें।',

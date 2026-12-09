@@ -19,6 +19,10 @@ export interface GuidesIndexStrings {
   /** Section name for /guides — breadcrumbs, nav terminology. */
   crumb: string;
   hero: { eyebrow: string; title: string; lede: string };
+  /** Heading above the guide card grid. */
+  indexHeading: string;
+  /** Card link label. */
+  openGuide: string;
   /** Per-pillar section headings, e.g. "Education guides". */
   sections: Record<Pillar, string>;
   /** Pillar names used as card tags. */
@@ -37,6 +41,8 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
         'In-depth guides for the China corridor: MBBS in China, CSC scholarships, student visas, HSK preparation, China travel, and China sourcing — answer-first and regularly updated.',
     },
     crumb: 'Guides',
+    indexHeading: 'Which China guide should you read first?',
+    openGuide: 'Open guide',
     hero: {
       eyebrow: 'Guides',
       title: 'The reference shelf.',
@@ -55,6 +61,8 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
         '针对中国走廊的深度指南：中国 MBBS、CSC 奖学金、学生签证、HSK 备考、中国与日本旅行、中国采购——答案先行，持续更新。',
     },
     crumb: '指南',
+    indexHeading: '先读哪篇中国指南？',
+    openGuide: '打开指南',
     hero: {
       eyebrow: '指南',
       title: '常备参考书架。',
@@ -73,6 +81,8 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
         'Guides approfondis pour le corridor chinois : MBBS en Chine, bourses CSC, visas étudiants, préparation HSK, voyages en en Chine, sourcing en Chine — la réponse d’abord, mis à jour régulièrement.',
     },
     crumb: 'Guides',
+    indexHeading: 'Quel guide sur la Chine lire en premier ?',
+    openGuide: 'Ouvrir le guide',
     hero: {
       eyebrow: 'Guides',
       title: 'L’étagère de référence.',
@@ -91,6 +101,8 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
         'أدلة معمّقة لممر الصين: MBBS في الصين، منح CSC، تأشيرات الطلاب، التحضير لاختبار HSK، السفر إلى الصين، والتوريد من الصين — الإجابة أولاً وتحديث مستمر.',
     },
     crumb: 'الأدلة',
+    indexHeading: 'أي دليل عن الصين تقرأ أولاً؟',
+    openGuide: 'افتح الدليل',
     hero: {
       eyebrow: 'الأدلة',
       title: 'الرف المرجعي.',
@@ -109,6 +121,8 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
         'Guías en profundidad para el corredor de China: MBBS en China, becas CSC, visados de estudiante, preparación HSK, viajes a China, y sourcing en China — primero la respuesta y actualizadas con regularidad.',
     },
     crumb: 'Guías',
+    indexHeading: '¿Qué guía sobre China leer primero?',
+    openGuide: 'Abrir guía',
     hero: {
       eyebrow: 'Guías',
       title: 'La estantería de referencia.',
@@ -127,6 +141,8 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
         'Ausführliche Guides für den China-Korridor: MBBS in China, CSC-Stipendien, Studentenvisa, HSK-Vorbereitung, Reisen durch China, Beschaffung in China — Antwort zuerst, regelmäßig aktualisiert.',
     },
     crumb: 'Guides',
+    indexHeading: 'Welchen China-Guide zuerst lesen?',
+    openGuide: 'Guide öffnen',
     hero: {
       eyebrow: 'Guides',
       title: 'Das Referenzregal.',
@@ -145,6 +161,8 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
         '中国回廊のための詳解ガイド：中国での MBBS、CSC 奨学金、学生ビザ、HSK 対策、中国・日本旅行、中国調達 — 答えから始め、随時更新。',
     },
     crumb: 'ガイド',
+    indexHeading: 'どの中国ガイドから読むべき？',
+    openGuide: 'ガイドを開く',
     hero: {
       eyebrow: 'ガイド',
       title: '常備したい参考文献棚。',
@@ -163,6 +181,8 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
         'Guias aprofundados para o corredor da Ásia Oriental: MBBS na China, bolsas CSC, vistos de estudante, preparação HSK, viagens pela China e Japão, suprimentos na China — resposta primeiro, atualizados com regularidade.',
     },
     crumb: 'Guias',
+    indexHeading: 'Que guia sobre a China ler primeiro?',
+    openGuide: 'Abrir guia',
     hero: {
       eyebrow: 'Guias',
       title: 'A estante de referência.',
@@ -181,6 +201,8 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
         'चीन गलियारे के लिए गहन गाइड: चीन में MBBS, CSC छात्रवृत्तियाँ, छात्र वीज़ा, HSK तैयारी, चीन यात्रा, चीन सोर्सिंग — जवाब पहले, नियमित अपडेट।',
     },
     crumb: 'गाइड',
+    indexHeading: 'चीन की कौन-सी गाइड पहले पढ़ें?',
+    openGuide: 'गाइड खोलें',
     hero: {
       eyebrow: 'गाइड',
       title: 'संदर्भ-अलमारी।',

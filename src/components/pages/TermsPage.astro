@@ -1,14 +1,14 @@
 ---
 /**
- * Terms of service page — shared by all five locales (route shells under
- * src/pages/ and src/pages/<locale>/ pass `locale`). All copy comes from the
- * per-locale dictionary in src/i18n/pages/terms.ts; facts (email, phone,
- * office address) are interpolated from src/lib/site.ts, never inlined.
+ * Terms of service page — shared by all nine locales. Copy comes from
+ * src/i18n/pages/terms.ts; facts are interpolated from src/lib/site.ts.
+ * Layout mirrors /privacy: hero, TOC aside, mobile accordions and desktop
+ * sections with unique DOM ids.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { SITE, CURRENT_YEAR } from '../../lib/site';
-import { DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
-import PageHero from '../PageHero.astro';
+import { DEFAULT_LOCALE, translatePath, type Locale } from '../../lib/i18n';
+import { uiFor } from '../../i18n/ui';
 import { TERMS } from '../../i18n/pages/terms';
 
 interface Props {
@@ -16,7 +16,20 @@ interface Props {
 }
 const { locale = DEFAULT_LOCALE } = Astro.props;
 const t = TERMS[locale];
+const ui = uiFor(locale);
 const s = t.sections;
+
+const sections = [
+  { id: 'services', h: s.services.h },
+  { id: 'guarantees', h: s.noGuarantee.h },
+  { id: 'obligations', h: s.obligations.h },
+  { id: 'fees', h: s.fees.h },
+  { id: 'cancellations', h: s.cancellations.h },
+  { id: 'tools', h: s.tools.h },
+  { id: 'liability', h: s.liability.h },
+  { id: 'law', h: s.law.h },
+  { id: 'contact', h: s.contact.h },
+];
 ---
 
 <BaseLayout
@@ -25,89 +38,320 @@ const s = t.sections;
   path="/terms"
   locale={locale}
 >
-  <PageHero eyebrow={t.hero.eyebrow} title={t.hero.title} lede={t.hero.lede} />
+  <section class="section hero">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label={ui.breadcrumbsAria}>
+        <a href={translatePath('/', locale)}>{ui.breadcrumbsHome}</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{t.hero.title}</span>
+      </nav>
+      <h1 class="h-display">{t.hero.title}</h1>
+      <p class="lead hero-lede">{t.hero.lede}</p>
+      <p class="updated">{t.updated}</p>
+    </div>
+  </section>
 
-  <section class="section">
-    <div class="container-text legal">
-      <p class="legal-updated num">{t.updated}</p>
+  <section class="section body">
+    <div class="wrap grid">
+      <aside class="aside">
+        <div class="sticky">
+          <details class="card toc-mobile">
+            <summary>{t.tocTitle}<span class="plus" aria-hidden="true">+</span></summary>
+            <ul>{sections.map((x) => <li><a href={`#${x.id}-mobile`}>{x.h}</a></li>)}</ul>
+          </details>
+          <nav class="card toc" aria-label={t.tocTitle}>
+            <p class="toc-title">{t.tocTitle}</p>
+            <ul>{sections.map((x) => <li><a href={`#${x.id}`}>{x.h}</a></li>)}</ul>
+          </nav>
+        </div>
+      </aside>
 
-      <h2>{s.services.h}</h2>
-      <p>{s.services.p}</p>
+      <article class="article">
+        <div class="mobile">
+          <details class="group card acc" id="services-mobile" open>
+            <summary>{s.services.h}<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="acc-body"><p>{s.services.p}</p></div>
+          </details>
+          <details class="group card acc" id="guarantees-mobile">
+            <summary>{s.noGuarantee.h}<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="acc-body">
+              <ul class="checks">
+                {s.noGuarantee.items.map((item) => <li><strong>{item.strong}</strong>{item.text}</li>)}
+              </ul>
+            </div>
+          </details>
+          <details class="group card acc" id="obligations-mobile">
+            <summary>{s.obligations.h}<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="acc-body"><p>{s.obligations.pre}<strong>{s.obligations.strong}</strong>{s.obligations.post}</p></div>
+          </details>
+          <details class="group card acc" id="fees-mobile">
+            <summary>{s.fees.h}<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="acc-body"><p>{s.fees.p}</p></div>
+          </details>
+          <details class="group card acc" id="cancellations-mobile">
+            <summary>{s.cancellations.h}<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="acc-body"><p>{s.cancellations.p}</p></div>
+          </details>
+          <details class="group card acc" id="tools-mobile">
+            <summary>{s.tools.h}<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="acc-body"><p>{s.tools.p}</p></div>
+          </details>
+          <details class="group card acc" id="liability-mobile">
+            <summary>{s.liability.h}<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="acc-body"><p>{s.liability.p}</p></div>
+          </details>
+          <details class="group card acc" id="law-mobile">
+            <summary>{s.law.h}<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="acc-body"><p>{s.law.p}</p></div>
+          </details>
+          <details class="group card acc" id="contact-mobile">
+            <summary>{s.contact.h}<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="acc-body"><p>{SITE.email} · {SITE.phoneIndia}</p></div>
+          </details>
+        </div>
 
-      <h2>{s.noGuarantee.h}</h2>
-      <ul>
-        {s.noGuarantee.items.map((item) => (
-          <li><strong>{item.strong}</strong>{item.text}</li>
-        ))}
-      </ul>
+        <div class="desktop">
+          <section id="services" class="legal-section"><h2>{s.services.h}</h2><p>{s.services.p}</p></section>
+          <section id="guarantees" class="legal-section">
+            <h2>{s.noGuarantee.h}</h2>
+            <ul class="checks">{s.noGuarantee.items.map((item) => <li><strong>{item.strong}</strong>{item.text}</li>)}</ul>
+          </section>
+          <section id="obligations" class="legal-section"><h2>{s.obligations.h}</h2><p>{s.obligations.pre}<strong>{s.obligations.strong}</strong>{s.obligations.post}</p></section>
+          <section id="fees" class="legal-section"><h2>{s.fees.h}</h2><p>{s.fees.p}</p></section>
+          <section id="cancellations" class="legal-section"><h2>{s.cancellations.h}</h2><p>{s.cancellations.p}</p></section>
+          <section id="tools" class="legal-section"><h2>{s.tools.h}</h2><p>{s.tools.p}</p></section>
+          <section id="liability" class="legal-section"><h2>{s.liability.h}</h2><p>{s.liability.p}</p></section>
+          <section id="law" class="legal-section"><h2>{s.law.h}</h2><p>{s.law.p}</p></section>
+          <section id="contact" class="legal-section">
+            <h2>{s.contact.h}</h2>
+            <p>{SITE.email} · {SITE.phoneIndia} · {SITE.offices[0].street}, {SITE.offices[0].city} {SITE.offices[0].postal}.</p>
+            <div class="contact-actions">
+              <a href={SITE.whatsapp} class="btn btn-quiet" rel="noopener">WhatsApp</a>
+              <a href={SITE.phoneIndiaHref} class="btn btn-ghost"><bdi>{SITE.phoneIndia}</bdi></a>
+            </div>
+          </section>
+        </div>
 
-      <h2>{s.obligations.h}</h2>
-      <p>
-        {s.obligations.pre}<strong>{s.obligations.strong}</strong>{s.obligations.post}
-      </p>
-
-      <h2>{s.fees.h}</h2>
-      <p>{s.fees.p}</p>
-
-      <h2>{s.cancellations.h}</h2>
-      <p>{s.cancellations.p}</p>
-
-      <h2>{s.tools.h}</h2>
-      <p>{s.tools.p}</p>
-
-      <h2>{s.liability.h}</h2>
-      <p>{s.liability.p}</p>
-
-      <h2>{s.law.h}</h2>
-      <p>{s.law.p}</p>
-
-      <h2>{s.contact.h}</h2>
-      <p>
-        {SITE.email} · {SITE.phoneIndia} · {SITE.offices[0].street}, {SITE.offices[0].city} {SITE.offices[0].postal}.
-      </p>
-
-      <p class="legal-foot">© {CURRENT_YEAR} {SITE.name}</p>
+        <p class="legal-foot">© {CURRENT_YEAR} {SITE.name}</p>
+      </article>
     </div>
   </section>
 </BaseLayout>
 
 <style>
-  .legal h2 {
-    font-size: var(--step-2);
-    font-weight: 500;
-    letter-spacing: -0.02em;
-    margin-top: 2.2rem;
+  .hero {
+    border-bottom: 1px solid var(--color-line);
   }
 
-  .legal p {
-    margin-top: 0.8rem;
-    color: var(--ink-soft);
-    line-height: 1.7;
+  .hero-lede {
+    margin-top: 1.25rem;
+    max-width: 62ch;
   }
 
-  .legal ul {
-    margin-top: 1rem;
-    padding-left: 1.4em;
+  .updated {
+    margin-top: 1.25rem;
+    font-size: 0.875rem;
+    color: var(--color-ink-3);
+  }
+
+  .body {
+    padding-block: 2rem 4rem;
+  }
+
+  .grid {
     display: grid;
-    gap: 0.7rem;
-    color: var(--ink-soft);
-    line-height: 1.65;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
   }
 
-  .legal ul li::marker {
-    color: var(--accent-text);
+  .sticky {
+    display: grid;
+    gap: 1.25rem;
   }
 
-  .legal-updated {
-    font-size: 0.6875rem;
-    color: var(--ink-faint);
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+  .toc {
+    padding: 1.25rem;
+  }
+
+  .toc-title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-ink-3);
+  }
+
+  .toc ul {
+    margin: 0.75rem 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 0.25rem;
+    font-size: 0.9375rem;
+  }
+
+  .toc a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--color-ink-2);
+    text-decoration: none;
+  }
+
+  .toc a:hover {
+    color: var(--color-blue);
+  }
+
+  .toc-mobile {
+    padding: 0.5rem 1rem;
+  }
+
+  .toc-mobile summary,
+  .acc summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    min-height: 44px;
+    cursor: pointer;
+    list-style: none;
+    font-weight: 600;
+  }
+
+  .toc-mobile summary::-webkit-details-marker,
+  .acc summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .plus {
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 999px;
+    background: var(--color-paper-2);
+    color: var(--color-blue);
+    transition: transform 0.3s;
+  }
+
+  .acc[open] .plus {
+    transform: rotate(45deg);
+  }
+
+  .toc-mobile ul {
+    margin: 0;
+    padding: 0 0 0.75rem;
+    list-style: none;
+    display: grid;
+    gap: 0.25rem;
+    font-size: 0.9375rem;
+  }
+
+  .toc-mobile a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--color-ink-2);
+    text-decoration: none;
+  }
+
+  .mobile {
+    display: grid;
+    gap: 0.75rem;
+  }
+
+  .acc {
+    padding-inline: 1.25rem;
+  }
+
+  .acc-body {
+    padding-bottom: 1.25rem;
+    color: var(--color-ink-2);
+    line-height: 1.625;
+  }
+
+  .acc-body p {
+    margin-top: 0.75rem;
+    font-size: 1rem;
+  }
+
+  .checks {
+    margin: 0.75rem 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 0.75rem;
+    font-size: 1rem;
+    line-height: 1.625;
+    color: var(--color-ink-2);
+  }
+
+  .checks li {
+    padding-left: 1.5rem;
+    position: relative;
+  }
+
+  .checks li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--color-blue);
+  }
+
+  .desktop {
+    display: none;
+  }
+
+  .legal-section {
+    scroll-margin-top: 7rem;
+    border-top: 1px solid var(--color-line);
+    padding-block: 2rem;
+  }
+
+  .legal-section h2 {
+    font-size: clamp(1.8rem, 3vw, 2rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+
+  .legal-section p {
+    margin-top: 1rem;
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    color: var(--color-ink-2);
+  }
+
+  .contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
   }
 
   .legal-foot {
     margin-top: 3rem;
-    font-size: 0.85rem;
-    color: var(--ink-faint);
+    font-size: 0.875rem;
+    color: var(--color-ink-3);
+  }
+
+  @media (min-width: 768px) {
+    .toc-mobile,
+    .mobile {
+      display: none;
+    }
+
+    .desktop {
+      display: block;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .grid {
+      grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+      gap: 2.5rem;
+    }
+
+    .sticky {
+      position: sticky;
+      top: 7rem;
+    }
   }
 </style>

@@ -18,6 +18,8 @@ export interface AboutStrings {
   meta: { title: string; description: string };
   /** Breadcrumb label for /about. */
   crumb: string;
+  /** Sticky table-of-contents title. */
+  tocTitle: string;
   hero: {
     eyebrow: string;
     index: string;
@@ -82,6 +84,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
         'RouteToAbroad runs from New Delhi and Guangzhou: founder-led education placement, tourism and India–China trade services. Meet the team and the standard we work to.',
     },
     crumb: 'About',
+    tocTitle: 'On this page',
     hero: {
       eyebrow: 'About us',
       index: 'ABT / 07',
@@ -158,6 +161,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
         'RouteToAbroad 在新德里和广州运营：创始人主导的留学申请、旅游与印度—中国贸易服务。了解我们的团队，以及我们坚持的工作标准。',
     },
     crumb: '关于我们',
+    tocTitle: '本页内容',
     hero: {
       eyebrow: '关于我们',
       index: 'ABT / 07',
@@ -233,6 +237,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
         'RouteToAbroad opère depuis New Delhi et Canton : placement universitaire mené par le fondateur, tourisme et services de commerce Inde–Chine. Rencontrez l’équipe et l’exigence de notre travail.',
     },
     crumb: 'À propos',
+    tocTitle: 'Sur cette page',
     hero: {
       eyebrow: 'À propos',
       index: 'ABT / 07',
@@ -309,6 +314,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
         'تُدير RouteToAbroad أعمالها من نيودلهي وقوانغتشو: قبول جامعي بقيادة المؤسس، وخدمات سياحة وتجارة بين الهند والصين. تعرّف على الفريق والمعيار الذي نعمل به.',
     },
     crumb: 'من نحن',
+    tocTitle: 'في هذه الصفحة',
     hero: {
       eyebrow: 'من نحن',
       index: 'ABT / 07',
@@ -384,6 +390,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
         'RouteToAbroad opera desde Nueva Delhi y Cantón: colocación educativa liderada por su fundador, turismo y servicios de comercio India–China. Conoce al equipo y el estándar con el que trabajamos.',
     },
     crumb: 'Nosotros',
+    tocTitle: 'En esta página',
     hero: {
       eyebrow: 'Nosotros',
       index: 'ABT / 07',
@@ -460,6 +467,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
         'RouteToAbroad arbeitet von Neu-Delhi und Guangzhou aus: gründergeführte Studienvermittlung, Tourismus und Indien–China-Handel. Lernen Sie das Team und den Standard kennen, nach dem wir arbeiten.',
     },
     crumb: 'Über uns',
+    tocTitle: 'Auf dieser Seite',
     hero: {
       eyebrow: 'Über uns',
       index: 'ABT / 07',
@@ -536,6 +544,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
         'RouteToAbroad はニューデリーと広州を拠点に、創業者主導の進学サポート、観光、インド–中国貿易サービスを提供しています。チームと私たちの仕事の基準をご紹介します。',
     },
     crumb: '私たちについて',
+    tocTitle: 'このページ',
     hero: {
       eyebrow: '私たちについて',
       index: 'ABT / 07',
@@ -611,6 +620,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
         'A RouteToAbroad opera de Nova Délhi e Guangzhou: colocação educacional liderada pelo fundador, turismo e serviços de comércio entre Índia e China. Conheça a equipe e o padrão com que trabalhamos.',
     },
     crumb: 'Sobre nós',
+    tocTitle: 'Nesta página',
     hero: {
       eyebrow: 'Sobre nós',
       index: 'ABT / 07',
@@ -687,6 +697,7 @@ export const ABOUT: Record<Locale, AboutStrings> = {
         'RouteToAbroad नई दिल्ली और ग्वांगज़ू से संचालित होती है: संस्थापक-नेतृत्व वाली शिक्षा प्लेसमेंट, पर्यटन और भारत–चीन व्यापार सेवाएँ। हमारी टीम और हमारे काम के मानक से मिलिए।',
     },
     crumb: 'हमारे बारे में',
+    tocTitle: 'इस पृष्ठ पर',
     hero: {
       eyebrow: 'हमारे बारे में',
       index: 'ABT / 07',

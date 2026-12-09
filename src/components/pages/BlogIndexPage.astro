@@ -9,9 +9,9 @@
  */
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../PageHero.astro';
 import ArticleCard from '../ArticleCard.astro';
 import CtaBand from '../CtaBand.astro';
+import { uiFor } from '../../i18n/ui';
 import { translatePath, DEFAULT_LOCALE, DATE_TAG, type Locale } from '../../lib/i18n';
 import { localizedEntries, entrySlug } from '../../lib/content';
 import { BLOG_INDEX } from '../../i18n/pages/blog-index';
@@ -27,6 +27,7 @@ const posts = localizedEntries(await getCollection('blog'), locale).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
 );
 const countTotal = t.countTotal.replace('{total}', String(posts.length));
+const ui = uiFor(locale);
 ---
 
 <BaseLayout
@@ -36,20 +37,17 @@ const countTotal = t.countTotal.replace('{total}', String(posts.length));
   locale={locale}
   crumbs={[{ name: t.crumb, url: translatePath('/blog', locale) }]}
 >
-  <PageHero
-    eyebrow={t.hero.eyebrow}
-    index="INS / 06"
-    title={t.hero.title}
-    lede={t.hero.lede}
-    crumbs={[{ name: t.crumb, url: translatePath('/blog', locale) }]}
-    facts={[
-      { label: t.hero.facts.notesLabel, value: t.hero.facts.articlesCount.replace('{n}', String(posts.length)) },
-      { label: t.hero.facts.desksLabel, value: t.hero.facts.desksValue },
-      { label: t.hero.facts.cadenceLabel, value: t.hero.facts.cadenceValue },
-      { label: t.hero.facts.listiclesLabel, value: t.hero.facts.listiclesValue },
-    ]}
-    actions={[{ href: '#posts', label: t.action }]}
-  />
+  <section class="section hero">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label={ui.breadcrumbsAria}>
+        <a href={translatePath('/', locale)}>{ui.breadcrumbsHome}</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{t.crumb}</span>
+      </nav>
+      <h1 class="h-display">{t.hero.title}</h1>
+      <p class="lead hero-lede">{t.hero.lede}</p>
+    </div>
+  </section>
 
   <section class="section" id="posts">
     <div class="container">
@@ -94,6 +92,15 @@ const countTotal = t.countTotal.replace('{total}', String(posts.length));
 </BaseLayout>
 
 <style>
+  .hero {
+    border-bottom: 1px solid var(--color-line);
+  }
+
+  .hero-lede {
+    margin-top: 1.25rem;
+    max-width: 58ch;
+  }
+
   .filter-bar {
     display: flex;
     align-items: center;
@@ -139,25 +146,24 @@ const countTotal = t.countTotal.replace('{total}', String(posts.length));
   }
 
   .filter-pill {
+    min-height: 44px;
     padding: 0.6rem 1.1rem;
     border-radius: 999px;
-    border: 1px solid var(--line-strong);
+    border: 0;
     font-size: 0.9rem;
-    font-weight: 500;
-    color: var(--ink-soft);
-    background: transparent;
-    transition: border-color 0.15s, background 0.15s, color 0.15s;
+    font-weight: 600;
+    color: var(--color-ink-2);
+    background: var(--color-paper-2);
+    transition: background 0.15s, color 0.15s;
   }
 
   .filter-pill:hover {
-    border-color: var(--ink);
-    color: var(--ink);
+    color: var(--color-ink);
   }
 
   .filter-pill.active {
-    background: var(--ink);
-    border-color: var(--ink);
-    color: var(--paper);
+    background: var(--color-sky);
+    color: var(--color-ink);
   }
 
   .posts-grid {
