@@ -82,6 +82,31 @@ const universities = defineCollection({
         .array(z.object({ question: z.string(), answer: z.string() }))
         .default([]),
       order: z.number().default(99),
+      // --- New profile-template fields (optional; English base entries carry
+      // them and localized entries inherit any missing ones at render time). ---
+      cityLine: z.string().optional(),
+      shortlistFor: z.string().optional(),
+      positioningHeading: z.string().optional(),
+      rankingSignals: z.array(z.string()).optional(),
+      programmeHeading: z.string().optional(),
+      programmeIntro: z.string().optional(),
+      programmeClusters: z.array(z.string()).optional(),
+      costsHeading: z.string().optional(),
+      costsIntro: z.string().optional(),
+      feeItems: z.array(z.string()).optional(),
+      feeNote: z.string().optional(),
+      scholarshipsHeading: z.string().optional(),
+      scholarshipIntro: z.string().optional(),
+      scholarshipSignals: z.array(z.string()).optional(),
+      intakesHeading: z.string().optional(),
+      intakeIntro: z.string().optional(),
+      intakeWindows: z.array(z.string()).optional(),
+      cityContextHeading: z.string().optional(),
+      cityContextParagraphs: z.array(z.string()).optional(),
+      cityContextLinks: z.array(z.string()).optional(),
+      relatedLinks: z
+        .array(z.object({ href: z.string(), title: z.string(), text: z.string() }))
+        .optional(),
     }),
 });
 
@@ -106,6 +131,25 @@ const cities = defineCollection({
         .array(z.object({ question: z.string(), answer: z.string() }))
         .default([]),
       order: z.number().default(99),
+      // --- New profile-template fields (optional; see note in universities). ---
+      cityLine: z.string().optional(),
+      summary: z.string().optional(),
+      cityFitHeading: z.string().optional(),
+      cityFitParagraphs: z.array(z.string()).optional(),
+      costsHeading: z.string().optional(),
+      costsIntro: z.string().optional(),
+      costItems: z.array(z.string()).optional(),
+      costNote: z.string().optional(),
+      highlightsHeading: z.string().optional(),
+      highlightsIntro: z.string().optional(),
+      universityRoutesHeading: z.string().optional(),
+      universityRoutesIntro: z.string().optional(),
+      cautionsHeading: z.string().optional(),
+      cautionsIntro: z.string().optional(),
+      cautions: z.array(z.string()).optional(),
+      relatedLinks: z
+        .array(z.object({ href: z.string(), title: z.string(), text: z.string() }))
+        .optional(),
     }),
 });
 

@@ -34,6 +34,46 @@ order: 3
 verify:
   - "Removed until confirmed: Treat Canton Fair contacts as candidates, not suppliers. Check the business licence, the export licence for your HS code and years in operation. Then audit the factory. A one-day audit confirms the registered address, real capacity and quality control. Our Guangzhou desk runs audits with photo-video reports, typically turned around within 72 hours {{VERIFY}}."
   - "Removed until confirmed: Sea freight from Guangzhou or Shenzhen (Nansha, Yantian) to Mundra or JNPT takes about {{VERIFY}} days. Air freight from PVG or CAN to DEL or BOM takes {{VERIFY}} days door-to-door, at {{VERIFY}} times the sea cost. Canton Fair weeks and the pre-Chinese New Year rush can roll cargo, so plan around them."
+# --- appended profile fields ---
+cityLine: "广州 · China"
+summary: "Guangzhou is a major trade city and Canton Fair anchor, often chosen for sourcing visits and business delegations. Typical planning ranges place student budgets at US$350-650/month and traveller budgets at US$50-110/day."
+cityFitHeading: "Is Guangzhou a good fit for study or travel in China?"
+cityFitParagraphs:
+  - "Guangzhou is a major trade city and Canton Fair anchor, often chosen for sourcing visits and business delegations. Typical planning ranges place student budgets at US$350-650/month and traveller budgets at US$50-110/day."
+  - "Use this page as a route filter: compare budget, season timing, and purpose before you lock flights or admissions choices."
+costsHeading: "What does it cost to study or travel in Guangzhou?"
+costsIntro: "Budget values below are planning estimates and should be reconfirmed against your current travel month, accommodation style, and intake season."
+costItems:
+  - "Student monthly estimate: US$350-650/month (planning estimate)"
+  - "Traveller daily estimate: US$50-110/day (planning estimate)"
+  - "Best season window: October-December and March-April"
+costNote: "All amounts are planning estimates, not fixed offers."
+highlightsHeading: "Why do international students and visitors choose Guangzhou?"
+highlightsIntro: "These highlights help you decide if this city matches your purpose."
+universityRoutesHeading: "Which university routes connect to Guangzhou?"
+universityRoutesIntro: "Guangzhou is presented here mainly as a city planning page, so shortlist university options separately with your advisor."
+cautionsHeading: "What practical cautions should you plan for in Guangzhou?"
+cautionsIntro: "These route caveats should be checked against your travel month and trip purpose."
+cautions:
+  - "Strong summer humidity"
+  - "Hotel costs can spike during Canton Fair dates"
+relatedLinks:
+  - href: "/china-travel"
+    title: "Plan a China travel route"
+    text: "Build a trip plan for educational tours, delegations, or private groups with one travel desk."
+  - href: "/study-in-china"
+    title: "Connect city choice to study routes"
+    text: "Match your city preference with programme fit, admissions timing, and visa planning."
+  - href: "/universities"
+    title: "Compare all university profiles"
+    text: "Review programme and scholarship notes across all 17 university pages."
+  - href: "/tools/cost-calculator"
+    title: "Estimate your cost range"
+    text: "Turn city and campus assumptions into a practical monthly planning budget."
+  - href: "/tools/timeline-planner"
+    title: "Build a month-by-month timeline"
+    text: "Map intake milestones, documents, and travel preparation into one checklist."
+
 ---
 
 Guangzhou (Canton) has traded with the world since the Silk Road sea routes, and it shows: this is the pragmatic, food-obsessed, deal-making south. Travellers find it less polished than Shanghai and more fun for it. Business visitors find the point of the entire India–China trade corridor within a metro ride of our office.

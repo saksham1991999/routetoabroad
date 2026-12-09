@@ -397,3 +397,150 @@ export const UNIVERSITIES_INDEX: Record<Locale, UniversitiesIndexStrings> = {
     },
   },
 };
+
+/* -------------------------------------------------------------------------
+   Profile-template copy for the new-site directory design.
+   Kept separate from the legacy interface above so existing values are not
+   disturbed; `Record<Locale, …>` still forces all nine locales (key parity).
+   ------------------------------------------------------------------------- */
+export interface UniversitiesIndexProfileStrings {
+  title: string;
+  lede: string;
+  explainer: string;
+  lastUpdated: string;
+  directoryHeading: string;
+  bestFor: string;
+  cardCta: string;
+  ctaHeading: string;
+  ctaBody: string;
+  ctaButton: string;
+}
+
+export const UNIVERSITIES_INDEX_PROFILE: Record<Locale, UniversitiesIndexProfileStrings> = {
+  en: {
+    title: 'China University Profiles',
+    lede: "Compare Route to Abroad's 17 university profiles for programmes, scholarship notes, intake windows, and planning fee ranges.",
+    explainer:
+      'These university pages help international students shortlist recognised China options by programme fit, city context, and scholarship pathway. Use them to compare realistic admission routes and planning-level budgets before you request current fee sheets.',
+    lastUpdated: 'Last updated',
+    directoryHeading: 'Which China university profile should you read first?',
+    bestFor: 'Best for',
+    cardCta: 'Read full profile',
+    ctaHeading: 'Want a shortlist matched to your marks, budget, and intake?',
+    ctaBody:
+      'Send your target programme and month to the study desk. We will suggest practical university options and explain scholarship route reality before you apply.',
+    ctaButton: 'WhatsApp the Study Desk',
+  },
+  zh: {
+    title: '中国大学资料',
+    lede: '对比 Route to Abroad 的 17 份大学资料，涵盖专业、奖学金说明、入学时间和规划费用区间。',
+    explainer:
+      '这些大学页面帮助国际学生按专业匹配、城市背景和奖学金路径筛选受认可的中国院校。在索取最新费用表之前，可用它们比较现实的录取路径和规划级预算。',
+    lastUpdated: '最后更新',
+    directoryHeading: '你应该先读哪份中国大学资料？',
+    bestFor: '适合',
+    cardCta: '阅读完整资料',
+    ctaHeading: '想要一份按你的成绩、预算和入学季匹配的候选名单？',
+    ctaBody:
+      '把你的目标专业和月份发给学习顾问。我们会推荐切实可行的大学选项，并在申请前说明奖学金路径的真实情况。',
+    ctaButton: '通过 WhatsApp 联系学习顾问',
+  },
+  fr: {
+    title: 'Profils des universités chinoises',
+    lede: 'Comparez les 17 profils d’universités de Route to Abroad : programmes, notes sur les bourses, périodes d’admission et fourchettes de frais prévisionnels.',
+    explainer:
+      'Ces pages aident les étudiants internationaux à présélectionner des options chinoises reconnues selon l’adéquation des programmes, le contexte urbain et les voies de bourse. Servez-vous-en pour comparer des parcours d’admission réalistes et des budgets indicatifs avant de demander les grilles de frais actuelles.',
+    lastUpdated: 'Dernière mise à jour',
+    directoryHeading: 'Quel profil d’université chinoise lire en premier ?',
+    bestFor: 'Idéal pour',
+    cardCta: 'Lire le profil complet',
+    ctaHeading: 'Vous voulez une sélection adaptée à vos notes, votre budget et votre rentrée ?',
+    ctaBody:
+      'Envoyez votre programme cible et le mois souhaité au desk études. Nous proposerons des options réalistes et expliquerons la réalité des voies de bourse avant votre candidature.',
+    ctaButton: 'WhatsApp du desk études',
+  },
+  ar: {
+    title: 'ملفات الجامعات الصينية',
+    lede: 'قارن 17 ملفًا جامعيًا من Route to Abroad للبرامج وملاحظات المنح ونوافذ القبول ونطاقات الرسوم التخطيطية.',
+    explainer:
+      'تساعد صفحات الجامعات هذه الطلاب الدوليين على اختيار خيارات صينية معترف بها حسب ملاءمة البرنامج وسياق المدينة ومسار المنحة. استخدمها لمقارنة مسارات قبول واقعية وميزانيات على مستوى التخطيط قبل طلب جداول الرسوم الحالية.',
+    lastUpdated: 'آخر تحديث',
+    directoryHeading: 'أي ملف جامعي صيني يجب أن تقرأه أولًا؟',
+    bestFor: 'الأنسب لـ',
+    cardCta: 'اقرأ الملف الكامل',
+    ctaHeading: 'تريد قائمة مختصرة تناسب درجاتك وميزانيتك وموعد قبولك؟',
+    ctaBody:
+      'أرسل برنامجك المستهدف والشهر إلى مكتب الدراسة. سنقترح خيارات جامعية عملية ونوضح واقع مسار المنحة قبل التقديم.',
+    ctaButton: 'واتساب مكتب الدراسة',
+  },
+  es: {
+    title: 'Perfiles de universidades chinas',
+    lede: 'Compara los 17 perfiles universitarios de Route to Abroad: programas, notas sobre becas, ventanas de admisión y rangos de tasas orientativos.',
+    explainer:
+      'Estas páginas ayudan a los estudiantes internacionales a preseleccionar opciones chinas reconocidas por ajuste de programa, contexto de ciudad y vía de beca. Úsalas para comparar rutas de admisión realistas y presupuestos de planificación antes de pedir las hojas de tasas vigentes.',
+    lastUpdated: 'Última actualización',
+    directoryHeading: '¿Qué perfil de universidad china deberías leer primero?',
+    bestFor: 'Ideal para',
+    cardCta: 'Leer el perfil completo',
+    ctaHeading: '¿Quieres una preselección ajustada a tus notas, presupuesto y convocatoria?',
+    ctaBody:
+      'Envía tu programa objetivo y el mes al equipo de estudios. Sugeriremos opciones universitarias prácticas y explicaremos la realidad de las vías de beca antes de que solicites.',
+    ctaButton: 'WhatsApp del equipo de estudios',
+  },
+  de: {
+    title: 'Profile chinesischer Universitäten',
+    lede: 'Vergleichen Sie die 17 Universitätsprofile von Route to Abroad: Programme, Stipendienhinweise, Zulassungszeiträume und geplante Gebührenspannen.',
+    explainer:
+      'Diese Seiten helfen internationalen Studierenden, anerkannte chinesische Optionen nach Programmpassung, Stadtkontext und Stipendienweg vorauszuwählen. Nutzen Sie sie, um realistische Zulassungswege und Planungsbudgets zu vergleichen, bevor Sie aktuelle Gebührenlisten anfordern.',
+    lastUpdated: 'Zuletzt aktualisiert',
+    directoryHeading: 'Welches Profil einer chinesischen Universität sollte ich zuerst lesen?',
+    bestFor: 'Geeignet für',
+    cardCta: 'Vollständiges Profil lesen',
+    ctaHeading: 'Möchten Sie eine Auswahl passend zu Noten, Budget und Semesterstart?',
+    ctaBody:
+      'Senden Sie Ihr Zielprogramm und den Monat an das Studien-Desk. Wir schlagen praktische Universitätsoptionen vor und erklären die Realität der Stipendienwege vor der Bewerbung.',
+    ctaButton: 'WhatsApp an das Studien-Desk',
+  },
+  ja: {
+    title: '中国の大学プロフィール',
+    lede: 'Route to Abroad の17大学プロフィールを比較。プログラム、奨学金のメモ、入学時期、計画用の費用目安を掲載。',
+    explainer:
+      'これらのページは、プログラム適合度・都市の状況・奨学金ルートから、認められた中国の選択肢を絞り込むのに役立ちます。最新の費用表を請求する前に、現実的な入学ルートと計画レベルの予算を比較してください。',
+    lastUpdated: '最終更新',
+    directoryHeading: 'まずどの中国大学プロフィールを読むべきですか？',
+    bestFor: 'こんな人に',
+    cardCta: 'プロフィール全文を読む',
+    ctaHeading: '成績・予算・入学時期に合った候補リストが欲しいですか？',
+    ctaBody:
+      '目標プログラムと希望月を学習デスクにお送りください。実用的な大学の選択肢を提案し、出願前に奨学金ルートの実情を説明します。',
+    ctaButton: '学習デスクに WhatsApp',
+  },
+  pt: {
+    title: 'Perfis de universidades chinesas',
+    lede: 'Compare os 17 perfis universitários da Route to Abroad: programas, notas sobre bolsas, janelas de admissão e faixas de taxas de planejamento.',
+    explainer:
+      'Estas páginas ajudam estudantes internacionais a pré-selecionar opções chinesas reconhecidas por adequação do programa, contexto da cidade e via de bolsa. Use-as para comparar rotas de admissão realistas e orçamentos de planejamento antes de pedir as tabelas de taxas atuais.',
+    lastUpdated: 'Última atualização',
+    directoryHeading: 'Qual perfil de universidade chinesa você deve ler primeiro?',
+    bestFor: 'Ideal para',
+    cardCta: 'Ler o perfil completo',
+    ctaHeading: 'Quer uma pré-seleção ajustada às suas notas, orçamento e ingresso?',
+    ctaBody:
+      'Envie seu programa-alvo e o mês ao desk de estudos. Vamos sugerir opções universitárias práticas e explicar a realidade das vias de bolsa antes de você se candidatar.',
+    ctaButton: 'WhatsApp para o desk de estudos',
+  },
+  hi: {
+    title: 'चीन के विश्वविद्यालय प्रोफ़ाइल',
+    lede: 'Route to Abroad की 17 विश्वविद्यालय प्रोफ़ाइलों की तुलना करें: कार्यक्रम, छात्रवृत्ति नोट्स, प्रवेश अवधि और नियोजित शुल्क सीमाएँ।',
+    explainer:
+      'ये पेज अंतरराष्ट्रीय छात्रों को कार्यक्रम की उपयुक्तता, शहर के संदर्भ और छात्रवृत्ति मार्ग के आधार पर मान्यता प्राप्त चीन विकल्पों को चुनने में मदद करते हैं। मौजूदा शुल्क पत्रक माँगने से पहले वास्तविक प्रवेश मार्गों और नियोजन-स्तरीय बजट की तुलना करें।',
+    lastUpdated: 'अंतिम अद्यतन',
+    directoryHeading: 'आपको सबसे पहले चीन का कौन-सा विश्वविद्यालय प्रोफ़ाइल पढ़ना चाहिए?',
+    bestFor: 'इसके लिए उपयुक्त',
+    cardCta: 'पूरा प्रोफ़ाइल पढ़ें',
+    ctaHeading: 'अपने अंक, बजट और प्रवेश के अनुसार शॉर्टलिस्ट चाहिए?',
+    ctaBody:
+      'अपना लक्ष्य कार्यक्रम और महीना स्टडी डेस्क को भेजें। हम व्यावहारिक विश्वविद्यालय विकल्प सुझाएँगे और आवेदन से पहले छात्रवृत्ति मार्ग की वास्तविकता समझाएँगे।',
+    ctaButton: 'स्टडी डेस्क को WhatsApp करें',
+  },
+};

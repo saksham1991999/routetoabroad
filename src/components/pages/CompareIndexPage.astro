@@ -1,27 +1,30 @@
 ---
 /**
- * Comparisons index page — shared by all five locales (route shells under
- * src/pages/compare/ and src/pages/<locale>/compare/ pass `locale`). All
- * template copy comes from the per-locale dictionary in
- * src/i18n/pages/compare-index.ts; the comparison cards render the locale's
- * own set from COMPARISONS[locale] in src/data/comparisons.ts (same slugs
- * across locales) and links localize through translatePath.
+ * Comparisons index — shared by all nine locales. New-site design: hero,
+ * static lane chips, mobile snap carousel + desktop grid of comparison cards,
+ * CTA panel. Data still comes from COMPARISONS[locale]; the Japan comparison
+ * was retired from that set.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../PageHero.astro';
 import { COMPARISONS } from '../../data/comparisons';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
-import { COMPARE_INDEX } from '../../i18n/pages/compare-index';
-import CtaBand from '../CtaBand.astro';
+import { COMPARE_INDEX, COMPARE_INDEX_PROFILE } from '../../i18n/pages/compare-index';
+import '../../styles/p5a.css';
 
 interface Props {
   locale?: Locale;
 }
 const { locale = DEFAULT_LOCALE } = Astro.props;
-/** Localized page copy. */
 const t = COMPARE_INDEX[locale];
-/** This locale's comparison set (same slugs across locales). */
+const p = COMPARE_INDEX_PROFILE[locale];
 const comparisons = COMPARISONS[locale];
+
+const laneOf = (pillar: string) =>
+  pillar === 'trade' ? p.laneTrade : pillar === 'tourism' ? p.laneTravel : p.laneStudy;
+const lanes = [...new Set(comparisons.map((c) => laneOf(c.pillar)))];
+const short = (s: string) => (s.length > 150 ? `${s.slice(0, 150).trimEnd()}…` : s);
+const waHref =
+  'https://wa.me/919633061109?text=Hello%20RouteToAbroad%2C%20I%20am%20comparing%20options%20and%20want%20a%20recommendation%20for%20my%20next%20step.';
 ---
 
 <BaseLayout
@@ -31,84 +34,60 @@ const comparisons = COMPARISONS[locale];
   locale={locale}
   crumbs={[{ name: t.crumb, url: translatePath('/compare', locale) }]}
 >
-  <PageHero
-    eyebrow={t.hero.eyebrow}
-    title={t.hero.title}
-    lede={t.hero.lede}
-    crumbs={[{ name: t.crumb, url: translatePath('/compare', locale) }]}
-  />
-
-  <section class="section">
-    <div class="container compare-list">
-      {comparisons.map((c, i) => (
-        <a href={translatePath(`/compare/${c.slug}`, locale)} class="compare-item card" data-reveal style={`--reveal-delay: ${i * 80}ms`}>
-          <div class="vs num" aria-hidden="true">
-            <span>{c.entityA}</span>
-            <em>{t.item.vsLabel}</em>
-            <span>{c.entityB}</span>
-          </div>
-          <h2>{c.headline}</h2>
-          <p>{c.answer.slice(0, 180)}…</p>
-          <span class="arrow-link">{t.item.readMore}</span>
-        </a>
-      ))}
+  <section class="profile-hero">
+    <div class="wrap">
+      <nav class="crumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href={translatePath('/', locale)}>Home</a><span aria-hidden="true">/</span></li>
+          <li><span aria-current="page">{t.crumb}</span></li>
+        </ol>
+      </nav>
+      <h1 class="h-display hero-h1">{t.hero.title}</h1>
+      <p class="hero-lede">{t.hero.lede}</p>
+      <p class="sky-panel">{p.explainer}</p>
+      <p class="hero-meta">{p.lastUpdated}: 2026-12-07</p>
     </div>
   </section>
 
-  <CtaBand locale={locale} ctaKey="compare" />
+  <section class="section section--flush profile">
+    <div class="wrap">
+      <h2 class="directory-heading" data-reveal>{p.directoryHeading}</h2>
+      <div class="chip-row" data-reveal>
+        {lanes.map((lane) => <span class="chip-static">{lane}</span>)}
+      </div>
+
+      <ol class="carousel" aria-label={p.directoryHeading}>
+        {comparisons.map((c) => (
+          <li>
+            <a class="index-card" href={translatePath(`/compare/${c.slug}`, locale)}>
+              <p class="eyebrow">{laneOf(c.pillar)}</p>
+              <h3>{c.headline}</h3>
+              <p class="desc">{short(c.answer)}</p>
+              <p class="card-cta">{p.cardCta}</p>
+            </a>
+          </li>
+        ))}
+      </ol>
+
+      <ol class="index-grid">
+        {comparisons.map((c) => (
+          <li data-reveal>
+            <a class="index-card" href={translatePath(`/compare/${c.slug}`, locale)}>
+              <p class="eyebrow">{laneOf(c.pillar)}</p>
+              <h3>{c.headline}</h3>
+              <p class="desc">{short(c.answer)}</p>
+              <p class="bestfor">{c.title}</p>
+              <p class="card-cta">{p.cardCta}</p>
+            </a>
+          </li>
+        ))}
+      </ol>
+
+      <div class="index-cta" data-reveal>
+        <h2>{p.ctaHeading}</h2>
+        <p>{p.ctaBody}</p>
+        <a class="btn btn-primary" href={waHref} rel="noopener" target="_blank">{p.ctaButton}</a>
+      </div>
+    </div>
+  </section>
 </BaseLayout>
-
-<style>
-  .compare-list {
-    display: grid;
-    gap: 1.3rem;
-    max-width: 52rem;
-  }
-
-  .compare-item {
-    display: block;
-    padding: 1.7rem 1.9rem;
-    text-decoration: none;
-    color: inherit;
-    transition: border-color 0.2s var(--ease-out);
-  }
-
-  .compare-item:hover {
-    border-color: color-mix(in srgb, var(--ink) 30%, transparent);
-  }
-
-  .vs {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    font-size: 0.6875rem;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--ink-faint);
-  }
-
-  .vs em {
-    color: var(--accent-text);
-    font-style: normal;
-    font-weight: 700;
-  }
-
-  .compare-item h2 {
-    margin-top: 0.8rem;
-    font-size: var(--step-2);
-  }
-
-  .compare-item p {
-    margin-top: 0.6rem;
-    font-size: 0.93rem;
-    color: var(--ink-soft);
-    line-height: 1.6;
-  }
-
-  .compare-item .arrow-link {
-    display: inline-block;
-    margin-top: 0.9rem;
-    font-size: 0.9rem;
-  }
-</style>

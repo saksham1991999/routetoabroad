@@ -1,307 +1,252 @@
 ---
 /**
- * cities detail page — shared by all five locales. Route shells under
- * src/pages/cities/[slug].astro and src/pages/<locale>/cities/[slug].astro
- * delegate slug generation to src/lib/static-paths.ts and pass `locale` and
- * the locale-resolved collection entry (rendered as-is — entry frontmatter may
- * be English fallback or localized). Template chrome comes from the per-locale
- * dictionary in src/i18n/pages/city-detail.ts; links localize through
- * translatePath and slugs always come from entrySlug, never raw entry.id.
+ * City detail — shared by all nine locales. New-site profile template with
+ * hero + summary panel + city line, a two-column body (sticky TOC aside),
+ * question-style sections rendered once as <details> (mobile accordion,
+ * always-open on desktop), related links, WhatsApp CTAs, FAQ band and a
+ * mobile sticky action bar.
+ *
+ * English pages render the full new-site content. Other locales render their
+ * existing translated fields under localized section labels, so a localized
+ * page never shows an English body.
  */
-import { getCollection, render } from 'astro:content';
-import { Picture } from 'astro:assets';
+import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { SITE } from '../../lib/site';
-import Breadcrumbs from '../Breadcrumbs.astro';
-import SectionHead from '../SectionHead.astro';
-import FaqAccordion from '../FaqAccordion.astro';
-import CtaBand from '../CtaBand.astro';
-import { faqSchema } from '../../lib/schema';
-
-
-import { translatePath, DEFAULT_LOCALE, localizeHtmlLinks, type Locale } from '../../lib/i18n';
-import { entrySlug, localizedEntries } from '../../lib/content';
-import { CITY_DETAIL } from '../../i18n/pages/city-detail';
+import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
+import { entrySlug, dataWithBaseFallback } from '../../lib/content';
+import { breadcrumbSchema, faqSchema, serviceSchema, articleSchema } from '../../lib/schema';
+import { CITY_DETAIL, CITY_DETAIL_PROFILE, CITY_DETAIL_LABELS } from '../../i18n/pages/city-detail';
 import type { CollectionEntry } from 'astro:content';
+import '../../styles/p5a.css';
 
 interface Props {
   locale?: Locale;
   city: CollectionEntry<'cities'>;
 }
 const { locale = DEFAULT_LOCALE, city } = Astro.props;
-/** Localized page copy. */
+const isEn = locale === 'en';
 const t = CITY_DETAIL[locale];
+const p = CITY_DETAIL_PROFILE[locale];
+const lp = CITY_DETAIL_LABELS[locale];
+const all = await getCollection('cities');
+const data = dataWithBaseFallback(city, all) as CollectionEntry<'cities'>['data'];
 const slug = entrySlug(city);
-const { data } = city;
-const { Content } = await render(city);
-const hasBody = Boolean(city.body && city.body.trim());
-// City entries list university names, not slugs. Each name links to its English
-// university entry; a name with no entry stays plain text.
-const universityEntries = localizedEntries(await getCollection('universities'), DEFAULT_LOCALE);
-const universityHref = (name: string) => {
-  const hit = universityEntries.find((e) => e.data.name === name);
-  return hit ? translatePath(`/universities/${entrySlug(hit)}`, locale) : undefined;
-};
+const name = city.data.name;
+const pagePath = translatePath(`/cities/${slug}`, locale);
+const url = `${SITE.url}${pagePath}`;
+const crumbs = [
+  { name: t.crumb, url: translatePath('/cities', locale) },
+  { name, url },
+];
+const faqs = data.faqs ?? [];
+const lastUpdated = '2026-12-07';
+
+const wa = (text: string) => `https://wa.me/919633061109?text=${encodeURIComponent(text)}`;
+const waInline = wa(`Hello RouteToAbroad, Travel desk. I want help planning ${name} in China. Please suggest route options for my timeline.`);
+const waBottom = wa(`Hello RouteToAbroad, Travel desk. I am comparing China cities and want a practical next-step plan starting with ${name}.`);
+const waSticky = wa(`Hello RouteToAbroad, Travel desk. I'd like to plan a trip to China.`);
+const tel = 'tel:+919633061109';
+const phoneDisplay = '+91 96330 61109';
+
+const toc = [
+  { id: 'city-fit', heading: isEn ? data.cityFitHeading : lp.fit },
+  { id: 'costs', heading: isEn ? data.costsHeading : lp.costs },
+  { id: 'highlights', heading: isEn ? data.highlightsHeading : lp.highlights },
+  ...(isEn ? [{ id: 'universities', heading: data.universityRoutesHeading }] : []),
+  ...(isEn && data.cautionsHeading ? [{ id: 'cautions', heading: data.cautionsHeading }] : []),
+].filter((s): s is { id: string; heading: string } => Boolean(s.heading));
+
+const jsonLd = [
+  serviceSchema({
+    name: p.serviceName.replace('{name}', name),
+    description: p.serviceDescription.replace('{name}', name),
+    url,
+    serviceType: p.serviceName.replace('{name}', name),
+    areaServed: ['Worldwide'],
+  }),
+  articleSchema({
+    headline: p.articleHeadline.replace('{name}', name),
+    description: data.summary ?? data.intro,
+    url,
+    image: `${SITE.url}/og.png`,
+    datePublished: lastUpdated,
+    dateModified: lastUpdated,
+    authorName: SITE.name,
+    authorType: 'Organization',
+  }),
+  breadcrumbSchema(crumbs, locale),
+  { '@context': 'https://schema.org', '@type': 'Place', name, url },
+  ...(faqs.length ? [faqSchema(faqs)] : []),
+];
 ---
 
 <BaseLayout
   locale={locale}
-  title={t.metaTitleTemplate.replace('{name}', data.name)}
+  title={t.metaTitleTemplate.replace('{name}', name)}
   description={data.metaDescription ?? data.intro}
   path={`/cities/${slug}`}
-  crumbs={[
-    { name: t.crumb, url: translatePath('/cities', locale) },
-    { name: data.name, url: `${SITE.url}${translatePath(`/cities/${slug}`, locale)}` },
-  ]}
-  jsonLd={[faqSchema(data.faqs ?? [])]}
+  type="article"
+  crumbs={crumbs}
+  jsonLd={jsonLd}
 >
-  <article>
-    <header class="c-hero">
-      <div class="container">
-        <Breadcrumbs
-          crumbs={[
-            { name: t.crumb, url: translatePath('/cities', locale) },
-            { name: data.name, url: translatePath(`/cities/${slug}`, locale) },
-          ]}
-        />
-        <p class="eyebrow">{data.chineseName} · {data.country}</p>
-        <h1>{data.name}</h1>
-        <p class="c-intro">{data.intro}</p>
-        <div class="c-costs num">
-          <div>
-            <p class="c-cost-val">${data.studentMonthly.low}–{data.studentMonthly.high}</p>
-            <p class="c-cost-label">{t.costs.studentPerMonth}</p>
-          </div>
-          <div>
-            <p class="c-cost-val">${data.touristDaily.low}–{data.touristDaily.high}</p>
-            <p class="c-cost-label">{t.costs.travellerPerDay}</p>
-          </div>
-          <div>
-            <p class="c-cost-val c-cost-best">{data.bestTime}</p>
-            <p class="c-cost-label">{t.costs.bestTime}</p>
-          </div>
-        </div>
+  <section class="profile-hero">
+    <div class="wrap">
+      <nav class="crumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href={translatePath('/', locale)}>Home</a><span aria-hidden="true">/</span></li>
+          <li><a href={translatePath('/cities', locale)}>{t.crumb}</a><span aria-hidden="true">/</span></li>
+          <li><span aria-current="page">{name}</span></li>
+        </ol>
+      </nav>
+      <h1 class="h-display hero-h1">{name}</h1>
+      <div class="sky-panel" style="margin-top:20px">
+        <p>{data.summary ?? data.intro}</p>
       </div>
-    </header>
+      <p class="hero-lede" style="max-width:56ch">{data.cityLine ?? `${city.data.chineseName} · ${city.data.country}`}</p>
+      <p class="hero-meta">{p.lastUpdated}: {lastUpdated}</p>
 
-    <div class="c-media">
-      <Picture
-        src={data.image}
-        alt={data.imageAlt}
-        widths={[768, 1280, 1920]}
-        sizes="100vw"
-        formats={['avif', 'webp']}
-        loading="eager"
-        fetchpriority="high"
-      />
+      {toc.length > 0 && (
+        <details class="mobile-toc">
+          <summary>{p.tocLabel}<svg class="rtl-arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12h14" /><path d="M13.5 6.5 19 12l-5.5 5.5" /></svg></summary>
+          <ol class="toc-list">
+            {toc.map((s) => <li><a href={`#${s.id}`}>{s.heading}</a></li>)}
+          </ol>
+        </details>
+      )}
     </div>
+  </section>
 
-    <section class="section">
-      <div class="container c-grid">
-        <div>
-          <section aria-labelledby="hl-h">
-            <SectionHead eyebrow={t.highlights.eyebrow} title={`<span id='hl-h'>${t.highlights.title}</span>`} />
-            <div class="hl-grid">
-              {data.highlights.map((h) => (
-                <div class="hl card card-pad" data-reveal>
-                  <h3>{h.title}</h3>
-                  <p>{h.text}</p>
-                </div>
+  <section class="section section--flush profile">
+    <div class="wrap profile-grid">
+      <article>
+        <details class="sec" id="city-fit">
+          <summary><h2 class="sec-h">{isEn ? data.cityFitHeading : lp.fit}</h2><span class="sec-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
+          <div class="sec-body" data-reveal>
+            <div class="sec-intro">
+              {(isEn ? (data.cityFitParagraphs ?? [data.intro]) : [data.intro]).map((s) => <p>{s}</p>)}
+            </div>
+          </div>
+        </details>
+
+        <details class="sec" id="costs">
+          <summary><h2 class="sec-h">{isEn ? data.costsHeading : lp.costs}</h2><span class="sec-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
+          <div class="sec-body" data-reveal>
+            {isEn && data.costsIntro && <div class="sec-intro"><p>{data.costsIntro}</p></div>}
+            <ul class="check-list">
+              {isEn
+                ? (data.costItems ?? []).map((s) => (
+                    <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{s}</span></li>
+                  ))
+                : [
+                    <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{lp.studentCost}: US${city.data.studentMonthly.low}–{city.data.studentMonthly.high}</span></li>,
+                    <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{lp.travellerCost}: US${city.data.touristDaily.low}–{city.data.touristDaily.high}</span></li>,
+                    <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{lp.bestSeason}: {city.data.bestTime}</span></li>,
+                  ]}
+            </ul>
+            {isEn && data.costNote && <p class="note-panel">{data.costNote}</p>}
+          </div>
+        </details>
+
+        <div class="cta-card" data-reveal>
+          <h3>{p.inlineHeading.replace('{name}', name)}</h3>
+          <p>{p.inlineBody}</p>
+          <a class="btn btn-primary" href={waInline} rel="noopener" target="_blank">{p.waTravelDesk}</a>
+          <p class="cta-foot">{p.callPrompt} <a class="link" href={tel}>{phoneDisplay}</a></p>
+        </div>
+
+        <details class="sec" id="highlights">
+          <summary><h2 class="sec-h">{isEn ? data.highlightsHeading : lp.highlights}</h2><span class="sec-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
+          <div class="sec-body" data-reveal>
+            {isEn && data.highlightsIntro && <div class="sec-intro"><p>{data.highlightsIntro}</p></div>}
+            <ul class="check-list">
+              {data.highlights.map((h) => <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{h.title}. {h.text}</span></li>)}
+            </ul>
+          </div>
+        </details>
+
+        {isEn && (
+          <details class="sec" id="universities">
+            <summary><h2 class="sec-h">{data.universityRoutesHeading}</h2><span class="sec-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
+            <div class="sec-body" data-reveal>
+              {data.universityRoutesIntro && <div class="sec-intro"><p>{data.universityRoutesIntro}</p></div>}
+              {data.universities.length > 0 && (
+                <ul class="check-list">
+                  {data.universities.map((u) => <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{u}</span></li>)}
+                </ul>
+              )}
+            </div>
+          </details>
+        )}
+
+        {isEn && data.cautionsHeading && (
+          <details class="sec" id="cautions">
+            <summary><h2 class="sec-h">{data.cautionsHeading}</h2><span class="sec-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
+            <div class="sec-body" data-reveal>
+              {data.cautionsIntro && <div class="sec-intro"><p>{data.cautionsIntro}</p></div>}
+              {(data.cautions ?? []).length > 0 && (
+                <ul class="check-list">
+                  {data.cautions!.map((s) => <li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span>{s}</span></li>)}
+                </ul>
+              )}
+            </div>
+          </details>
+        )}
+
+        {isEn && (data.relatedLinks ?? []).length > 0 && (
+          <section class="related-block" data-reveal>
+            <h2 class="related-heading">{p.relatedHeading}</h2>
+            <div class="related-grid">
+              {data.relatedLinks!.map((l) => (
+                <a class="related-card" href={translatePath(l.href, locale)}>
+                  <p class="rt">{l.title}</p>
+                  <p class="rx">{l.text}</p>
+                </a>
               ))}
             </div>
           </section>
+        )}
 
-          {hasBody && (
-            <section class="prose c-prose">{city.rendered?.html ? <Fragment set:html={localizeHtmlLinks(city.rendered.html, locale)} /> : <Content />}</section>
-          )}
-
-          {(data.faqs ?? []).length > 0 && (
-            <section class="c-faq" aria-labelledby="cfaq-h">
-              <SectionHead eyebrow={t.faq.eyebrow} title={`<span id='cfaq-h'>${t.faq.title}</span>`} />
-              <FaqAccordion faqs={data.faqs ?? []} />
-            </section>
-          )}
+        <div class="cta-card bottom-cta" data-reveal>
+          <h3>{p.bottomHeading}</h3>
+          <p>{p.bottomBody}</p>
+          <a class="btn btn-primary" href={waBottom} rel="noopener" target="_blank">{p.waTravelDesk}</a>
+          <p class="cta-foot">{p.callPrompt} <a class="link" href={tel}>{phoneDisplay}</a></p>
         </div>
+      </article>
 
-        <aside class="c-side">
-          {data.universities.length > 0 && (
-            <div class="card card-pad" data-reveal>
-              <h2 class="c-side-title">{t.side.uniTitle}</h2>
-              <ul class="c-uni-list">
-                {data.universities.map((u) => {
-                  const href = universityHref(u);
-                  return <li>{href ? <a href={href}>{u}</a> : u}</li>;
-                })}
-              </ul>
-              <a href={translatePath('/universities', locale)} class="arrow-link c-side-link">{t.side.uniLink}</a>
-            </div>
-          )}
-          <div class="card card-pad c-cta" data-reveal>
-            <h2 class="c-side-title">{t.side.ctaTitle}</h2>
-            <p>{t.side.ctaText}</p>
-            <div class="c-cta-btns">
-              <a href={translatePath('/tourism#plan', locale)} class="btn btn-primary btn-sm">{t.side.planTrip}</a>
-              <a href={translatePath('/education#apply', locale)} class="btn btn-outline btn-sm">{t.side.applyStudy}</a>
-            </div>
-          </div>
-        </aside>
+      <aside class="toc-aside">
+        <div class="toc-sticky">
+          <h2 class="toc-title">{p.tocLabel}</h2>
+          <ol class="toc-list">
+            {toc.map((s) => <li><a href={`#${s.id}`}>{s.heading}</a></li>)}
+          </ol>
+          <a class="btn btn-primary" href={waBottom} rel="noopener" target="_blank">{p.waTravelDesk}</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  {faqs.length > 0 && (
+    <section class="section faq-band" aria-labelledby="faq-h">
+      <div class="wrap faq-grid">
+        <div class="faq-left">
+          <h2 class="h-section" id="faq-h">{p.faqHeading.replace('{name}', name)}</h2>
+        </div>
+        <div class="faq-right" data-reveal>
+          {faqs.map((f) => (
+            <details class="faq-item">
+              <summary>{f.question}<span class="faq-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
+              <p class="faq-answer">{f.answer}</p>
+            </details>
+          ))}
+        </div>
       </div>
     </section>
+  )}
 
-    <CtaBand locale={locale} />
-  </article>
+  <div class="mobile-bar">
+    <a class="btn btn-primary" href={waSticky} rel="noopener" target="_blank">{p.stickyWhatsapp}</a>
+    <a class="btn btn-quiet" href={tel}>{p.stickyCall}</a>
+  </div>
 </BaseLayout>
-
-<style>
-  .c-hero {
-    padding-block: clamp(3rem, 7vw, 5.5rem) clamp(2rem, 4vw, 3rem);
-  }
-
-  .c-hero h1 {
-    margin-top: 1rem;
-    font-size: clamp(2.6rem, 6vw, 4.5rem);
-    font-weight: 500;
-    letter-spacing: -0.03em;
-    line-height: 1.02;
-  }
-
-  .c-intro {
-    margin-top: 1.2rem;
-    max-width: 42rem;
-    font-size: var(--step-1);
-    line-height: 1.6;
-    color: var(--ink-soft);
-  }
-
-  .c-costs {
-    margin-top: 2rem;
-    display: flex;
-    gap: clamp(1.5rem, 4vw, 3.5rem);
-    flex-wrap: wrap;
-  }
-
-  .c-cost-val {
-    font-size: 1.4rem;
-    font-weight: 500;
-    color: var(--accent-text);
-  }
-
-  .c-cost-best {
-    font-size: 1.05rem;
-    padding-top: 0.3rem;
-  }
-
-  .c-cost-label {
-    margin-top: 0.2rem;
-    font-size: 0.6875rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--ink-faint);
-  }
-
-  .c-media {
-    max-height: 56vh;
-    overflow: hidden;
-  }
-
-  .c-media :global(img) {
-    width: 100%;
-    max-height: 56vh;
-    object-fit: cover;
-    filter: grayscale(15%) contrast(1.05);
-  }
-
-  .c-grid {
-    display: grid;
-    grid-template-columns: 1.5fr 1fr;
-    gap: clamp(2rem, 5vw, 4rem);
-    align-items: start;
-  }
-
-  .hl-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1.2rem;
-  }
-
-  .hl h3 {
-    font-size: 1.05rem;
-    font-weight: 500;
-    letter-spacing: -0.01em;
-  }
-
-  .hl p {
-    margin-top: 0.4rem;
-    font-size: 0.9rem;
-    color: var(--ink-soft);
-    line-height: 1.6;
-  }
-
-  .c-prose {
-    margin-top: 3rem;
-  }
-
-  .c-faq {
-    margin-top: 3rem;
-  }
-
-  .c-side {
-    position: sticky;
-    top: 6rem;
-    display: grid;
-    gap: 1.2rem;
-  }
-
-  .c-side-title {
-    font-size: 1rem;
-    font-weight: 500;
-    letter-spacing: -0.01em;
-  }
-
-  .c-uni-list {
-    margin: 0.8rem 0 0;
-    padding-left: 1.3em;
-    display: grid;
-    gap: 0.4rem;
-    font-size: 0.92rem;
-  }
-
-  .c-uni-list li::marker {
-    color: var(--accent-text);
-  }
-
-  .c-side-link {
-    display: inline-block;
-    margin-top: 1rem;
-    font-size: 0.9rem;
-  }
-
-  .c-cta {
-    background: var(--paper-sunken);
-  }
-
-  .c-cta p {
-    margin: 0.5rem 0 1rem;
-    font-size: 0.92rem;
-    color: var(--ink-soft);
-    line-height: 1.55;
-  }
-
-  .c-cta-btns {
-    display: flex;
-    gap: 0.7rem;
-    flex-wrap: wrap;
-  }
-
-  @media (max-width: 64rem) {
-    .c-grid {
-      grid-template-columns: 1fr;
-    }
-    .c-side {
-      position: static;
-    }
-    .hl-grid {
-      grid-template-columns: 1fr;
-    }
-  }
-</style>

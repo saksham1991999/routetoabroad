@@ -58,6 +58,54 @@ order: 14
 verify:
   - "Pending confirmation: current-year intake status for MOE listing"
   - "Pending confirmation: dorm USD conversion (~US$550–900/yr equivalent of RMB 4,000–6,500/yr)"
+# --- appended profile fields ---
+cityLine: "Jinan / Tai'an - Dual-city campuses in Shandong Province"
+shortlistFor: "mbbs, bds, nursing, pharmacy, allied health pathways"
+positioningHeading: "How is Shandong First Medical University positioned for international students?"
+rankingSignals:
+  - "Presented as a top-tier provincial medical institution."
+  - "References MOE and WDOMS checks for MBBS pathway validation."
+programmeHeading: "Which programmes can international students take at Shandong First Medical University?"
+programmeIntro: "These are the main programme clusters commonly available in this route. Final intake lists can change year to year, so always confirm current brochure and admissions notices."
+programmeClusters:
+  - "Clinical Medicine (MBBS)"
+  - "Stomatology (BDS)"
+  - "Nursing"
+  - "Pharmacy"
+  - "Medical Imaging"
+costsHeading: "What are the estimated fees and living costs for Shandong First Medical University?"
+costsIntro: "Fee figures below are planning estimates only. Always request current official fee sheets before making payment decisions."
+feeItems:
+  - "Tuition estimate: RMB 25,000-30,000/year (~US$3,450-4,150/year) (planning estimate)"
+  - "Dormitory estimate: RMB 4,000-6,500/year on campus (planning estimate)"
+  - "Living estimate: US$220-340/month in Jinan or Tai'an (planning estimate)"
+feeNote: "Figures are planning estimates; request the current fee sheet before payment."
+scholarshipsHeading: "Which scholarship paths are listed for Shandong First Medical University?"
+scholarshipIntro: "Scholarships are competitive and never guaranteed. Use these route signals, then verify current eligibility and intake deadlines with the university."
+scholarshipSignals:
+  - "Shandong provincial scholarship route is listed."
+  - "University scholarship pathway for international students is noted."
+intakesHeading: "What intake windows and admission context should you check first?"
+intakeIntro: "Most profiles list September as the main cycle, with selected universities adding March windows. Confirm language of instruction, document timelines, and visa paperwork milestones before committing."
+intakeWindows:
+  - "Intake window: September (main intake)"
+cityContextHeading: "Is Jinan / Tai'an a practical city for this university route?"
+cityContextParagraphs:
+  - "Shandong First Medical University is outside the six city-guide set in this phase, so shortlist city logistics directly with your advisor while comparing programme fit."
+relatedLinks:
+  - href: "/study-in-china"
+    title: "Study in China route planning"
+    text: "See the full admissions, scholarship, and visa pathway used across these university profiles."
+  - href: "/tools/scholarship-eligibility"
+    title: "Check scholarship route eligibility"
+    text: "Run a first-pass scholarship fit check before preparing documents."
+  - href: "/tools/cost-calculator"
+    title: "Estimate total study costs"
+    text: "Turn tuition and living estimates into a structured monthly and yearly budget range."
+  - href: "/tools/document-checklist"
+    title: "Build your application document list"
+    text: "Prepare passport, academic, and admissions paperwork in the right order."
+
 ---
 
 Shandong First Medical University is Shandong Province's flagship medical university, uniting the long-running international teaching heritage of Taishan Medical University with the research hospitals of the Shandong Academy of Medical Sciences. With campuses in both Jinan and Tai'an, it offers high clinical volume at moderate provincial costs.

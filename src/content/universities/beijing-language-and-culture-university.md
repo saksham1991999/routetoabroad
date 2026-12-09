@@ -54,6 +54,61 @@ faqs:
   - question: 'Are scholarships available for Chinese language study at BLCU?'
     answer: 'Yes. Students can apply for the International Chinese Language Teachers Scholarship (formerly Confucius Institute Scholarship) and Beijing Municipal Government tuition waivers.'
 order: 16
+# --- appended profile fields ---
+cityLine: "Beijing - Wudaokou, Haidian district"
+shortlistFor: "mandarin progression (hsk-focused), language immersion, china studies and translation tracks"
+positioningHeading: "How is Beijing Language and Culture University positioned for international students?"
+rankingSignals:
+  - "Positions BLCU as a dedicated Chinese language and culture institution."
+  - "Highlights broad international student mix in Beijing context."
+programmeHeading: "Which programmes can international students take at Beijing Language and Culture University?"
+programmeIntro: "These are the main programme clusters commonly available in this route. Final intake lists can change year to year, so always confirm current brochure and admissions notices."
+programmeClusters:
+  - "Chinese language tracks (beginner to advanced)"
+  - "Business Chinese"
+  - "Translation"
+  - "China Studies"
+  - "Short-term language programmes"
+costsHeading: "What are the estimated fees and living costs for Beijing Language and Culture University?"
+costsIntro: "Fee figures below are planning estimates only. Always request current official fee sheets before making payment decisions."
+feeItems:
+  - "Tuition estimate: RMB 18,000-26,000/year (~US$2,500-3,600/year) (planning estimate)"
+  - "Dormitory estimate: RMB 9,000-16,000/year (~US$1,250-2,200/year) on campus (planning estimate)"
+  - "Living estimate: US$450-700/month in Beijing (planning estimate)"
+feeNote: "Figures are planning estimates; request the current fee sheet before payment."
+scholarshipsHeading: "Which scholarship paths are listed for Beijing Language and Culture University?"
+scholarshipIntro: "Scholarships are competitive and never guaranteed. Use these route signals, then verify current eligibility and intake deadlines with the university."
+scholarshipSignals:
+  - "CSC scholarship route is listed."
+  - "International Chinese Language Teachers Scholarship is listed."
+  - "Beijing municipal scholarship options are referenced."
+intakesHeading: "What intake windows and admission context should you check first?"
+intakeIntro: "Most profiles list September as the main cycle, with selected universities adding March windows. Confirm language of instruction, document timelines, and visa paperwork milestones before committing."
+intakeWindows:
+  - "Intake window: September"
+  - "Intake window: March"
+cityContextHeading: "Is Beijing a practical city for this university route?"
+cityContextParagraphs:
+  - "Beijing Language and Culture University sits in Beijing, and the city guide helps compare transport, cost rhythm, and daily-life fit before you finalize your shortlist."
+cityContextLinks:
+  - "Read the Beijing city guide for route context."
+relatedLinks:
+  - href: "/study-in-china"
+    title: "Study in China route planning"
+    text: "See the full admissions, scholarship, and visa pathway used across these university profiles."
+  - href: "/tools/scholarship-eligibility"
+    title: "Check scholarship route eligibility"
+    text: "Run a first-pass scholarship fit check before preparing documents."
+  - href: "/tools/cost-calculator"
+    title: "Estimate total study costs"
+    text: "Turn tuition and living estimates into a structured monthly and yearly budget range."
+  - href: "/tools/document-checklist"
+    title: "Build your application document list"
+    text: "Prepare passport, academic, and admissions paperwork in the right order."
+  - href: "/cities/beijing"
+    title: "Read Beijing city planning notes"
+    text: "Compare living context, transport rhythm, and budget ranges before finalizing your city shortlist."
+
 ---
 
 Beijing Language and Culture University — affectionately known across Beijing as the "Little United Nations" — sits in the heart of Haidian's Wudaokou student district. Founded in 1962 under the Ministry of Education, it has trained more foreign diplomats, translators, business leaders, and sinologists in Mandarin than any other institution in China.

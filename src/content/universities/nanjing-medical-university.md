@@ -57,6 +57,51 @@ order: 6
 verify:
   - "Pending confirmation: current-year intake status for MOE listing"
   - "Removed until confirmed: affiliated teaching hospital count ('20+ affiliated teaching hospitals')"
+# --- appended profile fields ---
+cityLine: "Nanjing - Jiangsu Province"
+shortlistFor: "english-medium mbbs, clinical training, students prioritizing medical-only environments"
+positioningHeading: "How is Nanjing Medical University positioned for international students?"
+rankingSignals:
+  - "Widely seen as a leading independent medical university in this route category."
+  - "MOE-listing and WDOMS listing are highlighted for MBBS route checks."
+programmeHeading: "Which programmes can international students take at Nanjing Medical University?"
+programmeIntro: "These are the main programme clusters commonly available in this route. Final intake lists can change year to year, so always confirm current brochure and admissions notices."
+programmeClusters:
+  - "MBBS (English-medium, 6-year route)"
+  - "Affiliated-hospital clinical training"
+costsHeading: "What are the estimated fees and living costs for Nanjing Medical University?"
+costsIntro: "Fee figures below are planning estimates only. Always request current official fee sheets before making payment decisions."
+feeItems:
+  - "Tuition estimate: RMB 34,000/year (~US$4,700/year) for MBBS (planning estimate)"
+  - "Dormitory estimate: RMB 6,000-9,000/year (~US$830-1,250/year) on campus (planning estimate)"
+  - "Living estimate: US$300-450/month in Nanjing (planning estimate)"
+feeNote: "Figures are planning estimates; request the current fee sheet before payment."
+scholarshipsHeading: "Which scholarship paths are listed for Nanjing Medical University?"
+scholarshipIntro: "Scholarships are competitive and never guaranteed. Use these route signals, then verify current eligibility and intake deadlines with the university."
+scholarshipSignals:
+  - "Jiangsu Provincial Government Scholarship is listed."
+  - "University merit and presidential scholarship routes are referenced."
+intakesHeading: "What intake windows and admission context should you check first?"
+intakeIntro: "Most profiles list September as the main cycle, with selected universities adding March windows. Confirm language of instruction, document timelines, and visa paperwork milestones before committing."
+intakeWindows:
+  - "Intake window: September (main MBBS intake)"
+cityContextHeading: "Is Nanjing a practical city for this university route?"
+cityContextParagraphs:
+  - "Nanjing Medical University is outside the six city-guide set in this phase, so shortlist city logistics directly with your advisor while comparing programme fit."
+relatedLinks:
+  - href: "/study-in-china"
+    title: "Study in China route planning"
+    text: "See the full admissions, scholarship, and visa pathway used across these university profiles."
+  - href: "/tools/scholarship-eligibility"
+    title: "Check scholarship route eligibility"
+    text: "Run a first-pass scholarship fit check before preparing documents."
+  - href: "/tools/cost-calculator"
+    title: "Estimate total study costs"
+    text: "Turn tuition and living estimates into a structured monthly and yearly budget range."
+  - href: "/tools/document-checklist"
+    title: "Build your application document list"
+    text: "Prepare passport, academic, and admissions paperwork in the right order."
+
 ---
 
 Nanjing Medical University is one of China's oldest and most respected independent medical universities, founded in 1934 and consistently ranked among the top medical institutions in Jiangsu Province. For international students from South Asia, Africa, the Middle East, and Southeast Asia, NMU offers a disciplined, hospital-integrated English MBBS programme without the price tag of private medical colleges.

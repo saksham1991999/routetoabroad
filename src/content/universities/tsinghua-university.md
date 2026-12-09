@@ -64,6 +64,56 @@ verify:
   - "Removed until confirmed: cost tuition 'US$5,000–10,000/yr typical; CSC covers 100% for winners'"
   - "Removed until confirmed: cost dorm 'US$1,200–2,000/yr on campus'"
   - "Removed until confirmed: cost living 'US$500–850/month in Beijing (Haidian)'"
+# --- appended profile fields ---
+cityLine: "Beijing - Haidian district"
+shortlistFor: "engineering, computer science and ai, research-driven postgraduate routes"
+positioningHeading: "How is Tsinghua University positioned for international students?"
+rankingSignals:
+  - "Presented as China's leading engineering and computer science name."
+  - "Positioned in global top-25 overall with top-10 engineering fields (QS context)."
+programmeHeading: "Which programmes can international students take at Tsinghua University?"
+programmeIntro: "These are the main programme clusters commonly available in this route. Final intake lists can change year to year, so always confirm current brochure and admissions notices."
+programmeClusters:
+  - "Computer Science and Technology"
+  - "Electrical Engineering and Automation"
+  - "Civil Engineering"
+  - "Architecture and Urban Design"
+  - "MBA and Management Science"
+  - "Chinese Language (IEP)"
+costsHeading: "What are the estimated fees and living costs for Tsinghua University?"
+costsIntro: "Fee figures below are planning estimates only. Always request current official fee sheets before making payment decisions."
+feeNote: "Fees vary by programme; ask the desk for the current fee sheet before payment."
+scholarshipsHeading: "Which scholarship paths are listed for Tsinghua University?"
+scholarshipIntro: "Scholarships are competitive and never guaranteed. Use these route signals, then verify current eligibility and intake deadlines with the university."
+scholarshipSignals:
+  - "CSC Type A and Type B options are commonly listed."
+  - "University presidential and departmental assistantship paths are noted for research programmes."
+intakesHeading: "What intake windows and admission context should you check first?"
+intakeIntro: "Most profiles list September as the main cycle, with selected universities adding March windows. Confirm language of instruction, document timelines, and visa paperwork milestones before committing."
+intakeWindows:
+  - "Intake window: September (main)"
+cityContextHeading: "Is Beijing a practical city for this university route?"
+cityContextParagraphs:
+  - "Tsinghua University sits in Beijing, and the city guide helps compare transport, cost rhythm, and daily-life fit before you finalize your shortlist."
+cityContextLinks:
+  - "Read the Beijing city guide for route context."
+relatedLinks:
+  - href: "/study-in-china"
+    title: "Study in China route planning"
+    text: "See the full admissions, scholarship, and visa pathway used across these university profiles."
+  - href: "/tools/scholarship-eligibility"
+    title: "Check scholarship route eligibility"
+    text: "Run a first-pass scholarship fit check before preparing documents."
+  - href: "/tools/cost-calculator"
+    title: "Estimate total study costs"
+    text: "Turn tuition and living estimates into a structured monthly and yearly budget range."
+  - href: "/tools/document-checklist"
+    title: "Build your application document list"
+    text: "Prepare passport, academic, and admissions paperwork in the right order."
+  - href: "/cities/beijing"
+    title: "Read Beijing city planning notes"
+    text: "Compare living context, transport rhythm, and budget ranges before finalizing your city shortlist."
+
 ---
 
 Tsinghua sits across from Peking University in Haidian, and the rivalry is affectionate but real: Tsinghua owns engineering and technology; Peking owns humanities and pure sciences. The campus mixes early-20th-century American collegiate architecture (it began as a preparatory school funded by Boxer Indemnity returns) with striking modern labs.

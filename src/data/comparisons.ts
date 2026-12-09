@@ -232,43 +232,6 @@ const COMPARISONS_EN: Comparison[] = [
     ],
   },
   {
-    slug: 'china-vs-japan-travel',
-    title: 'China vs Japan Travel: Costs, Visas, Transport & Itinerary Fit',
-    headline: 'China vs Japan for Travellers',
-    answer:
-      'Pick Japan for effortless first-time East Asia travel, rail precision, and compact 7–12 day cultural loops. Pick China for vast scale, lower daily on-ground costs, dramatic landscapes from Guilin to Xi’an, and deep imperial and modern contrast — once visa and payment setup are handled in advance.',
-    entityA: 'China Travel',
-    entityB: 'Japan Travel',
-    pillar: 'tourism',
-    updated: '2026-11-17',
-    rows: [
-      { label: 'Typical daily budget', a: 'US$45–120/day (mid-range)', b: 'US$85–220/day (mid-range)' },
-      { label: 'Rail network', a: 'World’s largest HSR network; passport-linked e-tickets', b: 'Shinkansen & IC cards; seamless English signage' },
-      { label: 'Payments & apps', a: 'Alipay / WeChat Pay linked to foreign cards', b: 'Credit cards, Suica/PASMO & cash' },
-      { label: 'Visa friction', a: 'L visa required for most passports (or 15–30d exemptions)', b: 'eVisa / sticker visa or visa-waiver by passport' },
-      { label: 'Best trip length', a: '10–14 days (2–3 regions)', b: '7–12 days (Golden Route: Tokyo–Kyoto–Osaka)' },
-      { label: 'Language barrier', a: 'High outside Tier-1 hotels; translation app essential', b: 'Moderate; strong transit & station English signage' },
-    ],
-    verdict: {
-      winner: 'Japan for ease; China for scale & value',
-      text: 'Japan is the smoother first trip if you want minimal digital setup and compact distances. China delivers twice the geographic variety per dollar — ancient capitals, karst rivers, megacities — when paired with pre-configured Alipay/WeChat, eSIMs, and rail bookings.',
-    },
-    body: [
-      'Travellers often debate China versus Japan as if they compete on the same axis. In practice, Japan excels at refinement, punctuality, and walkable neighbourhood density, while China excels at monumental scale and regional diversity.',
-      'With foreign cards now linkable inside Alipay and WeChat Pay and high-speed rail connecting Beijing, Xi’an, Chengdu, Guilin, and Shanghai, China has become far easier to navigate when prepared properly before departure.',
-    ],
-    faqs: [
-      {
-        question: 'Which country is cheaper to visit: China or Japan?',
-        answer: 'China is typically 35–45% cheaper on hotels, domestic high-speed rail, and everyday dining compared with Tokyo and Kyoto.',
-      },
-      {
-        question: 'Can you combine China and Japan in one trip?',
-        answer: 'Yes — Shanghai or Beijing to Tokyo or Osaka is a 2.5–3.5 hour flight, making a 14-day two-country East Asia itinerary straightforward.',
-      },
-    ],
-  },
-  {
     slug: 'lcl-vs-fcl-china-shipping',
     title: 'LCL vs FCL China Shipping: Break-Even Volume & Cost Guide',
     headline: 'LCL vs FCL Shipping from China',
@@ -502,43 +465,6 @@ const COMPARISONS_ZH: Comparison[] = [
       {
         question: '申请 Type B 必须要有预录取通知书吗？',
         answer: '在绝大多数热门高校几乎是必须条件——获得导师接收函与高校预录取通知书能大幅提升 Type B 成功率。',
-      },
-    ],
-  },
-  {
-    slug: 'china-vs-japan-travel',
-    title: '中国旅游对比日本旅游：预算、签证、交通与行程匹配',
-    headline: '中国 vs 日本旅行对比',
-    answer:
-      '如果是首次东亚自由行、追求极简交通与 7–12 天紧凑文化环线，选日本。如果想要更震撼的地理尺度、更低的每日花销以及从桂林山水到西安古都的厚重反差，选中国——只需提前配置好签证与移动支付。',
-    entityA: '中国旅行',
-    entityB: '日本旅行',
-    pillar: 'tourism',
-    updated: '2026-11-17',
-    rows: [
-      { label: '日均中等预算', a: 'US$45–120/天', b: 'US$85–220/天' },
-      { label: '铁路网络', a: '全球最大高铁网；护照直刷电子票', b: '新干线与交通卡；英文标识完善' },
-      { label: '支付方式', a: '支付宝 / 微信绑定外卡', b: '信用卡、Suica/PASMO 与现金' },
-      { label: '签证门槛', a: '多数护照需 L 签（或 15–30 天免签）', b: '电子签 / 贴纸签或按护照免签' },
-      { label: '建议行程天数', a: '10–14 天（2–3 个区域）', b: '7–12 天（东京–京都–大阪黄金线）' },
-      { label: '语言环境', a: '一线酒店外英文有限；需翻译软件', b: '中等；车站与景区英文标识友好' },
-    ],
-    verdict: {
-      winner: '省心选日本；尺度与性价比选中国',
-      text: '日本在行前准备上最省心、动线紧凑；中国则在同等预算下提供翻倍的地理跨度与古今反差，只要行前备好支付宝外卡、eSIM 与高铁车票即可顺畅出行。',
-    },
-    body: [
-      '日本强在精细度、准点率与步行街区密度，中国则强在宏大尺度与跨区域多样性。',
-      '如今外卡已可直接绑定支付宝与微信支付，北京、西安、成都、桂林与上海之间高铁密布，行前准备到位后中国自由行同样顺畅。',
-    ],
-    faqs: [
-      {
-        question: '中国和日本哪个旅游更省钱？',
-        answer: '相比东京与京都，中国在酒店、高铁和日常餐饮上通常便宜 35–45%。',
-      },
-      {
-        question: '一次行程可以同时玩中国和日本吗？',
-        answer: '完全可以——上海或北京飞往东京、大阪仅需 2.5–3.5 小时，14 天串联两国非常成熟。',
       },
     ],
   },
@@ -779,43 +705,6 @@ const COMPARISONS_FR: Comparison[] = [
     ],
   },
   {
-    slug: 'china-vs-japan-travel',
-    title: 'Voyage Chine vs Japon : budget, visas, trains et itinéraire',
-    headline: 'Chine vs Japon pour les voyageurs',
-    answer:
-      'Choisissez le Japon pour une première découverte fluide de l’Asie de l’Est, la précision du rail et une boucle compacte de 7–12 jours. Choisissez la Chine pour l’échelle grandiose, un budget quotidien plus doux et une diversité immense — une fois visa et paiements configurés avant le départ.',
-    entityA: 'Voyage en Chine',
-    entityB: 'Voyage au Japon',
-    pillar: 'tourism',
-    updated: '2026-11-17',
-    rows: [
-      { label: 'Budget quotidien moyen', a: 'US$45–120/jour', b: 'US$85–220/jour' },
-      { label: 'Réseau ferroviaire', a: 'Plus grand réseau TGV mondial ; billet lié au passeport', b: 'Shinkansen & cartes IC ; signalétique anglaise claire' },
-      { label: 'Paiements', a: 'Alipay / WeChat Pay liés aux cartes étrangères', b: 'Cartes bancaires, Suica/PASMO et espèces' },
-      { label: 'Visa', a: 'Visa L requis pour la plupart (ou exemptions 15–30j)', b: 'eVisa / visa ou exemption selon passeport' },
-      { label: 'Durée idéale', a: '10–14 jours (2–3 régions)', b: '7–12 jours (Tokyo–Kyoto–Osaka)' },
-      { label: 'Barrière linguistique', a: 'Élevée hors hôtels internationaux ; traducteur utile', b: 'Modérée ; gares bien balisées en anglais' },
-    ],
-    verdict: {
-      winner: 'Japon pour la simplicité ; Chine pour l’échelle et le rapport qualité-prix',
-      text: 'Le Japon demande moins de préparation numérique et offre des distances compactes. La Chine offre le double de variété géographique par dollar dès que Alipay/WeChat, eSIM et billets de train sont prêts.',
-    },
-    body: [
-      'Le Japon brille par son raffinement, sa ponctualité et ses quartiers piétons ; la Chine impressionne par son échelle monumentale et ses contrastes régionaux.',
-      'Avec les cartes étrangères désormais acceptées dans Alipay et WeChat Pay et le réseau TGV reliant Pékin, Xi’an, Chengdu, Guilin et Shanghai, voyager en Chine est devenu bien plus accessible.',
-    ],
-    faqs: [
-      {
-        question: 'Quel pays coûte le moins cher à visiter : la Chine ou le Japon ?',
-        answer: 'La Chine revient généralement 35–45% moins cher sur l’hôtellerie, le train à grande vitesse et les repas courants.',
-      },
-      {
-        question: 'Peut-on combiner Chine et Japon en un seul voyage ?',
-        answer: 'Oui — un vol Shanghai/Pékin vers Tokyo ou Osaka dure 2h30 à 3h30, ce qui permet un itinéraire combiné de 14 jours très fluide.',
-      },
-    ],
-  },
-  {
     slug: 'lcl-vs-fcl-china-shipping',
     title: 'Fret maritime LCL vs FCL depuis la Chine : seuil de rentabilité',
     headline: 'LCL vs FCL depuis la Chine',
@@ -1046,43 +935,6 @@ const COMPARISONS_AR: Comparison[] = [
       {
         question: 'هل أحتاج خطاب قبول مبدئي لمسار Type B؟',
         answer: 'في معظم الجامعات التنافسية نعم — الحصول على موافقة مشرف وإشعار قبول مبدئي يرفع فرص القبول بشكل كبير.',
-      },
-    ],
-  },
-  {
-    slug: 'china-vs-japan-travel',
-    title: 'السفر إلى الصين مقابل اليابان: التكلفة والتأشيرة والقطارات',
-    headline: 'الصين مقابل اليابان للمسافرين',
-    answer:
-      'اختر اليابان لأول رحلة سلسة في شرق آسيا مع دقة القطارات ومسار مدمج لـ 7–12 يوماً. واختر الصين للاتساع الجغرافي والتكلفة اليومية الأقل والتنوع التاريخي والطبيعي — بعد تجهيز التأشيرة وتطبيقات الدفع مسبقاً.',
-    entityA: 'السفر إلى الصين',
-    entityB: 'السفر إلى اليابان',
-    pillar: 'tourism',
-    updated: '2026-11-17',
-    rows: [
-      { label: 'الميزانية اليومية المتوسطة', a: 'US$45–120/يوم', b: 'US$85–220/يوم' },
-      { label: 'شبكة القطارات', a: 'أكبر شبكة قطارات فائقة السرعة؛ تذاكر بالجواز', b: 'شينكانسن وبطاقات IC؛ لوحات إنجليزية واضحة' },
-      { label: 'الدفع والتطبيقات', a: 'Alipay / WeChat Pay بربط البطاقات الدولية', b: 'البطاقات البنكية، Suica/PASMO والنقد' },
-      { label: 'التأشيرة', a: 'تأشيرة L لمعظم الجوازات (أو إعفاءات 15–30 يوماً)', b: 'تأشيرة إلكترونية / لاصقة أو إعفاء حسب الجواز' },
-      { label: 'المدة المثالية للرحلة', a: '10–14 يوماً (2–3 مناطق)', b: '7–12 يوماً (طوكيو–كيوتو–أوساكا)' },
-      { label: 'حاجز اللغة', a: 'مرتفع خارج الفنادق الكبرى؛ تطبيق ترجمة ضروري', b: 'متوسط؛ لافتات إنجليزية جيدة في المحطات' },
-    ],
-    verdict: {
-      winner: 'اليابان للسهولة؛ الصين للاتساع والقيمة',
-      text: 'اليابان أسهل في التجهيز الرقمي والمسافات القصيرة. الصين تمنح تنوعاً مضاعفاً مقابل كل دولار عند تجهيز Alipay/WeChat وشرائح eSIM وحجوزات القطار مسبقاً.',
-    },
-    body: [
-      'تتفوق اليابان في الدقة وسهولة التنقل بين الأحياء، بينما تتفوق الصين في الحجم المهيب والتنوع الثقافي والجغرافي.',
-      'مع إمكانية ربط البطاقات الأجنبية داخل Alipay وWeChat Pay وشبكة القطارات السريعة بين بكين وشيآن وتشنغدو وشنغهاي، أصبحت الصين أسهل بكثير عند الإعداد الجيد.',
-    ],
-    faqs: [
-      {
-        question: 'أيهما أرخص للسياحة: الصين أم اليابان؟',
-        answer: 'الصين أرخص عادة بنسبة 35–45% في الفنادق والقطارات السريعة والوجبات اليومية مقارنة بطوكيو وكيوتو.',
-      },
-      {
-        question: 'هل يمكن الجمع بين الصين واليابان في رحلة واحدة؟',
-        answer: 'نعم — الرحلة الجوية من شنغهاي أو بكين إلى طوكيو أو أوساكا تستغرق 2.5–3.5 ساعة فقط، ما يسهل برنامجاً من 14 يوماً للبلدين.',
       },
     ],
   },
@@ -1322,43 +1174,6 @@ const COMPARISONS_ES: Comparison[] = [
     ],
   },
   {
-    slug: 'china-vs-japan-travel',
-    title: 'Viajar a China vs Japón: presupuesto, visado, trenes y ruta',
-    headline: 'China vs Japón para viajeros',
-    answer:
-      'Elige Japón para un primer viaje sin fricciones por Asia Oriental, trenes puntuales y un circuito compacto de 7–12 días. Elige China por su escala monumental, menor gasto diario y enorme diversidad — una vez resueltos visado y pagos digitales antes de volar.',
-    entityA: 'Viajar a China',
-    entityB: 'Viajar a Japón',
-    pillar: 'tourism',
-    updated: '2026-11-17',
-    rows: [
-      { label: 'Presupuesto diario medio', a: 'US$45–120/día', b: 'US$85–220/día' },
-      { label: 'Red ferroviaria', a: 'Mayor red de alta velocidad; billete con pasaporte', b: 'Shinkansen y tarjetas IC; señalización en inglés' },
-      { label: 'Pagos y apps', a: 'Alipay / WeChat Pay con tarjeta extranjera', b: 'Tarjetas, Suica/PASMO y efectivo' },
-      { label: 'Visado', a: 'Visado L para la mayoría (o exenciones 15–30d)', b: 'eVisa / visado o exención según pasaporte' },
-      { label: 'Duración ideal', a: '10–14 días (2–3 regiones)', b: '7–12 días (Tokio–Kioto–Osaka)' },
-      { label: 'Idioma', a: 'Alto fuera de hoteles principales; traductor clave', b: 'Moderado; estaciones bien señalizadas' },
-    ],
-    verdict: {
-      winner: 'Japón por comodidad; China por escala y valor',
-      text: 'Japón exige menos configuración previa y tiene distancias cortas. China ofrece el doble de variedad geográfica por dólar cuando llevas Alipay/WeChat, eSIM y billetes de tren preparados.',
-    },
-    body: [
-      'Japón destaca por su precisión y barrios caminables; China impresiona por su escala monumental y contrastes entre capitales imperiales y paisajes kársticos.',
-      'Con tarjetas extranjeras ya vinculables en Alipay y WeChat Pay y alta velocidad entre Pekín, Xi’an, Chengdu, Guilin y Shanghái, viajar por China es mucho más sencillo si se prepara bien.',
-    ],
-    faqs: [
-      {
-        question: '¿Qué país es más barato para viajar: China o Japón?',
-        answer: 'China suele ser un 35–45% más económica en hoteles, trenes de alta velocidad y comidas diarias frente a Tokio y Kioto.',
-      },
-      {
-        question: '¿Se pueden combinar China y Japón en un solo viaje?',
-        answer: 'Sí — volar de Shanghái o Pekín a Tokio u Osaka lleva 2,5–3,5 horas, ideal para una ruta de 14 días.',
-      },
-    ],
-  },
-  {
     slug: 'lcl-vs-fcl-china-shipping',
     title: 'Envío marítimo LCL vs FCL desde China: punto de equilibrio y costes',
     headline: 'LCL vs FCL desde China',
@@ -1593,43 +1408,6 @@ const COMPARISONS_DE: Comparison[] = [
       {
         question: 'Brauche ich für Typ B ein Vorzulassungsschreiben?',
         answer: 'An fast allen gefragten Universitäten ja — die Zusage eines Betreuers und eine Vorzulassung erhöhen die Chancen deutlich.',
-      },
-    ],
-  },
-  {
-    slug: 'china-vs-japan-travel',
-    title: 'Reisen nach China vs. Japan: Budget, Visum, Bahn & Route',
-    headline: 'China vs. Japan für Reisende',
-    answer:
-      'Wählen Sie Japan für eine reibungslose erste Ostasienreise mit präzisen Zügen und kompakter 7–12-Tage-Route. Wählen Sie China für gewaltige Dimensionen, niedrigere Tageskosten und enorme landschaftliche Vielfalt — sobald Visum und Zahlungs-Apps vorab eingerichtet sind.',
-    entityA: 'Reisen in China',
-    entityB: 'Reisen in Japan',
-    pillar: 'tourism',
-    updated: '2026-11-17',
-    rows: [
-      { label: 'Tagesbudget (Mittelklasse)', a: 'US$45–120/Tag', b: 'US$85–220/Tag' },
-      { label: 'Schienennetz', a: 'Größtes Hochgeschwindigkeitsnetz; Pass-E-Ticket', b: 'Shinkansen & IC-Karten; klare englische Beschilderung' },
-      { label: 'Zahlung & Apps', a: 'Alipay / WeChat Pay mit Auslandskarte', b: 'Kreditkarten, Suica/PASMO & Bargeld' },
-      { label: 'Visum', a: 'L-Visum für viele Pässe (oder 15–30T Befreiung)', b: 'eVisa / Visum oder Visumbefreiung je nach Pass' },
-      { label: 'Ideale Reisedauer', a: '10–14 Tage (2–3 Regionen)', b: '7–12 Tage (Tokio–Kyoto–Osaka)' },
-      { label: 'Sprachbarriere', a: 'Hoch außerhalb großer Hotels; Übersetzer nötig', b: 'Moderat; gute englische Bahnhofsbeschilderung' },
-    ],
-    verdict: {
-      winner: 'Japan für Komfort; China für Größe & Preis-Leistung',
-      text: 'Japan erfordert weniger digitale Vorbereitung und bietet kurze Distanzen. China liefert doppelt so viel geografische Vielfalt pro Dollar, wenn Alipay/WeChat, eSIM und Zugtickets vorab stehen.',
-    },
-    body: [
-      'Japan überzeugt durch Präzision und fußläufige Viertel; China beeindruckt durch monumentale Dimensionen und regionale Kontraste.',
-      'Da ausländische Karten inzwischen in Alipay und WeChat Pay hinterlegt werden können und Hochgeschwindigkeitszüge Peking, Xi’an, Chengdu, Guilin und Shanghai verbinden, ist China gut vorbereitet leicht zu bereisen.',
-    ],
-    faqs: [
-      {
-        question: 'Welches Land ist günstiger zu bereisen: China oder Japan?',
-        answer: 'China ist bei Hotels, Hochgeschwindigkeitszügen und Alltagsverpflegung meist 35–45% günstiger als Tokio und Kyoto.',
-      },
-      {
-        question: 'Lassen sich China und Japan in einer Reise kombinieren?',
-        answer: 'Ja — Flüge von Shanghai oder Peking nach Tokio oder Osaka dauern nur 2,5–3,5 Stunden, ideal für eine 14-tägige Doppelroute.',
       },
     ],
   },
@@ -1873,43 +1651,6 @@ const COMPARISONS_JA: Comparison[] = [
     ],
   },
   {
-    slug: 'china-vs-japan-travel',
-    title: '中国旅行 vs 日本旅行：予算・ビザ・鉄道・ルート適合比較',
-    headline: '旅行者向け 中国 vs 日本比較',
-    answer:
-      '初めての東アジア旅行で手軽さと鉄道の正確さ、7〜12日のコンパクトな周遊を求めるなら日本が最適です。圧倒的なスケールや低い滞在費、歴史と現代のコントラストを求めるなら中国——ただしビザと決済アプリの事前設定が鍵になります。',
-    entityA: '中国旅行',
-    entityB: '日本旅行',
-    pillar: 'tourism',
-    updated: '2026-11-17',
-    rows: [
-      { label: '1日あたりの標準予算', a: 'US$45–120/日', b: 'US$85–220/日' },
-      { label: '鉄道網', a: '世界最大の高速鉄道網；パスポート紐付け電子券', b: '新幹線とICカード；英語案内が充実' },
-      { label: '決済手段', a: '海外カード連携の Alipay / WeChat Pay', b: 'クレジットカード、Suica/PASMO、現金' },
-      { label: 'ビザ要件', a: '多くの国籍でLビザ必須（15〜30日免除枠あり）', b: 'eVisa・査証または国籍別のビザ免除' },
-      { label: '推奨日数', a: '10〜14日（2〜3地域）', b: '7〜12日（東京–京都–大阪）' },
-      { label: '言語環境', a: '主要ホテル外は英語少なめ；翻訳アプリ必須', b: '中程度；駅や観光地の英語表示が整う' },
-    ],
-    verdict: {
-      winner: '手軽さなら日本；スケールとコスパなら中国',
-      text: '事前準備の少なさと移動のしやすさでは日本が優位です。Alipay/WeChat・eSIM・鉄道手配を整えれば、中国は同予算で倍以上の地域多様性を楽しめます。',
-    },
-    body: [
-      '日本は洗練された都市導線と時間通りの交通が魅力であり、中国は広大な国土と地域ごとの圧倒的な対比が魅力です。',
-      '現在はAlipayやWeChat Payに海外カードを直接紐付けられるようになり、北京・西安・成都・桂林・上海を結ぶ高速鉄道も事前予約で快適に利用できます。',
-    ],
-    faqs: [
-      {
-        question: '中国と日本、旅行費用が安いのはどちらですか？',
-        answer: '東京・京都と比べ、中国は宿泊・高速鉄道・食事の現地費用が概ね35〜45%安く抑えられます。',
-      },
-      {
-        question: '1回の旅行で中国と日本を両方回れますか？',
-        answer: '可能です。上海・北京から東京・大阪へは空路2.5〜3.5時間のため、14日間の2か国周遊ルートが組みやすいです。',
-      },
-    ],
-  },
-  {
     slug: 'lcl-vs-fcl-china-shipping',
     title: '中国発の海上輸送 LCL vs FCL：損益分岐点とコスト比較',
     headline: '中国発 LCL vs FCL 海上輸送',
@@ -2149,43 +1890,6 @@ const COMPARISONS_PT: Comparison[] = [
     ],
   },
   {
-    slug: 'china-vs-japan-travel',
-    title: 'Viagem China vs Japão: custos, visto, trens e roteiro',
-    headline: 'China vs Japão para viajantes',
-    answer:
-      'Escolha o Japão para uma primeira viagem tranquila pela Ásia Oriental, trens pontuais e um circuito compacto de 7–12 dias. Escolha a China pela escala monumental, menor custo diário e diversidade imensa — após configurar visto e pagamentos digitais antes do embarque.',
-    entityA: 'Viagem na China',
-    entityB: 'Viagem no Japão',
-    pillar: 'tourism',
-    updated: '2026-11-17',
-    rows: [
-      { label: 'Orçamento diário médio', a: 'US$45–120/dia', b: 'US$85–220/dia' },
-      { label: 'Rede ferroviária', a: 'Maior rede de alta velocidade; bilhete no passaporte', b: 'Shinkansen e cartões IC; sinalização em inglês' },
-      { label: 'Pagamentos e apps', a: 'Alipay / WeChat Pay com cartão internacional', b: 'Cartões, Suica/PASMO e dinheiro' },
-      { label: 'Visto', a: 'Visto L para maioria dos passaportes (ou isenções 15–30d)', b: 'eVisa / visto ou isenção conforme passaporte' },
-      { label: 'Duração ideal', a: '10–14 dias (2–3 regiões)', b: '7–12 dias (Tóquio–Quioto–Osaka)' },
-      { label: 'Barreira do idioma', a: 'Alta fora de grandes hotéis; app tradutor essencial', b: 'Moderada; estações bem sinalizadas em inglês' },
-    ],
-    verdict: {
-      winner: 'Japão pela praticidade; China pela escala e custo-benefício',
-      text: 'O Japão exige menos preparação digital e tem distâncias curtas. A China entrega o dobro de variedade geográfica por dólar quando Alipay/WeChat, eSIM e trens estão prontos.',
-    },
-    body: [
-      'O Japão se destaca pelo refinamento e pontualidade; a China impressiona pela escala monumental e contrastes entre capitais imperiais e paisagens cársticas.',
-      'Com cartões estrangeiros aceitos no Alipay e WeChat Pay e trens-bala ligando Pequim, Xi’an, Chengdu, Guilin e Xangai, viajar pela China ficou muito mais acessível com preparo prévio.',
-    ],
-    faqs: [
-      {
-        question: 'Qual país é mais barato para visitar: China ou Japão?',
-        answer: 'A China costuma ser 35–45% mais econômica em hotéis, trens de alta velocidade e alimentação diária em comparação a Tóquio e Quioto.',
-      },
-      {
-        question: 'É possível combinar China e Japão na mesma viagem?',
-        answer: 'Sim — voos de Xangai ou Pequim para Tóquio ou Osaka levam 2,5–3,5 horas, tornando viável um roteiro de 14 dias pelos dois países.',
-      },
-    ],
-  },
-  {
     slug: 'lcl-vs-fcl-china-shipping',
     title: 'Frete marítimo LCL vs FCL da China: ponto de equilíbrio e custos',
     headline: 'LCL vs FCL da China',
@@ -2419,43 +2123,6 @@ const COMPARISONS_HI: Comparison[] = [
       {
         question: 'क्या Type B के लिए प्री-एडमिशन पत्र ज़रूरी है?',
         answer: 'लगभग सभी प्रतिस्पर्धी विश्वविद्यालयों में हाँ — सुपरवाइज़र की स्वीकृति और प्री-एडमिशन नोटिस चयन की संभावना काफ़ी बढ़ाते हैं।',
-      },
-    ],
-  },
-  {
-    slug: 'china-vs-japan-travel',
-    title: 'चीन बनाम जापान यात्रा: बजट, वीज़ा, रेल और रूट तुलना',
-    headline: 'यात्रियों के लिए चीन बनाम जापान',
-    answer:
-      'पहली बार आसान पूर्वी एशिया यात्रा, सटीक रेल नेटवर्क और 7–12 दिन के कॉम्पैक्ट सांस्कृतिक रूट के लिए जापान चुनें। विशाल पैमाने, कम दैनिक खर्च और प्राचीन से आधुनिक के गहरे संगम के लिए चीन चुनें — बस वीज़ा और भुगतान ऐप पहले से सेट रखें।',
-    entityA: 'चीन यात्रा',
-    entityB: 'जापान यात्रा',
-    pillar: 'tourism',
-    updated: '2026-11-17',
-    rows: [
-      { label: 'औसत दैनिक बजट', a: 'US$45–120/दिन', b: 'US$85–220/दिन' },
-      { label: 'रेल नेटवर्क', a: 'विश्व का सबसे बड़ा HSR नेटवर्क; पासपोर्ट ई-टिकट', b: 'शिंकानसेन व IC कार्ड; स्पष्ट अंग्रेज़ी संकेत' },
-      { label: 'भुगतान व ऐप', a: 'विदेशी कार्ड से जुड़े Alipay / WeChat Pay', b: 'क्रेडिट कार्ड, Suica/PASMO व नक़दी' },
-      { label: 'वीज़ा', a: 'अधिकांश पासपोर्ट हेतु L वीज़ा (या 15–30 दिन छूट)', b: 'eVisa / स्टिकर वीज़ा या पासपोर्ट अनुसार छूट' },
-      { label: 'आदर्श अवधि', a: '10–14 दिन (2–3 क्षेत्र)', b: '7–12 दिन (टोक्यो–क्योटो–ओसाका)' },
-      { label: 'भाषा बाधा', a: 'बड़े होटलों के बाहर अधिक; अनुवाद ऐप ज़रूरी', b: 'मध्यम; स्टेशनों पर अंग्रेज़ी संकेत सुलभ' },
-    ],
-    verdict: {
-      winner: 'सुगमता के लिए जापान; पैमाने व मूल्य के लिए चीन',
-      text: 'कम डिजिटल तैयारी और छोटे सफ़र के लिए जापान बेहतर है। पहले से Alipay/WeChat, eSIM और ट्रेन टिकट तैयार हों तो चीन प्रति डॉलर दोगुनी विविधता देता है।',
-    },
-    body: [
-      'जापान अपनी सटीकता और पैदल घूमने योग्य मोहल्लों के लिए जाना जाता है, जबकि चीन अपने विशाल पैमाने और क्षेत्रीय विविधता से प्रभावित करता है।',
-      'अब Alipay और WeChat Pay में विदेशी कार्ड जुड़ने और बीजिंग, शीआन, चेंगदू, गुइलिन व शंघाई के बीच हाई-स्पीड रेल चलने से चीन यात्रा पहले से कहीं अधिक सहज हो गई है।',
-    ],
-    faqs: [
-      {
-        question: 'घूमने के लिए कौन-सा देश सस्ता है: चीन या जापान?',
-        answer: 'टोक्यो और क्योटो की तुलना में चीन में होटल, हाई-स्पीड रेल और दैनिक भोजन आमतौर पर 35–45% सस्ता पड़ता है।',
-      },
-      {
-        question: 'क्या एक ही ट्रिप में चीन और जापान दोनों घूम सकते हैं?',
-        answer: 'हाँ — शंघाई या बीजिंग से टोक्यो या ओसाका की उड़ान 2.5–3.5 घंटे की है, जिससे 14 दिन का दो-देशीय कार्यक्रम आसानी से बन जाता है।',
       },
     ],
   },
