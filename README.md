@@ -18,7 +18,6 @@ npm run build     # production build → dist/
 npm run preview   # serve dist/ locally
 npm run check     # astro check — must stay at 0 errors (also a deploy gate)
 node scripts/validate-site.mjs   # QA gate: titles, canonicals, JSON-LD, hreflang, links, sitemap
-npm run globe:build     # regenerate src/data/globe.generated.json (hero globe)
 npm run icons:generate  # regenerate favicons / PWA icons from public/favicon.svg
 npm run images:generate # regenerate imagery via Agnes AI (scripts/images.config.json)
 npm run images:process  # optimise raw PNGs → src/assets/images + public/og
@@ -91,9 +90,7 @@ class/token contract** for page templates: prefer the semantic vocabulary (`.wra
   `src/styles/tools.css` for the tools pages), never in `global.css`.
 - **Light only** — there is no dark theme and no `[data-theme]` toggle.
 - **Type**: self-hosted PP Mori (`--font-mori`), with Arial metric fallbacks; no other webfonts.
-- **Homepage experience** (vanilla TS + CSS, no GSAP): loader → split covers → pinned journey
-  with a dotted globe, an underlined "where do you live?" input, and a paper-plane path. All
-  `prefers-reduced-motion`-gated.
+- **Homepage experience**: the route-planner hero (`src/components/RoutePlanner.astro`, vanilla TS; origin → purpose → details → WhatsApp hand-off), shared with the three desk heroes. Motion is `prefers-reduced-motion`-gated.
 
 ## Tools
 

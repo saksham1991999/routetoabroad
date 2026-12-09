@@ -10,7 +10,6 @@ npm run build      # Production build → dist/ (631 static pages)
 npm run preview    # Serve dist/ locally
 npm run check      # astro check — must report 0 errors (deploy gate; enforces i18n key parity)
 node scripts/validate-site.mjs   # QA gate: titles, canonicals, JSON-LD, hreflang, links, sitemap
-npm run globe:build      # rebuild src/data/globe.generated.json
 npm run icons:generate   # rebuild favicons / PWA icons
 npm run images:generate  # regenerate imagery via Agnes AI (scripts/images.config.json)
 npm run images:process   # optimise raw PNGs → src/assets/images + public/og
@@ -38,7 +37,7 @@ blocks. The design is light-only and uses self-hosted PP Mori.
 
 ### Content
 - Content collections (schemas in `src/content.config.ts`): `blog`, `guides`, `universities`,
-  `cities`, `countries` under `src/content/`.
+  `cities`, `countries` (currently empty; routes retired) under `src/content/`.
 - Structured data (non-collection): `src/data/` — `faqs.ts` (single source for FAQ pages AND
   FAQPage JSON-LD), `glossary.ts`, `testimonials.ts`, `authors.ts`, `comparisons.ts`.
 - Company facts (NAP, phones, socials, claims) live in `src/lib/site.ts` — edit there, never
@@ -51,8 +50,8 @@ blocks. The design is light-only and uses self-hosted PP Mori.
   namespaced file such as `src/styles/tools.css`) — never in `global.css`.
 - **Light only**: no dark theme, no `[data-theme]` toggle.
 - Type: self-hosted PP Mori (`--font-mori`) with Arial metric fallbacks; no other webfonts.
-- Homepage loader/globe/journey animations live in `src/pages/index.astro` +
-  `src/layouts/BaseLayout.astro` and are all `prefers-reduced-motion`-gated.
+- Homepage hero is the 4-step route planner (`src/components/RoutePlanner.astro`, vanilla TS), also
+  used in the three desk heroes; reveal animations are `prefers-reduced-motion`-gated.
 
 ### Forms & chatbot
 - Forms POST via `fetch` to Formspree (endpoint constant `FORMSPREE_ENDPOINT` in
