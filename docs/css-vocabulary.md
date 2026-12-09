@@ -16,6 +16,31 @@ Class names come in two families:
 All colours, radii, type sizes and spacing come from tokens in
 `src/styles/tokens.css`; never hardcode a hex value in a page.
 
+## Token quick reference
+
+New tokens (prefer these):
+
+- Surfaces: `--color-paper`, `--color-paper-2`, `--color-card`, `--color-white`.
+- Ink: `--color-ink`, `--color-ink-2`, `--color-ink-3`.
+- Accent: `--color-blue`, `--color-blue-deep`, `--color-sky`, `--color-stone`, `--color-line`.
+- Status: `--color-ok-surface/ink`, `--color-info-surface`, `--color-err-surface/ink`,
+  `--color-warn-surface/ink`.
+- Type: `--font-sans`, `--font-sans-semibold`, `--font-mori`, `--font-mori-semibold`,
+  `--font-mono`, `--font-locale` (set inline per locale by `BaseLayout`).
+- Layout: `--container` (1280px), `--gutter`, `--section-pad`, `--header-h`, `--spacing`.
+- Shape/motion: `--radius-card`, `--radius-pill`, `--shadow-card`, `--shadow-btn-primary`,
+  `--ease-out-soft`.
+
+Compat aliases (declared in a block marked **COMPAT ALIASES** in `tokens.css`):
+`--paper`, `--paper-raised`, `--paper-sunken`, `--ink`, `--ink-soft`, `--ink-label`,
+`--ink-faint`, `--line`, `--line-strong`, `--accent*`, `--on-accent`, `--ok`, `--warn`,
+`--err`, `--font-body`, `--step-*`, `--radius-s/m/l`, `--section`, `--ease-out`,
+`--dur-slow`, `--dur-med`, `--pillar`, `--edu`, `--tourism`, `--trade`, `--gold`.
+Do not add new uses of these; migrate to the new names, then the aliases can be deleted.
+
+The base `<h1>` is intentionally identical to `.h-display`, and `h2–h4` use the
+semibold Mori family at weight 600 with -0.02em tracking.
+
 ---
 
 ## Layout
@@ -72,7 +97,29 @@ All colours, radii, type sizes and spacing come from tokens in
 | `.card-pad` | *compat* responsive card padding. | `<div class="card card-pad">…</div>` |
 | `.pill` | *compat* outlined pill/tag. | `<span class="pill">Beijing</span>` |
 | `.chip` | *compat* filter chip. | `<span class="chip">Education</span>` |
-| `.icon-chip` | Circular sky chip holding a blue icon (`.icon-chip--sm/md/lg` = 40/44/48px). | `<span class="icon-chip icon-chip--md"><svg/></span>` |
+| `.icon-chip` | Circular sky chip holding a blue icon (`.icon-chip--sm/md/lg` = 40/44/64px). | `<span class="icon-chip icon-chip--md"><svg/></span>` |
+| `.badge` | Solid blue pill for counts/step numbers (`.badge--soft`, `.badge--quiet` variants). | `<span class="badge">01</span>` |
+
+## Stats
+
+| Class | Purpose | Markup |
+|---|---|---|
+| `.stats` | Stat grid: 2 columns, 3 at ≥768px, wider gaps at ≥1024px. | `<dl class="stats">…</dl>` |
+| `.stat` | One stat: top hairline rule, padding. | `<div class="stat">…</div>` |
+| `.stat-value` | Big semibold tabular number, `clamp(2.75rem, …, 4.5rem)`, tracking -.04em. | `<dd><span class="stat-value">40+</span>…</dd>` |
+| `.stat-label` | Small caption under the number (max 26ch, `ink-2`). | `<span class="stat-label">universities</span>` |
+
+```html
+<dl class="stats">
+  <div class="stat">
+    <dt class="sr-only">Universities</dt>
+    <dd>
+      <span class="stat-value">40+</span>
+      <span class="stat-label">universities across China</span>
+    </dd>
+  </div>
+</dl>
+```
 
 ## FAQ / accordion
 

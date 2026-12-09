@@ -60,6 +60,17 @@ const isRtl = LOCALE_META[pageLocale].dir === 'rtl';
 /** Chrome strings for this page's locale (en pages keep their inline copy). */
 const ui = uiFor(pageLocale);
 
+/** Locale script faces layered ahead of PP Mori (see specs/i18n.md §6).
+ * Latin-script locales keep Mori; CJK/Arabic/Devanagari fall through to a
+ * system face that actually has the glyphs. */
+const LOCALE_FONT: Partial<Record<Locale, string>> = {
+  zh: 'Noto Sans SC',
+  ar: 'IBM Plex Sans Arabic',
+  ja: 'Noto Sans JP',
+  hi: 'Noto Sans Devanagari',
+};
+const localeFont = LOCALE_FONT[pageLocale];
+
 /** Homepage gets the loader, HUD and tone-switching chrome. Locale homepages
  * (/, /zh, /fr, /ar, /es, /de, /ja, /pt, /hi) count as home too — the
  * loader/HUD live here. */
@@ -71,6 +82,7 @@ const isHome = ['', '/'].includes(stripLocalePrefix(Astro.url.pathname) || '/');
   lang={pageLocale}
   dir={isRtl ? 'rtl' : 'ltr'}
   class="no-js"
+  style={localeFont ? `--font-locale: '${localeFont}'` : undefined}
   data-form-success={ui.form.success}
   data-form-fail={ui.form.fail}
   data-form-network={ui.form.network}
@@ -86,8 +98,22 @@ const isHome = ['', '/'].includes(stripLocalePrefix(Astro.url.pathname) || '/');
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="alternate" type="application/rss+xml" title="RouteToAbroad Insights" href="/rss.xml" />
     <meta name="generator" content={Astro.generator} />
-    <meta name="theme-color" content="#F4F2EC" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0B1533" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#F4F2EC" />
+    {/* PP Mori: preload both faces to avoid a flash of the metric fallback. */}
+    <link
+      rel="preload"
+      href="/fonts/9226e62f1732d4d8-s.p.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/c5023360300d1ca9-s.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
 
     <Seo {title} {description} {path} {image} {type} {noindex} {crumbs} {publishedTime} {modifiedTime} {jsonLd} locale={pageLocale}>
       {Astro.slots.has('head-extra') && <slot name="head-extra" />}
@@ -100,24 +126,7 @@ const isHome = ['', '/'].includes(stripLocalePrefix(Astro.url.pathname) || '/');
     {isRtl && <style is:inline set:html={rtlCss} />}
 
     <script is:inline>
-      // Pre-paint theme to avoid flash-of-wrong-theme. Resolves stored
-      // choice → system preference, then syncs the browser UI color to the
-      // RESOLVED theme (the media-query metas below only reflect the system,
-      // which disagrees when the user has explicitly picked the other side).
-      (function () {
-        try {
-          var stored = localStorage.getItem('rta-theme');
-          var theme = stored || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-          document.documentElement.setAttribute('data-theme', theme);
-          document
-            .querySelectorAll('meta[name="theme-color"]')
-            .forEach(function (m) { m.remove(); });
-          var meta = document.createElement('meta');
-          meta.name = 'theme-color';
-          meta.content = theme === 'dark' ? '#0B1533' : '#F4F2EC';
-          document.head.appendChild(meta);
-        } catch (e) {}
-      })();
+      // The site is light-only; just drop the no-js guard before first paint.
       document.documentElement.classList.remove('no-js');
     </script>
 
@@ -141,7 +150,7 @@ const isHome = ['', '/'].includes(stripLocalePrefix(Astro.url.pathname) || '/');
       <div class="scroll-progress" aria-hidden="true"><span></span></div>
     )}
   </head>
-  <body data-chrome={isHome ? 'home' : 'inner'} data-tone="light">
+  <body data-chrome={isHome ? 'home' : 'inner'}>
     <a class="skip-link" href="#main">{ui.skipLink}</a>
     <Header locale={pageLocale} hideSwitcher={hideSwitcher} />
     <main id="main">
@@ -248,23 +257,6 @@ const isHome = ['', '/'].includes(stripLocalePrefix(Astro.url.pathname) || '/');
     <script>
       // Single source of truth for the Formspree endpoint (src/lib/site.ts).
       import { FORMSPREE_ENDPOINT as FORMSPREE } from '../lib/site';
-
-      // ---- Theme toggle (syncs the browser UI color too) ----
-      document.getElementById('theme-toggle')?.addEventListener('click', () => {
-        const root = document.documentElement;
-        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-        root.setAttribute('data-theme', next);
-        document
-          .querySelectorAll('meta[name="theme-color"]')
-          .forEach((m) => m.remove());
-        const meta = document.createElement('meta');
-        meta.name = 'theme-color';
-        meta.content = next === 'dark' ? '#0B1533' : '#F4F2EC';
-        document.head.appendChild(meta);
-        try {
-          localStorage.setItem('rta-theme', next);
-        } catch {}
-      });
 
       // ---- Homepage loader: masked word timeline, then covers split ----
       // Suppression lives here (the old body guard script is gone): repeat
@@ -488,47 +480,18 @@ const isHome = ['', '/'].includes(stripLocalePrefix(Astro.url.pathname) || '/');
         counters.forEach((el) => io2.observe(el));
       }
 
-      // ---- Scroll chrome: HUD percent, floating CTA tab, tone switching ----
+      // ---- Scroll chrome: HUD percent + floating CTA tab ----
+      // The new design is light-only, so the old per-section tone switching is
+      // gone; the chrome keeps its single light treatment everywhere.
       const hud = document.querySelector<HTMLElement>('.rta-hud');
       const hudPercent = document.querySelector<HTMLElement>('[data-scroll-percent]');
       const ctaTab = document.getElementById('rta-tab');
-      // Exclude <body>: it carries a default data-tone and always intersects
-      // the probe, which previously pinned the chrome to "light" forever.
-      const toneSections = Array.from(
-        document.querySelectorAll<HTMLElement>('[data-tone]')
-      ).filter((el) => el !== document.body);
 
       const writePercent = () => {
         if (!hudPercent) return;
         const max = document.documentElement.scrollHeight - window.innerHeight;
         const p = max > 0 ? Math.min(Math.max(window.scrollY / max, 0), 1) : 0;
         hudPercent.textContent = `${Math.round(p * 100)}%`;
-      };
-
-      let toneQueued = false;
-      const sampleTone = (probe: number) => {
-        let next = 'light';
-        for (const section of toneSections) {
-          const rect = section.getBoundingClientRect();
-          if (rect.top <= probe && rect.bottom >= probe) {
-            return section.dataset.tone || 'light';
-          }
-          // Below every tone region (e.g. inside the footer): keep the last tone.
-          if (rect.top > probe) break;
-          next = section.dataset.tone || next;
-        }
-        return next;
-      };
-      const updateTone = () => {
-        toneQueued = false;
-        // Sample behind the fixed header and behind the bottom HUD separately
-        // so dark-band boundaries don't desync the bottom HUD contrast.
-        const headTone = sampleTone(40);
-        if (document.body.dataset.tone !== headTone) document.body.dataset.tone = headTone;
-        if (hud) {
-          const hudTone = sampleTone(window.innerHeight - 28);
-          if (hud.dataset.tone !== hudTone) hud.dataset.tone = hudTone;
-        }
       };
 
       const onScrollChrome = () => {
@@ -541,13 +504,9 @@ const isHome = ['', '/'].includes(stripLocalePrefix(Astro.url.pathname) || '/');
             document.documentElement.scrollHeight - 120;
           hud.classList.toggle('is-hidden', nearBottom);
         }
-        if (toneSections.length && !toneQueued) {
-          toneQueued = true;
-          requestAnimationFrame(updateTone);
-        }
       };
 
-      if (hudPercent || ctaTab || toneSections.length) {
+      if (hudPercent || ctaTab || hud) {
         window.addEventListener('scroll', onScrollChrome, { passive: true });
         window.addEventListener('resize', onScrollChrome, { passive: true });
         onScrollChrome();
@@ -750,10 +709,6 @@ const isHome = ['', '/'].includes(stripLocalePrefix(Astro.url.pathname) || '/');
     opacity: 0;
   }
 
-  :global(html[data-theme='dark']) .rta-loader-mark {
-    color: #ffffff;
-  }
-
   .rta-loader-mark.is-ready {
     opacity: 1;
   }
@@ -823,10 +778,6 @@ const isHome = ['', '/'].includes(stripLocalePrefix(Astro.url.pathname) || '/');
     transition: color 0.3s ease, opacity 0.4s ease, transform 0.4s var(--ease-out);
   }
 
-  .rta-hud[data-tone='dark'] {
-    color: #F4F2EC;
-  }
-
   .no-js .rta-hud {
     color: #ffffff;
     mix-blend-mode: difference;
@@ -892,17 +843,8 @@ const isHome = ['', '/'].includes(stripLocalePrefix(Astro.url.pathname) || '/');
     transition: transform 0.5s var(--ease-out), visibility 0.5s, background-color 0.2s;
   }
 
-  html[data-theme='dark'] .rta-tab {
-    background: var(--accent-strong);
-    color: var(--on-accent);
-  }
-
   .rta-tab:hover {
     background: var(--accent-btn-hover);
-  }
-
-  html[data-theme='dark'] .rta-tab:hover {
-    background: var(--accent);
   }
 
   .rta-tab.is-in {
