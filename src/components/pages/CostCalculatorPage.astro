@@ -473,7 +473,7 @@ const inc = COST_INCLUDED[locale];
       result.innerHTML = `
         <div class="cost-headline">
           <p class="cost-total num">
-            <span class="visually-hidden">${fmt(totalLo)} – ${fmt(totalHi)}</span>
+            <span class="sr-only">${fmt(totalLo)} – ${fmt(totalHi)}</span>
             <span aria-hidden="true" data-count>${fmt(0)}</span>
           </p>
           <p class="cost-total-label">${T.totalLabel.replace('{years}', yearsLabel(years))}</p>
@@ -492,7 +492,7 @@ const inc = COST_INCLUDED[locale];
         </p>
         <div class="cost-actions">
           <a class="btn btn-primary" href="${localizeHref('/tools/scholarship-eligibility')}">${T.ctaScholarship}</a>
-          <a class="btn btn-outline" href="${localizeHref('/study-in-china#apply')}">${T.ctaFees}</a>
+          <a class="btn btn-soft" href="${localizeHref('/study-in-china#apply')}">${T.ctaFees}</a>
           <button type="button" class="btn btn-ghost" data-share>${T.copyLink}</button>
         </div>
       `;

@@ -581,7 +581,7 @@ const t = TRADE_COST_STRINGS[locale];
       result.innerHTML = `
         <div class="cost-headline">
           <p class="cost-total num">
-            <span class="visually-hidden">${fmt(totalLo)} – ${fmt(totalHi)}</span>
+            <span class="sr-only">${fmt(totalLo)} – ${fmt(totalHi)}</span>
             <span aria-hidden="true" data-count>${fmt(0)}</span>
           </p>
           <p class="cost-total-label">${label}</p>
@@ -604,7 +604,7 @@ const t = TRADE_COST_STRINGS[locale];
         <p class="cost-note">${T.note}</p>
         <div class="cost-actions">
           <a class="btn btn-primary" href="${localizeHref('/china-sourcing#enquire')}">${T.ctaQuote}</a>
-          <a class="btn btn-outline" href="${localizeHref('/china-sourcing#catalog')}">${T.ctaCatalog}</a>
+          <a class="btn btn-soft" href="${localizeHref('/china-sourcing#catalog')}">${T.ctaCatalog}</a>
           <button type="button" class="btn btn-ghost" data-share>${T.copyLink}</button>
         </div>
       `;

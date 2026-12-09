@@ -3,8 +3,7 @@
    Base styles and the shared class vocabulary. Page-specific styles live in
    the scoped <style> blocks of their components. Plain CSS, light-only.
 
-   Vocabulary is documented in docs/css-vocabulary.md. Classes marked
-   "compat" are older names kept alive for un-migrated pages.
+   Vocabulary is documented in docs/css-vocabulary.md.
    ========================================================================== */
 
 /* ---------- Reset ---------- */
@@ -175,22 +174,14 @@ p {
 }
 
 /* ---------- Layout ---------- */
-.wrap,
-.container {
+.wrap {
   width: 100%;
   max-width: var(--container);
   margin-inline: auto;
   padding-inline: var(--gutter);
 }
 
-.container-wide {
-  width: 100%;
-  max-width: var(--container-wide);
-  margin-inline: auto;
-  padding-inline: var(--gutter);
-}
-
-.container-text {
+.reading-column {
   width: min(var(--container-text), 100% - var(--gutter) * 2);
   margin-inline: auto;
 }
@@ -199,7 +190,7 @@ p {
   padding-block: var(--section-pad);
 }
 
-.section-sunken {
+.section-alt {
   background: var(--color-paper-2);
 }
 
@@ -293,7 +284,7 @@ p {
   font-variant-numeric: tabular-nums;
 }
 
-/* Section header pattern (compat with existing page templates). */
+/* Section header pattern. */
 .section-head {
   max-width: 44rem;
   margin-bottom: clamp(2.5rem, 5vw, 4rem);
@@ -332,15 +323,6 @@ p {
   font-size: 0.68rem;
   letter-spacing: 0.08em;
   color: var(--color-ink-3);
-}
-
-.section-head .lede {
-  margin-top: 1.1rem;
-  color: var(--color-ink-2);
-  font-size: clamp(0.9375rem, 0.9rem + 0.2vw, 1.0625rem);
-  line-height: 1.6;
-  max-width: 44ch;
-  text-wrap: pretty;
 }
 
 .section-head--center {
@@ -411,24 +393,15 @@ p {
   box-shadow: inset 0 0 0 1.5px var(--color-ink);
 }
 
-/* compat variants */
-.btn-outline {
+/* Button variants */
+.btn-soft {
   background: transparent;
   color: var(--color-ink);
   box-shadow: inset 0 0 0 1px var(--color-stone);
 }
 
-.btn-outline:hover {
+.btn-soft:hover {
   box-shadow: inset 0 0 0 1.5px var(--color-ink);
-}
-
-.btn-light {
-  background: var(--color-paper);
-  color: var(--color-ink);
-}
-
-.btn-light:hover {
-  background: var(--color-white);
 }
 
 .btn-lg {
@@ -488,7 +461,7 @@ p {
   animation: btn-spin 0.7s linear infinite;
 }
 
-.btn-outline.is-loading::before,
+.btn-soft.is-loading::before,
 .btn-quiet.is-loading::before {
   border-color: color-mix(in srgb, var(--color-ink) 25%, transparent);
   border-top-color: var(--color-ink);
@@ -518,7 +491,7 @@ p {
   text-decoration-thickness: 2.5px;
 }
 
-.arrow-link {
+.link-arrow {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
@@ -527,12 +500,12 @@ p {
   text-decoration: none;
 }
 
-.arrow-link::after {
+.link-arrow::after {
   content: '\2192';
   transition: transform 0.25s var(--ease-out-soft);
 }
 
-.arrow-link:hover::after {
+.link-arrow:hover::after {
   transform: translateX(4px);
 }
 
@@ -543,25 +516,11 @@ p {
   box-shadow: var(--shadow-card);
 }
 
-.card-pad {
+.card--pad {
   padding: clamp(1.25rem, 3vw, 2rem);
 }
 
-.pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.3rem 0.8rem;
-  border-radius: var(--radius-pill);
-  border: 1px solid var(--color-stone);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  color: var(--color-ink-3);
-  background: transparent;
-}
-
-.chip {
+.tag {
   display: inline-block;
   padding: 0.38rem 0.85rem;
   border-radius: var(--radius-pill);
@@ -659,11 +618,6 @@ p {
   font-size: 0.75rem;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
-}
-
-.badge--soft {
-  background: color-mix(in srgb, var(--color-sky) 70%, transparent);
-  color: var(--color-blue);
 }
 
 .badge--quiet {
@@ -976,23 +930,20 @@ details.faq[open] summary .faq-icon:empty::after {
 }
 
 /* ---------- Breadcrumbs ---------- */
-.breadcrumb,
-.breadcrumbs {
+.breadcrumb {
   font-size: 14px;
   color: var(--color-ink-3);
 }
 
-.breadcrumb a:hover,
-.breadcrumbs a:hover {
+.breadcrumb a:hover {
   color: var(--color-ink);
 }
 
-.breadcrumb [aria-current='page'],
-.breadcrumbs [aria-current] {
+.breadcrumb [aria-current] {
   color: var(--color-ink);
 }
 
-.breadcrumbs ol {
+.breadcrumb ol {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
@@ -1000,7 +951,7 @@ details.faq[open] summary .faq-icon:empty::after {
   padding: 0;
 }
 
-.breadcrumbs li + li::before {
+.breadcrumb li + li::before {
   content: '/';
   margin-inline-end: 0.5rem;
   color: var(--color-stone);
@@ -1196,37 +1147,6 @@ table.compare td:first-of-type {
   flex: 1;
   background: var(--color-line);
 }
-
-/* ---------- Marquee (compat) ---------- */
-.marquee {
-  overflow: hidden;
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
-  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
-}
-
-.marquee-track {
-  display: flex;
-  gap: 3rem;
-  width: max-content;
-  animation: marquee 42s linear infinite;
-}
-
-.marquee:hover .marquee-track {
-  animation-play-state: paused;
-}
-
-@keyframes marquee {
-  to {
-    transform: translateX(-50%);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .marquee-track {
-    animation: none;
-  }
-}
-
 /* ---------- Scroll progress ---------- */
 .scroll-progress {
   position: fixed;
@@ -1283,7 +1203,6 @@ table.compare td:first-of-type {
   transform: translateX(22px);
 }
 
-[data-reveal].is-visible,
 [data-reveal].is-revealed {
   opacity: 1;
   transform: none;
@@ -1355,13 +1274,6 @@ table.compare td:first-of-type {
   }
 }
 
-/* Some page components still render their own .mobile-bar. The global bar in
-   BaseLayout is the single source; suppress the page-level duplicate so two
-   fixed bars never stack on top of each other. */
-body:has(.bottom-bar) .mobile-bar {
-  display: none;
-}
-
 /* ---------- Skip link ---------- */
 .skip-link {
   position: absolute;
@@ -1382,8 +1294,7 @@ body:has(.bottom-bar) .mobile-bar {
 }
 
 /* ---------- Accessibility helpers ---------- */
-.sr-only,
-.visually-hidden {
+.sr-only {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -1396,7 +1307,7 @@ body:has(.bottom-bar) .mobile-bar {
   border: 0;
 }
 
-/* ---------- Skeletons & loading primitives (compat) ---------- */
+/* ---------- Skeletons & loading primitives ---------- */
 .skeleton {
   position: relative;
   overflow: hidden;

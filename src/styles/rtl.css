@@ -69,7 +69,7 @@ html[dir='rtl'] .prose blockquote {
 }
 
 /* --- Breadcrumbs: the '/' separator must trail the start side. --- */
-html[dir='rtl'] .breadcrumbs li + li::before {
+html[dir='rtl'] .breadcrumb li + li::before {
   margin-right: 0;
   margin-left: 0.5rem;
 }
@@ -79,11 +79,11 @@ html[dir='rtl'] .rtl-arrow {
   transform: scaleX(-1);
 }
 
-html[dir='rtl'] .arrow-link::after {
+html[dir='rtl'] .link-arrow::after {
   content: '\2190';
 }
 
-html[dir='rtl'] .arrow-link:hover::after {
+html[dir='rtl'] .link-arrow:hover::after {
   transform: translateX(-4px);
 }
 

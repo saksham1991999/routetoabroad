@@ -148,7 +148,7 @@ const process = t.process.steps;
         lede={t.industries.lede}
       />
       <div class="industry-chips" data-reveal>
-        {industries.map((ind) => <span class="chip">{ind}</span>)}
+        {industries.map((ind) => <span class="tag">{ind}</span>)}
       </div>
 
       <div class="pay-strip" data-reveal>
@@ -174,7 +174,7 @@ const process = t.process.steps;
 
       <div class="catalog-controls" data-reveal>
         <div class="catalog-search-wrap">
-          <label for="catalog-search" class="visually-hidden">{t.catalog.searchLabel}</label>
+          <label for="catalog-search" class="sr-only">{t.catalog.searchLabel}</label>
           <input
             id="catalog-search"
             type="search"
@@ -249,7 +249,7 @@ const process = t.process.steps;
                 </div>
                 <a
                   href="#enquire"
-                  class="arrow-link sku-cta"
+                  class="link-arrow sku-cta"
                   aria-label={quoteAria}
                   data-prefill={quotePrefill}
                 >
@@ -353,7 +353,7 @@ const process = t.process.steps;
           ))}
         </ul>
       </div>
-      <div class="form-card card card-pad" data-reveal>
+      <div class="form-card card card--pad" data-reveal>
         <TradeForm locale={locale} />
       </div>
     </div>

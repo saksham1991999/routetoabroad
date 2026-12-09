@@ -43,11 +43,11 @@ const t = FIT_STRINGS[locale];
       </div>
     </section>
 
-    <h2 class="visually-hidden">{t.questionsH2}</h2>
+    <h2 class="sr-only">{t.questionsH2}</h2>
 
     <section class="section">
     <div class="wrap fit-wrap">
-      <div class="quiz card card-pad" id="quiz" data-i18n={JSON.stringify(t.script)}>
+      <div class="quiz card card--pad" id="quiz" data-i18n={JSON.stringify(t.script)}>
         <div class="quiz-progress num" id="quiz-progress" aria-hidden="true"></div>
 
         <!-- Step 1 -->
@@ -96,7 +96,7 @@ const t = FIT_STRINGS[locale];
         </fieldset>
 
         <div class="quiz-nav">
-          <button type="button" class="btn btn-outline btn-sm" id="quiz-back" hidden>{t.back}</button>
+          <button type="button" class="btn btn-soft btn-sm" id="quiz-back" hidden>{t.back}</button>
           <p class="quiz-hint">{t.hint}</p>
         </div>
 
@@ -431,7 +431,7 @@ const t = FIT_STRINGS[locale];
       <p class="verdict-text">${body}</p>
       <div class="verdict-next">
         <a class="btn btn-primary" href="${primary.href}">${primary.label}</a>
-        <a class="btn btn-outline" href="${secondary.href}">${secondary.label}</a>
+        <a class="btn btn-soft" href="${secondary.href}">${secondary.label}</a>
         <button type="button" class="btn btn-ghost" data-restart>${T.restart}</button>
       </div>
     `;

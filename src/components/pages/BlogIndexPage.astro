@@ -50,7 +50,7 @@ const ui = uiFor(locale);
   </section>
 
   <section class="section" id="posts">
-    <div class="container">
+    <div class="wrap">
       <div class="filter-bar">
         <div class="filter-row" role="group" aria-label={t.filters.aria}>
           <button class="filter-pill active" data-filter="all" aria-pressed="true">{t.filters.all}</button>
@@ -59,7 +59,7 @@ const ui = uiFor(locale);
           <button class="filter-pill" data-filter="trade" aria-pressed="false">{t.filters.categories.trade}</button>
         </div>
         <form class="blog-search" role="search" id="blog-search-form">
-          <label class="visually-hidden" for="blog-search">{t.search.label}</label>
+          <label class="sr-only" for="blog-search">{t.search.label}</label>
           <input type="search" id="blog-search" name="q" placeholder={t.search.placeholder} autocomplete="off" />
         </form>
         <p class="filter-count" aria-live="polite">
@@ -188,12 +188,12 @@ const ui = uiFor(locale);
     }
   }
 
-  .post-item.is-in {
+  .post-item.is-entering {
     animation: card-in 0.45s var(--ease-out-soft) both;
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .post-item.is-in {
+    .post-item.is-entering {
       animation: none;
     }
   }
@@ -244,13 +244,13 @@ const ui = uiFor(locale);
     items.forEach((item) => {
       const show = matches(item);
       item.classList.toggle('hidden', !show);
-      item.classList.remove('is-in');
+      item.classList.remove('is-entering');
       if (show) {
         visible++;
         if (animate && !reducedMotion) {
           // Re-trigger the entrance animation after the display flip.
           void item.offsetWidth;
-          item.classList.add('is-in');
+          item.classList.add('is-entering');
         }
       }
     });

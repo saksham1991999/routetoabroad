@@ -79,7 +79,7 @@ const relatedAll = [...related, ...relatedFallback];
     }),
   ]}
 >
-  <article class="container-text post">
+  <article class="reading-column post">
     <header class="post-head">
       <Breadcrumbs
         crumbs={[
@@ -123,22 +123,22 @@ const relatedAll = [...related, ...relatedFallback];
 
     <footer class="post-foot">
       <div class="tags">
-        {data.tags.map((tag) => <span class="chip">{tag}</span>)}
+        {data.tags.map((tag) => <span class="tag">{tag}</span>)}
       </div>
-      <div class="post-cta card card-pad">
+      <div class="post-cta card card--pad">
         <p class="eyebrow">{t.cta.eyebrow}</p>
         <p class="post-cta-text">{t.cta.text}</p>
         <div class="post-cta-btns">
           <a href={translatePath('/tools/fit-check', locale)} class="btn btn-primary btn-sm">{t.cta.primary}</a>
-          <a href={translatePath('/contact', locale)} class="btn btn-outline btn-sm">{t.cta.secondary}</a>
+          <a href={translatePath('/contact', locale)} class="btn btn-soft btn-sm">{t.cta.secondary}</a>
         </div>
       </div>
     </footer>
   </article>
 
   {relatedAll.length > 0 && (
-    <section class="section section-sunken related">
-      <div class="container">
+    <section class="section section-alt related">
+      <div class="wrap">
         <p class="divider-label">{t.related}</p>
         <div class="related-grid">
           {relatedAll.map((p) => (
