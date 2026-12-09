@@ -89,7 +89,7 @@ const corridor = SITE.offices.map((o) => ({
                 href={a.href}
                 class:list={[
                   'btn',
-                  a.variant === 'outline' ? 'btn-outline' : a.variant === 'ghost' ? 'btn-ghost' : 'btn-primary',
+                  a.variant === 'outline' ? 'btn-soft' : a.variant === 'ghost' ? 'btn-ghost' : 'btn-primary',
                 ]}
               >
                 {a.label}
@@ -224,15 +224,6 @@ const corridor = SITE.offices.map((o) => ({
   .page-hero h1 {
     margin-top: 1.15rem;
     max-width: 15ch;
-  }
-
-  .lede {
-    margin-top: 1.5rem;
-    max-width: 46ch;
-    font-size: clamp(1.0625rem, 1rem + 0.4vw, 1.1875rem);
-    line-height: 1.6;
-    color: var(--color-ink-3);
-    text-wrap: pretty;
   }
 
   .hero-actions {

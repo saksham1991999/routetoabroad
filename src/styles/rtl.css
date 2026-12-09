@@ -13,8 +13,6 @@ html[dir='rtl'] {
   /* Arabic renders poorly on the Mori/Arial stack; IBM Plex Sans Arabic is the
      new site's locale face, with system Arabic fallbacks behind it. */
   --font-locale: 'IBM Plex Sans Arabic', 'Noto Sans Arabic', 'Segoe UI', Tahoma, system-ui, sans-serif;
-  --font-body: var(--font-sans);
-  --font-body-semibold: var(--font-sans-semibold);
 }
 
 html[dir='rtl'] body {
@@ -71,7 +69,7 @@ html[dir='rtl'] .prose blockquote {
 }
 
 /* --- Breadcrumbs: the '/' separator must trail the start side. --- */
-html[dir='rtl'] .breadcrumbs li + li::before {
+html[dir='rtl'] .breadcrumb li + li::before {
   margin-right: 0;
   margin-left: 0.5rem;
 }
@@ -81,11 +79,11 @@ html[dir='rtl'] .rtl-arrow {
   transform: scaleX(-1);
 }
 
-html[dir='rtl'] .arrow-link::after {
+html[dir='rtl'] .link-arrow::after {
   content: '\2190';
 }
 
-html[dir='rtl'] .arrow-link:hover::after {
+html[dir='rtl'] .link-arrow:hover::after {
   transform: translateX(-4px);
 }
 
@@ -95,5 +93,5 @@ html[dir='rtl'] .c-arrow {
 
 /* --- Quick-answer block: flat corners follow the accent bar to the start. --- */
 html[dir='rtl'] .quick-answer {
-  border-radius: var(--radius-m) 0 0 var(--radius-m);
+  border-radius: 14px 0 0 14px;
 }

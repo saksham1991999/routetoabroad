@@ -1,7 +1,8 @@
 ---
 /**
- * Tourism pillar page — shared by all five locales (route shells under
- * src/pages/tourism/ and src/pages/<locale>/tourism/ pass `locale`). All
+ * China Travel pillar page — shared by all nine locales (route shells
+ * under src/pages/china-travel/ and src/pages/<locale>/china-travel/
+ * pass `locale`). All
  * copy comes from the per-locale dictionary in src/i18n/pages/china-travel.ts;
  * internal links are localized through translatePath and forms/CTA take the
  * locale prop.
@@ -117,7 +118,7 @@ const care = t.care.items;
         <p class="divider-label">{t.destinations.cityGuides}</p>
         <div class="city-chips">
           {cities.map((c) => (
-            <a href={translatePath(`/cities/${entrySlug(c)}`, locale)} class="chip">{c.data.name}</a>
+            <a href={translatePath(`/cities/${entrySlug(c)}`, locale)} class="tag">{c.data.name}</a>
           ))}
         </div>
       </div>
@@ -135,7 +136,7 @@ const care = t.care.items;
       />
       <div class="modes-grid">
         {modes.map((m, i) => (
-          <article class="mode-card card card-pad" data-reveal style={`--reveal-delay: ${i * 80}ms`}>
+          <article class="mode-card card card--pad" data-reveal style={`--reveal-delay: ${i * 80}ms`}>
             <h3>{m.name}</h3>
             <p>{m.text}</p>
             <ul>
@@ -179,14 +180,14 @@ const care = t.care.items;
           title={t.plan.title}
           lede={t.plan.lede}
         />
-        <div class="guarantee card card-pad">
+        <div class="guarantee card card--pad">
           <p class="kicker">{t.plan.promise.eyebrow}</p>
           <p>
             <strong>{t.plan.promise.strong}</strong> {t.plan.promise.rest}
           </p>
         </div>
       </div>
-      <div class="form-card card card-pad" data-reveal>
+      <div class="form-card card card--pad" data-reveal>
         <TourismForm locale={locale} />
       </div>
     </div>
@@ -302,11 +303,11 @@ const care = t.care.items;
     margin-top: 1rem;
   }
 
-  .city-chips .chip {
+  .city-chips .tag {
     text-decoration: none;
   }
 
-  .city-chips .chip:hover {
+  .city-chips .tag:hover {
     border-color: var(--color-blue);
     color: var(--color-blue);
   }

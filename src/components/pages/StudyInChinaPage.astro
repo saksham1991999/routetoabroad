@@ -1,7 +1,8 @@
 ---
 /**
- * Education pillar page — shared by all five locales (route shells under
- * src/pages/education/ and src/pages/<locale>/education/ pass `locale`). All
+ * Study in China pillar page — shared by all nine locales (route shells
+ * under src/pages/study-in-china/ and src/pages/<locale>/study-in-china/
+ * pass `locale`). All
  * copy comes from the per-locale dictionary in src/i18n/pages/study-in-china.ts;
  * internal links are localized through translatePath and forms/CTA take the
  * locale prop.
@@ -216,7 +217,7 @@ const process = t.process.steps;
           ))}
         </ul>
       </div>
-      <div class="form-card card card-pad" data-reveal>
+      <div class="form-card card card--pad" data-reveal>
         <EducationForm locale={locale} />
       </div>
     </div>

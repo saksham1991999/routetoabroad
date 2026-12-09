@@ -136,7 +136,7 @@ const t = SCHOLARSHIP_STRINGS[locale];
   }
 
   .band-title {
-    font-size: var(--step-3);
+    font-size: clamp(1.5rem, 1.3rem + 0.95vw, 2.1rem);
     font-weight: 500;
     letter-spacing: -0.02em;
     line-height: 1.15;
@@ -277,7 +277,7 @@ const t = SCHOLARSHIP_STRINGS[locale];
       <p class="band-body">${body}</p>
       <div class="band-actions">
         <a class="btn btn-primary" href="${localizeHref('/guides/csc-scholarship')}">${T.ctaGuide}</a>
-        <a class="btn btn-outline" href="${localizeHref('/study-in-china#apply')}">${T.ctaReview}</a>
+        <a class="btn btn-soft" href="${localizeHref('/study-in-china#apply')}">${T.ctaReview}</a>
       </div>
     `;
     result.scrollIntoView({ behavior: 'smooth', block: 'nearest' });

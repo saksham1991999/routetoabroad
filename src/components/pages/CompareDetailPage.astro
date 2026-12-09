@@ -32,7 +32,6 @@ const crumbs = [
   { name: c.headline, url },
 ];
 const lastUpdated = '2026-12-07';
-const tel = 'tel:+919633061109';
 const wa = (text: string) => `https://wa.me/919633061109?text=${encodeURIComponent(text)}`;
 const waHref = wa('Hello RouteToAbroad, I am comparing options and want a recommendation for my next step.');
 
@@ -216,8 +215,4 @@ const jsonLd = [
     </section>
   )}
 
-  <div class="mobile-bar">
-    <a class="btn btn-primary" href={waHref} rel="noopener" target="_blank">{p.stickyWhatsapp}</a>
-    <a class="btn btn-quiet" href={tel}>{p.stickyCall}</a>
-  </div>
 </BaseLayout>

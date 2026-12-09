@@ -253,6 +253,27 @@ for (const rel of htmlRels) {
     continue;
   }
 
+  // ---- stale IA / theme strings in real pages (redirect stubs excluded) ----
+  // The pillars were renamed to /study-in-china, /china-travel and
+  // /china-sourcing; no real page may still link to the retired paths.
+  for (const m of html.matchAll(/href=(?:"([^"]*)"|'([^']*)')/g)) {
+    const href = m[1] ?? m[2] ?? '';
+    const internal = href.startsWith('/') || href.startsWith(SITE);
+    if (!internal) continue;
+    if (/\/(?:[a-z]{2}\/)?(?:education|tourism|trade)(?:\/|[#?]|$)/.test(href)) {
+      errors.push(`${rel}: stale pillar link "${href}" (use /study-in-china, /china-travel or /china-sourcing)`);
+    }
+  }
+  // Japan framing was retired from the China-only business. "Japanese" (the
+  // language) is fine; the standalone country name is not.
+  if (localeOf(rel) === 'en' && /\bJapan\b/.test(html)) {
+    errors.push(`${rel}: stale "Japan" framing in an English page`);
+  }
+  // Light-only design: no dark-theme selector may survive (CSS is inlined).
+  if (/\[data-theme/.test(html)) {
+    errors.push(`${rel}: dark-theme selector [data-theme] left in the page`);
+  }
+
   // title
   const title = html.match(/<title[^>]*>([^<]*)<\/title>/)?.[1];
   if (!title) errors.push(`${rel}: missing <title>`);

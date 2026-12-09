@@ -105,13 +105,6 @@
       "prompt": "Li River near Guilin China, towering green karst mountains reflected in the calm river, a bamboo raft with a cormorant fisherman, morning mist between the peaks, serene classic Chinese landscape"
     },
     {
-      "name": "country-japan",
-      "ratio": "16:9",
-      "priority": 2,
-      "alt": "A pagoda and cherry blossoms in Kyoto, Japan",
-      "prompt": "Kyoto Japan in spring, five-story pagoda of To-ji temple framed by cherry blossom branches in full bloom, soft pink and warm light, quiet street, gentle haze"
-    },
-    {
       "name": "blog-mbbs",
       "ratio": "16:9",
       "priority": 3,

@@ -25,7 +25,7 @@ const pillarColor: Record<PillarKey, string> = {
   trade: 'var(--color-ink-3)',
 };
 
-/** Localized "Read" arrow-link label (chrome string). */
+/** Localized "Read" link-arrow label (chrome string). */
 const moreLabel = uiFor(locale).articleCard?.more ?? 'Read';
 ---
 
@@ -46,7 +46,7 @@ const moreLabel = uiFor(locale).articleCard?.more ?? 'Read';
       </p>
       <h3>{title}</h3>
       <p class="card-desc">{description}</p>
-      <span class="card-more arrow-link">{moreLabel}</span>
+      <span class="card-more link-arrow">{moreLabel}</span>
     </div>
   </a>
 </article>

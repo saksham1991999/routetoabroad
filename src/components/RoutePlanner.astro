@@ -191,6 +191,9 @@ const plannerData = {
 
     let state: State = { origin: cfg.originDefault, purpose: cfg.initialPurpose ?? undefined };
     let stepKey = 'origin';
+    // Only move focus into the step after the visitor interacts. Focusing the
+    // step heading on first paint would make the first Tab skip the skip link.
+    let hasInteracted = false;
     /** Desk heroes skip the purpose step until the visitor edits that chip. */
     let lockPurpose = Boolean(cfg.initialPurpose);
 
@@ -312,7 +315,9 @@ const plannerData = {
       stepHost.classList.remove('planner-step-in');
       void stepHost.offsetWidth;
       if (!reduced()) stepHost.classList.add('planner-step-in');
-      stepHost.querySelector<HTMLElement>('[data-plan-q]')?.focus({ preventScroll: true });
+      if (hasInteracted) {
+        stepHost.querySelector<HTMLElement>('[data-plan-q]')?.focus({ preventScroll: true });
+      }
       bindStep();
       updateMap();
     }
@@ -469,10 +474,12 @@ const plannerData = {
       });
       stepHost.querySelectorAll<HTMLElement>('[data-edit]').forEach((el) =>
         el.addEventListener('click', () => {
+          hasInteracted = true;
           if (el.dataset.edit === 'purpose') lockPurpose = false;
           go(el.dataset.edit!);
         }));
       stepHost.querySelector<HTMLElement>('[data-restart]')?.addEventListener('click', () => {
+        hasInteracted = true;
         state = { origin: state.origin ?? cfg.originDefault, purpose: cfg.initialPurpose ?? undefined };
         lockPurpose = Boolean(cfg.initialPurpose);
         card?.removeAttribute('data-started');
@@ -555,6 +562,7 @@ const plannerData = {
     }
 
     function pick(patch: Partial<State>): void {
+      hasInteracted = true;
       const prevPurpose = state.purpose;
       if (card && stepHost) {
         card.style.setProperty('--plan-step-min', `${stepHost.offsetHeight}px`);
@@ -622,6 +630,7 @@ const plannerData = {
     card?.addEventListener('click', (e) => {
       const back = (e.target as HTMLElement).closest('[data-back]');
       if (back) {
+        hasInteracted = true;
         const i = sequence.indexOf(stepKey);
         go(i > 0 ? sequence[i - 1] : 'origin');
       }

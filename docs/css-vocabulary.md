@@ -2,23 +2,14 @@
 
 The design foundation is plain CSS (no Tailwind). `src/styles/tokens.css` holds
 the custom properties; `src/styles/global.css` holds base styles and the class
-vocabulary below; `src/styles/rtl.css` holds Arabic-only overrides.
-
-Class names come in two families:
-
-- **Semantic classes** (`.wrap`, `.btn`, `.card`, `.faq`, `.h-section`, …) are the
-  vocabulary new page templates should use.
-- **Compat classes** (`.container`, `.btn-outline`, `.breadcrumbs`, `.chip`, …)
-  are the repo's older names. They keep rendering with the new tokens so pages
-  that have not been migrated yet still look right. They are marked *compat* and
-  may be removed once every page has moved to the semantic vocabulary.
+vocabulary below; `src/styles/rtl.css` holds Arabic-only overrides. Page-specific
+styles live in each page component's scoped `<style>` block (or a namespaced
+file such as `src/styles/tools.css`).
 
 All colours, radii, type sizes and spacing come from tokens in
 `src/styles/tokens.css`; never hardcode a hex value in a page.
 
 ## Token quick reference
-
-New tokens (prefer these):
 
 - Surfaces: `--color-paper`, `--color-paper-2`, `--color-card`, `--color-white`.
 - Ink: `--color-ink`, `--color-ink-2`, `--color-ink-3`.
@@ -31,13 +22,6 @@ New tokens (prefer these):
 - Shape/motion: `--radius-card`, `--radius-pill`, `--shadow-card`, `--shadow-btn-primary`,
   `--ease-out-soft`.
 
-Compat aliases (declared in a block marked **COMPAT ALIASES** in `tokens.css`):
-`--paper`, `--paper-raised`, `--paper-sunken`, `--ink`, `--ink-soft`, `--ink-label`,
-`--ink-faint`, `--line`, `--line-strong`, `--accent*`, `--on-accent`, `--ok`, `--warn`,
-`--err`, `--font-body`, `--step-*`, `--radius-s/m/l`, `--section`, `--ease-out`,
-`--dur-slow`, `--dur-med`, `--pillar`, `--edu`, `--tourism`, `--trade`, `--gold`.
-Do not add new uses of these; migrate to the new names, then the aliases can be deleted.
-
 The base `<h1>` is intentionally identical to `.h-display`, and `h2–h4` use the
 semibold Mori family at weight 600 with -0.02em tracking.
 
@@ -47,12 +31,10 @@ semibold Mori family at weight 600 with -0.02em tracking.
 
 | Class | Purpose | Markup |
 |---|---|---|
-| `.wrap` | Page container: `max-width:1280px`, centred, 20px inline gutter (16px <390px, 40px ≥768px). Same rule as `.container`. | `<div class="wrap">…</div>` |
-| `.container` | *compat* alias of `.wrap` (kept for existing pages). | `<div class="container">…</div>` |
-| `.container-wide` | *compat* wide container (now also 1280px). | `<div class="container-wide">…</div>` |
-| `.container-text` | *compat* narrow reading column (~65ch). | `<div class="container-text">…</div>` |
+| `.wrap` | Page container: `max-width:1280px`, centred, 20px inline gutter (16px <390px, 40px ≥768px). | `<div class="wrap">…</div>` |
+| `.reading-column` | Narrow reading column (~65ch) centred in the viewport. | `<article class="reading-column">…</article>` |
 | `.section` | Vertical section rhythm: 72px block padding, 112px ≥1024px. | `<section class="section">…</section>` |
-| `.section-sunken` | *compat* band on the alternate paper surface (`--paper-sunken` → `paper-2`). | `<section class="section section-sunken">…</section>` |
+| `.section-alt` | Band on the alternate paper surface (`--color-paper-2`). | `<section class="section section-alt">…</section>` |
 | `.stack` | Vertical flow with a uniform gap (`--stack-gap`, default 1rem). | `<div class="stack">…</div>` |
 
 ## Typography
@@ -68,7 +50,6 @@ semibold Mori family at weight 600 with -0.02em tracking.
 | `.caption` | Small meta text, 14px, `ink-3`. | `<p class="caption">…</p>` |
 | `.micro` | Smallest label text, 13px, `ink-3`. | `<span class="micro">…</span>` |
 | `.num` / `.tnum` | Tabular numerals for stats, counters and step indices. | `<span class="tnum">01</span>` |
-| `.lede` | *compat* alias of `.lead` used inside `.section-head`. | `<p class="lede">…</p>` |
 | `.section-head` | Header block for a section (max 44rem, bottom margin). Optional `.section-head--center`. | `<div class="section-head"><p class="eyebrow">…</p><h2>…</h2></div>` |
 | `.sh-rail`, `.sh-rail-right`, `.sh-index`, `.sh-center-index` | Instrument rail / index bits inside `.section-head`. | `<div class="sh-rail"><span class="sh-index">03</span></div>` |
 
@@ -76,29 +57,27 @@ semibold Mori family at weight 600 with -0.02em tracking.
 
 | Class | Purpose | Markup |
 |---|---|---|
-| `.btn` | Pill button base: 52px min-height, 24px inline padding, 1rem 600. | `<a class="btn btn-primary">…</a>` |
+| `.btn` | Pill button base: 52px min-height (44px <40rem), 24px inline padding, 1rem 600. | `<a class="btn btn-primary">…</a>` |
 | `.btn-primary` | Solid blue button, white label, soft inset highlight + blue glow. Hover `blue-deep`. | `<a class="btn btn-primary">Plan my route</a>` |
 | `.btn-ghost` | Transparent with a 1.5px ink ring; inverts to ink fill on hover. | `<a class="btn btn-ghost">…</a>` |
 | `.btn-quiet` | Card-coloured button with a hairline ring; ring thickens on hover. | `<a class="btn btn-quiet">WhatsApp this desk</a>` |
-| `.btn-outline` | *compat* hairline outline button (maps to the ghost look). | `<a class="btn btn-outline">…</a>` |
-| `.btn-light` | *compat* paper-on-ink button kept for dark legacy bands. | `<a class="btn btn-light">…</a>` |
+| `.btn-soft` | Transparent button with a 1px stone hairline ring; ring thickens to ink on hover. | `<a class="btn btn-soft">…</a>` |
 | `.btn-lg` / `.btn-sm` | Size modifiers. | `<a class="btn btn-primary btn-lg">…</a>` |
 | `.btn.is-loading` | Submit state: label hidden, spinner shown, width preserved. | `<button class="btn btn-primary is-loading">…</button>` |
 | `.arrow` | Arrow icon inside a button; slides 3px on hover, flies out with `.is-flying`. | `<svg class="arrow">…</svg>` |
 | `.rtl-arrow` | Mirrors a directional icon under `dir="rtl"`. | `<svg class="rtl-arrow">…</svg>` |
 | `.link` | Inline blue link with underline; underline thickens on hover. | `<a class="link">…</a>` |
-| `.arrow-link` | *compat* inline link with a trailing arrow. | `<a class="arrow-link">…</a>` |
+| `.link-arrow` | Inline blue link with a trailing arrow that nudges on hover. | `<a class="link-arrow">…</a>` |
 
 ## Cards, chips & badges
 
 | Class | Purpose | Markup |
 |---|---|---|
-| `.card` | Surface: `card` background, 20px radius, hairline ring + soft shadow. | `<article class="card p-6">…</article>` |
-| `.card-pad` | *compat* responsive card padding. | `<div class="card card-pad">…</div>` |
-| `.pill` | *compat* outlined pill/tag. | `<span class="pill">Beijing</span>` |
-| `.chip` | *compat* filter chip. | `<span class="chip">Education</span>` |
+| `.card` | Surface: `card` background, 20px radius, hairline ring + soft shadow. | `<article class="card">…</article>` |
+| `.card--pad` | Responsive card padding (`clamp(1.25rem, 3vw, 2rem)`). | `<div class="card card--pad">…</div>` |
+| `.tag` | Outlined pill/tag (cities, industries, post tags). | `<span class="tag">Beijing</span>` |
 | `.icon-chip` | Circular sky chip holding a blue icon (`.icon-chip--sm/md/lg` = 40/44/64px). | `<span class="icon-chip icon-chip--md"><svg/></span>` |
-| `.badge` | Solid blue pill for counts/step numbers (`.badge--soft`, `.badge--quiet` variants). | `<span class="badge">01</span>` |
+| `.badge` | Solid blue pill for counts/step numbers (`.badge--quiet` variant). | `<span class="badge">01</span>` |
 
 ## Stats
 
@@ -153,8 +132,7 @@ styles apply.
 
 | Class | Purpose | Markup |
 |---|---|---|
-| `.breadcrumb` | Breadcrumb trail, 14px `ink-3`. | `<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">About</span></nav>` |
-| `.breadcrumbs` | *compat* `<ol>`-based breadcrumb (same look). | `<nav class="breadcrumbs"><ol>…</ol></nav>` |
+| `.breadcrumb` | Breadcrumb trail, 14px `ink-3`; works with inline links or an `<ol>`. | `<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">About</span></nav>` |
 | `.skip-link` | First focusable element; becomes a visible ink pill on focus. | `<a class="skip-link" href="#main">Skip to main content</a>` |
 
 ## Content blocks
@@ -166,9 +144,15 @@ styles apply.
 | `.table-wrap` | Horizontal scroll wrapper for wide tables. | `<div class="table-wrap"><table class="compare">…</table></div>` |
 | `table.compare` | Comparison table styling (sticky first column on mobile). | see above |
 | `.divider-label` | Rule + uppercase label + rule. | `<p class="divider-label">or</p>` |
-| `.marquee` / `.marquee-track` | *compat* infinite marquee (reduced-motion aware). | `<div class="marquee"><div class="marquee-track">…</div></div>` |
 | `.scroll-progress` | Reading-progress bar for articles. | `<div class="scroll-progress"><span></span></div>` |
-| `.bottom-bar` | Fixed mobile action bar (WhatsApp/Call). | `<div class="bottom-bar">…</div>` |
+| `.bottom-bar` | Fixed mobile action bar (WhatsApp/Call), rendered once by `BaseLayout`. | `<div class="bottom-bar">…</div>` |
+
+## Loading primitives
+
+| Class | Purpose | Markup |
+|---|---|---|
+| `.skeleton` | Shimmering placeholder block. | `<span class="skeleton"></span>` |
+| `.skeleton-text` | Text-line skeleton (`.w-40`, `.w-60`, `.w-80` width helpers). | `<span class="skeleton skeleton-text w-60"></span>` |
 
 ## Motion utilities
 
@@ -176,7 +160,7 @@ styles apply.
 |---|---|---|
 | `[data-reveal]` | Fade-and-rise on scroll (18px, 700ms) once the `js-motion` class is present. Optional `--reveal-delay`. | `<div data-reveal>…</div>` |
 | `html.js-motion` | Added by the reveal script; gates the hidden initial state so no-JS content is visible. | — |
-| `.is-visible` / `.is-revealed` | *compat* both names mark a revealed element. | `<div data-reveal class="is-visible">` |
+| `.is-revealed` | Marks a revealed `[data-reveal]` element. | `<div data-reveal class="is-revealed">` |
 | `.planner-step-in` | 350ms fade/rise for planner step changes. | `<div class="planner-step-in">…</div>` |
 
 ## Accessibility helpers
@@ -184,13 +168,11 @@ styles apply.
 | Class | Purpose | Markup |
 |---|---|---|
 | `.sr-only` | Visually hidden but available to assistive tech. | `<span class="sr-only">Language</span>` |
-| `.visually-hidden` | *compat* alias of `.sr-only`. | `<span class="visually-hidden">…</span>` |
 
 ## JavaScript hooks (styled, not vocabulary)
 
 `[data-reveal]`, `[data-count]`/`[data-counter]`, `[data-suffix]`,
-`[data-loader]`, `[data-scroll-percent]`, `[data-formspree]`,
-`[data-form-type]`, `[data-success-msg]` and `.is-loading`, `.is-in`,
-`.is-split`, `.is-hidden` are state hooks driven by the scripts in
+`[data-formspree]`, `[data-form-type]`, `[data-success-msg]` and `.is-loading`,
+`.is-entering`, `.is-hidden` are state hooks driven by the scripts in
 `BaseLayout.astro` and page components. Style them, but do not rename them
 without updating the JS.

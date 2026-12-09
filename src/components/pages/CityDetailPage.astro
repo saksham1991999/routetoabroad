@@ -45,7 +45,6 @@ const lastUpdated = '2026-12-07';
 const wa = (text: string) => `https://wa.me/919633061109?text=${encodeURIComponent(text)}`;
 const waInline = wa(`Hello RouteToAbroad, Travel desk. I want help planning ${name} in China. Please suggest route options for my timeline.`);
 const waBottom = wa(`Hello RouteToAbroad, Travel desk. I am comparing China cities and want a practical next-step plan starting with ${name}.`);
-const waSticky = wa(`Hello RouteToAbroad, Travel desk. I'd like to plan a trip to China.`);
 const tel = 'tel:+919633061109';
 const phoneDisplay = '+91 96330 61109';
 
@@ -245,10 +244,6 @@ const jsonLd = [
     </section>
   )}
 
-  <div class="mobile-bar">
-    <a class="btn btn-primary" href={waSticky} rel="noopener" target="_blank">{p.stickyWhatsapp}</a>
-    <a class="btn btn-quiet" href={tel}>{p.stickyCall}</a>
-  </div>
 
   <script>
     const sections = Array.from(document.querySelectorAll<HTMLDetailsElement>('details.sec'));
