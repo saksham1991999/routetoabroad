@@ -12,6 +12,8 @@ export interface TermsStrings {
   meta: { title: string; description: string };
   hero: { eyebrow: string; title: string; lede: string };
   updated: string;
+  /** Sticky table-of-contents title. */
+  tocTitle: string;
   sections: {
     services: { h: string; p: string };
     /** Bullet list; each item renders a <strong> lead followed by text. */
@@ -41,10 +43,11 @@ export const TERMS: Record<Locale, TermsStrings> = {
       lede: 'The honest disclaimers that should be on every consultancy’s site, on ours they actually are.',
     },
     updated: 'Last updated: November 2026',
+    tocTitle: 'On this page',
     sections: {
       services: {
         h: '1. Services',
-        p: 'RouteToAbroad provides education placement (admissions, scholarship applications, visa preparation and arrival support), travel design (private, group and business travel across China and Japan), and trade services (sourcing, quality control, compliance and logistics) between India and East Asia.',
+        p: 'RouteToAbroad provides education placement (admissions, scholarship applications, visa preparation and arrival support), travel design (private, group and business travel across China), and trade services (sourcing, quality control, compliance and logistics) between India and China.',
       },
       noGuarantee: {
         h: '2. What we do not guarantee',
@@ -110,10 +113,11 @@ export const TERMS: Record<Locale, TermsStrings> = {
       lede: '每家咨询机构网站上都该有的坦诚免责声明——在我们这里，它们真的在。',
     },
     updated: '最后更新：2026 年 11 月',
+    tocTitle: '本页内容',
     sections: {
       services: {
         h: '1. 服务内容',
-        p: 'RouteToAbroad 在印度与东亚之间提供留学申请服务（录取、奖学金申请、签证准备与落地支持）、旅行设计（中国和日本的私人、团体及商务出行）和贸易服务（采购、质量控制、合规与物流）。',
+        p: 'RouteToAbroad 在印度与中国之间提供留学申请服务（录取、奖学金申请、签证准备与落地支持）、旅行设计（中国的私人、团体及商务出行）和贸易服务（采购、质量控制、合规与物流）。',
       },
       noGuarantee: {
         h: '2. 我们不保证什么',
@@ -168,10 +172,11 @@ export const TERMS: Record<Locale, TermsStrings> = {
       lede: 'Les avertissements honnêtes qui devraient figurer sur le site de chaque cabinet de conseil — sur le nôtre, ils y sont vraiment.',
     },
     updated: 'Dernière mise à jour : novembre 2026',
+    tocTitle: 'Sur cette page',
     sections: {
       services: {
         h: '1. Services',
-        p: 'RouteToAbroad propose, entre l’Inde et l’Asie de l’Est : le placement d’étudiants (admissions, candidatures aux bourses, préparation des visas et accompagnement à l’arrivée), la conception de voyages (privés, en groupe et d’affaires en Chine et au Japon) et des services de commerce (sourcing, contrôle qualité, conformité et logistique).',
+        p: 'RouteToAbroad propose, entre l’Inde et l’Chine : le placement d’étudiants (admissions, candidatures aux bourses, préparation des visas et accompagnement à l’arrivée), la conception de voyages (privés, en groupe et d’affaires en en Chine) et des services de commerce (sourcing, contrôle qualité, conformité et logistique).',
       },
       noGuarantee: {
         h: '2. Ce que nous ne garantissons pas',
@@ -225,10 +230,11 @@ export const TERMS: Record<Locale, TermsStrings> = {
       lede: 'الإخلاءات الصادقة التي ينبغي أن تظهر على موقع كل شركة استشارات — في موقعنا هي موجودة فعلًا.',
     },
     updated: 'آخر تحديث: نوفمبر 2026',
+    tocTitle: 'في هذه الصفحة',
     sections: {
       services: {
         h: '1. الخدمات',
-        p: 'تقدم RouteToAbroad بين الهند وشرق آسيا: خدمات القبول الجامعي (القبول وطلبات المنح والتأشيرات والدعم عند الوصول)، وتصميم الرحلات (سفر خاص وجماعي وأعمال عبر الصين واليابان)، وخدمات التجارة (التوريد ومراقبة الجودة والامتثال واللوجستيات).',
+        p: 'تقدم RouteToAbroad بين الهند والصين: خدمات القبول الجامعي (القبول وطلبات المنح والتأشيرات والدعم عند الوصول)، وتصميم الرحلات (سفر خاص وجماعي وأعمال عبر الصين)، وخدمات التجارة (التوريد ومراقبة الجودة والامتثال واللوجستيات).',
       },
       noGuarantee: {
         h: '2. ما لا نضمنه',
@@ -283,10 +289,11 @@ export const TERMS: Record<Locale, TermsStrings> = {
       lede: 'Las advertencias honestas que deberían estar en la web de cada consultoría; en la nuestra, de verdad lo están.',
     },
     updated: 'Última actualización: noviembre de 2026',
+    tocTitle: 'En esta página',
     sections: {
       services: {
         h: '1. Servicios',
-        p: 'RouteToAbroad ofrece, entre India y Asia Oriental: colocación educativa (admisiones, solicitudes de becas, preparación de visados y apoyo a la llegada), diseño de viajes (privados, en grupo y de negocios por China y Japón) y servicios de comercio (sourcing, control de calidad, cumplimiento y logística).',
+        p: 'RouteToAbroad ofrece, entre India y China: colocación educativa (admisiones, solicitudes de becas, preparación de visados y apoyo a la llegada), diseño de viajes (privados, en grupo y de negocios por China) y servicios de comercio (sourcing, control de calidad, cumplimiento y logística).',
       },
       noGuarantee: {
         h: '2. Lo que no garantizamos',
@@ -341,10 +348,11 @@ export const TERMS: Record<Locale, TermsStrings> = {
       lede: 'Die ehrlichen Haftungsausschlüsse, die auf der Website jeder Beratung stehen sollten — auf unserer stehen sie wirklich.',
     },
     updated: 'Zuletzt aktualisiert: November 2026',
+    tocTitle: 'Auf dieser Seite',
     sections: {
       services: {
         h: '1. Leistungen',
-        p: 'RouteToAbroad bietet zwischen Indien und Ostasien: Studienvermittlung (Zulassungen, Stipendienbewerbungen, Visavorbereitung und Ankunftssupport), Reisedesign (private, Gruppen- und Geschäftsreisen durch China und Japan) und Handelsdienstleistungen (Beschaffung, Qualitätskontrolle, Konformität und Logistik).',
+        p: 'RouteToAbroad bietet zwischen Indien und China: Studienvermittlung (Zulassungen, Stipendienbewerbungen, Visavorbereitung und Ankunftssupport), Reisedesign (private, Gruppen- und Geschäftsreisen durch China) und Handelsdienstleistungen (Beschaffung, Qualitätskontrolle, Konformität und Logistik).',
       },
       noGuarantee: {
         h: '2. Was wir nicht garantieren',
@@ -398,10 +406,11 @@ export const TERMS: Record<Locale, TermsStrings> = {
       lede: 'どのコンサルティング会社のサイトにも載っているべき、率直な免責事項 — 当社のサイトには、実際に載っています。',
     },
     updated: '最終更新：2026 年 11 月',
+    tocTitle: 'このページ',
     sections: {
       services: {
         h: '1. サービス',
-        p: 'RouteToAbroad は、インドと東アジアの間で次のサービスを提供します：進学サポート（入学手配、奨学金出願、ビザ準備、到着後サポート）、旅行企画（中国・日本への個人・グループ・ビジネス旅行）、貿易サービス（調達、品質管理、コンプライアンス、ロジスティクス）。',
+        p: 'RouteToAbroad は、インドと中国の間で次のサービスを提供します：進学サポート（入学手配、奨学金出願、ビザ準備、到着後サポート）、旅行企画（中国・日本への個人・グループ・ビジネス旅行）、貿易サービス（調達、品質管理、コンプライアンス、ロジスティクス）。',
       },
       noGuarantee: {
         h: '2. 保証できないこと',
@@ -456,6 +465,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       lede: 'Os avisos honestos que deveriam estar no site de cada consultoria — no nosso, de fato estão.',
     },
     updated: 'Última atualização: novembro de 2026',
+    tocTitle: 'Nesta página',
     sections: {
       services: {
         h: '1. Serviços',
@@ -514,10 +524,11 @@ export const TERMS: Record<Locale, TermsStrings> = {
       lede: 'वे ईमानदार अस्वीकरण जो हर कंसल्टेंसी की साइट पर होने चाहिए थे — हमारी साइट पर वे वाक़ई हैं।',
     },
     updated: 'अंतिम अपडेट: नवंबर 2026',
+    tocTitle: 'इस पृष्ठ पर',
     sections: {
       services: {
         h: '1. सेवाएँ',
-        p: 'RouteToAbroad भारत और पूर्वी एशिया के बीच प्रदान करता है: शिक्षा प्लेसमेंट (प्रवेश, छात्रवृत्ति आवेदन, वीज़ा तैयारी और आगमन सहायता), यात्रा डिज़ाइन (चीन और जापान में निजी, समूह और व्यावसायिक यात्राएँ), और व्यापार सेवाएँ (सोर्सिंग, गुणवत्ता नियंत्रण, अनुपालन और लॉजिस्टिक्स)।',
+        p: 'RouteToAbroad भारत और चीन के बीच प्रदान करता है: शिक्षा प्लेसमेंट (प्रवेश, छात्रवृत्ति आवेदन, वीज़ा तैयारी और आगमन सहायता), यात्रा डिज़ाइन (चीन में निजी, समूह और व्यावसायिक यात्राएँ), और व्यापार सेवाएँ (सोर्सिंग, गुणवत्ता नियंत्रण, अनुपालन और लॉजिस्टिक्स)।',
       },
       noGuarantee: {
         h: '2. हम क्या गारंटी नहीं देते',

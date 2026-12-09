@@ -56,7 +56,7 @@ const TOURISM_FAQS_EN: Faq[] = [
       'Most visitors need an L (tourist) visa: application form, photo, itinerary and hotel bookings, plus proof of onward travel. Our concierge desk prepares the file, writes the itinerary letter and books the appointment. Typical processing is 4–7 working days.', // {{VERIFY}} confirm current fee and 10-year visa availability per nationality
   },
   {
-    question: 'When is the best time to visit China and Japan?',
+    question: 'When is the best time to visit China?',
     answer:
       'Spring (March–May) and autumn (September–November) give the best weather — blossom season and fall foliage respectively. Summer is peak domestic-travel season in China; winter is cold but cheapest and brings Harbin’s ice festival.',
   },
@@ -88,7 +88,7 @@ const TOURISM_FAQS_EN: Faq[] = [
   {
     question: 'Can you handle multi-country itineraries?',
     answer:
-      'Yes. We run China + Japan combinations regularly, including separate visa applications, cross-border flights and rail, and aligned guides in each country.',
+      'Yes. We build multi-city China itineraries and can pair them with onward travel in neighbouring countries, coordinating visa applications, flights, rail and guides in each place.',
   },
 ];
 
@@ -139,7 +139,7 @@ const GENERAL_FAQS_EN: Faq[] = [
   {
     question: 'What does RouteToAbroad actually do?',
     answer:
-      'Three connected services between India and East Asia: we place students in Chinese universities (admissions, scholarships, visas, arrival), design private and group travel through China and Japan, and run sourcing, QC and logistics for India–China trade clients.',
+      'Three connected services for routes to China from anywhere in the world: we place students in Chinese universities (admissions, scholarships, visas, arrival), design private and group travel across China, and run sourcing, QC and logistics for China trade clients.',
   },
   {
     question: 'Do you only work with Indian students?',
@@ -233,7 +233,7 @@ const TOURISM_FAQS_ZH: Faq[] = [
       '大多数游客需要 L（旅游）签证：申请表、照片、行程单和酒店预订单，外加离程交通证明。我们的礼宾服务台负责准备材料、撰写行程信并预约递交。通常 4–7 个工作日出签。',
   },
   {
-    question: '什么时候去中国和日本最好？',
+    question: '什么时候去中国最好？',
     answer:
       '春季（3–5 月）和秋季（9–11 月）天气最好——分别是花期和红叶季。夏季是中国国内游高峰；冬季寒冷但最便宜，还有哈尔滨冰雪节。',
   },
@@ -265,7 +265,7 @@ const TOURISM_FAQS_ZH: Faq[] = [
   {
     question: '可以安排多国联游行程吗？',
     answer:
-      '可以。我们常年操作中国+日本组合行程，包括分别的签证申请、跨境航班与铁路，以及每个国家的对接导游。',
+      '可以。我们常年设计中国多城市行程，也可搭配周边国家的后续旅行，统筹各签证申请、航班、铁路与地接。',
   },
 ];
 
@@ -316,7 +316,7 @@ const GENERAL_FAQS_ZH: Faq[] = [
   {
     question: 'RouteToAbroad 到底是做什么的？',
     answer:
-      '三项相互衔接的服务，覆盖印度与东亚之间：为学生申请中国高校（录取、奖学金、签证、落地），设计中国和日本的私人及团体旅行，并为印度—中国贸易客户提供采购、质检和物流。',
+      '三项相互衔接的服务，覆盖从世界各地前往中国的路线：为学生申请中国高校（录取、奖学金、签证、落地），设计中国境内私人及团体行程，并为中国贸易客户提供采购、质检与物流。',
   },
   {
     question: '你们只服务印度学生吗？',
@@ -410,7 +410,7 @@ const TOURISM_FAQS_FR: Faq[] = [
       'La plupart des visiteurs ont besoin d’un visa L (touristique) : formulaire, photo, itinéraire et réservations d’hôtel, plus preuve de continuation. Notre conciergerie prépare le dossier, rédige la lettre d’itinéraire et prend le rendez-vous. Le traitement prend typiquement 4 à 7 jours ouvrés.',
   },
   {
-    question: 'Quelle est la meilleure période pour visiter la Chine et le Japon ?',
+    question: 'Quelle est la meilleure période pour visiter la Chine ?',
     answer:
       'Le printemps (mars–mai) et l’automne (septembre–novembre) offrent la meilleure météo — floraisons puis feuillages d’automne. L’été est la haute saison du tourisme intérieur chinois ; l’hiver est froid mais le moins cher et accueille le festival de glace de Harbin.',
   },
@@ -442,7 +442,7 @@ const TOURISM_FAQS_FR: Faq[] = [
   {
     question: 'Gérez-vous les itinéraires multi-pays ?',
     answer:
-      'Oui. Nous opérons régulièrement des combinaisons Chine + Japon, y compris demandes de visa séparées, vols et trains transfrontaliers, et guides alignés dans chaque pays.',
+      'Oui. Nous concevons des itinéraires multi-villes en Chine et les associons volontiers à un prolongement dans les pays voisins, en coordonnant demandes de visa, vols, rail et guides.',
   },
 ];
 
@@ -493,7 +493,7 @@ const GENERAL_FAQS_FR: Faq[] = [
   {
     question: 'Que fait réellement RouteToAbroad ?',
     answer:
-      'Trois services connectés entre l’Inde et l’Asie de l’Est : nous plaçons des étudiants dans les universités chinoises (admissions, bourses, visas, arrivée), concevons des voyages privés et en groupe en Chine et au Japon, et menons sourcing, contrôle qualité et logistique pour des clients du commerce Inde–Chine.',
+      'Trois services connectés pour les routes vers la Chine depuis le monde entier : nous plaçons des étudiants dans les universités chinoises (admissions, bourses, visas, arrivée), concevons des voyages privés et de groupe en Chine, et assurons le sourcing, le contrôle qualité et la logistique pour les clients commerciaux en Chine.',
   },
   {
     question: 'Travaillez-vous uniquement avec des étudiants indiens ?',
@@ -587,7 +587,7 @@ const TOURISM_FAQS_AR: Faq[] = [
       'معظم الزوار يحتاجون تأشيرة L (سياحية): نموذج طلب، صورة، برنامج رحلة وحجوزات فنادق، مع إثبات السفر اللاحق. مكتب الكونسيرج لدينا يعدّ الملف ويكتب خطاب البرنامج ويحجز الموعد. المعالجة المعتادة 4–7 أيام عمل.',
   },
   {
-    question: 'ما هو أفضل وقت لزيارة الصين واليابان؟',
+    question: 'ما هو أفضل وقت لزيارة الصين؟',
     answer:
       'الربيع (مارس–مايو) والخريف (سبتمبر–نوفمبر) يوفران أفضل طقس — موسم التزهير ثم أوراق الخريف. الصيف ذروة السفر الداخلي في الصين؛ الشتاء بارد لكنه الأرخص وفيه مهرجان الجليد في هاربين.',
   },
@@ -619,7 +619,7 @@ const TOURISM_FAQS_AR: Faq[] = [
   {
     question: 'هل تديرون برامج متعددة الدول؟',
     answer:
-      'نعم. نشغّل تركيبات الصين + اليابان بانتظام، بما يشمل طلبات تأشيرات منفصلة ورحلات جوية وسكك عابرة للحدود ومرشدين متناسقين في كل بلد.',
+      'نعم. نصمّم برامج متعددة المدن في الصين ويمكن ربطها بسفر تالٍ إلى الدول المجاورة، مع تنسيق التأشيرات والرحلات والسكك والمرشدين.',
   },
 ];
 
@@ -670,7 +670,7 @@ const GENERAL_FAQS_AR: Faq[] = [
   {
     question: 'ماذا تفعل RouteToAbroad فعلًا؟',
     answer:
-      'ثلاث خدمات مترابطة بين الهند وشرق آسيا: نوظف الطلاب في الجامعات الصينية (قبول ومنح وتأشيرات ووصول)، ونصمم سفرًا خاصًا وجماعيًا عبر الصين واليابان، وندير التوريد ومراقبة الجودة واللوجستيات لعملاء التجارة بين الهند والصين.',
+      'ثلاث خدمات مترابطة للطرق إلى الصين من أي مكان في العالم: نوظف الطلاب في الجامعات الصينية (القبول، المنح، التأشيرات، الوصول)، ونصمم رحلات خاصة وجماعية عبر الصين، وندير التوريد ومراقبة الجودة والخدمات اللوجستية لعملاء التجارة مع الصين.',
   },
   {
     question: 'هل تعملون مع الطلاب الهنود فقط؟',
@@ -764,7 +764,7 @@ const TOURISM_FAQS_ES: Faq[] = [
       'La mayoría de los visitantes necesita un visado L (turista): formulario, foto, itinerario y reservas de hotel, más prueba de continuación del viaje. Nuestra conserjería prepara el expediente, redacta la carta de itinerario y reserva la cita. El procesamiento típico es de 4–7 días hábiles.',
   },
   {
-    question: '¿Cuál es la mejor época para visitar China y Japón?',
+    question: '¿Cuál es la mejor época para visitar China?',
     answer:
       'La primavera (marzo–mayo) y el otoño (septiembre–noviembre) dan el mejor clima — floración y follaje otoñal respectivamente. El verano es la temporada alta del turismo interno en China; el invierno es frío pero el más barato y trae el festival de hielo de Harbin.',
   },
@@ -796,7 +796,7 @@ const TOURISM_FAQS_ES: Faq[] = [
   {
     question: '¿Gestionáis itinerarios de varios países?',
     answer:
-      'Sí. Operamos combinaciones China + Japón con regularidad, incluidas solicitudes de visado separadas, vuelos y trenes transfronterizos, y guías coordinados en cada país.',
+      'Sí. Diseñamos itinerarios por varias ciudades de China y los combinamos con viajes posteriores a países vecinos, coordinando visados, vuelos, tren y guías.',
   },
 ];
 
@@ -847,7 +847,7 @@ const GENERAL_FAQS_ES: Faq[] = [
   {
     question: '¿Qué hace realmente RouteToAbroad?',
     answer:
-      'Tres servicios conectados entre India y Asia Oriental: colocamos estudiantes en universidades chinas (admisiones, becas, visados, llegada), diseñamos viajes privados y en grupo por China y Japón, y gestionamos sourcing, control de calidad y logística para clientes de comercio India–China.',
+      'Tres servicios conectados para rutas hacia China desde cualquier parte del mundo: colocamos estudiantes en universidades chinas (admisiones, becas, visados, llegada), diseñamos viajes privados y en grupo por China, y gestionamos sourcing, control de calidad y logística para clientes comerciales de China.',
   },
   {
     question: '¿Solo trabajan con estudiantes indios?',
@@ -942,7 +942,7 @@ const TOURISM_FAQS_DE: Faq[] = [
       'Die meisten Besucher benötigen ein L-Visum (Touristenvisum): Antragsformular, Foto, Reiseroute und Hotelbuchungen sowie ein Nachweis der Weiterreise. Unser Concierge-Desk bereitet die Unterlagen vor, verfasst den Reiseroutenbrief und bucht den Termin. Die Bearbeitung dauert typischerweise 4–7 Arbeitstage.',
   },
   {
-    question: 'Wann ist die beste Reisezeit für China und Japan?',
+    question: 'Wann ist die beste Reisezeit für China?',
     answer:
       'Frühling (März–Mai) und Herbst (September–November) bieten das beste Wetter — Blütezeit bzw. Herbstlaub. Der Sommer ist die Hochsaison des Inlandsreisens in China; der Winter ist kalt, aber am günstigsten und bringt das Eisfestival von Harbin.',
   },
@@ -974,7 +974,7 @@ const TOURISM_FAQS_DE: Faq[] = [
   {
     question: 'Können Sie Mehrfachländer-Reiserouten abwickeln?',
     answer:
-      'Ja. Wir betreiben regelmäßig China-+-Japan-Kombinationen, einschließlich getrennter Visumanträge, grenzüberschreitender Flüge und Bahnverbindungen sowie abgestimmter Guides in jedem Land.',
+      'Ja. Wir gestalten Routen durch mehrere Städte Chinas und kombinieren sie gern mit Weiterreise in Nachbarländer – inklusive koordinierter Visumanträge, Flüge, Bahn und Guides.',
   },
 ];
 
@@ -1025,7 +1025,7 @@ const GENERAL_FAQS_DE: Faq[] = [
   {
     question: 'Was macht RouteToAbroad eigentlich?',
     answer:
-      'Drei verbundene Dienstleistungen zwischen Indien und Ostasien: Wir vermitteln Studierende an chinesische Universitäten (Zulassung, Stipendien, Visa, Ankunft), planen private und Gruppenreisen durch China und Japan und übernehmen Sourcing, Qualitätskontrolle und Logistik für Indien–China-Handelskunden.',
+      'Drei verbundene Dienstleistungen für Routen nach China aus der ganzen Welt: Wir vermitteln Studierende an chinesische Universitäten (Zulassung, Stipendien, Visa, Ankunft), gestalten private und Gruppenreisen durch China und übernehmen Beschaffung, Qualitätskontrolle und Logistik für China-Handelskunden.',
   },
   {
     question: 'Arbeiten Sie nur mit indischen Studierenden?',
@@ -1120,7 +1120,7 @@ const TOURISM_FAQS_JA: Faq[] = [
       'ほとんどの訪問者にはL（観光）ビザが必要です：申請書、写真、旅程表、ホテル予約、それに帰路の証明。当社のコンシェルジュデスクが書類を準備し、旅程説明書を作成し、予約を取ります。処理には通常4～7営業日かかります。',
   },
   {
-    question: '中国と日本を訪れるのに最適な時期は？',
+    question: '中国を訪れるのに最適な時期は？',
     answer:
       '春（3～5月）と秋（9～11月）が最も良い気候です——それぞれ花の季節と紅葉の季節です。夏は中国の国内旅行のピークシーズン。冬は寒いですが最も安く、ハルビンの氷祭りがあります。',
   },
@@ -1152,7 +1152,7 @@ const TOURISM_FAQS_JA: Faq[] = [
   {
     question: '複数国をめぐる旅程にも対応できますか？',
     answer:
-      'はい。中国＋日本の組み合わせを定期的に手がけています。別々のビザ申請、国境を越えるフライトや鉄道、各国での現地ガイドの手配も含まれます。',
+      'はい。中国の複数都市を巡る旅程を組み、近隣国への続きの旅と組み合わせることもできます。ビザ申請、航空券、鉄道、ガイドをまとめて調整します。',
   },
 ];
 
@@ -1203,7 +1203,7 @@ const GENERAL_FAQS_JA: Faq[] = [
   {
     question: 'RouteToAbroadは具体的に何をしているのですか？',
     answer:
-      'インドと東アジアをつなぐ3つの連携サービスです：中国の大学への留学（入学、奨学金、ビザ、到着後の支援）、中国・日本をめぐる個人・団体旅行の企画、そしてインド－中国貿易のお客様向けのソーシング、品質管理、ロジスティクスです。',
+      '中国へのルートを世界のどこからでも支える3つの連携サービスです：中国の大学への留学（入学、奨学金、ビザ、到着）、中国各地の個人・グループ旅行の設計、そして対中貿易クライアント向けの調達・品質管理・物流を行います。',
   },
   {
     question: 'インド人学生だけを対象にしていますか？',
@@ -1298,7 +1298,7 @@ const TOURISM_FAQS_PT: Faq[] = [
       'A maioria dos visitantes precisa de um visto L (turista): formulário, foto, roteiro e reservas de hotel, além de comprovação de continuação da viagem. Nossa concierge prepara o dossiê, redige a carta de roteiro e agenda o atendimento. O processamento típico leva de 4 a 7 dias úteis.',
   },
   {
-    question: 'Qual é a melhor época para visitar a China e o Japão?',
+    question: 'Qual é a melhor época para visitar a China?',
     answer:
       'A primavera (março–maio) e o outono (setembro–novembro) trazem o melhor clima — florada e folhagem de outono, respectivamente. O verão é a alta estação do turismo interno na China; o inverno é frio, mas é o mais barato e traz o festival de gelo de Harbin.',
   },
@@ -1330,7 +1330,7 @@ const TOURISM_FAQS_PT: Faq[] = [
   {
     question: 'Vocês cuidam de roteiros com vários países?',
     answer:
-      'Sim. Operamos combinações China + Japão com regularidade, incluindo pedidos de visto separados, voos e trens transfronteiriços e guias coordenados em cada país.',
+      'Sim. Desenhamos roteiros por várias cidades da China e podemos combiná-los com viagens seguintes a países vizinhos, coordenando vistos, voos, comboio e guias.',
   },
 ];
 
@@ -1381,7 +1381,7 @@ const GENERAL_FAQS_PT: Faq[] = [
   {
     question: 'O que a RouteToAbroad realmente faz?',
     answer:
-      'Três serviços conectados entre a Índia e o Leste Asiático: colocamos estudantes em universidades chinesas (admissões, bolsas, vistos, chegada), desenhamos viagens privadas e em grupo pela China e pelo Japão e cuidamos de sourcing, controle de qualidade e logística para clientes de comércio Índia–China.',
+      'Três serviços conectados para rotas até à China de qualquer parte do mundo: colocamos estudantes em universidades chinesas (admissões, bolsas, vistos, chegada), desenhamos viagens privadas e em grupo pela China e gerimos sourcing, controlo de qualidade e logística para clientes comerciais da China.',
   },
   {
     question: 'Vocês trabalham só com estudantes indianos?',
@@ -1476,7 +1476,7 @@ const TOURISM_FAQS_HI: Faq[] = [
       'अधिकांश आगंतुकों को L (टूरिस्ट) वीज़ा चाहिए: आवेदन पत्र, फ़ोटो, यात्रा कार्यक्रम और होटल बुकिंग, साथ में आगे की यात्रा का प्रमाण। हमारी कंसीयज़ डेस्क फ़ाइल तैयार करती है, कार्यक्रम पत्र लिखती है और अपॉइंटमेंट बुक करती है। सामान्य प्रक्रिया 4–7 कार्यदिवस।',
   },
   {
-    question: 'चीन और जापान घूमने का सबसे अच्छा समय कब है?',
+    question: 'चीन घूमने का सबसे अच्छा समय कब है?',
     answer:
       'वसंत (मार्च–मई) और शरद (सितंबर–नवंबर) में मौसम सबसे अच्छा — क्रमशः बहार के फूल और शरद ऋतु की पत्तियाँ। गर्मियों में चीन में घरेलू यात्रा की चरम सीज़न है; सर्दी ठंडी पर सबसे सस्ती है और हार्बिन का बर्फ़ महोत्सव देती है।',
   },
@@ -1508,7 +1508,7 @@ const TOURISM_FAQS_HI: Faq[] = [
   {
     question: 'क्या आप मल्टी-कंट्री यात्रा-कार्यक्रम संभाल सकते हैं?',
     answer:
-      'हाँ। हम चीन + जापान की कंबिनेशन नियमित रूप से संचालित करते हैं, जिसमें अलग-अलग वीज़ा आवेदन, सीमा-पार फ़्लाइट और रेल, और हर देश में तालमेल वाले गाइड शामिल हैं।',
+      'हाँ। हम चीन के कई शहरों की यात्राएँ बनाते हैं और उन्हें पड़ोसी देशों की आगामी यात्रा से जोड़ सकते हैं, साथ में वीज़ा आवेदन, उड़ानें, रेल और गाइड समन्वित करते हैं।',
   },
 ];
 
@@ -1559,7 +1559,7 @@ const GENERAL_FAQS_HI: Faq[] = [
   {
     question: 'RouteToAbroad वास्तव में क्या करता है?',
     answer:
-      'भारत और पूर्वी एशिया के बीच तीन जुड़ी सेवाएँ: हम छात्रों को चीनी विश्वविद्यालयों में प्रवेश दिलाते हैं (एडमिशन, छात्रवृत्ति, वीज़ा, आगमन), चीन और जापान की निजी और ग्रुप यात्राएँ डिज़ाइन करते हैं, और भारत–चीन ट्रेड ग्राहकों के लिए सोर्सिंग, QC और लॉजिस्टिक्स संभालते हैं।',
+      'दुनिया के किसी भी हिस्से से चीन के मार्गों के लिए तीन जुड़ी सेवाएँ: हम छात्रों को चीनी विश्वविद्यालयों में दाखिला दिलाते हैं (प्रवेश, छात्रवृत्ति, वीज़ा, आगमन), चीन भर में निजी और समूह यात्रा डिज़ाइन करते हैं, और चीन व्यापार ग्राहकों के लिए सोर्सिंग, गुणवत्ता नियंत्रण व लॉजिस्टिक्स चलाते हैं।',
   },
   {
     question: 'क्या आप केवल भारतीय छात्रों के साथ काम करते हैं?',

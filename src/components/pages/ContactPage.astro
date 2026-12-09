@@ -1,9 +1,9 @@
 ---
 /**
- * Contact page — shared by all five locales (route shells under src/pages/
- * and src/pages/<locale>/ pass `locale`). All copy comes from the CONTACT
- * dictionary in src/i18n/pages/contact.ts; internal links are localized
- * through translatePath and the contact form takes the active locale.
+ * Contact page — shared by all nine locales. Copy comes from CONTACT in
+ * src/i18n/pages/contact.ts; facts from src/lib/site.ts. Layout follows the
+ * new site: hero, reach-us cards beside the enquiry form, then offices and
+ * response window. The form engine lives in ContactForm.astro.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { SITE } from '../../lib/site';
@@ -11,14 +11,7 @@ import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { uiFor } from '../../i18n/ui';
 import { CONTACT } from '../../i18n/pages/contact';
 
-// ContactForm and PageHero are imported dynamically rather than statically:
-// ContactForm is used only by the contact pages, so a static import would
-// make the bundler merge its stylesheet into this component's own stylesheet
-// chunk — in a different order than the pre-refactor pages shipped. Keeping
-// both as dynamic imports preserves the original stylesheet order byte for
-// byte (see cssOrder sorting in Astro's build pipeline).
 const ContactForm = (await import('../forms/ContactForm.astro')).default;
-const PageHero = (await import('../PageHero.astro')).default;
 
 interface Props {
   locale?: Locale;
@@ -35,123 +28,244 @@ const t = CONTACT[locale];
   locale={locale}
   crumbs={[{ name: t.crumb, url: translatePath('/contact', locale) }]}
 >
-  <PageHero
-    eyebrow={t.hero.eyebrow}
-    title={t.hero.title}
-    lede={t.hero.lede}
-    crumbs={[{ name: t.crumb, url: translatePath('/contact', locale) }]}
-  />
+  <section class="section hero">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label={ui.breadcrumbsAria}>
+        <a href={translatePath('/', locale)}>{ui.breadcrumbsHome}</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{t.crumb}</span>
+      </nav>
+      <h1 class="h-display">{t.hero.title}</h1>
+      <p class="lead hero-lede">{t.hero.lede}</p>
+    </div>
+  </section>
 
-  <section class="section">
-    <div class="container contact-grid">
-      <div class="contact-form card card-pad" data-reveal>
-        <ContactForm locale={locale} />
+  <section class="section reach">
+    <div class="wrap reach-grid">
+      <div class="reach-copy">
+        <h2 class="h-section">{t.direct.title}</h2>
+        <ul class="reach-list">
+          <li>
+            <a class="card reach-card" href={SITE.whatsapp} target="_blank" rel="noopener">
+              <span class="reach-icon" aria-hidden="true">✆</span>
+              <span class="reach-text">
+                <span class="reach-label">{t.direct.whatsapp}</span>
+                <span class="reach-value"><bdi>{SITE.phoneIndia}</bdi></span>
+              </span>
+              <span class="reach-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a class="card reach-card" href={SITE.phoneIndiaHref}>
+              <span class="reach-icon" aria-hidden="true">☏</span>
+              <span class="reach-text">
+                <span class="reach-label">{ui.cta.call}</span>
+                <span class="reach-value"><bdi>{SITE.phoneIndia}</bdi></span>
+              </span>
+              <span class="reach-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a class="card reach-card" href={`mailto:${SITE.email}`}>
+              <span class="reach-icon" aria-hidden="true">✉</span>
+              <span class="reach-text">
+                <span class="reach-label">{SITE.email}</span>
+                <span class="reach-value">{ui.cta.replyValue}</span>
+              </span>
+              <span class="reach-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+        </ul>
       </div>
 
-      <aside class="contact-side">
-        <div class="c-office card card-pad" data-reveal>
-          <p class="eyebrow">{t.delhiDesk}</p>
-          <address>
-            {SITE.offices[0].street}<br />
-            {SITE.offices[0].city} {SITE.offices[0].postal}
-          </address>
-          <a href={SITE.phoneIndiaHref} class="c-phone num">{SITE.phoneIndia}</a>
-        </div>
+      <div class="card form-card" data-reveal>
+        <ContactForm locale={locale} />
+      </div>
+    </div>
+  </section>
 
-        <div class="c-office card card-pad" data-reveal>
-          <p class="eyebrow">{t.chinaDesk}</p>
-          <address>
-            {SITE.offices[1].street}<br />
-            {SITE.offices[1].city}, {t.chinaLabel} {SITE.offices[1].postal}
-          </address>
-          <a href={`mailto:${SITE.email}`} class="c-phone">{SITE.email}</a>
-        </div>
-
-        <div class="c-office card card-pad" data-reveal>
-          <p class="eyebrow">{t.registeredOffice}</p>
-          <address>
-            {SITE.registeredOffice.street}<br />
-            {SITE.registeredOffice.city}, {SITE.registeredOffice.region} {SITE.registeredOffice.postal}, {SITE.registeredOffice.country}
-          </address>
-          <a href={`mailto:${SITE.email}`} class="c-phone">{SITE.email}</a>
-        </div>
-
-        <div class="c-direct card card-pad" data-reveal>
-          <h2>{t.direct.title}</h2>
-          <div class="c-direct-btns">
-            <a href={SITE.whatsapp} class="btn btn-primary" rel="noopener">{t.direct.whatsapp}</a>
-            <a href={SITE.phoneIndiaHref} class="btn btn-outline">{t.direct.call.replace('{phone}', SITE.phoneIndia)}</a>
+  <section class="section offices">
+    <div class="wrap offices-grid">
+      <aside class="card office-card">
+        <h2>{t.registeredOffice}</h2>
+        <div class="office-body">
+          <div>
+            <p class="office-label">{t.delhiDesk}</p>
+            <address>
+              {SITE.offices[0].street}<br />
+              {SITE.offices[0].city} {SITE.offices[0].postal}
+            </address>
           </div>
-          <p class="c-hours num"><bdi>{ui.footer.hoursValue}</bdi></p>
+          <div>
+            <p class="office-label">{t.chinaDesk}</p>
+            <address>
+              {SITE.offices[1].street}<br />
+              {SITE.offices[1].city}, {t.chinaLabel} {SITE.offices[1].postal}
+            </address>
+          </div>
+          <div>
+            <p class="office-label">{t.registeredOffice}</p>
+            <address>
+              {SITE.registeredOffice.street}<br />
+              {SITE.registeredOffice.city}, {SITE.registeredOffice.region} {SITE.registeredOffice.postal}, {SITE.registeredOffice.country}
+            </address>
+          </div>
         </div>
       </aside>
+
+      <div class="card response-card">
+        <h2>{ui.cta.reply}</h2>
+        <p>{ui.cta.replyValue}</p>
+        <p class="response-hours"><bdi>{ui.footer.hoursValue}</bdi></p>
+      </div>
     </div>
   </section>
 </BaseLayout>
 
 <style>
-  .contact-grid {
+  .hero {
+    border-bottom: 1px solid var(--color-line);
+  }
+
+  .hero-lede {
+    margin-top: 1.25rem;
+    max-width: 46ch;
+  }
+
+  .reach {
+    border-bottom: 1px solid var(--color-line);
+  }
+
+  .reach-grid {
     display: grid;
-    grid-template-columns: 1.2fr 0.8fr;
-    gap: clamp(1.5rem, 3vw, 2.5rem);
-    align-items: start;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
   }
 
-  .contact-side {
+  .reach-list {
+    margin: 2rem 0 0;
+    padding: 0;
+    list-style: none;
     display: grid;
-    gap: 1.2rem;
+    gap: 0.75rem;
   }
 
-  .c-office address {
-    margin-top: 0.8rem;
-    font-style: normal;
-    line-height: 1.6;
-    color: var(--ink-soft);
-    font-size: 0.95rem;
-  }
-
-  .c-phone {
-    display: inline-block;
-    margin-top: 0.8rem;
-    font-weight: 500;
-    color: var(--ink);
+  .reach-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-height: 82px;
+    padding: 1rem 1.5rem;
     text-decoration: none;
-    font-size: 0.95rem;
-    transition: color 0.15s;
+    color: inherit;
+    transition: background-color 0.2s;
   }
 
-  .c-phone:hover {
-    color: var(--accent-text);
-    text-decoration: underline;
-    text-underline-offset: 4px;
+  .reach-card:hover {
+    background: var(--color-paper-2);
   }
 
-  .c-direct h2 {
-    font-size: 1.05rem;
-    font-weight: 500;
-    letter-spacing: -0.01em;
-  }
-
-  .c-direct-btns {
-    margin-top: 1rem;
+  .reach-icon {
     display: grid;
-    gap: 0.7rem;
+    place-items: center;
+    flex: none;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 999px;
+    background: var(--color-sky);
+    color: var(--color-blue);
+    font-size: 1.25rem;
   }
 
-  .c-direct-btns .btn {
-    width: 100%;
+  .reach-text {
+    display: grid;
+    gap: 0.125rem;
+    min-width: 0;
   }
 
-  .c-hours {
-    margin-top: 1rem;
-    font-size: 0.8rem;
-    color: var(--ink-faint);
-    text-align: center;
+  .reach-label {
+    font-weight: 600;
+    font-size: 1rem;
+    line-height: 1.25;
   }
 
-  @media (max-width: 64rem) {
-    .contact-grid {
-      grid-template-columns: 1fr;
+  .reach-value {
+    font-size: 0.875rem;
+    color: var(--color-ink-3);
+  }
+
+  .reach-arrow {
+    margin-inline-start: auto;
+    color: var(--color-blue);
+  }
+
+  .form-card {
+    padding: 1.25rem;
+  }
+
+  .offices-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+
+  .office-card,
+  .response-card {
+    padding: 1.5rem;
+  }
+
+  .office-card h2,
+  .response-card h2 {
+    font-size: 1.35rem;
+    letter-spacing: -0.015em;
+  }
+
+  .office-body {
+    margin-top: 1.25rem;
+    display: grid;
+    gap: 1.25rem;
+    font-size: 0.9375rem;
+    line-height: 1.625;
+  }
+
+  .office-label {
+    font-weight: 600;
+    color: var(--color-ink-3);
+    font-size: 0.8125rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  .office-body address {
+    margin-top: 0.25rem;
+    font-style: normal;
+    color: var(--color-ink-2);
+  }
+
+  .response-card p {
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    color: var(--color-ink-2);
+  }
+
+  .response-hours {
+    font-size: 0.875rem !important;
+    color: var(--color-ink-3) !important;
+  }
+
+  @media (min-width: 1024px) {
+    .reach-grid {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      gap: 2.5rem;
+    }
+
+    .form-card {
+      padding: 1.75rem;
+    }
+
+    .offices-grid {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 1.5rem;
     }
   }
 </style>

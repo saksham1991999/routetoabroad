@@ -22,7 +22,7 @@ faqs:
 
 **Respuesta corta: turismo = L, reuniones de negocios = M, intercambio académico corto = F, estudios de título = X1, empleo = Z. Trabajar o estudiar con el visado equivocado causa problemas legales reales en China — empareja el visado con la actividad.**
 
-El alfabeto de visados de China es denso pero lógico. Estas son las categorías que importan para los viajes India–Asia Oriental:
+El alfabeto de visados de China es denso pero lógico. Estas son las categorías que importan para los viajes India–China:
 
 | Categoría | Propósito | Concesión típica | Requisito clave |
 | --- | --- | --- | --- |

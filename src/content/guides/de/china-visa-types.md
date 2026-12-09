@@ -22,7 +22,7 @@ faqs:
 
 **Kurzantwort: Tourismus = L, Geschäftstermine = M, kurzer akademischer Austausch = F, Studium = X1, Erwerbstätigkeit = Z. Wer in China mit dem falschen Visumstyp arbeitet oder studiert, gerät in echte rechtliche Schwierigkeiten – passen Sie das Visum an die Tätigkeit an.**
 
-Die Visum-Buchstabensalat Chinas ist dicht, aber logisch. Dies sind die Kategorien, die für Reisen zwischen Indien und Ostasien zählen:
+Die Visum-Buchstabensalat Chinas ist dicht, aber logisch. Dies sind die Kategorien, die für Reisen zwischen Indien und China zählen:
 
 | Kategorie | Zweck | Typische Erteilung | Wichtigste Voraussetzung |
 | --- | --- | --- | --- |

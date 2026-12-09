@@ -1,18 +1,16 @@
 ---
 /**
- * Glossary page — shared by all five locales (route shells under src/pages/
- * and src/pages/<locale>/ pass `locale`). All page copy comes from the
- * per-locale dictionary in src/i18n/pages/glossary.ts; the terms come from
- * src/data/glossary.ts (Record<Locale, GlossaryTerm[]>) and feed both the
- * definition list and the DefinedTerm JSON-LD. Term names keep their
- * canonical form across locales, so anchors (`#slug`) stay stable.
+ * Glossary page — shared by all nine locales. Copy comes from
+ * src/i18n/pages/glossary.ts; terms come from src/data/glossary.ts
+ * (Record<Locale, GlossaryTerm[]>) and feed both the A–Z cards and the
+ * DefinedTerm JSON-LD. Term names keep their canonical form across locales,
+ * so anchors (#slug) stay stable.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../PageHero.astro';
-import CtaBand from '../CtaBand.astro';
 import { GLOSSARY } from '../../data/glossary';
 import { definedTermSchemas } from '../../lib/schema';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
+import { uiFor } from '../../i18n/ui';
 import { GLOSSARY_PAGE } from '../../i18n/pages/glossary';
 
 interface Props {
@@ -20,22 +18,25 @@ interface Props {
 }
 const { locale = DEFAULT_LOCALE } = Astro.props;
 const t = GLOSSARY_PAGE[locale];
+const ui = uiFor(locale);
 const terms = GLOSSARY[locale];
 
-const categories = (
-  [
-    { key: 'education', label: t.categories.education },
-    { key: 'visas', label: t.categories.visas },
-    { key: 'exams', label: t.categories.exams },
-    { key: 'travel', label: t.categories.travel },
-    { key: 'trade', label: t.categories.trade },
-  ] as const
-);
+const categoryLabel = (c: keyof typeof t.categories) => t.categories[c];
 
-const grouped = categories.map((cat) => ({
-  ...cat,
-  terms: terms.filter((term) => term.category === cat.key),
-}));
+const letterOf = (term: string) => {
+  const c = term.trim().charAt(0).toUpperCase();
+  return /[A-Z]/.test(c) ? c : '#';
+};
+
+
+const groupMap = new Map<string, typeof terms>();
+for (const term of terms) {
+  const l = letterOf(term.term);
+  if (!groupMap.has(l)) groupMap.set(l, []);
+  groupMap.get(l)!.push(term);
+}
+const letters = ['#', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')];
+const groups = letters.filter((l) => groupMap.has(l)).map((l) => ({ letter: l, terms: groupMap.get(l)! }));
 ---
 
 <BaseLayout
@@ -46,115 +47,255 @@ const grouped = categories.map((cat) => ({
   crumbs={[{ name: t.crumb, url: translatePath('/glossary', locale) }]}
   jsonLd={[...definedTermSchemas(terms.map((term) => ({ term: term.term, definition: term.definition })))]}
 >
-  <PageHero
-    eyebrow={t.hero.eyebrow}
-    title={t.hero.title}
-    lede={t.hero.lede}
-    crumbs={[{ name: t.crumb, url: translatePath('/glossary', locale) }]}
-  />
-
-  <section class="section">
-    <div class="container-text">
-      <nav class="glossary-toc" aria-label={t.tocAria}>
-        {grouped.map((g) => (
-          <a href={`#${g.key}`} class="chip">{g.label} ({g.terms.length})</a>
-        ))}
+  <section class="section hero">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label={ui.breadcrumbsAria}>
+        <a href={translatePath('/', locale)}>{ui.breadcrumbsHome}</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{t.crumb}</span>
       </nav>
-
-      {grouped.map((g) => (
-        <section class="glossary-group" id={g.key} aria-labelledby={`h-${g.key}`}>
-          <h2 id={`h-${g.key}`}>{g.label}</h2>
-          <dl class="glossary-list">
-            {g.terms.map((term) => (
-              <div class="term" id={term.term.toLowerCase().replace(/[^a-z0-9]+/g, '-')} data-reveal>
-                <dt>
-                  {term.term}
-                  {term.zh && <span class="term-zh num">{term.zh}</span>}
-                </dt>
-                <dd>{term.definition}</dd>
-              </div>
-            ))}
-          </dl>
-        </section>
-      ))}
-
-      <p class="glossary-note">
-        {t.notePre}<a href={translatePath('/contact', locale)}>{t.noteLink}</a>{t.notePost}
-      </p>
+      <h1 class="h-display">{t.hero.title}</h1>
+      <p class="explainer">{t.hero.lede}</p>
     </div>
   </section>
 
-  <CtaBand locale={locale} ctaKey="glossary" />
+  <section class="section body">
+    <div class="wrap">
+      <h2 class="index-heading">{t.indexHeading}</h2>
+
+      <nav class="az az-mobile" aria-label={t.indexHeading}>
+        <ol>
+          {letters.map((l) => (
+            <li>
+              {groupMap.has(l)
+                ? <a href={`#letter-${l === '#' ? 'num' : l.toLowerCase()}`}>{l}</a>
+                : <span>{l}</span>}
+            </li>
+          ))}
+        </ol>
+      </nav>
+
+      <nav class="az az-desktop" aria-label={t.indexHeading}>
+        <ol>
+          {letters.map((l) => (
+            <li>
+              {groupMap.has(l)
+                ? <a href={`#letter-${l === '#' ? 'num' : l.toLowerCase()}`}>{l}</a>
+                : <span>{l}</span>}
+            </li>
+          ))}
+        </ol>
+      </nav>
+
+      <div class="letters">
+        {groups.map((g) => (
+          <section id={`letter-${g.letter === '#' ? 'num' : g.letter.toLowerCase()}`} class="letter">
+            <div class="letter-head">
+              <span class="letter-badge">{g.letter}</span>
+              <h3>{g.letter}</h3>
+            </div>
+            <ol class="terms">
+              {g.terms.map((term) => {
+                const slug = term.term.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+                return (
+                  <li id={slug} class="card term-card">
+                    <p class="term-cat">{categoryLabel(term.category)}</p>
+                    <h4 class="term-name">
+                      {term.term}
+                      {term.zh && <span class="term-zh">{term.zh}</span>}
+                    </h4>
+                    <p class="term-def">{term.definition}</p>
+                  </li>
+                );
+              })}
+            </ol>
+          </section>
+        ))}
+      </div>
+    </div>
+  </section>
 </BaseLayout>
 
 <style>
-  .glossary-toc {
-    display: flex;
-    gap: 0.6rem;
-    flex-wrap: wrap;
-    margin-bottom: 2.5rem;
+  .hero {
+    border-bottom: 1px solid var(--color-line);
   }
 
-  .glossary-toc .chip {
+  .explainer {
+    margin-top: 1rem;
+    max-width: 70ch;
+    border-radius: 1rem;
+    background: color-mix(in srgb, var(--color-sky) 55%, transparent);
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    line-height: 1.625;
+    color: var(--color-ink-2);
+  }
+
+  .body {
+    padding-block: 2rem 4rem;
+  }
+
+  .index-heading {
+    max-width: 18ch;
+    font-size: clamp(1.9rem, 3vw, 2.4rem);
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+  }
+
+  .az {
+    margin-top: 1.5rem;
+    border-bottom: 1px solid var(--color-line);
+    background: color-mix(in srgb, var(--color-paper) 95%, transparent);
+  }
+
+  .az ol {
+    display: flex;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0.75rem 0;
+    list-style: none;
+  }
+
+  .az a,
+  .az span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding-inline: 0.75rem;
+    border-radius: 999px;
+    background: var(--color-paper-2);
+    color: var(--color-ink-2);
+    font-size: 0.875rem;
+    font-weight: 600;
     text-decoration: none;
   }
 
-  .glossary-toc .chip:hover {
-    border-color: var(--accent);
-    color: var(--accent-text);
+  .az a:hover {
+    color: var(--color-ink);
   }
 
-  .glossary-group {
-    margin-top: 3rem;
-    scroll-margin-top: 6rem;
+  .az span {
+    background: color-mix(in srgb, var(--color-paper-2) 50%, transparent);
+    color: var(--color-ink-3);
   }
 
-  .glossary-group h2 {
-    font-size: var(--step-3);
-    padding-bottom: 0.7rem;
-    border-bottom: 2px solid var(--ink);
+  .az-mobile {
+    position: sticky;
+    top: var(--header-h);
+    z-index: 20;
+    margin-inline: -1.25rem;
+    padding-inline: 1.25rem;
+    overflow-x: auto;
+    scrollbar-width: none;
   }
 
-  .glossary-list {
-    margin: 0;
+  .az-mobile::-webkit-scrollbar {
+    display: none;
   }
 
-  .term {
-    padding: 1.3rem 0;
-    border-bottom: 1px solid var(--line);
-    scroll-margin-top: 6rem;
+  .az-mobile ol {
+    min-width: max-content;
   }
 
-  .term dt {
-    font-weight: 500;
-    font-size: 1.08rem;
-    letter-spacing: -0.01em;
+  .az-desktop {
+    display: none;
+  }
+
+  .letters {
+    margin-top: 2rem;
+    display: grid;
+    gap: 2rem;
+  }
+
+  .letter {
+    scroll-margin-top: 8rem;
+  }
+
+  .letter-head {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .letter-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    border-radius: 999px;
+    background: var(--color-sky);
+    color: var(--color-blue);
+    font-weight: 600;
+  }
+
+  .letter-head h3 {
+    font-size: clamp(1.45rem, 2.4vw, 1.7rem);
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+  }
+
+  .terms {
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 0.75rem;
+  }
+
+  .term-card {
+    padding: 1rem 1.25rem;
+    scroll-margin-top: 7rem;
+  }
+
+  .term-cat {
+    font-size: 0.8125rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--color-ink-3);
+  }
+
+  .term-name {
+    margin-top: 0.25rem;
+    font-size: clamp(1.2rem, 2vw, 1.3rem);
+    line-height: 1.25;
+    letter-spacing: -0.015em;
     display: flex;
     align-items: baseline;
-    gap: 0.7rem;
+    gap: 0.6rem;
     flex-wrap: wrap;
   }
 
   .term-zh {
-    font-size: 0.75rem;
-    color: var(--accent-text);
+    font-size: 0.8125rem;
     font-weight: 500;
+    color: var(--color-blue);
   }
 
-  .term dd {
-    margin: 0.45rem 0 0;
-    color: var(--ink-soft);
-    line-height: 1.65;
-    font-size: 0.96rem;
+  .term-def {
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    line-height: 1.625;
+    color: var(--color-ink-2);
   }
 
-  .glossary-note {
-    margin-top: 2.5rem;
-    font-size: 0.9rem;
-    color: var(--ink-faint);
-  }
+  @media (min-width: 768px) {
+    .az-mobile {
+      display: none;
+    }
 
-  .glossary-note a {
-    color: var(--accent-text);
+    .az-desktop {
+      display: block;
+      position: sticky;
+      top: var(--header-h);
+      z-index: 10;
+    }
+
+    .az-desktop ol {
+      flex-wrap: wrap;
+    }
   }
 </style>

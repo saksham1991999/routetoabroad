@@ -1,25 +1,18 @@
 ---
 /**
- * guides detail page — shared by all five locales. Route shells under
- * src/pages/guides/[slug].astro and src/pages/<locale>/guides/[slug].astro
- * delegate slug generation to src/lib/static-paths.ts and pass `locale` and
- * the locale-resolved collection entry; template copy comes from the
- * per-locale dictionary in src/i18n/pages/guide-detail.ts, entry frontmatter
- * renders as-is (en fallback or localized copy), and links localize through
- * translatePath.
+ * Guide detail page — shared by all nine locales. Template copy comes from
+ * src/i18n/pages/guide-detail.ts; the entry renders as-is (en fallback or
+ * localized copy) and links localize through translatePath. Layout follows
+ * the new site: hero with sky summary, article + sticky TOC aside, inline
+ * CTA, FAQ block and closing CTA.
  */
 import { render } from 'astro:content';
-import { Picture } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { SITE } from '../../lib/site';
-import Breadcrumbs from '../Breadcrumbs.astro';
 import FaqAccordion from '../FaqAccordion.astro';
-import CtaBand from '../CtaBand.astro';
-import { articleSchema, faqSchema, speakableSchema } from '../../lib/schema';
+import { articleSchema, faqSchema } from '../../lib/schema';
 import { entrySlug } from '../../lib/content';
 import { GUIDE_DETAIL } from '../../i18n/pages/guide-detail';
-
-
 import { translatePath, DEFAULT_LOCALE, DATE_TAG, localizeHtmlLinks, type Locale } from '../../lib/i18n';
 import { uiFor } from '../../i18n/ui';
 import type { CollectionEntry } from 'astro:content';
@@ -29,20 +22,38 @@ interface Props {
   guide: CollectionEntry<'guides'>;
 }
 const { locale = DEFAULT_LOCALE, guide } = Astro.props;
-/** Localized template copy. */
 const t = GUIDE_DETAIL[locale];
-const chrome = uiFor(locale);
+const ui = uiFor(locale);
 const { data } = guide;
 const { Content } = await render(guide);
 const slug = entrySlug(guide);
 const url = `${SITE.url}${translatePath(`/guides/${slug}`, locale)}`;
 const faqs = data.faqs ?? [];
 
-const pillarColor: Record<string, string> = {
-  education: 'var(--edu)',
-  tourism: 'var(--tourism)',
-  trade: 'var(--trade)',
-};
+const rawHtml = guide.rendered?.html
+  ? localizeHtmlLinks(guide.rendered.html, locale)
+  : null;
+
+const seen = new Map<string, number>();
+const toc: { id: string; text: string }[] = [];
+const html = rawHtml
+  ? rawHtml.replace(/<h2([^>]*)>([\s\S]*?)<\/h2>/g, (m, attrs, inner) => {
+      const text = inner.replace(/<[^>]+>/g, '').trim();
+      let id = text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'section';
+      const n = seen.get(id) ?? 0;
+      seen.set(id, n + 1);
+      if (n) id = `${id}-${n + 1}`;
+      toc.push({ id, text });
+      return `<h2 id="${id}"${attrs}>${inner}</h2>`;
+    })
+  : null;
+
+const updated = new Date(data.updatedDate ?? data.pubDate).toLocaleDateString(DATE_TAG[locale], {
+  month: 'long',
+  year: 'numeric',
+  timeZone: 'UTC',
+});
+const wa = `${SITE.whatsapp}`;
 ---
 
 <BaseLayout
@@ -57,7 +68,6 @@ const pillarColor: Record<string, string> = {
   ]}
   publishedTime={data.pubDate}
   modifiedTime={data.updatedDate}
-  progress
   jsonLd={[
     articleSchema({
       headline: data.title,
@@ -66,130 +76,264 @@ const pillarColor: Record<string, string> = {
       image: `${SITE.url}/og/default.jpg`,
       datePublished: data.pubDate.toISOString(),
       dateModified: (data.updatedDate ?? data.pubDate).toISOString(),
-      // The editorial desk is an Organization, not a named person.
-      authorName: chrome.guideDeskByline,
+      authorName: ui.guideDeskByline,
       authorType: 'Organization',
       section: data.pillar,
     }),
     ...(faqs.length ? [faqSchema(faqs)] : []),
-    speakableSchema({ url, cssSelector: ['h1', '.lede'] }),
   ]}
 >
-  <article class="container-text guide">
-    <header>
-      <Breadcrumbs
-        crumbs={[
-          { name: t.crumb, url: translatePath('/guides', locale) },
-          { name: data.title, url: translatePath(`/guides/${slug}`, locale) },
-        ]}
-      />
-      <p class="eyebrow" style={`color: ${pillarColor[data.pillar]}`}>{t.pillarGuide[data.pillar]}</p>
-      <h1>{data.title}</h1>
-      <p class="guide-meta num">
-        {t.updated.replace('{date}', new Date(data.updatedDate ?? data.pubDate).toLocaleDateString(DATE_TAG[locale], { month: 'long', year: 'numeric', timeZone: 'UTC' }))}
-        · {t.readTime.replace('{n}', String(data.readTime))}
-        {data.tags.map((tag) => <span class="guide-tag">{tag}</span>)}
+  <section class="section hero">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label={ui.breadcrumbsAria}>
+        <a href={translatePath('/', locale)}>{ui.breadcrumbsHome}</a>
+        <span aria-hidden="true">/</span>
+        <a href={translatePath('/guides', locale)}>{t.crumb}</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{data.title}</span>
+      </nav>
+      <h1 class="h-display">{data.title}</h1>
+      <div class="summary"><p>{data.description}</p></div>
+      <p class="meta">
+        {t.updated.replace('{date}', updated)} · {t.readTime.replace('{n}', String(data.readTime))}
       </p>
-    </header>
-
-    <div class="guide-image">
-      <Picture src={data.image} alt={data.imageAlt} widths={[768, 1280]} sizes="(max-width: 64rem) 100vw, 43rem" formats={['avif', 'webp']} loading="eager" fetchpriority="high" />
+      {toc.length > 0 && (
+        <details class="card toc-mobile">
+          <summary>{t.tocTitle}<span class="plus" aria-hidden="true">+</span></summary>
+          <ol>{toc.map((h) => <li><a href={`#${h.id}`}>{h.text}</a></li>)}</ol>
+        </details>
+      )}
     </div>
+  </section>
 
-    <div class="prose guide-body">
-      {guide.rendered?.html ? <Fragment set:html={localizeHtmlLinks(guide.rendered.html, locale)} /> : <Content />}
+  <section class="section body">
+    <div class="wrap grid">
+      <article>
+        <div class="prose guide-body">
+          {html ? <Fragment set:html={html} /> : <Content />}
+        </div>
+
+        <div class="card inline-cta">
+          <h2>{t.cta.eyebrow}</h2>
+          <p>{t.cta.text}</p>
+          <a class="btn btn-primary" href={translatePath('/tools/fit-check', locale)}>{t.cta.primary}</a>
+          <p class="alt">Alt: <a class="link" href={translatePath('/contact', locale)}>{t.cta.secondary}</a></p>
+        </div>
+
+        {faqs.length > 0 && (
+          <section class="guide-faqs" aria-labelledby="gfaq-h">
+            <div class="faq-head">
+              <h2 id="gfaq-h" class="h-section">{t.faqHeading}</h2>
+            </div>
+            <div class="faq-list-wrapper">
+              <FaqAccordion faqs={faqs} />
+            </div>
+          </section>
+        )}
+
+        <div class="card end-cta">
+          <h2>{t.cta.eyebrow}</h2>
+          <p>{t.cta.text}</p>
+          <a class="btn btn-primary" href={wa} rel="noopener">{ui.cta.whatsapp}</a>
+          <p class="alt">{ui.cta.call}: <a class="link" href={SITE.phoneIndiaHref}><bdi>{SITE.phoneIndia}</bdi></a></p>
+        </div>
+      </article>
+
+      {toc.length > 0 && (
+        <aside class="toc-aside">
+          <div class="card toc-card">
+            <h2>{t.tocTitle}</h2>
+            <ol>{toc.map((h) => <li><a href={`#${h.id}`}>{h.text}</a></li>)}</ol>
+            <a class="btn btn-primary toc-btn" href={wa} rel="noopener">{ui.cta.whatsapp}</a>
+          </div>
+        </aside>
+      )}
     </div>
-
-    {faqs.length > 0 && (
-      <section class="guide-faqs" aria-labelledby="gfaq-h">
-        <h2 id="gfaq-h">{t.faqHeading}</h2>
-        <FaqAccordion faqs={faqs} />
-      </section>
-    )}
-
-    <aside class="guide-cta card card-pad">
-      <p class="eyebrow">{t.cta.eyebrow}</p>
-      <p>{t.cta.text}</p>
-      <div class="guide-cta-btns">
-        <a href={translatePath('/tools/fit-check', locale)} class="btn btn-primary btn-sm">{t.cta.primary}</a>
-        <a href={translatePath('/contact', locale)} class="btn btn-outline btn-sm">{t.cta.secondary}</a>
-      </div>
-    </aside>
-  </article>
-
-  <CtaBand locale={locale} />
+  </section>
 </BaseLayout>
 
 <style>
-  .guide {
-    padding-block: clamp(2.5rem, 5vw, 4rem) 2rem;
+  .hero {
+    border-bottom: 1px solid var(--color-line);
   }
 
-  h1 {
+  .summary {
+    margin-top: 1.25rem;
+    max-width: 70ch;
+    border-radius: 1rem;
+    background: color-mix(in srgb, var(--color-sky) 55%, transparent);
+    padding: 0.75rem 1rem;
+  }
+
+  .summary p {
+    font-size: 1rem;
+    line-height: 1.625;
+    color: var(--color-ink-2);
+  }
+
+  .meta {
     margin-top: 1rem;
-    font-size: var(--step-5);
+    font-size: 0.875rem;
+    color: var(--color-ink-3);
   }
 
-  .guide-meta {
-    margin-top: 1.2rem;
-    font-size: 0.6875rem;
-    letter-spacing: 0.02em;
-    color: var(--ink-faint);
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    flex-wrap: wrap;
+  .body {
+    padding-block: 2rem 4rem;
   }
 
-  .guide-tag {
-    padding: 0.15rem 0.6rem;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    font-size: 0.7rem;
-    font-weight: 500;
-    color: var(--accent-text);
-  }
-
-  .guide-image {
-    margin-top: 1.8rem;
-    border-radius: 16px;
-    overflow: hidden;
-    background: var(--paper-sunken);
-  }
-
-  .guide-image :global(img) {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-    filter: grayscale(15%) contrast(1.05);
+  .grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
   }
 
   .guide-body {
-    margin-top: 2.2rem;
+    min-width: 0;
+  }
+
+  .inline-cta,
+  .end-cta {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: color-mix(in srgb, var(--color-sky) 35%, var(--color-card));
+  }
+
+  .inline-cta h2,
+  .end-cta h2 {
+    font-size: 1.25rem;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+
+  .inline-cta p,
+  .end-cta p {
+    margin-top: 0.75rem;
+    max-width: 62ch;
+    font-size: 1rem;
+    line-height: 1.625;
+    color: var(--color-ink-2);
+  }
+
+  .inline-cta .btn,
+  .end-cta .btn {
+    margin-top: 1.25rem;
+  }
+
+  .alt {
+    font-size: 0.875rem;
+    color: var(--color-ink-3);
   }
 
   .guide-faqs {
     margin-top: 3rem;
+    display: grid;
+    gap: 2rem;
   }
 
-  .guide-faqs h2 {
-    font-size: var(--step-3);
-    margin-bottom: 0.6rem;
+  .faq-list-wrapper {
+    border-top: 1px solid var(--color-ink);
   }
 
-  .guide-cta {
-    margin-top: 2.5rem;
+  .toc-mobile {
+    margin-top: 1.5rem;
+    padding: 1rem;
   }
 
-  .guide-cta p:not(.eyebrow) {
-    margin: 0.6rem 0 1.1rem;
-    color: var(--ink-soft);
-    line-height: 1.6;
-  }
-
-  .guide-cta-btns {
+  .toc-mobile summary {
     display: flex;
-    gap: 0.8rem;
-    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    min-height: 44px;
+    cursor: pointer;
+    list-style: none;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  .toc-mobile summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .toc-mobile .plus {
+    color: var(--color-blue);
+  }
+
+  .toc-mobile ol {
+    margin: 0.75rem 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 0.375rem;
+    font-size: 0.9375rem;
+  }
+
+  .toc-mobile a {
+    color: var(--color-ink-2);
+    text-decoration: none;
+  }
+
+  .toc-aside {
+    display: none;
+  }
+
+  .toc-card {
+    padding: 1.25rem;
+    position: sticky;
+    top: 6rem;
+  }
+
+  .toc-card h2 {
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  .toc-card ol {
+    margin: 0.75rem 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 0.375rem;
+    font-size: 0.9375rem;
+  }
+
+  .toc-card a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: 0.375rem;
+    color: var(--color-ink-2);
+    text-decoration: none;
+  }
+
+  .toc-card a:hover {
+    color: var(--color-ink);
+  }
+
+  .toc-btn {
+    margin-top: 1rem;
+    width: 100%;
+    padding-inline: 1rem;
+  }
+
+  @media (min-width: 768px) {
+    .guide-faqs {
+      grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .toc-mobile {
+      display: none;
+    }
+
+    .grid {
+      grid-template-columns: minmax(0, 1fr) 290px;
+      gap: 2.5rem;
+    }
+
+    .toc-aside {
+      display: block;
+    }
   }
 </style>

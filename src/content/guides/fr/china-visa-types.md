@@ -22,7 +22,7 @@ faqs:
 
 **Réponse courte : tourisme = L, réunions d'affaires = M, échange académique court = F, études diplômantes = X1, emploi = Z. Travailler ou étudier avec le mauvais visa crée de vrais ennuis juridiques en Chine — faites correspondre le visa à l'activité.**
 
-L'alphabet des visas chinois est dense mais logique. Voici les catégories qui comptent pour les voyages Inde–Asie de l'Est :
+L'alphabet des visas chinois est dense mais logique. Voici les catégories qui comptent pour les voyages Inde–Chine :
 
 | Catégorie | Objet | Autorisation typique | Exigence clé |
 | --- | --- | --- | --- |

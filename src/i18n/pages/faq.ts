@@ -15,6 +15,8 @@ export interface FaqStrings {
   meta: { title: string; description: string };
   /** Breadcrumb + hero crumb label. */
   crumb: string;
+  /** Sticky chip nav / TOC labels. */
+  toc: { title: string; aria: string };
   hero: { eyebrow: string; title: string; lede: string };
   groups: {
     general: { heading: string };
@@ -27,11 +29,12 @@ export interface FaqStrings {
 export const FAQ: Record<Locale, FaqStrings> = {
   en: {
     meta: {
-      title: 'FAQ — Study, Travel & Trade Across East Asia',
+      title: 'FAQ — Study, Travel & Trade Across China',
       description:
         'Every question we hear, answered straight: recognition, scholarships, visas, costs, tours, sourcing and payments — the RouteToAbroad FAQ hub.',
     },
     crumb: 'FAQ',
+    toc: { title: 'On this page', aria: 'FAQ sections' },
     hero: {
       eyebrow: 'FAQ hub',
       title: 'The answers, with the awkward ones kept in.',
@@ -40,18 +43,19 @@ export const FAQ: Record<Locale, FaqStrings> = {
     groups: {
       general: { heading: 'General' },
       education: { eyebrow: 'Education', heading: 'Studying in China', link: 'Education FAQ page' },
-      tourism: { eyebrow: 'Tourism', heading: 'Travel to China & Japan', link: 'Tourism FAQ page' },
+      tourism: { eyebrow: 'Tourism', heading: 'Travel to China', link: 'Tourism FAQ page' },
       trade: { eyebrow: 'Trade', heading: 'India–China trade', link: 'Trade FAQ page' },
     },
   },
 
   zh: {
     meta: {
-      title: '常见问题 — 跨越东亚的留学、旅行与贸易',
+      title: '常见问题 — 跨越中国的留学、旅行与贸易',
       description:
         '我们听到的每一个问题，都直率作答：认证、奖学金、签证、费用、旅行、采购与付款——RouteToAbroad 常见问题中心。',
     },
     crumb: '常见问题',
+    toc: { title: '本页内容', aria: '常见问题分区' },
     hero: {
       eyebrow: '常见问题中心',
       title: '所有答案，连难回答的也保留在内。',
@@ -67,11 +71,12 @@ export const FAQ: Record<Locale, FaqStrings> = {
 
   fr: {
     meta: {
-      title: 'FAQ — Étudier, voyager et trader en Asie de l’Est',
+      title: 'FAQ — Étudier, voyager et trader en Chine',
       description:
         'Toutes les questions qu’on nous pose, auxquelles on répond sans détour : reconnaissance, bourses, visas, coûts, voyages, sourcing et paiements — le hub FAQ de RouteToAbroad.',
     },
     crumb: 'FAQ',
+    toc: { title: 'Sur cette page', aria: 'Sections de la FAQ' },
     hero: {
       eyebrow: 'Hub FAQ',
       title: 'Les réponses, y compris les plus inconfortables.',
@@ -80,18 +85,19 @@ export const FAQ: Record<Locale, FaqStrings> = {
     groups: {
       general: { heading: 'Général' },
       education: { eyebrow: 'Études', heading: 'Étudier en Chine', link: 'Page FAQ Études' },
-      tourism: { eyebrow: 'Tourisme', heading: 'Voyager en Chine et au Japon', link: 'Page FAQ Tourisme' },
+      tourism: { eyebrow: 'Tourisme', heading: 'Voyager en en Chine', link: 'Page FAQ Tourisme' },
       trade: { eyebrow: 'Commerce', heading: 'Commerce Inde–Chine', link: 'Page FAQ Commerce' },
     },
   },
 
   ar: {
     meta: {
-      title: 'الأسئلة الشائعة — الدراسة والسفر والتجارة عبر شرق آسيا',
+      title: 'الأسئلة الشائعة — الدراسة والسفر والتجارة عبر الصين',
       description:
         'كل سؤال نسمعه، بإجابة مباشرة: الاعتراف، المنح، التأشيرات، التكاليف، الرحلات، التوريد والمدفوعات — مركز الأسئلة الشائعة في RouteToAbroad.',
     },
     crumb: 'الأسئلة الشائعة',
+    toc: { title: 'في هذه الصفحة', aria: 'أقسام الأسئلة الشائعة' },
     hero: {
       eyebrow: 'مركز الأسئلة الشائعة',
       title: 'الإجابات، مع الإبقاء على الأسئلة المحرجة.',
@@ -100,18 +106,19 @@ export const FAQ: Record<Locale, FaqStrings> = {
     groups: {
       general: { heading: 'عام' },
       education: { eyebrow: 'التعليم', heading: 'الدراسة في الصين', link: 'صفحة أسئلة التعليم الشائعة' },
-      tourism: { eyebrow: 'السياحة', heading: 'السفر إلى الصين واليابان', link: 'صفحة أسئلة السياحة الشائعة' },
+      tourism: { eyebrow: 'السياحة', heading: 'السفر إلى الصين', link: 'صفحة أسئلة السياحة الشائعة' },
       trade: { eyebrow: 'التجارة', heading: 'التجارة بين الهند والصين', link: 'صفحة أسئلة التجارة الشائعة' },
     },
   },
 
   es: {
     meta: {
-      title: 'FAQ — Estudiar, viajar y comerciar en Asia Oriental',
+      title: 'FAQ — Estudiar, viajar y comerciar en China',
       description:
         'Cada pregunta que oímos, respondida sin rodeos: reconocimiento, becas, visados, costes, viajes, sourcing y pagos — el centro de FAQ de RouteToAbroad.',
     },
     crumb: 'FAQ',
+    toc: { title: 'En esta página', aria: 'Secciones de FAQ' },
     hero: {
       eyebrow: 'Centro de FAQ',
       title: 'Las respuestas, con las incómodas incluidas.',
@@ -120,18 +127,19 @@ export const FAQ: Record<Locale, FaqStrings> = {
     groups: {
       general: { heading: 'General' },
       education: { eyebrow: 'Estudios', heading: 'Estudiar en China', link: 'Página de FAQ de Estudios' },
-      tourism: { eyebrow: 'Turismo', heading: 'Viajar a China y Japón', link: 'Página de FAQ de Turismo' },
+      tourism: { eyebrow: 'Turismo', heading: 'Viajar a China', link: 'Página de FAQ de Turismo' },
       trade: { eyebrow: 'Comercio', heading: 'Comercio India–China', link: 'Página de FAQ de Comercio' },
     },
   },
 
   de: {
     meta: {
-      title: 'FAQ — Studieren, Reisen & Handeln in Ostasien',
+      title: 'FAQ — Studieren, Reisen & Handeln in China',
       description:
         'Jede Frage, die wir hören, geradeheraus beantwortet: Anerkennung, Stipendien, Visa, Kosten, Reisen, Beschaffung und Zahlungen — das FAQ-Zentrum von RouteToAbroad.',
     },
     crumb: 'FAQ',
+    toc: { title: 'Auf dieser Seite', aria: 'FAQ-Bereiche' },
     hero: {
       eyebrow: 'FAQ-Zentrum',
       title: 'Die Antworten — auch die unbequemen bleiben drin.',
@@ -140,18 +148,19 @@ export const FAQ: Record<Locale, FaqStrings> = {
     groups: {
       general: { heading: 'Allgemein' },
       education: { eyebrow: 'Bildung', heading: 'In China studieren', link: 'Bildungs-FAQ-Seite' },
-      tourism: { eyebrow: 'Tourismus', heading: 'Reisen nach China & Japan', link: 'Tourismus-FAQ-Seite' },
+      tourism: { eyebrow: 'Tourismus', heading: 'Reisen nach China', link: 'Tourismus-FAQ-Seite' },
       trade: { eyebrow: 'Handel', heading: 'Indien–China-Handel', link: 'Handels-FAQ-Seite' },
     },
   },
 
   ja: {
     meta: {
-      title: 'よくある質問 — 東アジアでの学び・旅・貿易',
+      title: 'よくある質問 — 中国での学び・旅・貿易',
       description:
         '寄せられるすべての質問に率直に回答：認可、奨学金、ビザ、費用、旅行、調達、支払い — RouteToAbroad の FAQ ハブ。',
     },
     crumb: 'よくある質問',
+    toc: { title: 'このページ', aria: 'FAQ セクション' },
     hero: {
       eyebrow: 'FAQ ハブ',
       title: '答えはそのままに — 答えにくい質問も含めて。',
@@ -172,6 +181,7 @@ export const FAQ: Record<Locale, FaqStrings> = {
         'Cada pergunta que ouvimos, respondida sem rodeios: reconhecimento, bolsas, vistos, custos, viagens, suprimentos e pagamentos — o hub de FAQ da RouteToAbroad.',
     },
     crumb: 'FAQ',
+    toc: { title: 'Nesta página', aria: 'Secções de FAQ' },
     hero: {
       eyebrow: 'Hub de FAQ',
       title: 'As respostas — inclusive as desconfortáveis.',
@@ -187,11 +197,12 @@ export const FAQ: Record<Locale, FaqStrings> = {
 
   hi: {
     meta: {
-      title: 'सामान्य प्रश्न — पूर्वी एशिया में पढ़ाई, यात्रा और व्यापार',
+      title: 'सामान्य प्रश्न — चीन में पढ़ाई, यात्रा और व्यापार',
       description:
         'हर सवाल जो हम सुनते हैं, सीधा जवाब: मान्यता, छात्रवृत्तियाँ, वीज़ा, लागत, यात्राएँ, सोर्सिंग और भुगतान — RouteToAbroad FAQ केंद्र।',
     },
     crumb: 'सामान्य प्रश्न',
+    toc: { title: 'इस पृष्ठ पर', aria: 'FAQ अनुभाग' },
     hero: {
       eyebrow: 'FAQ केंद्र',
       title: 'जवाब — असहज करने वाले सवाल भी शामिल।',
@@ -200,7 +211,7 @@ export const FAQ: Record<Locale, FaqStrings> = {
     groups: {
       general: { heading: 'सामान्य' },
       education: { eyebrow: 'शिक्षा', heading: 'चीन में पढ़ाई', link: 'शिक्षा FAQ पृष्ठ' },
-      tourism: { eyebrow: 'पर्यटन', heading: 'चीन और जापान यात्रा', link: 'पर्यटन FAQ पृष्ठ' },
+      tourism: { eyebrow: 'पर्यटन', heading: 'चीन यात्रा', link: 'पर्यटन FAQ पृष्ठ' },
       trade: { eyebrow: 'व्यापार', heading: 'भारत–चीन व्यापार', link: 'व्यापार FAQ पृष्ठ' },
     },
   },
