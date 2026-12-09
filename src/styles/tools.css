@@ -437,3 +437,9 @@ table.cost-table td:not(:first-child),
   direction: ltr;
   unicode-bidi: isolate;
 }
+
+/* Tone variants for the result pill. */
+.band-label.band-strong { background: var(--color-ok-surface); color: var(--color-ok-ink); }
+.band-label.band-good { background: var(--color-info-surface); color: var(--color-blue-deep); }
+.band-label.band-mid { background: var(--color-warn-surface); color: var(--color-warn-ink); }
+.band-label.band-low { background: var(--color-err-surface); color: var(--color-err-ink-strong); }

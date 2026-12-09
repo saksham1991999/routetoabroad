@@ -263,6 +263,7 @@ const t = SCHOLARSHIP_STRINGS[locale];
       }
     }
 
+    const tone = color === 'var(--color-ok-ink)' ? 'strong' : color === 'var(--color-warn-ink)' ? 'mid' : 'low';
     const { label, title } = band;
     let body = band.body;
     if (!english.match(/yes/)) {
@@ -271,12 +272,12 @@ const t = SCHOLARSHIP_STRINGS[locale];
 
     result.hidden = false;
     result.innerHTML = `
-      <p class="band-label" style="color: ${color}">${label}</p>
+      <p class="band-label band-${tone}">${label}</p>
       <p class="band-title">${title}</p>
       <p class="band-body">${body}</p>
       <div class="band-actions">
         <a class="btn btn-primary" href="${localizeHref('/guides/csc-scholarship')}">${T.ctaGuide}</a>
-        <a class="btn btn-outline" href="${localizeHref('/education#apply')}">${T.ctaReview}</a>
+        <a class="btn btn-outline" href="${localizeHref('/study-in-china#apply')}">${T.ctaReview}</a>
       </div>
     `;
     result.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
