@@ -140,7 +140,7 @@ const jsonLd = [
     <div class="wrap profile-grid">
       <article>
         {showPositioning && (
-          <details class="sec" id="rankings-fit">
+          <details class="sec" open id="rankings-fit">
             <summary><h2 class="sec-h">{isEn ? data.positioningHeading : lp.positioning}</h2><span class="sec-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
             <div class="sec-body" data-reveal>
               <div class="sec-intro">
@@ -163,7 +163,7 @@ const jsonLd = [
         )}
 
         {showProgrammes && (
-          <details class="sec" id="programmes">
+          <details class="sec" open id="programmes">
             <summary><h2 class="sec-h">{isEn ? data.programmeHeading : lp.programmes}</h2><span class="sec-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
             <div class="sec-body" data-reveal>
               {isEn && data.programmeIntro && <div class="sec-intro"><p>{data.programmeIntro}</p></div>}
@@ -177,7 +177,7 @@ const jsonLd = [
         )}
 
         {showCosts && (
-          <details class="sec" id="costs">
+          <details class="sec" open id="costs">
             <summary><h2 class="sec-h">{isEn ? data.costsHeading : lp.costs}</h2><span class="sec-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
             <div class="sec-body" data-reveal>
               {isEn && data.costsIntro && <div class="sec-intro"><p>{data.costsIntro}</p></div>}
@@ -209,7 +209,7 @@ const jsonLd = [
         </div>
 
         {showScholarships && (
-          <details class="sec" id="scholarships">
+          <details class="sec" open id="scholarships">
             <summary><h2 class="sec-h">{isEn ? data.scholarshipsHeading : lp.scholarships}</h2><span class="sec-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
             <div class="sec-body" data-reveal>
               {isEn && data.scholarshipIntro && <div class="sec-intro"><p>{data.scholarshipIntro}</p></div>}
@@ -227,7 +227,7 @@ const jsonLd = [
         )}
 
         {showIntakes && (
-          <details class="sec" id="intakes">
+          <details class="sec" open id="intakes">
             <summary><h2 class="sec-h">{isEn ? data.intakesHeading : lp.intakes}</h2><span class="sec-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
             <div class="sec-body" data-reveal>
               {isEn && data.intakeIntro && <div class="sec-intro"><p>{data.intakeIntro}</p></div>}
@@ -245,7 +245,7 @@ const jsonLd = [
         )}
 
         {showCity && (
-          <details class="sec" id="city-context">
+          <details class="sec" open id="city-context">
             <summary><h2 class="sec-h">{isEn ? data.cityContextHeading : lp.city}</h2><span class="sec-plus"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 5v14" /><path d="M5 12h14" /></svg></span></summary>
             <div class="sec-body" data-reveal>
               {isEn ? (
@@ -320,4 +320,70 @@ const jsonLd = [
     <a class="btn btn-primary" href={waSticky} rel="noopener" target="_blank">{p.stickyWhatsapp}</a>
     <a class="btn btn-quiet" href={tel}>{p.stickyCall}</a>
   </div>
+
+  <script>
+    const sections = Array.from(document.querySelectorAll<HTMLDetailsElement>('details.sec'));
+    const desktop = window.matchMedia('(min-width: 768px)');
+    const tocLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>('a[href^="#"]'));
+
+    const openTarget = (hash: string) => {
+      if (!hash) return;
+      const target = document.getElementById(decodeURIComponent(hash.slice(1)));
+      if (target instanceof HTMLDetailsElement) target.open = true;
+    };
+
+    const applyLayout = () => {
+      sections.forEach((section, index) => {
+        const summary = section.querySelector('summary');
+        if (summary) summary.tabIndex = desktop.matches ? -1 : 0;
+        section.open = desktop.matches ? true : index === 0;
+      });
+    };
+
+    applyLayout();
+    openTarget(location.hash);
+    desktop.addEventListener('change', () => {
+      applyLayout();
+      openTarget(location.hash);
+    });
+    window.addEventListener('hashchange', () => openTarget(location.hash));
+    tocLinks.forEach((link) => link.addEventListener('click', () => openTarget(link.hash)));
+    sections.forEach((section) => {
+      section.addEventListener('toggle', () => {
+        if (desktop.matches && !section.open) section.open = true;
+      });
+    });
+
+    const linksById = new Map<string, HTMLAnchorElement[]>();
+    tocLinks.forEach((link) => {
+      if (!link.hash) return;
+      const id = decodeURIComponent(link.hash.slice(1));
+      linksById.set(id, [...(linksById.get(id) ?? []), link]);
+    });
+    const spyTargets = [...linksById.entries()]
+      .map(([id, links]) => ({ el: document.getElementById(id), links }))
+      .filter((t): t is { el: HTMLElement; links: HTMLAnchorElement[] } => Boolean(t.el));
+
+    const markCurrent = () => {
+      const offset = 210;
+      let active = spyTargets[0];
+      for (const target of spyTargets) {
+        if (target.el.getBoundingClientRect().top - offset <= 0) active = target;
+      }
+      tocLinks.forEach((link) => link.removeAttribute('aria-current'));
+      active?.links.forEach((link) => link.setAttribute('aria-current', 'true'));
+    };
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        ticking = false;
+        markCurrent();
+      });
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    markCurrent();
+  </script>
 </BaseLayout>

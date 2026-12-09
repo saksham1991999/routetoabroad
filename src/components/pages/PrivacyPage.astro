@@ -27,7 +27,7 @@ const sections = [
   { id: 'forms', h: s.forms.h },
   { id: 'retention', h: s.retention.h },
   { id: 'rights', h: s.rights.h },
-  { id: 'contact', h: s.contact.h },
+  { id: 'contact-office', h: s.contact.h },
 ];
 ---
 
@@ -67,7 +67,7 @@ const sections = [
       </aside>
 
       <article class="article">
-        <div class="mobile">
+        <div class="mobile" data-accordion>
           <details class="group card acc" id="collect-mobile" open>
             <summary>{s.collect.h}<span class="plus" aria-hidden="true">+</span></summary>
             <div class="acc-body"><p>{s.collect.p}</p></div>
@@ -92,7 +92,7 @@ const sections = [
             <summary>{s.rights.h}<span class="plus" aria-hidden="true">+</span></summary>
             <div class="acc-body"><p>{s.rights.pre}<a href={`mailto:${SITE.email}`}>{SITE.email}</a>{s.rights.post}</p></div>
           </details>
-          <details class="group card acc" id="contact-mobile">
+          <details class="group card acc" id="contact-office-mobile">
             <summary>{s.contact.h}<span class="plus" aria-hidden="true">+</span></summary>
             <div class="acc-body"><p>{s.contact.label} {SITE.email} · {SITE.phoneIndia}</p></div>
           </details>
@@ -105,7 +105,7 @@ const sections = [
           <section id="forms" class="legal-section"><h2>{s.forms.h}</h2><p>{s.forms.p}</p></section>
           <section id="retention" class="legal-section"><h2>{s.retention.h}</h2><p>{s.retention.p}</p></section>
           <section id="rights" class="legal-section"><h2>{s.rights.h}</h2><p>{s.rights.pre}<a class="link" href={`mailto:${SITE.email}`}>{SITE.email}</a>{s.rights.post}</p></section>
-          <section id="contact" class="legal-section">
+          <section id="contact-office" class="legal-section">
             <h2>{s.contact.h}</h2>
             <p>{s.contact.label} {SITE.email} · {SITE.phoneIndia}</p>
             <div class="contact-actions">
@@ -119,6 +119,22 @@ const sections = [
       </article>
     </div>
   </section>
+
+  <script>
+    const openHashTarget = () => {
+      if (!location.hash) return;
+      const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (target instanceof HTMLDetailsElement) target.open = true;
+    };
+    openHashTarget();
+    window.addEventListener('hashchange', openHashTarget);
+    document.querySelectorAll<HTMLAnchorElement>('a[href^="#"]').forEach((link) => {
+      link.addEventListener('click', () => {
+        const target = document.getElementById(decodeURIComponent(link.hash.slice(1)));
+        if (target instanceof HTMLDetailsElement) target.open = true;
+      });
+    });
+  </script>
 </BaseLayout>
 
 <style>
@@ -243,6 +259,7 @@ const sections = [
 
   .acc {
     padding-inline: 1.25rem;
+    scroll-margin-top: 7rem;
   }
 
   .acc-body {
