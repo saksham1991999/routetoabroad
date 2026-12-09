@@ -891,6 +891,14 @@ try {
     if (!targetExists(target)) errors.push(`Astro redirect stub target does not exist in dist: ${from} -> ${target}`);
     if (!froms.has(from)) errors.push(`Astro redirect stub has no netlify.toml rule: ${from}`);
   }
+  // Second pass: no rule may point at another redirect source (no chains).
+  for (const rule of rules) {
+    if (!rule.from || !rule.to || rule.status === '410') continue;
+    if (/[:*]/.test(rule.from)) continue;
+    if (froms.has(norm(rule.to))) {
+      errors.push(`netlify.toml: redirect chain ${rule.from} -> ${rule.to} (target is itself a redirect source)`);
+    }
+  }
 } catch (e) {
   if (e?.code !== 'ENOENT') throw e; // netlify.toml absent at a validator seam: skip
 }
