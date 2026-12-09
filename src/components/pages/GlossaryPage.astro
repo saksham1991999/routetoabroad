@@ -63,7 +63,7 @@ const groups = letters.filter((l) => groupMap.has(l)).map((l) => ({ letter: l, t
     <div class="wrap">
       <h2 class="index-heading">{t.indexHeading}</h2>
 
-      <div class="az az-mobile" aria-hidden="true">
+      <nav class="az az-mobile" aria-label={t.indexHeading}>
         <ol>
           {letters.map((l) => (
             <li>
@@ -73,9 +73,9 @@ const groups = letters.filter((l) => groupMap.has(l)).map((l) => ({ letter: l, t
             </li>
           ))}
         </ol>
-      </div>
+      </nav>
 
-      <div class="az az-desktop">
+      <nav class="az az-desktop" aria-label={t.indexHeading}>
         <ol>
           {letters.map((l) => (
             <li>
@@ -85,7 +85,7 @@ const groups = letters.filter((l) => groupMap.has(l)).map((l) => ({ letter: l, t
             </li>
           ))}
         </ol>
-      </div>
+      </nav>
 
       <div class="letters">
         {groups.map((g) => (

@@ -109,7 +109,7 @@ const ui = uiFor(locale);
     flex-wrap: wrap;
     margin-bottom: 2.2rem;
     padding-bottom: 1.1rem;
-    border-bottom: 1px solid var(--line);
+    border-bottom: 1px solid var(--color-line);
   }
 
   .filter-row {
@@ -123,26 +123,27 @@ const ui = uiFor(locale);
     font-size: 0.66rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   .filter-count span {
-    color: var(--accent-text);
+    color: var(--color-blue);
   }
 
   .blog-search input {
     width: min(16rem, 100%);
+    min-height: 44px;
     padding: 0.55rem 0.9rem;
-    border: 1px solid var(--line-strong);
+    border: 1px solid var(--color-stone);
     border-radius: 999px;
-    background: var(--paper-raised);
-    color: var(--ink);
+    background: var(--color-card);
+    color: var(--color-ink);
     font-size: 0.9rem;
   }
 
   .blog-search input:focus {
-    outline: none;
-    border-color: var(--ink);
+    outline: 2px solid var(--color-blue);
+    outline-offset: 1px;
   }
 
   .filter-pill {
@@ -188,7 +189,7 @@ const ui = uiFor(locale);
   }
 
   .post-item.is-in {
-    animation: card-in 0.45s var(--ease-out) both;
+    animation: card-in 0.45s var(--ease-out-soft) both;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -199,7 +200,7 @@ const ui = uiFor(locale);
 
   .no-results {
     margin-top: 2rem;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
     text-align: center;
   }
 
