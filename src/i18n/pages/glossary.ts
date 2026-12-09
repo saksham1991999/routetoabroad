@@ -209,9 +209,9 @@ export const GLOSSARY_PAGE: Record<Locale, GlossaryStrings> = {
 
   pt: {
     meta: {
-      title: 'Glossário — CSC, JW202, HSK, AQL e termos da Ásia Oriental explicados',
+      title: 'Glossário — CSC, JW202, HSK, AQL e termos da China explicados',
       description:
-        'Definições em linguagem clara dos termos de estudar, viajar e negociar na Ásia Oriental: bolsa CSC, JW202, visto X1, HSK, AQL, Bill of Lading, Canton Fair e mais.',
+        'Definições em linguagem clara dos termos de estudar, viajar e negociar na China: bolsa CSC, JW202, visto X1, HSK, AQL, Bill of Lading, Canton Fair e mais.',
     },
     crumb: 'Glossário',
     hero: {

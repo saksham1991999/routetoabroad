@@ -40,7 +40,7 @@ Demande avec passeport, formulaire, photo, un itinéraire jour par jour simple, 
 
 ## M — le visa d'affaires
 
-Pour les missions de sourcing, la Canton Fair, les audits d'usine et les négociations de contrats. La lettre d'invitation de la contrepartie chinoise est le document charnière — nous l'émettons pour nos clients trade via le bureau de Canton (Guangzhou). L'emploi est explicitement interdit sur le M.
+Pour les missions de sourcing, la Canton Fair, les audits d'usine et les négociations de contrats. La lettre d'invitation de la contrepartie chinoise est le document charnière — nous l'émettons pour nos clients trade via notre équipe à Chongqing. L'emploi est explicitement interdit sur le M.
 
 ## F — échanges et programmes courts
 

@@ -5,7 +5,7 @@ chineseName: '西安'
 country: 'China'
 intro: '西安はシルクロードの東の終点であり、中国で最も手頃な主要大学都市のひとつです。西安交通大学、C9リーグの工学、そして兵馬俑から完全な形で残る明代の城壁まで、3000年の帝国の歴史があります。'
 image: '../../../assets/images/hero-tourism.jpg'
-imageAlt: '西安を表す歴史ある東アジアの建築と旅のシーン'
+imageAlt: '西安を表す歴史ある中国建築と旅のシーン'
 studentMonthly:
   low: 320
   high: 580

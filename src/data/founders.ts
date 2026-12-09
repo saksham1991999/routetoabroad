@@ -14,15 +14,15 @@ const minhajImg = (await import('../assets/founders/ceo_minhaj.jpg')).default;
 
 const POINTS = {
   minhaj: {
-    en: ['Sets direction and the partnerships we keep', 'Runs the trade desk', 'Works across the corridor'],
-    zh: ['把握方向并维系合作网络', '主持贸易业务', '深耕走廊十五年'],
-    fr: ['Fixe le cap et entretient nos partenariats', 'Dirige le pôle commerce', 'Quinze ans sur le corridor'],
-    ar: ['يحدد التوجه ويحافظ على شراكاتنا', 'يدير مكتب التجارة', 'خمسة عشر عامًا على الممر'],
-    es: ['Marca el rumbo y cultiva nuestras alianzas', 'Dirige el área de comercio', 'Quince años en el corredor'],
-    de: ['Legt die Richtung fest und pflegt unsere Partnerschaften', 'Leitet den Handels-Desk', 'Fünfzehn Jahre entlang des Korridors'],
-    ja: ['方針を定め、パートナーシップを維持', '貿易デスクを統括', 'この回廊で15年の経験'],
-    pt: ['Define a direção e mantém as parcerias que cultivamos', 'Lidera a mesa de comércio', 'Quinze anos no corredor'],
-    hi: ['दिशा तय करते हैं और हमारी साझेदारियाँ संभालते हैं', 'ट्रेड डेस्क संभालते हैं', 'पंद्रह वर्ष इस गलियारे में'],
+    en: ['Sets direction and the partnerships we keep', 'Runs the trade desk', '10+ years on the China route'],
+    zh: ['把握方向并维系合作网络', '主持贸易业务', '深耕中国方向十余年'],
+    fr: ['Fixe le cap et entretient nos partenariats', 'Dirige le pôle commerce', 'Plus de dix ans sur la route de la Chine'],
+    ar: ['يحدد التوجه ويحافظ على شراكاتنا', 'يدير مكتب التجارة', 'أكثر من عشر سنوات على طريق الصين'],
+    es: ['Marca el rumbo y cultiva nuestras alianzas', 'Dirige el área de comercio', 'Más de diez años en la ruta a China'],
+    de: ['Legt die Richtung fest und pflegt unsere Partnerschaften', 'Leitet den Handels-Desk', 'Über zehn Jahre auf der China-Route'],
+    ja: ['方針を定め、パートナーシップを維持', '貿易デスクを統括', '中国ルートで10年以上'],
+    pt: ['Define a direção e mantém as parcerias que cultivamos', 'Lidera a mesa de comércio', 'Mais de dez anos na rota da China'],
+    hi: ['दिशा तय करते हैं और हमारी साझेदारियाँ संभालते हैं', 'ट्रेड डेस्क संभालते हैं', 'चीन के रास्ते पर 10+ वर्ष'],
   },
 } satisfies Record<string, Record<Locale, string[]>>;
 

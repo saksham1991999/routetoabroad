@@ -116,24 +116,24 @@ export interface TradeStrings {
 export const TRADE: Record<Locale, TradeStrings> = {
   en: {
     meta: {
-      title: 'India–China Trade Services — Sourcing, QC & Logistics',
+      title: 'China Sourcing Services — Sourcing, QC & Logistics',
       description:
-        'Product sourcing, factory audits, AQL quality control, customs clearance and sea/air freight between China and India — run from Guangzhou on a success-fee model tied to shipped value.',
+        'Product sourcing, factory audits, AQL quality control, customs clearance and sea/air freight from China to buyers worldwide — run from Chongqing on a success-fee model tied to shipped value.',
     },
     crumb: 'Trade',
     schema: {
-      serviceName: 'India–China trade services',
+      serviceName: 'China sourcing services',
       serviceDescription:
-        'Sourcing, quality control, customs compliance and freight management for India–China trade, on a success-fee model.',
+        'Sourcing, quality control, customs compliance and freight management for China sourcing and trade, on a success-fee model.',
       serviceType: 'Trade services',
     },
     hero: {
       eyebrow: 'Trade',
       index: 'TRD / 03',
       title: 'Your supply chain doesn\'t need more complexity.',
-      lede: 'It needs one accountable team on the factory floor. Sourcing, quality gates, customs and freight between China and India — run from our Guangzhou office, on a success fee tied to shipped value.',
+      lede: 'It needs one accountable team on the factory floor. Sourcing, quality gates, customs and freight from China to buyers worldwide — run from our Chongqing office, on a success fee tied to shipped value.',
       facts: [
-        { label: 'Base', value: 'Guangzhou · Delhi' },
+        { label: 'Base', value: 'Chongqing · Wyoming' },
         { label: 'Network', value: '200+ vetted' },
         { label: 'Quality', value: 'AQL inspections' },
         { label: 'Model', value: 'Success fee' },
@@ -144,7 +144,7 @@ export const TRADE: Record<Locale, TradeStrings> = {
     },
     heroBand: {
       alt: 'Container cranes working at the Guangzhou port at dawn',
-      caption: 'Port of Guangzhou · our trade desk is 40 minutes away',
+      caption: 'Port of Guangzhou · we coordinate shipments from China’s major ports',
     },
     disciplines: {
       eyebrow: 'Supply chain orchestration',
@@ -230,7 +230,7 @@ export const TRADE: Record<Locale, TradeStrings> = {
       why: [
         { lead: 'No success, no success fee.', text: 'If the deal dies, you owe only the quoted audit/inspection costs.' },
         { lead: 'Evidence at every gate.', text: 'Reports, photos, videos — before money moves.' },
-        { lead: 'One team, both countries.', text: 'Delhi relationships, Guangzhou floor presence.' },
+        { lead: 'One team, both ends.', text: 'Chongqing floor presence, Wyoming registration.' },
       ],
     },
     catalog: {
@@ -286,21 +286,21 @@ export const TRADE: Record<Locale, TradeStrings> = {
     meta: {
       title: '印度—中国贸易服务 — 采购、质检与物流',
       description:
-        '中印之间的产品采购、验厂、AQL 质检、清关与海运/空运——由广州团队运营，按与发货金额挂钩的成功佣金模式收费。',
+        '面向全球买家的产品采购、验厂、AQL 质检、清关与海运/空运——由重庆团队运营，按与发货金额挂钩的成功佣金模式收费。',
     },
     crumb: '贸易',
     schema: {
       serviceName: '印度—中国贸易服务',
-      serviceDescription: '面向中印贸易的采购、质量控制、清关合规与货运管理，按成功佣金模式运作。',
+      serviceDescription: '面向中国采购与贸易的采购、质量控制、清关合规与货运管理，按成功佣金模式运作。',
       serviceType: '贸易服务',
     },
     hero: {
       eyebrow: '贸易',
       index: 'TRD / 03',
       title: '你的供应链不需要更多复杂。',
-      lede: '它需要一支驻守工厂车间的可问责团队。中印之间的采购、质量关卡、清关与货运——由我们的广州办公室运营，按与发货金额挂钩的成功佣金收费。',
+      lede: '它需要一支驻守工厂车间的可问责团队。从中国发往全球买家的采购、质量关卡、清关与货运——由我们的重庆办公室运营，按与发货金额挂钩的成功佣金收费。',
       facts: [
-        { label: '据点', value: '广州 · 德里' },
+        { label: '据点', value: '重庆 · 怀俄明' },
         { label: '网络', value: '200+ 家严选' },
         { label: '质量', value: 'AQL 验货' },
         { label: '模式', value: '成功佣金' },
@@ -311,7 +311,7 @@ export const TRADE: Record<Locale, TradeStrings> = {
     },
     heroBand: {
       alt: '黎明时分的广州港口，集装箱吊机正在作业',
-      caption: '广州港 · 我们的贸易团队距此 40 分钟车程',
+      caption: '广州港 · 我们协调中国主要港口的货运',
     },
     disciplines: {
       eyebrow: '供应链统筹',
@@ -397,7 +397,7 @@ export const TRADE: Record<Locale, TradeStrings> = {
       why: [
         { lead: '没有成功，就没有成功佣金。', text: '交易黄了，你只需承担已报价的验厂/验货费用。' },
         { lead: '每个关卡都有证据。', text: '报告、照片、视频——都发生在钱动之前。' },
-        { lead: '一个团队，两国落点。', text: '德里的人脉资源，广州的车间驻场。' },
+        { lead: '一个团队，两端落点。', text: '重庆的车间驻场，怀俄明的注册主体。' },
       ],
     },
     catalog: {
@@ -451,24 +451,24 @@ export const TRADE: Record<Locale, TradeStrings> = {
 
   fr: {
     meta: {
-      title: 'Services commerciaux Inde–Chine — Sourcing, contrôle qualité & logistique',
+      title: 'Services de sourcing en Chine — Sourcing, contrôle qualité & logistique',
       description:
-        'Sourcing produits, audits d’usine, contrôle qualité AQL, dédouanement et fret maritime/aérien entre la Chine et l’Inde — pilotés depuis Canton avec une commission au succès indexée sur la valeur expédiée.',
+        'Sourcing produits, audits d’usine, contrôle qualité AQL, dédouanement et fret maritime/aérien depuis la Chine vers des acheteurs du monde entier — pilotés depuis Chongqing avec une commission au succès indexée sur la valeur expédiée.',
     },
     crumb: 'Commerce',
     schema: {
-      serviceName: 'Services commerciaux Inde–Chine',
+      serviceName: 'Services de sourcing en Chine',
       serviceDescription:
-        'Sourcing, contrôle qualité, conformité douanière et gestion du fret pour le commerce Inde–Chine, avec un modèle à la commission au succès.',
+        'Sourcing, contrôle qualité, conformité douanière et gestion du fret pour le sourcing et le commerce en Chine, avec un modèle à la commission au succès.',
       serviceType: 'Services de commerce',
     },
     hero: {
       eyebrow: 'Commerce',
       index: 'TRD / 03',
       title: 'Votre chaîne d’approvisionnement n’a pas besoin de plus de complexité.',
-      lede: 'Elle a besoin d’une équipe responsable, présente au pied de la machine. Sourcing, contrôles qualité, douanes et fret entre la Chine et l’Inde — pilotés depuis notre bureau de Canton, avec une commission au succès indexée sur la valeur expédiée.',
+      lede: 'Elle a besoin d’une équipe responsable, présente au pied de la machine. Sourcing, contrôles qualité, douanes et fret depuis la Chine vers des acheteurs du monde entier — pilotés depuis notre bureau de Chongqing, avec une commission au succès indexée sur la valeur expédiée.',
       facts: [
-        { label: 'Base', value: 'Canton · Delhi' },
+        { label: 'Base', value: 'Chongqing · Wyoming' },
         { label: 'Réseau', value: '200+ vérifiés' },
         { label: 'Qualité', value: 'Inspections AQL' },
         { label: 'Modèle', value: 'Commission au succès' },
@@ -479,7 +479,7 @@ export const TRADE: Record<Locale, TradeStrings> = {
     },
     heroBand: {
       alt: 'Portiques conteneurs travaillant au port de Canton à l’aube',
-      caption: 'Port de Canton · notre cellule trade est à 40 minutes',
+      caption: 'Port de Canton · nous coordonnons les expéditions depuis les grands ports chinois',
     },
     disciplines: {
       eyebrow: 'Orchestration de la chaîne d’approvisionnement',
@@ -565,7 +565,7 @@ export const TRADE: Record<Locale, TradeStrings> = {
       why: [
         { lead: 'Pas de succès, pas de commission.', text: 'Si l’affaire tombe à l’eau, vous ne devez que les coûts d’audit/inspection annoncés.' },
         { lead: 'Des preuves à chaque porte.', text: 'Rapports, photos, vidéos — avant que l’argent ne bouge.' },
-        { lead: 'Une équipe, deux pays.', text: 'Relations à Delhi, présence à l’usine à Canton.' },
+        { lead: 'Une équipe, deux extrémités.', text: 'Présence à l’usine à Chongqing, entité enregistrée dans le Wyoming.' },
       ],
     },
     catalog: {
@@ -619,23 +619,23 @@ export const TRADE: Record<Locale, TradeStrings> = {
 
   ar: {
     meta: {
-      title: 'خدمات التجارة الهند–الصين — توريد وضبط جودة ولوجستيات',
+      title: 'خدمات التوريد من الصين — توريد وضبط جودة ولوجستيات',
       description:
-        'توريد منتجات وتدقيق مصانع وضبط جودة AQL وتخليص جمركي وشحن بحري/جوي بين الصين والهند — يُدار من قوانغتشو بنموذج عمولة نجاح مرتبط بقيمة المشحون.',
+        'توريد منتجات وتدقيق مصانع وضبط جودة AQL وتخليص جمركي وشحن بحري/جوي من الصين إلى مشترين حول العالم — يُدار من تشونغتشينغ بنموذج عمولة نجاح مرتبط بقيمة المشحون.',
     },
     crumb: 'التجارة',
     schema: {
-      serviceName: 'خدمات التجارة الهند–الصين',
-      serviceDescription: 'توريد وضبط جودة وتوافق جمركي وإدارة شحن لتجارة الهند–الصين، بنموذج عمولة نجاح.',
+      serviceName: 'خدمات التوريد من الصين',
+      serviceDescription: 'توريد وضبط جودة وتوافق جمركي وإدارة شحن للتوريد والتجارة من الصين، بنموذج عمولة نجاح.',
       serviceType: 'خدمات تجارية',
     },
     hero: {
       eyebrow: 'التجارة',
       index: 'TRD / 03',
       title: 'سلسلة إمدادك لا تحتاج تعقيدًا أكبر.',
-      lede: 'إنها تحتاج فريقًا واحدًا مسؤولًا على أرض المصنع. توريد وبوابات جودة وجمارك وشحن بين الصين والهند — يُدار من مكتبنا في قوانغتشو، بعمولة نجاح مرتبطة بقيمة المشحون.',
+      lede: 'إنها تحتاج فريقًا واحدًا مسؤولًا على أرض المصنع. توريد وبوابات جودة وجمارك وشحن من الصين إلى مشترين حول العالم — يُدار من مكتبنا في تشونغتشينغ، بعمولة نجاح مرتبطة بقيمة المشحون.',
       facts: [
-        { label: 'القاعدة', value: 'قوانغتشو · دلهي' },
+        { label: 'القاعدة', value: 'تشونغتشينغ · وايومنغ' },
         { label: 'الشبكة', value: '200+ مدقق' },
         { label: 'الجودة', value: 'فحوص AQL' },
         { label: 'النموذج', value: 'عمولة نجاح' },
@@ -646,7 +646,7 @@ export const TRADE: Record<Locale, TradeStrings> = {
     },
     heroBand: {
       alt: 'رافعات حاويات تعمل في ميناء قوانغتشو عند الفجر',
-      caption: 'ميناء قوانغتشو · مكتب التجارة يبعد 40 دقيقة',
+      caption: 'ميناء قوانغتشو · ننسّق الشحنات من الموانئ الصينية الكبرى',
     },
     disciplines: {
       eyebrow: 'تنسيق سلسلة الإمداد',
@@ -732,7 +732,7 @@ export const TRADE: Record<Locale, TradeStrings> = {
       why: [
         { lead: 'لا نجاح، لا عمولة.', text: 'إذا فشلت الصفقة، لا تدين إلا بتكاليف التدقيق/الفحص المُسعَّرة.' },
         { lead: 'دليل عند كل بوابة.', text: 'تقارير وصور وفيديو — قبل أن يتحرك المال.' },
-        { lead: 'فريق واحد، بلدان.', text: 'علاقات في دلهي وحضور على أرض المصانع في قوانغتشو.' },
+        { lead: 'فريق واحد، طرفان.', text: 'حضور على أرض المصانع في تشونغتشينغ وكيان مسجّل في وايومنغ.' },
       ],
     },
     catalog: {
@@ -786,24 +786,24 @@ export const TRADE: Record<Locale, TradeStrings> = {
 
   es: {
     meta: {
-      title: 'Servicios comerciales India–China — Sourcing, control de calidad y logística',
+      title: 'Servicios de sourcing en China — Sourcing, control de calidad y logística',
       description:
-        'Abastecimiento de productos, auditorías de fábrica, control de calidad AQL, despacho de aduanas y flete marítimo/aéreo entre China e India — gestionados desde Cantón con un modelo de comisión de éxito ligado al valor enviado.',
+        'Abastecimiento de productos, auditorías de fábrica, control de calidad AQL, despacho de aduanas y flete marítimo/aéreo desde China a compradores de todo el mundo — gestionados desde Chongqing con un modelo de comisión de éxito ligado al valor enviado.',
     },
     crumb: 'Comercio',
     schema: {
-      serviceName: 'Servicios comerciales India–China',
+      serviceName: 'Servicios de sourcing en China',
       serviceDescription:
-        'Sourcing, control de calidad, cumplimiento aduanero y gestión de flete para el comercio India–China, con un modelo de comisión de éxito.',
+        'Sourcing, control de calidad, cumplimiento aduanero y gestión de flete para el sourcing y el comercio en China, con un modelo de comisión de éxito.',
       serviceType: 'Servicios de comercio',
     },
     hero: {
       eyebrow: 'Comercio',
       index: 'TRD / 03',
       title: 'Tu cadena de suministro no necesita más complejidad.',
-      lede: 'Necesita un equipo responsable en la planta. Sourcing, controles de calidad, aduanas y flete entre China e India — gestionados desde nuestra oficina de Cantón, con una comisión de éxito ligada al valor enviado.',
+      lede: 'Necesita un equipo responsable en la planta. Sourcing, controles de calidad, aduanas y flete desde China a compradores de todo el mundo — gestionados desde nuestra oficina de Chongqing, con una comisión de éxito ligada al valor enviado.',
       facts: [
-        { label: 'Base', value: 'Cantón · Delhi' },
+        { label: 'Base', value: 'Chongqing · Wyoming' },
         { label: 'Red', value: '200+ verificados' },
         { label: 'Calidad', value: 'Inspecciones AQL' },
         { label: 'Modelo', value: 'Comisión de éxito' },
@@ -900,7 +900,7 @@ export const TRADE: Record<Locale, TradeStrings> = {
       why: [
         { lead: 'Sin éxito, sin comisión.', text: 'Si el negocio muere, solo debes los costos de auditoría/inspección cotizados.' },
         { lead: 'Evidencia en cada control.', text: 'Informes, fotos, videos — antes de que se mueva el dinero.' },
-        { lead: 'Un equipo, dos países.', text: 'Relaciones en Delhi, presencia en planta en Cantón.' },
+        { lead: 'Un equipo, dos extremos.', text: 'Presencia en planta en Chongqing, entidad registrada en Wyoming.' },
       ],
     },
     catalog: {
@@ -954,24 +954,24 @@ export const TRADE: Record<Locale, TradeStrings> = {
 
   de: {
     meta: {
-      title: 'Indien–China-Handelsservices — Beschaffung, QS & Logistik',
+      title: 'China-Sourcing-Services — Beschaffung, QS & Logistik',
       description:
-        'Produktbeschaffung, Fabrikaudits, AQL-Qualitätskontrolle, Zollabfertigung und See-/Luftfracht zwischen China und Indien — gesteuert von Guangzhou aus, mit Erfolgsprovision an den versandten Warenwert.',
+        'Produktbeschaffung, Fabrikaudits, AQL-Qualitätskontrolle, Zollabfertigung und See-/Luftfracht von China zu Käufern weltweit — gesteuert von Chongqing aus, mit Erfolgsprovision an den versandten Warenwert.',
     },
     crumb: 'Handel',
     schema: {
-      serviceName: 'Indien–China-Handelsservices',
+      serviceName: 'China-Sourcing-Services',
       serviceDescription:
-        'Beschaffung, Qualitätskontrolle, Zollkonformität und Frachtmanagement für den Indien–China-Handel, mit Erfolgsprovisionsmodell.',
+        'Beschaffung, Qualitätskontrolle, Zollkonformität und Frachtmanagement für China-Sourcing und -Handel, mit Erfolgsprovisionsmodell.',
       serviceType: 'Handelsdienstleistungen',
     },
     hero: {
       eyebrow: 'Handel',
       index: 'TRD / 03',
       title: 'Ihre Lieferkette braucht keine weitere Komplexität.',
-      lede: 'Sie braucht ein verantwortliches Team auf der Werkshalle. Beschaffung, Qualitätsschleusen, Zoll und Fracht zwischen China und Indien — gesteuert von unserem Büro in Guangzhou, mit Erfolgsprovision an den versandten Warenwert.',
+      lede: 'Sie braucht ein verantwortliches Team auf der Werkshalle. Beschaffung, Qualitätsschleusen, Zoll und Fracht von China zu Käufern weltweit — gesteuert von unserem Büro in Chongqing, mit Erfolgsprovision an den versandten Warenwert.',
       facts: [
-        { label: 'Standort', value: 'Guangzhou · Delhi' },
+        { label: 'Standort', value: 'Chongqing · Wyoming' },
         { label: 'Netzwerk', value: '200+ geprüft' },
         { label: 'Qualität', value: 'AQL-Inspektionen' },
         { label: 'Modell', value: 'Erfolgsprovision' },
@@ -982,7 +982,7 @@ export const TRADE: Record<Locale, TradeStrings> = {
     },
     heroBand: {
       alt: 'Containerkrane im Hafen von Guangzhou bei Sonnenaufgang',
-      caption: 'Hafen von Guangzhou · unser Trade-Desk ist 40 Minuten entfernt',
+      caption: 'Hafen von Guangzhou · wir koordinieren Verschiffungen aus Chinas großen Häfen',
     },
     disciplines: {
       eyebrow: 'Lieferketten-Orchestrierung',
@@ -1068,7 +1068,7 @@ export const TRADE: Record<Locale, TradeStrings> = {
       why: [
         { lead: 'Kein Erfolg, keine Erfolgsprovision.', text: 'Wenn das Geschäft platzt, schulden Sie nur die zitierten Audit-/Inspektionskosten.' },
         { lead: 'Nachweise an jeder Schleuse.', text: 'Berichte, Fotos, Videos — bevor Geld wandert.' },
-        { lead: 'Ein Team, zwei Länder.', text: 'Delhi-Beziehungen, Präsenz in der Werkshalle in Guangzhou.' },
+        { lead: 'Ein Team, zwei Enden.', text: 'Präsenz in der Werkshalle in Chongqing, in Wyoming registriert.' },
       ],
     },
     catalog: {
@@ -1128,17 +1128,17 @@ export const TRADE: Record<Locale, TradeStrings> = {
     },
     crumb: '貿易',
     schema: {
-      serviceName: 'インド–中国貿易サービス',
-      serviceDescription: 'インド–中国貿易向けの調達、品質管理、通関コンプライアンス、貨物管理。成功報酬モデルで提供します。',
+      serviceName: '中国ソーシングサービス',
+      serviceDescription: '中国からの調達、品質管理、通関コンプライアンス、貨物管理。成功報酬モデルで提供します。',
       serviceType: '貿易サービス',
     },
     hero: {
       eyebrow: '貿易',
       index: 'TRD / 03',
       title: 'あなたのサプライチェーンに必要なのは、さらなる複雑さではありません。',
-      lede: '必要なのは、工場の現場に立つ説明責任のあるひとつのチーム。中国とインド間の調達、品質ゲート、通関、輸送 — 広州の事務所から、出荷額に連動する成功報酬で運営します。',
+      lede: '必要なのは、工場の現場に立つ説明責任のあるひとつのチーム。中国から世界中の買い手への調達、品質ゲート、通関、輸送 — 重慶の事務所から、出荷額に連動する成功報酬で運営します。',
       facts: [
-        { label: '拠点', value: '広州 · デリー' },
+        { label: '拠点', value: '重慶 · ワイオミング' },
         { label: 'ネットワーク', value: '200 社以上確認済み' },
         { label: '品質', value: 'AQL 検品' },
         { label: '方式', value: '成功報酬' },
@@ -1149,7 +1149,7 @@ export const TRADE: Record<Locale, TradeStrings> = {
     },
     heroBand: {
       alt: '夜明けの広州港で作業するコンテナクレーン',
-      caption: '広州港 · 私たちの貿易デスクまで 40 分',
+      caption: '広州港 · 中国の主要港からの出荷を調整しています',
     },
     disciplines: {
       eyebrow: 'サプライチェーンの統括',
@@ -1235,7 +1235,7 @@ export const TRADE: Record<Locale, TradeStrings> = {
       why: [
         { lead: '成功しなければ、成功報酬もありません。', text: '取引が消えた場合、お支払いは見積もった監査・検品費のみ。' },
         { lead: '各ゲートに証拠。', text: 'レポート、写真、動画 — お金が動く前に。' },
-        { lead: 'ひとつのチーム、両国に足場。', text: 'デリーの人脈、広州の現場力。' },
+        { lead: 'ひとつのチーム、両端に足場。', text: '重慶の現場力、ワイオミングの登録主体。' },
       ],
     },
     catalog: {
@@ -1289,24 +1289,24 @@ export const TRADE: Record<Locale, TradeStrings> = {
 
   pt: {
     meta: {
-      title: 'Serviços de comércio Índia–China — suprimentos, QC e logística',
+      title: 'Serviços de sourcing na China — suprimentos, QC e logística',
       description:
-        'Suprimentos de produtos, auditorias de fábrica, controle de qualidade AQL, desembaraço aduaneiro e frete marítimo/aéreo entre China e Índia — operados de Guangzhou com modelo de comissão de sucesso vinculado ao valor enviado.',
+        'Suprimentos de produtos, auditorias de fábrica, controle de qualidade AQL, desembaraço aduaneiro e frete marítimo/aéreo da China para compradores de todo o mundo — operados de Chongqing com modelo de comissão de sucesso vinculado ao valor enviado.',
     },
     crumb: 'Comércio',
     schema: {
-      serviceName: 'Serviços de comércio Índia–China',
+      serviceName: 'Serviços de sourcing na China',
       serviceDescription:
-        'Suprimentos, controle de qualidade, conformidade aduaneira e gestão de frete para o comércio Índia–China, com modelo de comissão de sucesso.',
+        'Suprimentos, controle de qualidade, conformidade aduaneira e gestão de frete para o sourcing e o comércio na China, com modelo de comissão de sucesso.',
       serviceType: 'Serviços de comércio',
     },
     hero: {
       eyebrow: 'Comércio',
       index: 'TRD / 03',
       title: 'Sua cadeia de suprimentos não precisa de mais complexidade.',
-      lede: 'Ela precisa de uma equipe responsável no chão de fábrica. Suprimentos, portões de qualidade, alfândega e frete entre China e Índia — operados do nosso escritório em Guangzhou, com comissão de sucesso vinculada ao valor enviado.',
+      lede: 'Ela precisa de uma equipe responsável no chão de fábrica. Suprimentos, portões de qualidade, alfândega e frete da China para compradores de todo o mundo — operados do nosso escritório em Chongqing, com comissão de sucesso vinculada ao valor enviado.',
       facts: [
-        { label: 'Base', value: 'Guangzhou · Délhi' },
+        { label: 'Base', value: 'Chongqing · Wyoming' },
         { label: 'Rede', value: '200+ verificados' },
         { label: 'Qualidade', value: 'Inspeções AQL' },
         { label: 'Modelo', value: 'Comissão de sucesso' },
@@ -1317,7 +1317,7 @@ export const TRADE: Record<Locale, TradeStrings> = {
     },
     heroBand: {
       alt: 'Guindastes de contêineres trabalhando no porto de Guangzhou ao amanhecer',
-      caption: 'Porto de Guangzhou · nossa mesa de comércio fica a 40 minutos',
+      caption: 'Porto de Guangzhou · coordenamos embarques dos principais portos chineses',
     },
     disciplines: {
       eyebrow: 'Orquestração da cadeia de suprimentos',
@@ -1403,7 +1403,7 @@ export const TRADE: Record<Locale, TradeStrings> = {
       why: [
         { lead: 'Sem sucesso, sem comissão de sucesso.', text: 'Se o negócio morrer, você deve apenas os custos cotados de auditoria/inspeção.' },
         { lead: 'Evidência em cada portão.', text: 'Relatórios, fotos, vídeos — antes de o dinheiro se mover.' },
-        { lead: 'Uma equipe, dois países.', text: 'Relações em Délhi, presença no chão de fábrica em Guangzhou.' },
+        { lead: 'Uma equipe, dois extremos.', text: 'Presença no chão de fábrica em Chongqing, entidade registada no Wyoming.' },
       ],
     },
     catalog: {
@@ -1457,23 +1457,23 @@ export const TRADE: Record<Locale, TradeStrings> = {
 
   hi: {
     meta: {
-      title: 'भारत–चीन व्यापार सेवाएँ — सोर्सिंग, गुणवत्ता नियंत्रण और लॉजिस्टिक्स',
+      title: 'चीन सोर्सिंग सेवाएँ — सोर्सिंग, गुणवत्ता नियंत्रण और लॉजिस्टिक्स',
       description:
-        'चीन और भारत के बीच उत्पाद सोर्सिंग, फ़ैक्टरी ऑडिट, AQL गुणवत्ता नियंत्रण, कस्टम्स क्लियरेंस और समुद्री/वायु माल ढुलाई — ग्वांगज़ू से, भेजे गए माल के मूल्य से जुड़ी सफलता फ़ीस मॉडल पर।',
+        'दुनिया भर के खरीदारों के लिए चीन से उत्पाद सोर्सिंग, फ़ैक्टरी ऑडिट, AQL गुणवत्ता नियंत्रण, कस्टम्स क्लियरेंस और समुद्री/वायु माल ढुलाई — चोंगछिंग से, भेजे गए माल के मूल्य से जुड़ी सफलता फ़ीस मॉडल पर।',
     },
     crumb: 'व्यापार',
     schema: {
-      serviceName: 'भारत–चीन व्यापार सेवाएँ',
-      serviceDescription: 'भारत–चीन व्यापार के लिए सोर्सिंग, गुणवत्ता नियंत्रण, कस्टम्स अनुपालन और माल प्रबंधन, सफलता फ़ीस मॉडल पर।',
+      serviceName: 'चीन सोर्सिंग सेवाएँ',
+      serviceDescription: 'चीन सोर्सिंग और व्यापार के लिए सोर्सिंग, गुणवत्ता नियंत्रण, कस्टम्स अनुपालन और माल प्रबंधन, सफलता फ़ीस मॉडल पर।',
       serviceType: 'व्यापार सेवाएँ',
     },
     hero: {
       eyebrow: 'व्यापार',
       index: 'TRD / 03',
       title: 'आपकी सप्लाई चेन को और जटिलता नहीं चाहिए।',
-      lede: 'उसे फ़ैक्टरी फ़्लोर पर एक जवाबदेह टीम चाहिए। चीन और भारत के बीच सोर्सिंग, गुणवत्ता गेट, कस्टम्स और माल ढुलाई — हमारे ग्वांगज़ू कार्यालय से, भेजे गए माल के मूल्य से जुड़ी सफलता फ़ीस पर।',
+      lede: 'उसे फ़ैक्टरी फ़्लोर पर एक जवाबदेह टीम चाहिए। दुनिया भर के खरीदारों के लिए चीन से सोर्सिंग, गुणवत्ता गेट, कस्टम्स और माल ढुलाई — हमारे चोंगछिंग कार्यालय से, भेजे गए माल के मूल्य से जुड़ी सफलता फ़ीस पर।',
       facts: [
-        { label: 'आधार', value: 'ग्वांगज़ू · दिल्ली' },
+        { label: 'आधार', value: 'चोंगछिंग · वायोमिंग' },
         { label: 'नेटवर्क', value: '200+ जाँचे हुए' },
         { label: 'गुणवत्ता', value: 'AQL निरीक्षण' },
         { label: 'मॉडल', value: 'सफलता फ़ीस' },
@@ -1484,7 +1484,7 @@ export const TRADE: Record<Locale, TradeStrings> = {
     },
     heroBand: {
       alt: 'भोर में ग्वांगज़ू बंदरगाह पर काम करते कंटेनर क्रेन',
-      caption: 'ग्वांगज़ू बंदरगाह · हमारा व्यापार डेस्क 40 मिनट दूर',
+      caption: 'ग्वांगज़ू बंदरगाह · हम चीन के प्रमुख बंदरगाहों से शिपमेंट का समन्वय करते हैं',
     },
     disciplines: {
       eyebrow: 'सप्लाई चेन प्रबंधन',
@@ -1570,7 +1570,7 @@ export const TRADE: Record<Locale, TradeStrings> = {
       why: [
         { lead: 'सफलता नहीं, तो सफलता फ़ीस नहीं।', text: 'सौदा टूटने पर आप केवल बताई गई ऑडिट/निरीक्षण लागत देते हैं।' },
         { lead: 'हर गेट पर साक्ष्य।', text: 'रिपोर्ट, फ़ोटो, वीडियो — पैसा चलने से पहले।' },
-        { lead: 'एक टीम, दोनों देश।', text: 'दिल्ली के संबंध, ग्वांगज़ू की फ़्लोर उपस्थिति।' },
+        { lead: 'एक टीम, दोनों सिरे।', text: 'चोंगछिंग की फ़्लोर उपस्थिति, वायोमिंग का पंजीकरण।' },
       ],
     },
     catalog: {

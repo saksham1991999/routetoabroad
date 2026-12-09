@@ -13,15 +13,15 @@ import { SITE } from '../lib/site';
 export type OfficeCityId = (typeof SITE.offices)[number]['id'];
 
 export const CITY_NAMES: Partial<Record<Locale, Record<OfficeCityId, string>>> = {
-  en: { delhi: 'New Delhi', guangzhou: 'Guangzhou' },
-  zh: { delhi: '新德里', guangzhou: '广州' },
-  fr: { delhi: 'Nouvelle Delhi', guangzhou: 'Guangzhou' },
-  ar: { delhi: 'نيودلهي', guangzhou: 'قوانغتشو' },
-  es: { delhi: 'Nueva Delhi', guangzhou: 'Cantón' },
-  de: { delhi: 'Neu-Delhi', guangzhou: 'Guangzhou' },
-  ja: { delhi: 'ニューデリー', guangzhou: '広州' },
-  pt: { delhi: 'Nova Délhi', guangzhou: 'Cantão' },
-  hi: { delhi: 'नई दिल्ली', guangzhou: 'ग्वांगज़ू' },
+  en: { chongqing: 'Chongqing' },
+  zh: { chongqing: '重庆' },
+  fr: { chongqing: 'Chongqing' },
+  ar: { chongqing: 'تشونغتشينغ' },
+  es: { chongqing: 'Chongqing' },
+  de: { chongqing: 'Chongqing' },
+  ja: { chongqing: '重慶' },
+  pt: { chongqing: 'Chongqing' },
+  hi: { chongqing: 'चोंगछिंग' },
 };
 
 /** Localized office-city name, falling back to the English name in SITE. */

@@ -58,7 +58,7 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
     meta: {
       title: '指南 — 留学、签证、旅行与采购详解',
       description:
-        '针对中国走廊的深度指南：中国 MBBS、CSC 奖学金、学生签证、HSK 备考、中国与日本旅行、中国采购——答案先行，持续更新。',
+        '针对中国走廊的深度指南：中国 MBBS、CSC 奖学金、学生签证、HSK 备考、中国旅行、中国采购——答案先行，持续更新。',
     },
     crumb: '指南',
     indexHeading: '先读哪篇中国指南？',
@@ -158,7 +158,7 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
     meta: {
       title: 'ガイド — 留学・ビザ・旅行・調達を解説',
       description:
-        '中国回廊のための詳解ガイド：中国での MBBS、CSC 奨学金、学生ビザ、HSK 対策、中国・日本旅行、中国調達 — 答えから始め、随時更新。',
+        '中国回廊のための詳解ガイド：中国での MBBS、CSC 奨学金、学生ビザ、HSK 対策、中国旅行、中国調達 — 答えから始め、随時更新。',
     },
     crumb: 'ガイド',
     indexHeading: 'どの中国ガイドから読むべき？',
@@ -178,7 +178,7 @@ export const GUIDES_INDEX: Record<Locale, GuidesIndexStrings> = {
     meta: {
       title: 'Guias — Estudos, vistos, viagens e suprimentos explicados',
       description:
-        'Guias aprofundados para o corredor da Ásia Oriental: MBBS na China, bolsas CSC, vistos de estudante, preparação HSK, viagens pela China e Japão, suprimentos na China — resposta primeiro, atualizados com regularidade.',
+        'Guias aprofundados para as rotas para a China: MBBS na China, bolsas CSC, vistos de estudante, preparação HSK, viagens pela China, suprimentos na China — resposta primeiro, atualizados com regularidade.',
     },
     crumb: 'Guias',
     indexHeading: 'Que guia sobre a China ler primeiro?',

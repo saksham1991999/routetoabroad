@@ -26,7 +26,7 @@ Alibaba and Canton Fair contacts are candidates, not suppliers. Filter by: manuf
 
 ## Step 2: Audit before you negotiate
 
-A one-day factory audit answers questions no certificate can: does the registered address match the plant, what's the real capacity, whose machines are those, how do they handle QC today. Cost is trivial against a bad container. Our [Guangzhou desk](/cities/guangzhou/) runs audits with photo-video reports, typically turned around within 72 hours.
+A one-day factory audit answers questions no certificate can: does the registered address match the plant, what's the real capacity, whose machines are those, how do they handle QC today. Cost is trivial against a bad container. Our sourcing team runs audits with photo-video reports, typically turned around within 72 hours.
 
 ## Step 3: Sample like it's a contract (it is)
 

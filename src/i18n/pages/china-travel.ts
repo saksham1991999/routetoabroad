@@ -138,7 +138,7 @@ export const TOURISM: Record<Locale, TourismStrings> = {
         },
         {
           name: 'Business delegations',
-          text: 'Factory tours, supplier meetings, Canton Fair itineraries and chamber introductions — run with our trade desk in Guangzhou.',
+          text: 'Factory tours, supplier meetings, Canton Fair itineraries and chamber introductions — run with our sourcing team in Chongqing.',
           points: ['Canton Fair packages', 'Factory & supplier visits', 'Interpreters included'],
         },
         {
@@ -237,7 +237,7 @@ export const TOURISM: Record<Locale, TourismStrings> = {
         },
         {
           name: '商务考察',
-          text: '工厂参观、供应商会面、广交会行程与商会引荐——与我们在广州的贸易团队协同执行。',
+          text: '工厂参观、供应商会面、广交会行程与商会引荐——与我们在重庆的采购团队协同执行。',
           points: ['广交会套餐', '工厂与供应商拜访', '配翻译'],
         },
         {
@@ -337,7 +337,7 @@ export const TOURISM: Record<Locale, TourismStrings> = {
         },
         {
           name: 'Délégations d’affaires',
-          text: 'Visites d’usines, rendez-vous fournisseurs, itinéraires Canton Fair et introductions en chambre de commerce — avec notre cellule trade à Canton.',
+          text: 'Visites d’usines, rendez-vous fournisseurs, itinéraires Canton Fair et introductions en chambre de commerce — avec notre équipe sourcing à Chongqing.',
           points: ['Packs Canton Fair', 'Visites d’usines et fournisseurs', 'Interprètes inclus'],
         },
         {
@@ -436,7 +436,7 @@ export const TOURISM: Record<Locale, TourismStrings> = {
         },
         {
           name: 'وفود أعمال',
-          text: 'زيارات مصانع ولقاءات موردين وبرامج معرض كانتن وتعريف بالغرف التجارية — بالتنسيق مع مكتب التجارة في قوانغتشو.',
+          text: 'زيارات مصانع ولقاءات موردين وبرامج معرض كانتن وتعريف بالغرف التجارية — بالتنسيق مع فريق التوريد لدينا في تشونغتشينغ.',
           points: ['باقات معرض كانتن', 'زيارات مصانع وموردين', 'مترجمون مشمولون'],
         },
         {
@@ -536,7 +536,7 @@ export const TOURISM: Record<Locale, TourismStrings> = {
         },
         {
           name: 'Delegaciones de negocios',
-          text: 'Visitas a fábricas, reuniones con proveedores, itinerarios de la Canton Fair y presentaciones en cámaras — junto a nuestra mesa de comercio en Cantón.',
+          text: 'Visitas a fábricas, reuniones con proveedores, itinerarios de la Canton Fair y presentaciones en cámaras — junto a nuestro equipo de sourcing en Chongqing.',
           points: ['Paquetes Canton Fair', 'Visitas a fábricas y proveedores', 'Intérpretes incluidos'],
         },
         {
@@ -636,7 +636,7 @@ export const TOURISM: Record<Locale, TourismStrings> = {
         },
         {
           name: 'Geschäftsdelegationen',
-          text: 'Fabrikbesuche, Lieferantentreffen, Canton-Fair-Programme und Handelskammer-Einführungen — gemeinsam mit unserem Trade-Desk in Guangzhou.',
+          text: 'Fabrikbesuche, Lieferantentreffen, Canton-Fair-Programme und Handelskammer-Einführungen — gemeinsam mit unserem Sourcing-Team in Chongqing.',
           points: ['Canton-Fair-Pakete', 'Fabrik- & Lieferantenbesuche', 'Dolmetscher inklusive'],
         },
         {
@@ -735,7 +735,7 @@ export const TOURISM: Record<Locale, TourismStrings> = {
         },
         {
           name: 'ビジネス視察',
-          text: '工場見学、サプライヤーとの面会、カントンフェアの旅程、商工会議所への紹介 — 広州の貿易デスクと連携して実施。',
+          text: '工場見学、サプライヤーとの面会、カントンフェアの旅程、商工会議所への紹介 — 重慶のソーシングチームと連携して実施。',
           points: ['カントンフェアパッケージ', '工場・サプライヤー訪問', '通訳付き'],
         },
         {
@@ -835,7 +835,7 @@ export const TOURISM: Record<Locale, TourismStrings> = {
         },
         {
           name: 'Delegações de negócios',
-          text: 'Visitas a fábricas, reuniões com fornecedores, roteiros da Canton Fair e apresentações em associações comerciais — junto à nossa mesa de comércio em Guangzhou.',
+          text: 'Visitas a fábricas, reuniões com fornecedores, roteiros da Canton Fair e apresentações em associações comerciais — junto à nossa equipe de sourcing em Chongqing.',
           points: ['Pacotes Canton Fair', 'Visitas a fábricas e fornecedores', 'Intérpretes incluídos'],
         },
         {

@@ -13,7 +13,7 @@ image: '../../../assets/images/blog-trade-corridor.jpg'
 imageAlt: 'Luftaufnahme eines beladenen Containerschiffs auf offener See'
 ---
 
-Der Indien–China-Handel ist eine der folgenreichsten und komplexesten bilateralen Beziehungen der Welt. Trotz diplomatischer Spannungen übertraf der bilaterale Handel 2024 die Marke von 100 Milliarden US-Dollar, getrieben durch Indiens Nachfrage nach Elektronik, Maschinen, Chemikalien und Vorprodukten. Die Chance ist enorm. Die Komplexität ebenso. Hier das praktische Bild aus unserem Büro in Guangzhou.
+Der Indien–China-Handel ist eine der folgenreichsten und komplexesten bilateralen Beziehungen der Welt. Trotz diplomatischer Spannungen übertraf der bilaterale Handel 2024 die Marke von 100 Milliarden US-Dollar, getrieben durch Indiens Nachfrage nach Elektronik, Maschinen, Chemikalien und Vorprodukten. Die Chance ist enorm. Die Komplexität ebenso. Hier das praktische Bild aus unserem Team in Chongqing.
 
 ## Die regulatorische Landschaft hat sich verschoben
 

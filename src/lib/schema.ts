@@ -2,11 +2,29 @@
  * JSON-LD schema builders (SEO / AEO / GEO).
  * Each returns a plain object; pages pass them to <JsonLd {...} />.
  */
-import { SITE } from './site';
+import { SITE, REGISTRATION } from './site';
 import { DEFAULT_LOCALE, translatePath, type Locale } from './i18n';
 import { AUTHORS } from '../data/authors';
 
 type Crumb = { name: string; url: string };
+
+/** PostalAddress node; empty region/postal values are omitted (Chongqing has none). */
+function postalAddress(o: {
+  street: string;
+  city: string;
+  region?: string;
+  postal?: string;
+  country: string;
+}) {
+  return {
+    '@type': 'PostalAddress',
+    streetAddress: o.street,
+    addressLocality: o.city,
+    ...(o.region ? { addressRegion: o.region } : {}),
+    ...(o.postal ? { postalCode: o.postal } : {}),
+    addressCountry: o.country,
+  };
+}
 
 /**
  * Absolutize a URL against SITE.url. Pages pass paths (absolute like
@@ -43,14 +61,15 @@ export function organizationSchema() {
     logo: `${SITE.url}/icon-512.png?v=2`,
     email: SITE.email,
     description: SITE.description,
-    address: [SITE.registeredOffice, ...SITE.offices].map((o) => ({
-      '@type': 'PostalAddress',
-      streetAddress: o.street,
-      addressLocality: o.city,
-      addressRegion: o.region,
-      postalCode: o.postal,
-      addressCountry: o.country,
-    })),
+    address: [SITE.registeredOffice, ...SITE.offices].map(postalAddress),
+    identifier: [
+      `Wyoming Entity ID ${REGISTRATION.wyomingEntityId}`,
+      `Chongqing USCC ${REGISTRATION.chinaUscc}`,
+    ],
+    foundingLocation: {
+      '@type': 'Place',
+      address: postalAddress(SITE.registeredOffice),
+    },
     contactPoint: [
       {
         '@type': 'ContactPoint',
@@ -97,14 +116,7 @@ export function professionalServiceSchema() {
     telephone: SITE.phoneIndia,
     email: SITE.email,
     areaServed: 'Worldwide',
-    address: [SITE.registeredOffice, ...SITE.offices].map((o) => ({
-      '@type': 'PostalAddress',
-      streetAddress: o.street,
-      addressLocality: o.city,
-      addressRegion: o.region,
-      postalCode: o.postal,
-      addressCountry: o.country,
-    })),
+    address: [SITE.registeredOffice, ...SITE.offices].map(postalAddress),
     parentOrganization: { '@id': `${SITE.url}/#org` },
   };
 }
@@ -121,14 +133,7 @@ export function educationalOrganizationSchema() {
     telephone: SITE.phoneIndia,
     email: SITE.email,
     areaServed: 'Worldwide',
-    address: [SITE.registeredOffice, ...SITE.offices].map((o) => ({
-      '@type': 'PostalAddress',
-      streetAddress: o.street,
-      addressLocality: o.city,
-      addressRegion: o.region,
-      postalCode: o.postal,
-      addressCountry: o.country,
-    })),
+    address: [SITE.registeredOffice, ...SITE.offices].map(postalAddress),
     parentOrganization: { '@id': `${SITE.url}/#org` },
   };
 }
@@ -138,8 +143,9 @@ export function localBusinessSchema(officeIndex: number) {
   // Publish only verified numbers: the India office uses the national line,
   // the China office omits telephone until its own number is confirmed
   // (SITE.phoneChina is {{VERIFY}}-marked).
+  const country: string = o.country;
   const telephone =
-    o.country === 'IN' ? SITE.phoneIndiaHref.replace('tel:', '') : undefined;
+    country === 'IN' ? SITE.phoneIndiaHref.replace('tel:', '') : undefined;
   return {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
@@ -151,14 +157,7 @@ export function localBusinessSchema(officeIndex: number) {
     ...(telephone ? { telephone } : {}),
     image: `${SITE.url}/og/default.jpg`,
     priceRange: '$$',
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: o.street,
-      addressLocality: o.city,
-      addressRegion: o.region,
-      postalCode: o.postal,
-      addressCountry: o.country,
-    },
+    address: postalAddress(o),
     geo: { '@type': 'GeoCoordinates', latitude: o.lat, longitude: o.lng },
     openingHoursSpecification: [
       {

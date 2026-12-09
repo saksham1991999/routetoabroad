@@ -88,7 +88,6 @@ export interface UiStrings {
   themeAria: string;
   menuOpenAria: string;
   menuCloseAria: string;
-  headerCta: string;
   headerWordmarkAria: string;
   mobileCtaStart: string;
   mobileCtaWhatsApp: string;
@@ -231,12 +230,6 @@ export interface UiStrings {
     fail: string;
     network: string;
   };
-  hud: {
-    tagline: string;
-    scroll: string;
-    /** Words cycled by the homepage loader animation. */
-    loaderWords: string[];
-  };
   /**
    * Chrome labels for the header, drawer, footer and mobile action bar.
    * Filled for every locale by CHROME in uiFor() below (see the new-site
@@ -309,7 +302,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     themeAria: '切换深浅模式',
     menuOpenAria: '打开菜单',
     menuCloseAria: '关闭菜单',
-    headerCta: '适配检查',
     headerWordmarkAria: 'RouteToAbroad — 返回首页',
     mobileCtaStart: '开始适配检查',
     mobileCtaWhatsApp: 'WhatsApp 咨询顾问',
@@ -364,7 +356,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       allRights: '版权所有。',
       openNote: '工作时间',
       hoursValue: `周一至周六 ${HOURS_RANGE}（IST）`,
-      loc: '新德里',
+      loc: '重庆',
     },
     cta: {
       title: '准备好迈出这一步？',
@@ -575,7 +567,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       fail: `表单提交失败，请重试，或 WhatsApp ${SITE.phoneIndia}。`,
       network: '网络错误——请检查连接后重试。',
     },
-    hud: { tagline: '教育 · 旅游 · 贸易 — 一条走廊', scroll: '向下滚动', loaderWords: ['选择', '申请', '入学'] },
   },
   fr: {
     nav: [
@@ -592,7 +583,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     themeAria: 'Basculer le mode sombre',
     menuOpenAria: 'Ouvrir le menu',
     menuCloseAria: 'Fermer le menu',
-    headerCta: 'Test de compatibilité',
     headerWordmarkAria: 'RouteToAbroad — accueil',
     mobileCtaStart: 'Commencer le test',
     mobileCtaWhatsApp: 'WhatsApp un conseiller',
@@ -647,7 +637,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       allRights: 'Tous droits réservés.',
       openNote: 'Ouvert',
       hoursValue: `Lun–Sam, ${HOURS_RANGE} (IST)`,
-      loc: 'Nouvelle-Delhi',
+      loc: 'Chongqing',
     },
     cta: {
       title: 'Prêt à passer à l’action ?',
@@ -858,7 +848,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       fail: `Impossible d’envoyer le formulaire. Réessayez, ou écrivez-nous sur WhatsApp ${SITE.phoneIndia}.`,
       network: 'Erreur réseau — vérifiez votre connexion et réessayez.',
     },
-    hud: { tagline: 'Études · Tourisme · Commerce — Un corridor', scroll: 'Défiler', loaderWords: ['Choisir', 'Candidater', 'S’inscrire'] },
   },
   ar: {
     nav: [
@@ -875,7 +864,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     themeAria: 'تبديل الوضع الداكن',
     menuOpenAria: 'فتح القائمة',
     menuCloseAria: 'إغلاق القائمة',
-    headerCta: 'فحص الملاءمة',
     headerWordmarkAria: 'RouteToAbroad — الرئيسية',
     mobileCtaStart: 'ابدأ فحص الملاءمة',
     mobileCtaWhatsApp: 'تواصل عبر واتساب',
@@ -930,7 +918,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       allRights: 'جميع الحقوق محفوظة.',
       openNote: 'ساعات العمل',
       hoursValue: `الاثنين–السبت، ${HOURS_RANGE} بتوقيت الهند`,
-      loc: 'نيودلهي',
+      loc: 'تشونغتشينغ',
     },
     cta: {
       title: 'جاهز لتجعل من رحلتك واقعاً؟',
@@ -1143,7 +1131,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       fail: `حدث خطأ أثناء إرسال النموذج. حاول مرة أخرى، أو راسلنا على واتساب \u2066${SITE.phoneIndia}\u2069.`,
       network: 'خطأ في الشبكة — تحقق من اتصالك وحاول مرة أخرى.',
     },
-    hud: { tagline: 'تعليم · سياحة · تجارة — ممر واحد', scroll: 'مرر', loaderWords: ['اختر', 'قدّم', 'التحق'] },
   },
   es: {
     nav: [
@@ -1160,7 +1147,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     themeAria: 'Alternar modo oscuro',
     menuOpenAria: 'Abrir menú',
     menuCloseAria: 'Cerrar menú',
-    headerCta: 'Prueba de compatibilidad',
     headerWordmarkAria: 'RouteToAbroad — inicio',
     mobileCtaStart: 'Comenzar la prueba',
     mobileCtaWhatsApp: 'WhatsApp a un asesor',
@@ -1215,7 +1201,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       allRights: 'Todos los derechos reservados.',
       openNote: 'Horario',
       hoursValue: `Lun–Sáb, ${HOURS_RANGE} (IST)`,
-      loc: 'Nueva Delhi',
+      loc: 'Chongqing',
     },
     cta: {
       title: '¿Listo para dar el siguiente paso?',
@@ -1426,7 +1412,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       fail: `No se pudo enviar el formulario. Intente de nuevo o escríbanos por WhatsApp ${SITE.phoneIndia}.`,
       network: 'Error de red — verifique su conexión e intente de nuevo.',
     },
-    hud: { tagline: 'Estudios · Turismo · Comercio — Un corredor', scroll: 'Desplazar', loaderWords: ['Elige', 'Solicita', 'Inscríbete'] },
   },
   de: {
     nav: [
@@ -1443,7 +1428,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     themeAria: 'Dunkelmodus umschalten',
     menuOpenAria: 'Menü öffnen',
     menuCloseAria: 'Menü schließen',
-    headerCta: 'Fit-Check',
     headerWordmarkAria: 'RouteToAbroad — Startseite',
     mobileCtaStart: 'Fit-Check starten',
     mobileCtaWhatsApp: 'Berater per WhatsApp schreiben',
@@ -1498,7 +1482,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       allRights: 'Alle Rechte vorbehalten.',
       openNote: 'Öffnungszeiten',
       hoursValue: `Mo–Sa, ${HOURS_RANGE} IST`,
-      loc: 'Neu-Delhi',
+      loc: 'Chongqing',
     },
     cta: {
       title: 'Bereit für den nächsten Schritt?',
@@ -1709,7 +1693,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       fail: `Beim Senden des Formulars ist ein Fehler aufgetreten. Versuchen Sie es erneut oder schreiben Sie uns per WhatsApp ${SITE.phoneIndia}.`,
       network: 'Netzwerkfehler — bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut.',
     },
-    hud: { tagline: 'Studium · Tourismus · Handel — Ein Korridor', scroll: 'Scrollen', loaderWords: ['Wählen', 'Bewerben', 'Einschreiben'] },
   },
   ja: {
     nav: [
@@ -1726,7 +1709,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     themeAria: 'ダークモードを切り替え',
     menuOpenAria: 'メニューを開く',
     menuCloseAria: 'メニューを閉じる',
-    headerCta: '適合チェック',
     headerWordmarkAria: 'RouteToAbroad — ホーム',
     mobileCtaStart: '適合チェックを始める',
     mobileCtaWhatsApp: 'WhatsAppでアドバイザーに相談',
@@ -1781,7 +1763,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       allRights: '全著作権所有。',
       openNote: '受付時間',
       hoursValue: `月～土 ${HOURS_RANGE}（IST）`,
-      loc: 'ニューデリー',
+      loc: '重慶',
     },
     cta: {
       title: '次の一歩を踏み出す準備はできましたか？',
@@ -1992,7 +1974,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       fail: `フォームの送信に失敗しました。もう一度お試しいただくか、WhatsApp ${SITE.phoneIndia} までご連絡ください。`,
       network: 'ネットワークエラー——接続を確認してもう一度お試しください。',
     },
-    hud: { tagline: '教育 · 観光 · 貿易——ひとつの回廊', scroll: 'スクロール', loaderWords: ['選ぶ', '出願', '入学'] },
   },
   pt: {
     nav: [
@@ -2009,7 +1990,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     themeAria: 'Alternar modo escuro',
     menuOpenAria: 'Abrir menu',
     menuCloseAria: 'Fechar menu',
-    headerCta: 'Teste de compatibilidade',
     headerWordmarkAria: 'RouteToAbroad — início',
     mobileCtaStart: 'Começar o teste',
     mobileCtaWhatsApp: 'Falar com um consultor no WhatsApp',
@@ -2064,7 +2044,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       allRights: 'Todos os direitos reservados.',
       openNote: 'Horário',
       hoursValue: `Seg–Sáb, ${HOURS_RANGE} (IST)`,
-      loc: 'Nova Délhi',
+      loc: 'Chongqing',
     },
     cta: {
       title: 'Pronto para dar o próximo passo?',
@@ -2275,7 +2255,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       fail: `Não foi possível enviar o formulário. Tente novamente ou fale conosco pelo WhatsApp ${SITE.phoneIndia}.`,
       network: 'Erro de rede — verifique sua conexão e tente novamente.',
     },
-    hud: { tagline: 'Educação · Turismo · Comércio — Um corredor', scroll: 'Rolar', loaderWords: ['Escolher', 'Candidatar', 'Matricular'] },
   },
   hi: {
     nav: [
@@ -2292,7 +2271,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     themeAria: 'डार्क मोड बदलें',
     menuOpenAria: 'मेन्यू खोलें',
     menuCloseAria: 'मेन्यू बंद करें',
-    headerCta: 'फ़िट चेक',
     headerWordmarkAria: 'RouteToAbroad — होम',
     mobileCtaStart: 'फ़िट चेक शुरू करें',
     mobileCtaWhatsApp: 'WhatsApp पर सलाहकार से बात करें',
@@ -2347,7 +2325,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       allRights: 'सर्वाधिकार सुरक्षित।',
       openNote: 'कार्य समय',
     hoursValue: `सोम–शनि, ${HOURS_RANGE} IST`,
-      loc: 'नई दिल्ली',
+      loc: 'चोंगछिंग',
     },
     cta: {
       title: 'अपना अगला कदम उठाने के लिए तैयार हैं?',
@@ -2558,7 +2536,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       fail: `फ़ॉर्म भेजने में समस्या हुई। कृपया फिर से कोशिश करें, या हमें WhatsApp ${SITE.phoneIndia} पर मैसेज करें।`,
       network: 'नेटवर्क त्रुटि — कृपया अपना कनेक्शन जाँचें और फिर से कोशिश करें।',
     },
-    hud: { tagline: 'शिक्षा · पर्यटन · व्यापार — एक गलियारा', scroll: 'स्क्रॉल करें', loaderWords: ['चुनें', 'आवेदन', 'नामांकन'] },
   },
 };
 
@@ -2609,7 +2586,6 @@ export const UI_EN: UiStrings = {
   themeAria: 'Toggle dark mode',
   menuOpenAria: 'Open menu',
   menuCloseAria: 'Close menu',
-  headerCta: 'Fit check',
   headerWordmarkAria: 'RouteToAbroad — home',
   mobileCtaStart: 'Start the fit check',
   mobileCtaWhatsApp: 'WhatsApp an advisor',
@@ -2664,7 +2640,7 @@ export const UI_EN: UiStrings = {
     allRights: 'All rights reserved.',
     openNote: 'Open',
     hoursValue: SITE.hours,
-    loc: 'New Delhi',
+    loc: 'Chongqing',
   },
   cta: {
     title: 'Ready to make your move?',
@@ -2875,7 +2851,6 @@ export const UI_EN: UiStrings = {
     fail: `Something went wrong sending the form. Please try again, or WhatsApp ${SITE.phoneIndia}.`,
     network: 'Network error — please check your connection and try again.',
   },
-  hud: { tagline: 'Education · Tourism · Trade — One corridor', scroll: 'Scroll', loaderWords: ['Choose', 'Apply', 'Enroll'] },
 };
 
 /**

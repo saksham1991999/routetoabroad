@@ -27,7 +27,7 @@ Los contactos de Alibaba y de la Feria de Cantón son candidatos, no proveedores
 
 ## Paso 2: Audita antes de negociar
 
-Una auditoría de fábrica de un día responde preguntas que ningún certificado puede responder: ¿la dirección registrada coincide con la planta, cuál es la capacidad real, de quién son esas máquinas, cómo gestionan hoy el control de calidad? El coste es mínimo frente a un contenedor malo. Nuestra oficina de Cantón (Guangzhou) realiza auditorías con informes foto-vídeo, normalmente en 72 horas.
+Una auditoría de fábrica de un día responde preguntas que ningún certificado puede responder: ¿la dirección registrada coincide con la planta, cuál es la capacidad real, de quién son esas máquinas, cómo gestionan hoy el control de calidad? El coste es mínimo frente a un contenedor malo. Nuestro equipo de sourcing realiza auditorías con informes foto-vídeo, normalmente en 72 horas.
 
 ## Paso 3: Trata la muestra como un contrato (lo es)
 

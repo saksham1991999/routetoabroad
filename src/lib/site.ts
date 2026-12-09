@@ -5,11 +5,11 @@
  */
 
 export const SITE = {
-  name: 'RouteToAbroad',
-  legalName: 'RouteToAbroad Consulting',
-  title: 'RouteToAbroad — Study in China, China Travel & China Sourcing',
+  name: 'Route to Abroad',
+  legalName: 'Route to Abroad LLC',
+  title: 'Route to Abroad — Study in China, China Travel & China Sourcing',
   description:
-    'Your route to China from anywhere in the world. RouteToAbroad places international students in Chinese universities, designs private and group journeys across China, and runs worldwide-to-China sourcing and trade operations from one accountable team.',
+    'Your route to China from anywhere in the world. Route to Abroad places international students in Chinese universities, designs private and group journeys across China, and runs worldwide-to-China sourcing and trade operations from one accountable team.',
   url: 'https://routetoabroad.com',
   email: 'info@routetoabroad.com',
   phoneIndia: '+91 96330 61109',
@@ -31,26 +31,19 @@ export const SITE = {
   },
   offices: [
     {
-      id: 'delhi',
-      code: 'DEL',
-      country: 'IN',
-      city: 'New Delhi',
-      street: 'Level 4, Rectangle 1, Saket District Centre',
-      postal: '110017',
-      region: 'Delhi',
-      lat: 28.6139,
-      lng: 77.209,
-    },
-    {
-      id: 'guangzhou',
-      code: 'CAN',
+      id: 'chongqing',
+      code: 'CKG',
       country: 'CN',
-      city: 'Guangzhou',
-      street: 'Tower B, Victory Plaza, Tianhe District',
-      postal: '510000',
-      region: 'Guangdong',
-      lat: 23.1291,
-      lng: 113.2644,
+      city: 'Chongqing',
+      street: 'Room 609, 6th Floor, No. 18 Yuzhou Road, Shiqiaopu, Jiulongpo District',
+      postal: '', // The new site publishes no postal code for the Chongqing office.
+      region: '',
+      lat: 29.563,
+      lng: 106.5516,
+      /** Registered Chinese trade name shown in the footer and legal pages. */
+      localName: '九龙坡区路至图画商贸中心（个体工商户）',
+      /** Full Chinese-language address line. */
+      addressZh: '重庆市九龙坡区渝州路街道石桥铺渝州路18号第6层609室',
     },
   ],
   socials: {
@@ -70,8 +63,16 @@ export const SITE = {
 export const REGISTRATION = {
   /** Wyoming (USA) entity ID for the LLC. {{VERIFY}} */
   wyomingEntityId: '2026-002131071',
+  /** Jurisdiction of the LLC. */
+  wyomingJurisdiction: 'State of Wyoming, USA',
+  /** Entity status shown on /about. */
+  wyomingStatus: 'In existence and in good standing',
   /** China Unified Social Credit Code (Chongqing entity). {{VERIFY}} */
   chinaUscc: '92500107MAAC0EDW94',
+  /** Registered Chinese trade name (individual business). */
+  chinaRegisteredName: '九龙坡区路至图画商贸中心（个体工商户）',
+  /** Registering authority for the Chongqing entity. */
+  chinaAuthority: 'Jiulongpo District Administration for Market Regulation, Chongqing',
 } as const;
 
 // Primary header nav, in the China-only IA order. Header.astro pairs these
@@ -98,15 +99,17 @@ export const PILLARS = {
 
 export type PillarKey = keyof typeof PILLARS;
 
-/** Client-carried claims carried over from v1. All flagged for owner confirmation. */
+/**
+ * Public claims, per the new site: 10+ years, 40+ partner universities,
+ * 50,000+ students placed, 98% student-visa success, 200+ vetted factories.
+ * Figures are Route to Abroad's own records.
+ */
 export const CLAIMS = {
-  googleRating: '4.9', // {{VERIFY}}
+  yearsExperience: '10+',
+  partnerUniversities: '40+',
+  studentsPlaced: '50,000+',
   visaSuccessRate: '98%', // {{VERIFY}}
-  studentsPlaced: '500+',
-  yearsExperience: '12+',
-  countriesServed: 3,
-  partnerUniversities: '150+', // {{VERIFY}}
-  scholarshipValue: '$2M+', // {{VERIFY}}
+  vettedFactories: '200+',
 } as const;
 
 export const FORMSPREE_ENDPOINT =

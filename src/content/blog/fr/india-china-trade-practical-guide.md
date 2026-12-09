@@ -13,7 +13,7 @@ image: '../../../assets/images/blog-trade-corridor.jpg'
 imageAlt: 'Vue aérienne d''un porte-conteneurs chargé traversant la haute mer'
 ---
 
-Le commerce Inde–Chine est l'une des relations bilatérales les plus décisives et les plus complexes au monde. Malgré les tensions diplomatiques, les échanges bilatéraux ont dépassé les 100 milliards de dollars en 2024, portés par la demande indienne en électronique, machines, produits chimiques et biens intermédiaires. L'opportunité est énorme. La complexité l'est tout autant. Voici la lecture pratique depuis notre bureau de Canton (Guangzhou).
+Le commerce Inde–Chine est l'une des relations bilatérales les plus décisives et les plus complexes au monde. Malgré les tensions diplomatiques, les échanges bilatéraux ont dépassé les 100 milliards de dollars en 2024, portés par la demande indienne en électronique, machines, produits chimiques et biens intermédiaires. L'opportunité est énorme. La complexité l'est tout autant. Voici la lecture pratique depuis notre équipe à Chongqing.
 
 ## Le paysage réglementaire a changé
 

@@ -27,7 +27,7 @@ Les contacts Alibaba et du Salon de Canton (Canton Fair) sont des candidats, pas
 
 ## Étape 2 : Auditez avant de négocier
 
-Un audit d'usine d'une journée répond à des questions qu'aucun certificat ne peut trancher : l'adresse enregistrée correspond-elle au site, quelle est la capacité réelle, à qui appartiennent ces machines, comment gèrent-ils le contrôle qualité aujourd'hui. Le coût est dérisoire face à un mauvais conteneur. Notre bureau de Canton (Guangzhou) réalise des audits avec rapports photo-vidéo, généralement rendus en 72 heures.
+Un audit d'usine d'une journée répond à des questions qu'aucun certificat ne peut trancher : l'adresse enregistrée correspond-elle au site, quelle est la capacité réelle, à qui appartiennent ces machines, comment gèrent-ils le contrôle qualité aujourd'hui. Le coût est dérisoire face à un mauvais conteneur. Notre équipe sourcing réalise des audits avec rapports photo-vidéo, généralement rendus en 72 heures.
 
 ## Étape 3 : Traitez l'échantillon comme un contrat (il l'est)
 

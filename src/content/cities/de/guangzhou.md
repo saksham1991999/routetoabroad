@@ -29,7 +29,7 @@ faqs:
   - question: 'Wann sollten Geschäftsreisende nach Guangzhou kommen?'
     answer: 'Für die Canton Fair: Phase 1 (Elektronik/Maschinen) öffnet Mitte April und Mitte Oktober, Phase 2–3 (Konsumgüter; Textilien) folgen in den darauffolgenden Wochen derselben Session. Hotelpreise verdreifachen sich — Monate im Voraus buchen. Messenferne Wochen eignen sich ohnehin besser für Werksbesuche.'
   - question: 'Warum liegt unser Handelsbüro in Guangzhou?'
-    answer: 'Das Perlflussdelta ist der dichteste Industriestandort der Welt — Elektronik in Shenzhen, Möbel in Foshan, Fabriken in Dongguan, alles innerhalb von 1–2 Stunden. Unser Guangzhou-Desk (Victory Plaza, Tianhe) hält Audits und QC für fast jeden Lieferanten am selben Tag erreichbar.'
+    answer: 'Das Perlflussdelta ist der dichteste Industriestandort der Welt — Elektronik in Shenzhen, Möbel in Foshan, Fabriken in Dongguan, alles innerhalb von 1–2 Stunden. Unser Sourcing-Team koordiniert Audits und QC im Perlflussdelta und ist für fast jeden Lieferanten am selben Tag erreichbar.'
 order: 3
 ---
 

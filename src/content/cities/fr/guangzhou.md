@@ -29,7 +29,7 @@ faqs:
   - question: 'Quand les visiteurs d''affaires doivent-ils venir à Guangzhou ?'
     answer: 'Pour la foire de Canton : la phase 1 (électronique/machines) ouvre à la mi-avril et à la mi-octobre, les phases 2–3 (biens de consommation ; textiles) suivant au fil des semaines de la même session. Les hôtels triplent leurs prix — réservez des mois à l''avance. Les semaines hors foire conviennent mieux aux visites d''usines.'
   - question: 'Pourquoi notre bureau de commerce est-il à Guangzhou ?'
-    answer: 'Le delta de la rivière des Perles est le cluster manufacturier le plus dense du monde — l''électronique de Shenzhen, le mobilier de Foshan et les usines de Dongguan sont à 1–2 heures. Notre bureau de Guangzhou (Victory Plaza, Tianhe) place les audits et le contrôle qualité à portée d''une même journée de presque tout fournisseur.'
+    answer: 'Le delta de la rivière des Perles est le cluster manufacturier le plus dense du monde — l''électronique de Shenzhen, le mobilier de Foshan et les usines de Dongguan sont à 1–2 heures. Notre équipe sourcing coordonne les audits et le contrôle qualité dans le delta de la rivière des Perles, à portée d''une même journée de presque tout fournisseur.'
 order: 3
 ---
 

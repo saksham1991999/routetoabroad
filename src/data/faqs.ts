@@ -144,12 +144,12 @@ const GENERAL_FAQS_EN: Faq[] = [
   {
     question: 'Do you only work with Indian students?',
     answer:
-      'Our desk is strongest for India-based students and families, but we place students from the GCC and Africa through partner agents, and we are building an India desk for international applicants. Wherever you are, the fit check is the same first step.',
+      'We work with students and families worldwide, with especially strong support for applicants from India, the GCC and Africa. Wherever you are, the fit check is the same first step.',
   },
   {
     question: 'Where are your offices?',
     answer:
-      'New Delhi (Saket District Centre) and Guangzhou (Victory Plaza, Tianhe District) — which means someone is awake and on the ground in both time zones, Monday to Saturday.',
+      'Our team works from Chongqing, China, with a registered office in Sheridan, Wyoming, USA — Monday to Saturday.',
   },
   {
     question: 'Can you guarantee admission, a scholarship, or a visa?',
@@ -174,7 +174,7 @@ const GENERAL_FAQS_EN: Faq[] = [
   {
     question: 'What languages does the team work in?',
     answer:
-      'English, Hindi, Malayalam, and Mandarin through the Guangzhou office — plus local-language support via partners for Arabic-speaking families.',
+      'English, Hindi, Malayalam, and Mandarin through our China team — plus local-language support via partners for Arabic-speaking families.',
   },
 ];
 
@@ -321,12 +321,12 @@ const GENERAL_FAQS_ZH: Faq[] = [
   {
     question: '你们只服务印度学生吗？',
     answer:
-      '我们的强项是印度本地学生和家庭，但也通过合作代理接收来自海湾国家和非洲的学生，并且正在为国际申请者组建印度服务台。无论你在哪里，适配检查都是同样的第一步。',
+      '我们面向全球的学生和家庭，尤其擅长支持来自印度、海湾国家和非洲的申请者。无论你在哪里，适配检查都是同样的第一步。',
   },
   {
     question: '你们的办公室在哪里？',
     answer:
-      '新德里（Saket District Centre）和广州（Victory Plaza, Tianhe District）——这意味着周一到周六，两个时区总有人醒着在现场。',
+      '我们的团队在中国重庆办公，注册办公室位于美国怀俄明州谢里登——周一至周六。',
   },
   {
     question: '你们能保证录取、奖学金或签证吗？',
@@ -346,13 +346,13 @@ const GENERAL_FAQS_ZH: Faq[] = [
   {
     question: 'RouteToAbroad 运营多久了？',
     answer:
-      '在印度与中国之间的跨境服务领域深耕十余年。',
+      '十余年来连接世界与中国。',
       // {{VERIFY}} confirm exact founding year (records conflict: 2012 vs 2018) before making the claim specific
   },
   {
     question: '团队使用哪些语言工作？',
     answer:
-      '英语、印地语、马拉雅拉姆语，以及广州办公室的普通话——另外通过合作伙伴为阿拉伯语家庭提供本地语言支持。',
+      '英语、印地语、马拉雅拉姆语，以及中国团队的普通话——另外通过合作伙伴为阿拉伯语家庭提供本地语言支持。',
   },
 ];
 
@@ -498,12 +498,12 @@ const GENERAL_FAQS_FR: Faq[] = [
   {
     question: 'Travaillez-vous uniquement avec des étudiants indiens ?',
     answer:
-      'Notre cellule est la plus forte pour les étudiants et familles basés en Inde, mais nous plaçons aussi des étudiants du Golfe et d’Afrique via des agents partenaires, et nous construisons un desk Inde pour les candidats internationaux. Où que vous soyez, le test de compatibilité reste la même première étape.',
+      'Nous accompagnons des étudiants et des familles du monde entier, avec un soutien particulièrement fort aux candidats d’Inde, du CCG et d’Afrique. Où que vous soyez, le test de compatibilité reste la même première étape.',
   },
   {
     question: 'Où se trouvent vos bureaux ?',
     answer:
-      'New Delhi (Saket District Centre) et Canton (Victory Plaza, Tianhe District) — ce qui signifie que quelqu’un est éveillé et sur le terrain dans les deux fuseaux, du lundi au samedi.',
+      'Notre équipe travaille depuis Chongqing, en Chine, avec un siège enregistré à Sheridan, dans le Wyoming, aux États-Unis — du lundi au samedi.',
   },
   {
     question: 'Pouvez-vous garantir une admission, une bourse ou un visa ?',
@@ -523,13 +523,13 @@ const GENERAL_FAQS_FR: Faq[] = [
   {
     question: 'Depuis combien de temps RouteToAbroad opère-t-il ?',
     answer:
-      'Plus d’une décennie dans les services transfrontaliers entre l’Inde et la Chine.',
+      'Plus d’une décennie à relier le monde à la Chine.',
       // {{VERIFY}} confirm exact founding year (records conflict: 2012 vs 2018) before making the claim specific
   },
   {
     question: 'Dans quelles langues l’équipe travaille-t-elle ?',
     answer:
-      'Anglais, hindi, malayalam et mandarin via le bureau de Canton — plus un soutien en langues locales via des partenaires pour les familles arabophones.',
+      'Anglais, hindi, malayalam et mandarin via notre équipe en Chine — plus un soutien en langues locales via des partenaires pour les familles arabophones.',
   },
 ];
 
@@ -675,12 +675,12 @@ const GENERAL_FAQS_AR: Faq[] = [
   {
     question: 'هل تعملون مع الطلاب الهنود فقط؟',
     answer:
-      'مكتبنا الأقوى للطلاب والعائلات المقيمين في الهند، لكننا نوظف أيضًا طلابًا من دول الخليج وأفريقيا عبر وكلاء شركاء، ونبني مكتبًا هنديًا للمتقدمين الدوليين. أينما كنت، فحص الملاءمة هو نفسه الخطوة الأولى.',
+      'نعمل مع الطلاب والعائلات حول العالم، بدعم أقوى للمتقدمين من الهند والخليج وأفريقيا. أينما كنت، فحص الملاءمة هو نفسه الخطوة الأولى.',
   },
   {
     question: 'أين مكاتبكم؟',
     answer:
-      'نيودلهي (Saket District Centre) وقوانغتشو (Victory Plaza, Tianhe District) — أي أن أحدًا مستيقظ وموجود على الأرض في المنطقتين الزمنيتين، من الاثنين إلى السبت.',
+      'يعمل فريقنا من تشونغتشينغ بالصين، مع مكتب مسجّل في شيريدان بولاية وايومنغ الأمريكية — من الاثنين إلى السبت.',
   },
   {
     question: 'هل يمكنكم ضمان قبول أو منحة أو تأشيرة؟',
@@ -700,13 +700,13 @@ const GENERAL_FAQS_AR: Faq[] = [
   {
     question: 'منذ متى تعمل RouteToAbroad؟',
     answer:
-      'أكثر من عقد في الخدمات العابرة للحدود بين الهند والصين.',
+      'أكثر من عقد في ربط العالم بالصين.',
       // {{VERIFY}} confirm exact founding year (records conflict: 2012 vs 2018) before making the claim specific
   },
   {
     question: 'بأي اللغات يعمل الفريق؟',
     answer:
-      'الإنجليزية والهندية والماليالامية والماندرين عبر مكتب قوانغتشو — إضافةً إلى دعم باللغات المحلية عبر شركاء للعائلات الناطقة بالعربية.',
+      'الإنجليزية والهندية والماليالامية والماندرين عبر فريقنا في الصين — إضافةً إلى دعم باللغات المحلية عبر شركاء للعائلات الناطقة بالعربية.',
   },
 ];
 
@@ -852,12 +852,12 @@ const GENERAL_FAQS_ES: Faq[] = [
   {
     question: '¿Solo trabajan con estudiantes indios?',
     answer:
-      'Nuestra mesa es más fuerte para estudiantes y familias basados en India, pero también colocamos estudiantes del Golfo y África mediante agentes asociados, y estamos construyendo una mesa de India para solicitantes internacionales. Estés donde estés, el fit check es el mismo primer paso.',
+      'Trabajamos con estudiantes y familias de todo el mundo, con un apoyo especialmente fuerte a solicitantes de India, el CCG y África. Estés donde estés, el fit check es el mismo primer paso.',
   },
   {
     question: '¿Dónde están sus oficinas?',
     answer:
-      'Nueva Delhi (Saket District Centre) y Cantón (Victory Plaza, Tianhe District) — lo que significa que siempre hay alguien despierto y sobre el terreno en ambas zonas horarias, de lunes a sábado.',
+      'Nuestro equipo trabaja desde Chongqing, China, con oficina registrada en Sheridan, Wyoming, EE. UU. — de lunes a sábado.',
   },
   {
     question: '¿Pueden garantizar la admisión, una beca o un visado?',
@@ -877,13 +877,13 @@ const GENERAL_FAQS_ES: Faq[] = [
   {
     question: '¿Cuánto tiempo lleva RouteToAbroad operando?',
     answer:
-      'Más de una década en servicios transfronterizos entre India y China.',
+      'Más de una década conectando el mundo con China.',
       // {{VERIFY}} confirm exact founding year (records conflict: 2012 vs 2018) before making the claim specific
   },
   {
     question: '¿En qué idiomas trabaja el equipo?',
     answer:
-      'Inglés, hindi, malayalam y mandarín a través de la oficina de Cantón — más soporte en idiomas locales mediante socios para familias arabófonas.',
+      'Inglés, hindi, malayalam y mandarín a través de nuestro equipo en China — más soporte en idiomas locales mediante socios para familias arabófonas.',
   },
 ];
 
@@ -1030,12 +1030,12 @@ const GENERAL_FAQS_DE: Faq[] = [
   {
     question: 'Arbeiten Sie nur mit indischen Studierenden?',
     answer:
-      'Unser Desk ist am stärksten für in Indien ansässige Studierende und Familien, aber wir vermitteln über Partneragenturen auch Studierende aus den GCC-Ländern und Afrika und bauen einen India-Desk für internationale Bewerber auf. Wo auch immer Sie sind — der Fit-Check ist derselbe erste Schritt.',
+      'Wir arbeiten mit Studierenden und Familien weltweit, mit besonders starker Unterstützung für Bewerber aus Indien, den GCC-Ländern und Afrika. Wo auch immer Sie sind — der Fit-Check ist derselbe erste Schritt.',
   },
   {
     question: 'Wo befinden sich Ihre Büros?',
     answer:
-      'New Delhi (Saket District Centre) und Guangzhou (Victory Plaza, Tianhe District) — das bedeutet, dass jemand in beiden Zeitzonen wach und vor Ort ist, Montag bis Samstag.',
+      'Unser Team arbeitet von Chongqing, China, aus, mit einem registrierten Sitz in Sheridan, Wyoming, USA — Montag bis Samstag.',
   },
   {
     question: 'Können Sie eine Zulassung, ein Stipendium oder ein Visum garantieren?',
@@ -1055,13 +1055,13 @@ const GENERAL_FAQS_DE: Faq[] = [
   {
     question: 'Wie lange ist RouteToAbroad schon tätig?',
     answer:
-      'Über ein Jahrzehnt in grenzüberschreitenden Dienstleistungen zwischen Indien und China.',
+      'Über ein Jahrzehnt, das die Welt mit China verbindet.',
     // {{VERIFY}} confirm exact founding year (records conflict: 2012 vs 2018) before making the claim specific
   },
   {
     question: 'In welchen Sprachen arbeitet das Team?',
     answer:
-      'Englisch, Hindi, Malayalam und Mandarin über das Guangzhouer Büro — dazu Sprachunterstützung vor Ort über Partner für arabischsprachige Familien.',
+      'Englisch, Hindi, Malayalam und Mandarin über unser China-Team — dazu Sprachunterstützung vor Ort über Partner für arabischsprachige Familien.',
   },
 ];
 
@@ -1208,12 +1208,12 @@ const GENERAL_FAQS_JA: Faq[] = [
   {
     question: 'インド人学生だけを対象にしていますか？',
     answer:
-      'インド在住の学生とご家族が最も得意な分野ですが、パートナー代理店を通じてGCC諸国やアフリカからの学生も受け入れており、国際的な出願者のためのインドデスクを整備中です。どの場所にお住まいでも、まずは適合チェックから始まります。',
+      '世界中の学生とご家族を支援しており、インド・GCC諸国・アフリカからの出願者に特に強いサポートを提供しています。どの場所にお住まいでも、まずは適合チェックから始まります。',
   },
   {
     question: 'オフィスはどこにありますか？',
     answer:
-      'ニューデリー（Saket District Centre）と広州（天河区・Victory Plaza）です。つまり月曜から土曜まで、両方のタイムゾーンで誰かが起きて現場にいるということです。',
+      '私たちのチームは中国・重慶で働き、米国ワイオミング州シャリダンに登記事務所があります。月曜から土曜まで対応しています。',
   },
   {
     question: '入学、奨学金、ビザを保証してもらえますか？',
@@ -1233,7 +1233,7 @@ const GENERAL_FAQS_JA: Faq[] = [
   {
     question: 'RouteToAbroadはどれくらいの期間運営されていますか？',
     answer:
-      'インドと中国の間の越境サービスに10年以上携わっています。',
+      '世界と中国をつないで10年以上。',
     // {{VERIFY}} confirm exact founding year (records conflict: 2012 vs 2018) before making the claim specific
   },
   {
@@ -1386,12 +1386,12 @@ const GENERAL_FAQS_PT: Faq[] = [
   {
     question: 'Vocês trabalham só com estudantes indianos?',
     answer:
-      'Nossa mesa é mais forte para estudantes e famílias baseados na Índia, mas também colocamos estudantes do Golfo e da África por meio de agentes parceiros, e estamos montando um India desk para candidatos internacionais. Onde quer que você esteja, o fit check é o mesmo primeiro passo.',
+      'Trabalhamos com estudantes e famílias de todo o mundo, com apoio especialmente forte a candidatos da Índia, do CCG e da África. Onde quer que você esteja, o fit check é o mesmo primeiro passo.',
   },
   {
     question: 'Onde ficam os seus escritórios?',
     answer:
-      'Nova Délhi (Saket District Centre) e Guangzhou (Victory Plaza, distrito de Tianhe) — o que significa que alguém está acordado e em campo nos dois fusos, de segunda a sábado.',
+      'A nossa equipe trabalha de Chongqing, na China, com sede registada em Sheridan, Wyoming, EUA — de segunda a sábado.',
   },
   {
     question: 'Vocês podem garantir admissão, bolsa ou visto?',
@@ -1411,13 +1411,13 @@ const GENERAL_FAQS_PT: Faq[] = [
   {
     question: 'Há quanto tempo a RouteToAbroad está em operação?',
     answer:
-      'Mais de uma década em serviços transfronteiriços entre a Índia e a China.',
+      'Mais de uma década a ligar o mundo à China.',
     // {{VERIFY}} confirm exact founding year (records conflict: 2012 vs 2018) before making the claim specific
   },
   {
     question: 'Em quais idiomas a equipe trabalha?',
     answer:
-      'Inglês, hindi, malaiala e mandarim por meio do escritório de Guangzhou — além de suporte em idiomas locais via parceiros para famílias arabófonas.',
+      'Inglês, hindi, malaiala e mandarim por meio da nossa equipe na China — além de suporte em idiomas locais via parceiros para famílias arabófonas.',
   },
 ];
 
@@ -1564,12 +1564,12 @@ const GENERAL_FAQS_HI: Faq[] = [
   {
     question: 'क्या आप केवल भारतीय छात्रों के साथ काम करते हैं?',
     answer:
-      'हमारा डेस्क भारत स्थित छात्रों और परिवारों के लिए सबसे मज़बूत है, पर हम पार्टनर एजेंटों के ज़रिए GCC और अफ़्रीका के छात्रों को भी प्रवेश दिलाते हैं, और अंतरराष्ट्रीय आवेदकों के लिए भारत डेस्क बना रहे हैं। आप कहीं भी हों, फ़िट चेक ही पहला कदम है।',
+      'हम दुनिया भर के छात्रों और परिवारों के साथ काम करते हैं, भारत, GCC और अफ़्रीका के आवेदकों को विशेष रूप से मज़बूत सहायता देते हुए। आप कहीं भी हों, फ़िट चेक ही पहला कदम है।',
   },
   {
     question: 'आपके दफ़्तर कहाँ हैं?',
     answer:
-      'नई दिल्ली (Saket District Centre) और गुआंगझू (Victory Plaza, तियानहे ज़िला) — यानी सोमवार से शनिवार तक दोनों टाइम ज़ोन में कोई न कोई जागता और मौके पर मौजूद रहता है।',
+      'हमारी टीम चीन के चोंगछिंग से काम करती है, अमेरिका के वायोमिंग (शेरिडन) में पंजीकृत कार्यालय के साथ — सोमवार से शनिवार तक।',
   },
   {
     question: 'क्या आप एडमिशन, छात्रवृत्ति या वीज़ा की गारंटी दे सकते हैं?',
@@ -1589,13 +1589,13 @@ const GENERAL_FAQS_HI: Faq[] = [
   {
     question: 'RouteToAbroad कितने समय से काम कर रहा है?',
     answer:
-      'भारत और चीन के बीच पार-सीमा सेवाओं में एक दशक से अधिक।',
+      'एक दशक से अधिक समय से दुनिया को चीन से जोड़ते हुए।',
     // {{VERIFY}} confirm exact founding year (records conflict: 2012 vs 2018) before making the claim specific
   },
   {
     question: 'टीम किन भाषाओं में काम करती है?',
     answer:
-      'अंग्रेज़ी, हिंदी, मलयालम, और गुआंगझू दफ़्तर के ज़रिए मंदारिन — साथ ही पार्टनरों के ज़रिए अरबी-भाषी परिवारों के लिए स्थानीय भाषा सहायता।',
+      'अंग्रेज़ी, हिंदी, मलयालम, और हमारी चीन टीम के ज़रिए मंदारिन — साथ ही पार्टनरों के ज़रिए अरबी-भाषी परिवारों के लिए स्थानीय भाषा सहायता।',
   },
 ];
 

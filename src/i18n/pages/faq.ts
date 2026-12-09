@@ -44,7 +44,7 @@ export const FAQ: Record<Locale, FaqStrings> = {
       general: { heading: 'General' },
       education: { eyebrow: 'Education', heading: 'Studying in China', link: 'Education FAQ page' },
       tourism: { eyebrow: 'Tourism', heading: 'Travel to China', link: 'Tourism FAQ page' },
-      trade: { eyebrow: 'Trade', heading: 'India–China trade', link: 'Trade FAQ page' },
+      trade: { eyebrow: 'Trade', heading: 'China sourcing & trade', link: 'Trade FAQ page' },
     },
   },
 
@@ -64,7 +64,7 @@ export const FAQ: Record<Locale, FaqStrings> = {
     groups: {
       general: { heading: '综合' },
       education: { eyebrow: '教育', heading: '在中国留学', link: '教育 FAQ 页面' },
-      tourism: { eyebrow: '旅游', heading: '中国与日本旅行', link: '旅游 FAQ 页面' },
+      tourism: { eyebrow: '旅游', heading: '中国旅行', link: '旅游 FAQ 页面' },
       trade: { eyebrow: '贸易', heading: '印度—中国贸易', link: '贸易 FAQ 页面' },
     },
   },
@@ -86,7 +86,7 @@ export const FAQ: Record<Locale, FaqStrings> = {
       general: { heading: 'Général' },
       education: { eyebrow: 'Études', heading: 'Étudier en Chine', link: 'Page FAQ Études' },
       tourism: { eyebrow: 'Tourisme', heading: 'Voyager en en Chine', link: 'Page FAQ Tourisme' },
-      trade: { eyebrow: 'Commerce', heading: 'Commerce Inde–Chine', link: 'Page FAQ Commerce' },
+      trade: { eyebrow: 'Commerce', heading: 'Sourcing et commerce en Chine', link: 'Page FAQ Commerce' },
     },
   },
 
@@ -128,7 +128,7 @@ export const FAQ: Record<Locale, FaqStrings> = {
       general: { heading: 'General' },
       education: { eyebrow: 'Estudios', heading: 'Estudiar en China', link: 'Página de FAQ de Estudios' },
       tourism: { eyebrow: 'Turismo', heading: 'Viajar a China', link: 'Página de FAQ de Turismo' },
-      trade: { eyebrow: 'Comercio', heading: 'Comercio India–China', link: 'Página de FAQ de Comercio' },
+      trade: { eyebrow: 'Comercio', heading: 'Sourcing y comercio en China', link: 'Página de FAQ de Comercio' },
     },
   },
 
@@ -169,14 +169,14 @@ export const FAQ: Record<Locale, FaqStrings> = {
     groups: {
       general: { heading: '一般' },
       education: { eyebrow: '教育', heading: '中国で学ぶ', link: '教育 FAQ ページ' },
-      tourism: { eyebrow: '観光', heading: '中国・日本を旅する', link: '観光 FAQ ページ' },
+      tourism: { eyebrow: '観光', heading: '中国を旅する', link: '観光 FAQ ページ' },
       trade: { eyebrow: '貿易', heading: 'インド–中国貿易', link: '貿易 FAQ ページ' },
     },
   },
 
   pt: {
     meta: {
-      title: 'FAQ — Estudar, viajar e negociar pela Ásia Oriental',
+      title: 'FAQ — Estudar, viajar e negociar pela China',
       description:
         'Cada pergunta que ouvimos, respondida sem rodeios: reconhecimento, bolsas, vistos, custos, viagens, suprimentos e pagamentos — o hub de FAQ da RouteToAbroad.',
     },

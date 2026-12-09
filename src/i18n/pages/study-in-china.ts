@@ -223,7 +223,7 @@ export const EDUCATION: Record<Locale, EducationStrings> = {
       text: 'Three honest questions about your marks and level. We\'ll tell you where your profile sits — full CSC range, partial awards, or self-funded with better odds. No fake "You qualify!" results.',
       cta: 'Check eligibility',
       stats: [
-        { num: '$2M+', label: 'scholarships won by our students' },
+        { num: '50,000+', label: 'students placed at universities abroad' },
       ],
     },
     unis: {
@@ -409,7 +409,7 @@ export const EDUCATION: Record<Locale, EducationStrings> = {
       text: '关于成绩和水平的三道诚实问题。我们会告诉你你的条件处在哪一段——CSC 全额区间、部分奖项，还是自费但胜算更高。绝不给出虚假的“你符合资格！”结果。',
       cta: '检查资格',
       stats: [
-        { num: '$2M+', label: '我们的学生累计获得的奖学金' },
+        { num: '5万+', label: '成功入读海外高校的学生' },
       ],
     },
     unis: {
@@ -571,7 +571,7 @@ export const EDUCATION: Record<Locale, EducationStrings> = {
       text: 'Trois questions honnêtes sur vos notes et votre niveau. Nous vous disons où se situe votre profil — plage CSC complète, bourses partielles, ou financement personnel avec de meilleures probabilités. Aucun faux « Vous êtes éligible ! ».',
       cta: 'Vérifier l’éligibilité',
       stats: [
-        { num: '$2M+', label: 'de bourses remportées par nos étudiants' },
+        { num: '50 000+', label: 'étudiants placés dans des universités à l’étranger' },
       ],
     },
     unis: {
@@ -732,7 +732,7 @@ export const EDUCATION: Record<Locale, EducationStrings> = {
       text: 'ثلاثة أسئلة صادقة عن درجاتك ومستواك. نخبرك أين يقف ملفك — نطاق CSC الكامل، أو منح جزئية، أو تمويل ذاتي بفرص أفضل. لا نتائج زائفة من نوع «أنت مؤهل!».',
       cta: 'تحقق من الأهلية',
       stats: [
-        { num: '$2M+', label: 'من المنح فاز بها طلابنا' },
+        { num: '50,000+', label: 'طالبًا أُلحقوا بجامعات خارج بلدهم' },
       ],
     },
     unis: {
@@ -894,7 +894,7 @@ export const EDUCATION: Record<Locale, EducationStrings> = {
       text: 'Tres preguntas honestas sobre tus notas y tu nivel. Te decimos dónde está tu perfil — rango CSC completo, ayudas parciales, o autofinanciado con mejores probabilidades. Sin falsos «¡Eres elegible!».',
       cta: 'Comprobar elegibilidad',
       stats: [
-        { num: '$2M+', label: 'en becas ganadas por nuestros estudiantes' },
+        { num: '50.000+', label: 'estudiantes colocados en universidades en el extranjero' },
       ],
     },
     unis: {
@@ -1056,7 +1056,7 @@ export const EDUCATION: Record<Locale, EducationStrings> = {
       text: 'Drei ehrliche Fragen zu Ihren Noten und Ihrem Niveau. Wir sagen Ihnen, wo Ihr Profil steht — volle CSC-Spanne, Teilstipendien oder Selbstfinanzierung mit besseren Chancen. Keine falschen „Sie qualifizieren sich!"-Ergebnisse.',
       cta: 'Anspruch prüfen',
       stats: [
-        { num: '$2M+', label: 'Stipendien, die unsere Studierenden gewonnen haben' },
+        { num: '50.000+', label: 'Studierende an Universitäten im Ausland vermittelt' },
       ],
     },
     unis: {
@@ -1217,7 +1217,7 @@ export const EDUCATION: Record<Locale, EducationStrings> = {
       text: '成績とレベルについての 3 つの率直な質問。あなたのプロフィールがどこに位置するか — CSC 全額圏、部分給付、または確率の高い自費 — をお伝えします。「あなたは対象です！」という偽の結果は出しません。',
       cta: '対象か診断する',
       stats: [
-        { num: '$2M+', label: '私たちの学生が獲得した奨学金' },
+        { num: '5万+', label: '海外大学へ進学した学生' },
       ],
     },
     unis: {
@@ -1379,7 +1379,7 @@ export const EDUCATION: Record<Locale, EducationStrings> = {
       text: 'Três perguntas honestas sobre suas notas e seu nível. Dizemos onde o seu perfil se situa — faixa CSC completa, bolsas parciais, ou autofinanciado com melhores chances. Sem falsos "Você é elegível!".',
       cta: 'Verificar elegibilidade',
       stats: [
-        { num: '$2M+', label: 'em bolsas ganhas por nossos estudantes' },
+        { num: '50 000+', label: 'estudantes colocados em universidades no estrangeiro' },
       ],
     },
     unis: {
@@ -1540,7 +1540,7 @@ export const EDUCATION: Record<Locale, EducationStrings> = {
       text: 'आपके अंकों और स्तर पर तीन ईमानदार सवाल। हम बताते हैं कि आपकी प्रोफ़ाइल कहाँ खड़ी है — पूरा CSC रेंज, आंशिक अवार्ड, या बेहतर संभावना वाला स्व-वित्तपोषण। झूठे "आप पात्र हैं!" परिणाम नहीं।',
       cta: 'पात्रता जाँचें',
       stats: [
-        { num: '$2M+', label: 'हमारे विद्यार्थियों ने छात्रवृत्तियाँ जीतीं' },
+        { num: '50,000+', label: 'विदेशी विश्वविद्यालयों में प्रवेश पाए छात्र' },
       ],
     },
     unis: {

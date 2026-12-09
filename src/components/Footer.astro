@@ -85,9 +85,11 @@ const chinaOffice = SITE.offices.find((o) => o.country === 'CN') ?? SITE.offices
             </div>
             <div>
               <p class="office-label">{chrome.footerChina}</p>
-              <p class="office-name">{chinaOffice.city}</p>
+              <p class="office-name">{chinaOffice.localName}</p>
               <p class="office-addr">
-                {chinaOffice.street}, {chinaOffice.city} {chinaOffice.postal}, {chinaOffice.country}
+                {chinaOffice.street}, {chinaOffice.city}, China
+                <br />
+                <span lang="zh" dir="ltr">{chinaOffice.addressZh}</span>
               </p>
             </div>
           </div>
@@ -151,9 +153,11 @@ const chinaOffice = SITE.offices.find((o) => o.country === 'CN') ?? SITE.offices
           </div>
           <div>
             <p class="office-label">{chrome.footerChina}</p>
-            <p class="office-name">{chinaOffice.city}</p>
+            <p class="office-name">{chinaOffice.localName}</p>
             <p class="office-addr">
-              {chinaOffice.street}, {chinaOffice.city} {chinaOffice.postal}, {chinaOffice.country}
+              {chinaOffice.street}, {chinaOffice.city}, China
+              <br />
+              <span lang="zh" dir="ltr">{chinaOffice.addressZh}</span>
             </p>
           </div>
         </div>
@@ -178,7 +182,7 @@ const chinaOffice = SITE.offices.find((o) => o.country === 'CN') ?? SITE.offices
         <span aria-hidden="true">·</span>
         <a href={translatePath('/terms', locale)}>Terms</a>
         <span aria-hidden="true" class="legal-dot">·</span>
-        <p>© {CURRENT_YEAR} {SITE.name}. {ui.footer.allRights}</p>
+        <p>© {CURRENT_YEAR} {SITE.legalName}. {ui.footer.allRights}</p>
       </div>
     </div>
   </div>

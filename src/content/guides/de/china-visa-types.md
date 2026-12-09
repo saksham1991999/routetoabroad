@@ -40,7 +40,7 @@ Antrag mit Reisepass, Formular, Foto, einer einfachen tagesweisen Reiseroute, Ho
 
 ## M – das Geschäftsvisum
 
-Für Sourcing-Reisen, die Canton Fair, Werksaudits und Vertragsverhandlungen. Das Einladungsschreiben des chinesischen Gegenübers ist das Scharnierdokument – wir stellen es für Handelskunden über unser Büro in Guangzhou aus. Erwerbstätigkeit ist auf dem M-Visum ausdrücklich verboten.
+Für Sourcing-Reisen, die Canton Fair, Werksaudits und Vertragsverhandlungen. Das Einladungsschreiben des chinesischen Gegenübers ist das Scharnierdokument – wir stellen es für Handelskunden über unser Team in Chongqing aus. Erwerbstätigkeit ist auf dem M-Visum ausdrücklich verboten.
 
 ## F – Austausch und Kurzprogramme
 

@@ -40,7 +40,7 @@ Solicite com passaporte, formulário, foto, um itinerário simples dia a dia, re
 
 ## M — o visto de negócios
 
-Para viagens de sourcing, Canton Fair, auditorias de fábrica e negociações de contrato. A carta-convite da contraparte chinesa é o documento-chave — nós as emitimos para clientes de trade pelo escritório de Guangzhou. Emprego é expressamente proibido no M.
+Para viagens de sourcing, Canton Fair, auditorias de fábrica e negociações de contrato. A carta-convite da contraparte chinesa é o documento-chave — nós as emitimos para clientes de trade pela nossa equipe em Chongqing. Emprego é expressamente proibido no M.
 
 ## F — intercâmbio e programas curtos
 
