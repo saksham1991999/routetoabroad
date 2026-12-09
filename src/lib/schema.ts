@@ -139,10 +139,14 @@ export function educationalOrganizationSchema() {
 }
 
 export function localBusinessSchema(officeIndex: number) {
-  const o = SITE.offices[officeIndex];
-  // Publish only verified numbers: the India office uses the national line,
-  // the China office omits telephone until its own number is confirmed
-  // (SITE.phoneChina is {{VERIFY}}-marked).
+  // Index 0 is the China office (Chongqing). Any further index resolves to the
+  // registered US office, so callers that render two LocalBusiness nodes keep
+  // working after the New Delhi/Guangzhou offices were retired.
+  const o = SITE.offices[officeIndex] ?? (officeIndex > 0 ? SITE.registeredOffice : undefined);
+  if (!o) return undefined;
+  // Publish only verified numbers: the desk in India (none today) would use the
+  // national line; the China office omits telephone until its own number is
+  // confirmed (SITE.phoneChina is {{VERIFY}}-marked).
   const country: string = o.country;
   const telephone =
     country === 'IN' ? SITE.phoneIndiaHref.replace('tel:', '') : undefined;
