@@ -28,7 +28,7 @@ const sections = [
   { id: 'tools', h: s.tools.h },
   { id: 'liability', h: s.liability.h },
   { id: 'law', h: s.law.h },
-  { id: 'contact', h: s.contact.h },
+  { id: 'contact-office', h: s.contact.h },
 ];
 ---
 
@@ -104,7 +104,7 @@ const sections = [
             <summary>{s.law.h}<span class="plus" aria-hidden="true">+</span></summary>
             <div class="acc-body"><p>{s.law.p}</p></div>
           </details>
-          <details class="group card acc" id="contact-mobile">
+          <details class="group card acc" id="contact-office-mobile">
             <summary>{s.contact.h}<span class="plus" aria-hidden="true">+</span></summary>
             <div class="acc-body"><p>{SITE.email} · {SITE.phoneIndia}</p></div>
           </details>
@@ -122,7 +122,7 @@ const sections = [
           <section id="tools" class="legal-section"><h2>{s.tools.h}</h2><p>{s.tools.p}</p></section>
           <section id="liability" class="legal-section"><h2>{s.liability.h}</h2><p>{s.liability.p}</p></section>
           <section id="law" class="legal-section"><h2>{s.law.h}</h2><p>{s.law.p}</p></section>
-          <section id="contact" class="legal-section">
+          <section id="contact-office" class="legal-section">
             <h2>{s.contact.h}</h2>
             <p>{SITE.email} · {SITE.phoneIndia} · {SITE.offices[0].street}, {SITE.offices[0].city} {SITE.offices[0].postal}.</p>
             <div class="contact-actions">
@@ -136,6 +136,22 @@ const sections = [
       </article>
     </div>
   </section>
+
+  <script>
+    const openHashTarget = () => {
+      if (!location.hash) return;
+      const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (target instanceof HTMLDetailsElement) target.open = true;
+    };
+    openHashTarget();
+    window.addEventListener('hashchange', openHashTarget);
+    document.querySelectorAll<HTMLAnchorElement>('a[href^="#"]').forEach((link) => {
+      link.addEventListener('click', () => {
+        const target = document.getElementById(decodeURIComponent(link.hash.slice(1)));
+        if (target instanceof HTMLDetailsElement) target.open = true;
+      });
+    });
+  </script>
 </BaseLayout>
 
 <style>
@@ -260,6 +276,7 @@ const sections = [
 
   .acc {
     padding-inline: 1.25rem;
+    scroll-margin-top: 7rem;
   }
 
   .acc-body {
