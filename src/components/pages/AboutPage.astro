@@ -116,7 +116,7 @@ const toc = [
           <div class="card legal-card">
             <dl class="legal-list">
               <div><dt>{t.nap.registeredLabel}</dt><dd>{SITE.registeredOffice.street}, {SITE.registeredOffice.city}, {SITE.registeredOffice.region} {SITE.registeredOffice.postal}</dd></div>
-              <div><dt>{t.nap.officesLabel}</dt><dd>{SITE.offices[0].city} · {SITE.offices[1].city}</dd></div>
+              <div><dt>{t.nap.officesLabel}</dt><dd>{SITE.registeredOffice.city} · {SITE.offices[0].city}</dd></div>
               <div><dt>{t.nap.emailLabel}</dt><dd><a class="link" href={`mailto:${SITE.email}`}>{SITE.email}</a></dd></div>
               <div><dt>{t.nap.phoneLabel}</dt><dd><a class="link" href={SITE.phoneIndiaHref}><bdi>{SITE.phoneIndia}</bdi></a></dd></div>
               <div><dt>{t.nap.hoursLabel}</dt><dd><bdi>{ui.footer.hoursValue}</bdi></dd></div>

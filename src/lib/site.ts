@@ -111,9 +111,9 @@ export const NAV_LINKS = [
 // went stale the moment footers became multilingual.
 
 export const PILLARS = {
-  education: { color: 'var(--edu)', label: 'Education' },
-  tourism: { color: 'var(--tourism)', label: 'Tourism' },
-  trade: { color: 'var(--trade)', label: 'Trade' },
+  education: { color: 'var(--color-blue)', label: 'Education' },
+  tourism: { color: 'var(--color-blue)', label: 'Tourism' },
+  trade: { color: 'var(--color-blue)', label: 'Trade' },
 } as const;
 
 export type PillarKey = keyof typeof PILLARS;
