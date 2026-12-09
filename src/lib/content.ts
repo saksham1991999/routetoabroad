@@ -72,6 +72,29 @@ export function localizedEntries<T extends LocalizedEntry>(entries: T[], locale:
   return [...localized, ...fallbacks];
 }
 
+/**
+ * Merge a localized entry's data over its English base entry's data.
+ *
+ * New profile-template fields (ranking signals, fee items, related links …)
+ * are authored only on the English base entries. Localized copies keep their
+ * translated legacy fields but may not define the new ones. Spreading the
+ * localized data last would overwrite base values with `undefined`, so only
+ * defined values are copied. The English entry itself is returned unchanged.
+ */
+export function dataWithBaseFallback<T extends LocalizedEntry & { data: Record<string, unknown> }>(
+  entry: T,
+  all: T[]
+): T['data'] {
+  const slug = entrySlug(entry);
+  const base = all.find((e) => isBaseEntry(e) && entrySlug(e) === slug);
+  if (!base || base === entry) return entry.data;
+  const merged: Record<string, unknown> = { ...base.data };
+  for (const [key, value] of Object.entries(entry.data)) {
+    if (value !== undefined) merged[key] = value;
+  }
+  return merged as T['data'];
+}
+
 /** One entry by slug for `locale`, falling back to the English entry. */
 export function localizedEntry<T extends LocalizedEntry>(
   entries: T[],

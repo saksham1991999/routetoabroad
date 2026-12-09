@@ -47,7 +47,7 @@ Der Hochgeschwindigkeitszug (300+ km/h) schlägt das Flugzeug unterhalb von ca. 
 - **Am besten:** April–Mai und September–Oktober (mild, Blüte/Herbstlaub)
 - **Vermeiden:** Golden Weeks (1.–7. Okt., Chinesisches Neujahr) – Menschenmassen und Höchstpreise
 - **Am günstigsten:** November–März (kalt, aber klar und ruhig)
-- **Kombination mit Japan:** April für die Kirschblüte in Kyoto, sobald Nordchina aufgetaut ist
+- **Frühlingskombination:** April zur Blüte in Peking und im Jangtse-Delta, sobald Nordchina aufgetaut ist
 
 ## Visum und Formalitäten
 

@@ -5,7 +5,8 @@
  * the data-i18n attribute and localizes its CTA links via i18n-client.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../PageHero.astro';
+import CtaBand from '../CtaBand.astro';
+import '../../styles/tools.css';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { FIT_STRINGS } from '../../i18n/tools/fit-check';
 
@@ -26,21 +27,27 @@ const t = FIT_STRINGS[locale];
     { name: t.crumb, url: translatePath('/tools/fit-check', locale) },
   ]}
 >
-  <PageHero
-    eyebrow={t.hero.eyebrow}
-    title={t.hero.title}
-    lede={t.hero.lede}
-    crumbs={[
-      { name: t.toolsCrumb, url: translatePath('/tools', locale) },
-      { name: t.crumb, url: translatePath('/tools/fit-check', locale) },
-    ]}
-  />
+  <main id="main" class="tool-page">
+    <section class="section tool-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href={translatePath('/', locale)}>Home</a>
+          <span aria-hidden="true">/</span>
+          <a href={translatePath('/tools', locale)}>{t.toolsCrumb}</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{t.crumb}</span>
+        </nav>
+        <p class="eyebrow">{t.hero.eyebrow}</p>
+        <h1 class="h-display">{t.hero.title}</h1>
+        <p class="lead">{t.hero.lede}</p>
+      </div>
+    </section>
 
-  <h2 class="visually-hidden">{t.questionsH2}</h2>
+    <h2 class="sr-only">{t.questionsH2}</h2>
 
-  <section class="section">
-    <div class="container-text">
-      <div class="quiz card card-pad" id="quiz" data-i18n={JSON.stringify(t.script)}>
+    <section class="section">
+    <div class="wrap fit-wrap">
+      <div class="quiz card card--pad" id="quiz" data-i18n={JSON.stringify(t.script)}>
         <div class="quiz-progress num" id="quiz-progress" aria-hidden="true"></div>
 
         <!-- Step 1 -->
@@ -89,7 +96,7 @@ const t = FIT_STRINGS[locale];
         </fieldset>
 
         <div class="quiz-nav">
-          <button type="button" class="btn btn-outline btn-sm" id="quiz-back" hidden>{t.back}</button>
+          <button type="button" class="btn btn-soft btn-sm" id="quiz-back" hidden>{t.back}</button>
           <p class="quiz-hint">{t.hint}</p>
         </div>
 
@@ -103,14 +110,20 @@ const t = FIT_STRINGS[locale];
         <strong>{t.caveat.bold}</strong> {t.caveat.text}
       </p>
     </div>
-  </section>
+    </section>
+    <CtaBand locale={locale} />
+  </main>
 </BaseLayout>
 
 
 <style is:global>
-  .quiz {
+  .fit-wrap {
     max-width: 40rem;
     margin-inline: auto;
+  }
+
+  .quiz {
+    max-width: none;
   }
 
   .quiz-progress {
@@ -122,13 +135,13 @@ const t = FIT_STRINGS[locale];
   .quiz-progress span {
     height: 4px;
     flex: 1;
-    background: var(--line);
+    background: var(--color-line);
     border-radius: 999px;
     transition: background 0.3s;
   }
 
   .quiz-progress span.done {
-    background: var(--accent);
+    background: var(--color-blue);
   }
 
   fieldset {
@@ -138,7 +151,7 @@ const t = FIT_STRINGS[locale];
   }
 
   legend {
-    font-size: var(--step-2);
+    font-size: clamp(1.4rem, 4vw, 1.75rem);
     font-weight: 500;
     letter-spacing: -0.02em;
     padding: 0;
@@ -148,7 +161,7 @@ const t = FIT_STRINGS[locale];
 
   .q-num {
     font-size: 0.8rem;
-    color: var(--accent-text);
+    color: var(--color-blue);
     margin-right: 0.5rem;
     letter-spacing: 0.1em;
   }
@@ -163,10 +176,10 @@ const t = FIT_STRINGS[locale];
     position: relative;
     display: block;
     padding: 0.9rem 1.1rem;
-    border: 1px solid var(--line-strong);
-    border-radius: var(--radius-m);
-    background: var(--paper-raised);
-    color: var(--ink);
+    border: 1px solid var(--color-line);
+    border-radius: 14px;
+    background: var(--color-card);
+    color: var(--color-ink);
     font-weight: 500;
     font-size: 0.95rem;
     text-align: left;
@@ -186,19 +199,19 @@ const t = FIT_STRINGS[locale];
 
   .quiz-opt:hover,
   .quiz-opt:has(input:focus-visible) {
-    border-color: var(--ink);
+    border-color: var(--color-ink);
   }
 
   .quiz-opt:has(input:focus-visible) {
-    outline: 2px solid var(--accent-text);
+    outline: 2px solid var(--color-blue);
     outline-offset: 2px;
   }
 
   .quiz-opt.selected {
-    border-color: var(--ink);
-    box-shadow: inset 0 0 0 1px var(--ink);
-    background: var(--paper-raised);
-    color: var(--ink);
+    border-color: transparent;
+    box-shadow: inset 0 0 0 2px var(--color-blue);
+    background: var(--color-sky);
+    color: var(--color-ink);
     font-weight: 650;
   }
 
@@ -212,7 +225,7 @@ const t = FIT_STRINGS[locale];
 
   .quiz-hint {
     font-size: 0.84rem;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   .quiz-result {
@@ -220,18 +233,18 @@ const t = FIT_STRINGS[locale];
   }
 
   .verdict {
-    font-size: var(--step-3);
+    font-size: clamp(1.5rem, 1.3rem + 0.95vw, 2.1rem);
     font-weight: 500;
     letter-spacing: -0.02em;
     line-height: 1.15;
   }
 
-  .verdict.yes { color: var(--ok); }
-  .verdict.maybe { color: var(--warn); }
+  .verdict.yes { color: var(--color-ok-ink); }
+  .verdict.maybe { color: var(--color-warn-ink); }
 
   .verdict-text {
     margin-top: 0.9rem;
-    color: var(--ink-soft);
+    color: var(--color-ink-2);
     line-height: 1.65;
   }
 
@@ -246,7 +259,7 @@ const t = FIT_STRINGS[locale];
     margin-top: 1.6rem;
     text-align: center;
     font-size: 0.88rem;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
     max-width: 36rem;
     margin-inline: auto;
   }
@@ -418,7 +431,7 @@ const t = FIT_STRINGS[locale];
       <p class="verdict-text">${body}</p>
       <div class="verdict-next">
         <a class="btn btn-primary" href="${primary.href}">${primary.label}</a>
-        <a class="btn btn-outline" href="${secondary.href}">${secondary.label}</a>
+        <a class="btn btn-soft" href="${secondary.href}">${secondary.label}</a>
         <button type="button" class="btn btn-ghost" data-restart>${T.restart}</button>
       </div>
     `;

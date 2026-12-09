@@ -51,7 +51,7 @@ El tren de alta velocidad (300+ km/h) gana al avión por debajo de ~1.200 km: Pe
 - **Mejor:** abril–mayo y septiembre–octubre (suave, flores/hojas)
 - **Evita:** las Golden Weeks (1–7 oct, Año Nuevo chino) — multitudes y precios de pico
 - **Más barato:** noviembre–marzo (frío, pero despejado y tranquilo)
-- **Combinar con Japón:** abril para el sakura en Kioto después de que el norte de China se atempere
+- **Combinación de primavera:** abril para la floración en Pekín y el delta del Yangtsé, cuando el norte de China se ha templado
 
 ## Visado y trámites
 

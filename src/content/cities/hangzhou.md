@@ -30,6 +30,45 @@ faqs:
   - question: 'Is Hangzhou cheap for students?'
     answer: 'By Chinese tier-1 standards, yes: US$350–600/month covers a comfortable student life, with dorms from about US$70/month on campus at Zhejiang University.'
 order: 4
+# --- appended profile fields ---
+cityLine: "杭州 · China"
+summary: "Hangzhou combines West Lake scenery with a major digital-economy environment and is often positioned as a value city for students. Typical planning ranges place student budgets at US$350-600/month and traveller budgets at US$50-110/day."
+cityFitHeading: "Is Hangzhou a good fit for study or travel in China?"
+cityFitParagraphs:
+  - "Hangzhou combines West Lake scenery with a major digital-economy environment and is often positioned as a value city for students. Typical planning ranges place student budgets at US$350-600/month and traveller budgets at US$50-110/day."
+  - "Use this page as a route filter: compare budget, season timing, and purpose before you lock flights or admissions choices."
+costsHeading: "What does it cost to study or travel in Hangzhou?"
+costsIntro: "Budget values below are planning estimates and should be reconfirmed against your current travel month, accommodation style, and intake season."
+costItems:
+  - "Student monthly estimate: US$350-600/month (planning estimate)"
+  - "Traveller daily estimate: US$50-110/day (planning estimate)"
+  - "Best season window: March-May and October-November"
+costNote: "All amounts are planning estimates, not fixed offers."
+highlightsHeading: "Why do international students and visitors choose Hangzhou?"
+highlightsIntro: "These highlights help you decide if this city matches your purpose."
+universityRoutesHeading: "Which university routes connect to Hangzhou?"
+universityRoutesIntro: "Hangzhou connects to the following university profiles in this rollout phase."
+cautionsHeading: "What practical cautions should you plan for in Hangzhou?"
+cautionsIntro: "These route caveats should be checked against your travel month and trip purpose."
+cautions:
+  - "June can be a wetter plum-rain period"
+relatedLinks:
+  - href: "/china-travel"
+    title: "Plan a China travel route"
+    text: "Build a trip plan for educational tours, delegations, or private groups with one travel desk."
+  - href: "/study-in-china"
+    title: "Connect city choice to study routes"
+    text: "Match your city preference with programme fit, admissions timing, and visa planning."
+  - href: "/universities"
+    title: "Compare all university profiles"
+    text: "Review programme and scholarship notes across all 17 university pages."
+  - href: "/tools/cost-calculator"
+    title: "Estimate your cost range"
+    text: "Turn city and campus assumptions into a practical monthly planning budget."
+  - href: "/tools/timeline-planner"
+    title: "Build a month-by-month timeline"
+    text: "Map intake milestones, documents, and travel preparation into one checklist."
+
 ---
 
 Marco Polo called Hangzhou "the most beautiful and magnificent city in the world," and while the competition has caught up, West Lake still delivers the scene: mist, causeways, willows, pagodas. Students choose it for Zhejiang University's prestige at a discount; travellers for two days of scenery between Shanghai stops; founders for the Alibaba orbit.

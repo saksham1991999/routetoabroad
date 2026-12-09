@@ -37,15 +37,15 @@ export const PILLAR_FAQ: Record<Locale, PillarFaqStrings> = {
         eyebrow: 'Education',
       },
       tourism: {
-        title: 'Tourism FAQs — China & Japan Travel',
+        title: 'China Travel FAQs',
         description:
-          'Questions about travelling to China and Japan: visa types, best seasons, business delegations, dietary handling, insurance and cancellations.',
+          'Questions about travelling to China: visa types, best seasons, business delegations, dietary handling, insurance and cancellations.',
         eyebrow: 'Tourism',
       },
       trade: {
         title: 'Trade FAQs — Sourcing, QC & Logistics',
         description:
-          'Insights into India–China trade: MOQs, AQL quality inspections, shipping times, customs and BIS, payment terms, disputes and fees.',
+          'Insights into sourcing from China: MOQs, AQL quality inspections, shipping times, customs and BIS, payment terms, disputes and fees.',
         eyebrow: 'Trade',
       },
     },
@@ -61,13 +61,13 @@ export const PILLAR_FAQ: Record<Locale, PillarFaqStrings> = {
         eyebrow: '教育',
       },
       tourism: {
-        title: '旅游常见问题 — 中国与日本旅行',
-        description: '关于中国和日本旅行的常见问题：签证类型与办理、最佳旅行季节、商务考察与工厂参观、饮食禁忌安排、旅游保险与取消政策。',
+        title: '中国旅行常见问题',
+        description: '关于中国旅行的常见问题：签证类型与办理、最佳旅行季节、商务考察与工厂参观、饮食禁忌安排、旅游保险与取消政策。',
         eyebrow: '旅游',
       },
       trade: {
         title: '贸易常见问题 — 采购、质检与物流',
-        description: '关于印度—中国贸易的实战解答：MOQ 起订量、AQL 质检、运输时间、清关与 BIS、付款条款、争议处理与费用。',
+        description: '关于从中国采购的实战解答：MOQ 起订量、AQL 质检、运输时间、清关与 BIS、付款条款、争议处理与费用。',
         eyebrow: '贸易',
       },
     },
@@ -84,15 +84,15 @@ export const PILLAR_FAQ: Record<Locale, PillarFaqStrings> = {
         eyebrow: 'Études',
       },
       tourism: {
-        title: 'FAQ Tourisme — Chine & Japon',
+        title: 'FAQ Tourisme — Chine',
         description:
-          'Questions sur les voyages en Chine et au Japon : types de visas, meilleures saisons, délégations d’affaires, régimes alimentaires, assurance et annulations.',
+          'Questions sur les voyages en Chine : types de visas, meilleures saisons, délégations d’affaires, régimes alimentaires, assurance et annulations.',
         eyebrow: 'Tourisme',
       },
       trade: {
         title: 'FAQ Commerce — Sourcing, contrôle qualité & logistique',
         description:
-          'Repères sur le commerce Inde–Chine : MOQ, inspections qualité AQL, délais d’expédition, douanes et BIS, conditions de paiement, litiges et honoraires.',
+          'Repères sur le sourcing depuis la Chine : MOQ, inspections qualité AQL, délais d’expédition, douanes et BIS, conditions de paiement, litiges et honoraires.',
         eyebrow: 'Commerce',
       },
     },
@@ -108,13 +108,13 @@ export const PILLAR_FAQ: Record<Locale, PillarFaqStrings> = {
         eyebrow: 'التعليم',
       },
       tourism: {
-        title: 'أسئلة السياحة الشائعة — السفر إلى الصين واليابان',
-        description: 'أسئلة عن السفر إلى الصين واليابان: أنواع التأشيرات، أفضل المواسم، وفود الأعمال، التعامل مع القيود الغذائية، التأمين والإلغاء.',
+        title: 'أسئلة السياحة الشائعة — السفر إلى الصين',
+        description: 'أسئلة عن السفر إلى الصين: أنواع التأشيرات، أفضل المواسم، وفود الأعمال، التعامل مع القيود الغذائية، التأمين والإلغاء.',
         eyebrow: 'السياحة',
       },
       trade: {
         title: 'أسئلة التجارة الشائعة — التوريد والجودة واللوجستيات',
-        description: 'نظرات عملية على التجارة بين الهند والصين: كميات الطلب الدنيا MOQ، فحوصات جودة AQL، مدد الشحن، الجمارك وBIS، شروط الدفع، النزاعات والرسوم.',
+        description: 'نظرات عملية على التوريد من الصين: كميات الطلب الدنيا MOQ، فحوصات جودة AQL، مدد الشحن، الجمارك وBIS، شروط الدفع، النزاعات والرسوم.',
         eyebrow: 'التجارة',
       },
     },
@@ -131,15 +131,15 @@ export const PILLAR_FAQ: Record<Locale, PillarFaqStrings> = {
         eyebrow: 'Estudios',
       },
       tourism: {
-        title: 'FAQ de Turismo — China y Japón',
+        title: 'FAQ de Turismo — China',
         description:
-          'Preguntas sobre viajar a China y Japón: tipos de visado, mejores temporadas, delegaciones de negocios, gestión de dietas, seguros y cancelaciones.',
+          'Preguntas sobre viajar a China: tipos de visado, mejores temporadas, delegaciones de negocios, gestión de dietas, seguros y cancelaciones.',
         eyebrow: 'Turismo',
       },
       trade: {
         title: 'FAQ de Comercio — Sourcing, control de calidad y logística',
         description:
-          'Claves del comercio India–China: MOQ, inspecciones de calidad AQL, tiempos de envío, aduanas y BIS, condiciones de pago, disputas y honorarios.',
+          'Claves del sourcing desde China: MOQ, inspecciones de calidad AQL, tiempos de envío, aduanas y BIS, condiciones de pago, disputas y honorarios.',
         eyebrow: 'Comercio',
       },
     },
@@ -156,15 +156,15 @@ export const PILLAR_FAQ: Record<Locale, PillarFaqStrings> = {
         eyebrow: 'Bildung',
       },
       tourism: {
-        title: 'Tourismus-FAQ — China- & Japan-Reisen',
+        title: 'Tourismus-FAQ — China-Reisen',
         description:
-          'Fragen zu Reisen nach China und Japan: Visa-Typen, beste Jahreszeiten, Geschäftsdelegationen, Ernährungsberücksichtigung, Versicherung und Stornierungen.',
+          'Fragen zu Reisen nach China: Visa-Typen, beste Jahreszeiten, Geschäftsdelegationen, Ernährungsberücksichtigung, Versicherung und Stornierungen.',
         eyebrow: 'Tourismus',
       },
       trade: {
         title: 'Handels-FAQ — Beschaffung, QS & Logistik',
         description:
-          'Einblicke in den Indien–China-Handel: Mindestbestellmengen (MOQ), AQL-Qualitätsinspektionen, Versandzeiten, Zoll und BIS, Zahlungsbedingungen, Streitfälle und Gebühren.',
+          'Einblicke in die Beschaffung aus China: Mindestbestellmengen (MOQ), AQL-Qualitätsinspektionen, Versandzeiten, Zoll und BIS, Zahlungsbedingungen, Streitfälle und Gebühren.',
         eyebrow: 'Handel',
       },
     },
@@ -180,8 +180,8 @@ export const PILLAR_FAQ: Record<Locale, PillarFaqStrings> = {
         eyebrow: '教育',
       },
       tourism: {
-        title: '観光 FAQ — 中国・日本旅行',
-        description: '中国と日本への旅行に関する質問：ビザの種類、ベストシーズン、ビジネス視察、食事対応、保険とキャンセル。',
+        title: '観光 FAQ — 中国旅行',
+        description: '中国への旅行に関する質問：ビザの種類、ベストシーズン、ビジネス視察、食事対応、保険とキャンセル。',
         eyebrow: '観光',
       },
       trade: {
@@ -203,15 +203,15 @@ export const PILLAR_FAQ: Record<Locale, PillarFaqStrings> = {
         eyebrow: 'Educação',
       },
       tourism: {
-        title: 'FAQ de Turismo — Viagens pela China e pelo Japão',
+        title: 'FAQ de Turismo — Viagens pela China',
         description:
-          'Perguntas sobre viajar para a China e o Japão: tipos de visto, melhores temporadas, delegações de negócios, atenção a dietas, seguros e cancelamentos.',
+          'Perguntas sobre viajar para a China: tipos de visto, melhores temporadas, delegações de negócios, atenção a dietas, seguros e cancelamentos.',
         eyebrow: 'Turismo',
       },
       trade: {
         title: 'FAQ de Comércio — Suprimentos, QC e logística',
         description:
-          'Claves do comércio Índia–China: MOQ, inspeções de qualidade AQL, prazos de envio, alfândega e BIS, condições de pagamento, disputas e honorários.',
+          'Claves do sourcing a partir da China: MOQ, inspeções de qualidade AQL, prazos de envio, alfândega e BIS, condições de pagamento, disputas e honorários.',
         eyebrow: 'Comércio',
       },
     },
@@ -227,13 +227,13 @@ export const PILLAR_FAQ: Record<Locale, PillarFaqStrings> = {
         eyebrow: 'शिक्षा',
       },
       tourism: {
-        title: 'पर्यटन FAQ — चीन और जापान यात्रा',
-        description: 'चीन और जापान की यात्रा से जुड़े प्रश्न: वीज़ा प्रकार, सर्वोत्तम मौसम, व्यावसायिक शिष्ट मंडल, भोजन व्यवस्था, बीमा और रद्दीकरण।',
+        title: 'पर्यटन FAQ — चीन यात्रा',
+        description: 'चीन की यात्रा से जुड़े प्रश्न: वीज़ा प्रकार, सर्वोत्तम मौसम, व्यावसायिक शिष्ट मंडल, भोजन व्यवस्था, बीमा और रद्दीकरण।',
         eyebrow: 'पर्यटन',
       },
       trade: {
         title: 'व्यापार FAQ — सोर्सिंग, गुणवत्ता और लॉजिस्टिक्स',
-        description: 'भारत–चीन व्यापार की व्यावहारिक जानकारी: MOQ, AQL गुणवत्ता निरीक्षण, शिपिंग समय, कस्टम्स और BIS, भुगतान शर्तें, विवाद और शुल्क।',
+        description: 'चीन से सोर्सिंग की व्यावहारिक जानकारी: MOQ, AQL गुणवत्ता निरीक्षण, शिपिंग समय, कस्टम्स और BIS, भुगतान शर्तें, विवाद और शुल्क।',
         eyebrow: 'व्यापार',
       },
     },

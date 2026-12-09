@@ -2,11 +2,29 @@
  * JSON-LD schema builders (SEO / AEO / GEO).
  * Each returns a plain object; pages pass them to <JsonLd {...} />.
  */
-import { SITE } from './site';
+import { SITE, REGISTRATION } from './site';
 import { DEFAULT_LOCALE, translatePath, type Locale } from './i18n';
 import { AUTHORS } from '../data/authors';
 
 type Crumb = { name: string; url: string };
+
+/** PostalAddress node; empty region/postal values are omitted (Chongqing has none). */
+function postalAddress(o: {
+  street: string;
+  city: string;
+  region?: string;
+  postal?: string;
+  country: string;
+}) {
+  return {
+    '@type': 'PostalAddress',
+    streetAddress: o.street,
+    addressLocality: o.city,
+    ...(o.region ? { addressRegion: o.region } : {}),
+    ...(o.postal ? { postalCode: o.postal } : {}),
+    addressCountry: o.country,
+  };
+}
 
 /**
  * Absolutize a URL against SITE.url. Pages pass paths (absolute like
@@ -36,21 +54,22 @@ export function organizationSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    '@id': `${SITE.url}/#organization`,
+    '@id': `${SITE.url}/#org`,
     name: SITE.name,
     legalName: SITE.legalName,
     url: SITE.url,
     logo: `${SITE.url}/icon-512.png?v=2`,
     email: SITE.email,
     description: SITE.description,
-    address: [SITE.registeredOffice, ...SITE.offices].map((o) => ({
-      '@type': 'PostalAddress',
-      streetAddress: o.street,
-      addressLocality: o.city,
-      addressRegion: o.region,
-      postalCode: o.postal,
-      addressCountry: o.country,
-    })),
+    address: [SITE.registeredOffice, ...SITE.offices].map(postalAddress),
+    identifier: [
+      `Wyoming Entity ID ${REGISTRATION.wyomingEntityId}`,
+      `Chongqing USCC ${REGISTRATION.chinaUscc}`,
+    ],
+    foundingLocation: {
+      '@type': 'Place',
+      address: postalAddress(SITE.registeredOffice),
+    },
     contactPoint: [
       {
         '@type': 'ContactPoint',
@@ -77,44 +96,72 @@ export function websiteSchema() {
     url: SITE.url,
     name: SITE.name,
     description: SITE.description,
-    publisher: { '@id': `${SITE.url}/#organization` },
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: {
-        '@type': 'EntryPoint',
-        urlTemplate: `${SITE.url}/blog?q={search_term_string}`,
-      },
-      'query-input': 'required name=search_term_string',
-    },
+    publisher: { '@id': `${SITE.url}/#org` },
+    inLanguage: ['en', 'zh', 'fr', 'ar', 'es', 'de', 'ja', 'pt', 'hi'],
+  };
+}
+
+/**
+ * ProfessionalService subtype of the Organization. Same addresses and contact
+ * details as the parent, scoped to advisory and execution work.
+ */
+export function professionalServiceSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ProfessionalService',
+    '@id': `${SITE.url}/#professional-service`,
+    name: SITE.name,
+    legalName: SITE.legalName,
+    url: SITE.url,
+    telephone: SITE.phoneIndia,
+    email: SITE.email,
+    areaServed: 'Worldwide',
+    address: [SITE.registeredOffice, ...SITE.offices].map(postalAddress),
+    parentOrganization: { '@id': `${SITE.url}/#org` },
+  };
+}
+
+/** EducationalOrganization subtype, used by the Study in China desk. */
+export function educationalOrganizationSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'EducationalOrganization',
+    '@id': `${SITE.url}/#educational-organization`,
+    name: SITE.name,
+    legalName: SITE.legalName,
+    url: SITE.url,
+    telephone: SITE.phoneIndia,
+    email: SITE.email,
+    areaServed: 'Worldwide',
+    address: [SITE.registeredOffice, ...SITE.offices].map(postalAddress),
+    parentOrganization: { '@id': `${SITE.url}/#org` },
   };
 }
 
 export function localBusinessSchema(officeIndex: number) {
-  const o = SITE.offices[officeIndex];
-  // Publish only verified numbers: the India office uses the national line,
-  // the China office omits telephone until its own number is confirmed
-  // (SITE.phoneChina is {{VERIFY}}-marked).
+  // Index 0 is the China office (Chongqing). Any further index resolves to the
+  // registered US office, so callers that render two LocalBusiness nodes keep
+  // working after the New Delhi/Guangzhou offices were retired.
+  const o = SITE.offices[officeIndex] ?? (officeIndex > 0 ? SITE.registeredOffice : undefined);
+  if (!o) return undefined;
+  // Publish only verified numbers: the desk in India (none today) would use the
+  // national line; the China office omits telephone until its own number is
+  // confirmed (SITE.phoneChina is {{VERIFY}}-marked).
+  const country: string = o.country;
   const telephone =
-    o.country === 'IN' ? SITE.phoneIndiaHref.replace('tel:', '') : undefined;
+    country === 'IN' ? SITE.phoneIndiaHref.replace('tel:', '') : undefined;
   return {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
     '@id': `${SITE.url}/#office-${o.id}`,
     name: `${SITE.name} — ${o.city}`,
-    parentOrganization: { '@id': `${SITE.url}/#organization` },
+    parentOrganization: { '@id': `${SITE.url}/#org` },
     url: SITE.url,
     email: SITE.email,
     ...(telephone ? { telephone } : {}),
     image: `${SITE.url}/og/default.jpg`,
     priceRange: '$$',
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: o.street,
-      addressLocality: o.city,
-      addressRegion: o.region,
-      postalCode: o.postal,
-      addressCountry: o.country,
-    },
+    address: postalAddress(o),
     geo: { '@type': 'GeoCoordinates', latitude: o.lat, longitude: o.lng },
     openingHoursSpecification: [
       {
@@ -225,7 +272,7 @@ export function serviceSchema(opts: {
     url: absUrl(opts.url),
     serviceType: opts.serviceType,
     areaServed: opts.areaServed ?? ['IN', 'CN'],
-    provider: { '@id': `${SITE.url}/#organization` },
+    provider: { '@id': `${SITE.url}/#org` },
   };
 }
 
@@ -255,7 +302,7 @@ export function articleSchema(opts: {
       name: opts.authorName,
       ...(opts.authorUrl ? { url: opts.authorUrl } : {}),
     },
-    publisher: { '@id': `${SITE.url}/#organization` },
+    publisher: { '@id': `${SITE.url}/#org` },
     mainEntityOfPage: { '@type': 'WebPage', '@id': absUrl(opts.url) },
     ...(opts.section ? { articleSection: opts.section } : {}),
   };
@@ -273,7 +320,7 @@ export function personSchema(opts: {
     '@type': 'Person',
     name: opts.name,
     jobTitle: opts.jobTitle,
-    worksFor: { '@id': `${SITE.url}/#organization` },
+    worksFor: { '@id': `${SITE.url}/#org` },
     ...(opts.url ? { url: opts.url } : {}),
     ...(opts.sameAs ? { sameAs: opts.sameAs } : {}),
     ...(opts.description ? { description: opts.description } : {}),
@@ -288,7 +335,7 @@ export function reviewSchema(reviews: {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    '@id': `${SITE.url}/#organization`,
+    '@id': `${SITE.url}/#org`,
     name: SITE.name,
     url: SITE.url,
     logo: `${SITE.url}/icon-512.png?v=2`,
@@ -311,7 +358,7 @@ export function definedTermSchemas(terms: { term: string; definition: string }[]
     description: t.definition,
     inDefinedTermSet: {
       '@type': 'DefinedTermSet',
-      name: 'RouteToAbroad Glossary — East Asia education, travel and trade terms',
+      name: 'RouteToAbroad Glossary — China education, travel and trade terms',
       url: `${SITE.url}/glossary`,
     },
   }));
@@ -334,7 +381,7 @@ export function speakableSchema(opts: { url: string; cssSelector?: string[] }) {
 /** GEO/SEO OfferCatalog for China-to-World sourcing categories & SKUs. */
 export function tradeOfferCatalogSchema(
   items: { name: string; sku: string; category: string; description: string }[],
-  url = '/trade'
+  url = '/china-sourcing'
 ) {
   return {
     '@context': 'https://schema.org',

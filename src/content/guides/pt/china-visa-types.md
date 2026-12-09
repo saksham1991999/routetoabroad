@@ -22,7 +22,7 @@ faqs:
 
 **Resposta curta: turismo = L, reuniões de negócios = M, intercâmbio acadêmico curto = F, graduação = X1, emprego = Z. Trabalhar ou estudar com o tipo errado de visto dá problema jurídico real na China — alinhe o visto à atividade.**
 
-O alfabeto de vistos da China é denso, mas lógico. Estas são as categorias que importam para viagens entre a Índia e o Leste Asiático:
+O alfabeto de vistos da China é denso, mas lógico. Estas são as categorias que importam para viagens entre a Índia e o China:
 
 | Categoria | Finalidade | Concessão típica | Requisito principal |
 | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ Solicite com passaporte, formulário, foto, um itinerário simples dia a dia, re
 
 ## M — o visto de negócios
 
-Para viagens de sourcing, Canton Fair, auditorias de fábrica e negociações de contrato. A carta-convite da contraparte chinesa é o documento-chave — nós as emitimos para clientes de trade pelo escritório de Guangzhou. Emprego é expressamente proibido no M.
+Para viagens de sourcing, Canton Fair, auditorias de fábrica e negociações de contrato. A carta-convite da contraparte chinesa é o documento-chave — nós as emitimos para clientes de trade pela nossa equipe em Chongqing. Emprego é expressamente proibido no M.
 
 ## F — intercâmbio e programas curtos
 

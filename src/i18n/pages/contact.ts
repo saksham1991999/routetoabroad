@@ -36,7 +36,7 @@ export interface ContactStrings {
   delhiDesk: string;
   chinaDesk: string;
   registeredOffice: string;
-  /** Country name in the Guangzhou address line. */
+  /** Country name in the China office address line. */
   chinaLabel: string;
   /** "Faster than forms" card. The WhatsApp/call hrefs stay in the component. */
   direct: {
@@ -50,9 +50,9 @@ export interface ContactStrings {
 export const CONTACT: Record<Locale, ContactStrings> = {
   en: {
     meta: {
-      title: 'Contact — Talk to the New Delhi or Guangzhou Desk',
+      title: 'Contact Route to Abroad | WhatsApp, Call, Email',
       description:
-        'Reach RouteToAbroad: education, tourism or trade enquiries answered within one working day. New Delhi office (Saket) and Guangzhou office (Tianhe), WhatsApp {phone}.',
+        'Contact Route to Abroad by WhatsApp, phone, or email. Send one short desk-specific enquiry and our team replies within one working day. WhatsApp {phone}.',
     },
     crumb: 'Contact',
     hero: {
@@ -60,8 +60,8 @@ export const CONTACT: Record<Locale, ContactStrings> = {
       title: "Let's build your future, together.",
       lede: 'Pick a desk, send a message, or just call. Someone accountable replies within one working day.',
     },
-    delhiDesk: 'New Delhi · India desk',
-    chinaDesk: 'Guangzhou · China desk',
+    delhiDesk: 'Chongqing · China office',
+    chinaDesk: 'Our team · China',
     registeredOffice: 'Registered Office · USA',
     chinaLabel: 'China',
     direct: {
@@ -73,9 +73,9 @@ export const CONTACT: Record<Locale, ContactStrings> = {
 
   zh: {
     meta: {
-      title: '联系我们 — 直拨新德里或广州办事处',
+      title: '联系 Route to Abroad | WhatsApp、电话、电子邮件',
       description:
-        '联系 RouteToAbroad：教育、旅游或贸易咨询均在一个工作日内回复。新德里办事处（Saket）与广州办事处（天河），WhatsApp {phone}。',
+        '通过 WhatsApp、电话或电子邮件联系 Route to Abroad。发送一条简短的业务咨询，我们的团队将在一个工作日内回复。WhatsApp {phone}。',
     },
     crumb: '联系我们',
     hero: {
@@ -83,8 +83,8 @@ export const CONTACT: Record<Locale, ContactStrings> = {
       title: '让我们一起构建你的未来。',
       lede: '选择一个办事处，发一条消息，或者直接打电话。有负责人在一个工作日内回复。',
     },
-    delhiDesk: '新德里 · 印度事务组',
-    chinaDesk: '广州 · 中国事务组',
+    delhiDesk: '重庆 · 中国办公室',
+    chinaDesk: '我们的团队 · 中国',
     registeredOffice: '注册办公室 · 美国',
     chinaLabel: '中国',
     direct: {
@@ -96,9 +96,9 @@ export const CONTACT: Record<Locale, ContactStrings> = {
 
   fr: {
     meta: {
-      title: 'Contact — Parlez au bureau de New Delhi ou de Canton',
+      title: 'Contactez Route to Abroad | WhatsApp, téléphone, e-mail',
       description:
-        'Contactez RouteToAbroad : demandes d’études, de tourisme ou de commerce traitées sous un jour ouvré. Bureau de New Delhi (Saket) et bureau de Canton (Tianhe), WhatsApp {phone}.',
+        'Contactez Route to Abroad par WhatsApp, téléphone ou e-mail. Envoyez une courte demande pour votre pôle et notre équipe répond sous un jour ouvré. WhatsApp {phone}.',
     },
     crumb: 'Contact',
     hero: {
@@ -106,8 +106,8 @@ export const CONTACT: Record<Locale, ContactStrings> = {
       title: 'Construisons votre avenir, ensemble.',
       lede: 'Choisissez un bureau, envoyez un message ou appelez simplement. Quelqu’un de responsable répond sous un jour ouvré.',
     },
-    delhiDesk: 'New Delhi · Bureau Inde',
-    chinaDesk: 'Canton · Bureau Chine',
+    delhiDesk: 'Chongqing · Bureau Chine',
+    chinaDesk: 'Notre équipe · Chine',
     registeredOffice: 'Siège enregistré · États-Unis',
     chinaLabel: 'Chine',
     direct: {
@@ -119,9 +119,9 @@ export const CONTACT: Record<Locale, ContactStrings> = {
 
   ar: {
     meta: {
-      title: 'تواصل معنا — تحدث إلى مكتب نيودلهي أو قوانغتشو',
+      title: 'تواصل مع Route to Abroad | واتساب، هاتف، بريد إلكتروني',
       description:
-        'تواصل مع RouteToAbroad: استفسارات التعليم والسياحة والتجارة يُرد عليها خلال يوم عمل واحد. مكتب نيودلهي (ساكيت) ومكتب قوانغتشو (تيانهي)، واتساب {phone}.',
+        'تواصل مع Route to Abroad عبر واتساب أو الهاتف أو البريد الإلكتروني. أرسل استفسارًا قصيرًا عن القسم الذي يهمك وسيرد فريقنا خلال يوم عمل واحد. واتساب {phone}.',
     },
     crumb: 'تواصل معنا',
     hero: {
@@ -129,8 +129,8 @@ export const CONTACT: Record<Locale, ContactStrings> = {
       title: 'لنبنِ مستقبلك معًا.',
       lede: 'اختر مكتبًا، أو أرسل رسالة، أو اتصل مباشرة. يرد شخص مسؤول خلال يوم عمل واحد.',
     },
-    delhiDesk: 'نيودلهي · المكتب الهندي',
-    chinaDesk: 'قوانغتشو · المكتب الصيني',
+    delhiDesk: 'تشونغتشينغ · مكتب الصين',
+    chinaDesk: 'فريقنا · الصين',
     registeredOffice: 'المكتب المسجل · الولايات المتحدة',
     chinaLabel: 'الصين',
     direct: {
@@ -142,9 +142,9 @@ export const CONTACT: Record<Locale, ContactStrings> = {
 
   es: {
     meta: {
-      title: 'Contacto — Hable con la mesa de Nueva Delhi o Cantón',
+      title: 'Contacto con Route to Abroad | WhatsApp, teléfono, email',
       description:
-        'Contacte con RouteToAbroad: consultas de educación, turismo o comercio respondidas dentro de un día hábil. Oficina de Nueva Delhi (Saket) y oficina de Cantón (Tianhe), WhatsApp {phone}.',
+        'Contacte con Route to Abroad por WhatsApp, teléfono o email. Envíe una consulta breve para su área y nuestro equipo responde en un día hábil. WhatsApp {phone}.',
     },
     crumb: 'Contacto',
     hero: {
@@ -152,8 +152,8 @@ export const CONTACT: Record<Locale, ContactStrings> = {
       title: 'Construyamos su futuro, juntos.',
       lede: 'Elija una mesa, envíe un mensaje o simplemente llame. Alguien responsable responde dentro de un día hábil.',
     },
-    delhiDesk: 'Nueva Delhi · Mesa India',
-    chinaDesk: 'Cantón · Mesa China',
+    delhiDesk: 'Chongqing · Oficina de China',
+    chinaDesk: 'Nuestro equipo · China',
     registeredOffice: 'Oficina registrada · EE. UU.',
     chinaLabel: 'China',
     direct: {
@@ -165,9 +165,9 @@ export const CONTACT: Record<Locale, ContactStrings> = {
 
   de: {
     meta: {
-      title: 'Kontakt — Sprechen Sie mit dem Neu-Delhi- oder Guangzhou-Desk',
+      title: 'Kontakt Route to Abroad | WhatsApp, Telefon, E-Mail',
       description:
-        'Erreichen Sie RouteToAbroad: Bildungs-, Tourismus- oder Handelsanfragen werden innerhalb eines Werktags beantwortet. Büro Neu-Delhi (Saket) und Büro Guangzhou (Tianhe), WhatsApp {phone}.',
+        'Kontaktieren Sie Route to Abroad per WhatsApp, Telefon oder E-Mail. Senden Sie eine kurze Anfrage zu Ihrem Bereich und unser Team antwortet innerhalb eines Werktags. WhatsApp {phone}.',
     },
     crumb: 'Kontakt',
     hero: {
@@ -175,8 +175,8 @@ export const CONTACT: Record<Locale, ContactStrings> = {
       title: 'Bauen wir Ihre Zukunft gemeinsam auf.',
       lede: 'Wählen Sie einen Desk, senden Sie eine Nachricht oder rufen Sie einfach an. Eine verantwortliche Person antwortet innerhalb eines Werktags.',
     },
-    delhiDesk: 'Neu-Delhi · India-Desk',
-    chinaDesk: 'Guangzhou · China-Desk',
+    delhiDesk: 'Chongqing · China-Büro',
+    chinaDesk: 'Unser Team · China',
     registeredOffice: 'Registrierter Sitz · USA',
     chinaLabel: 'China',
     direct: {
@@ -188,9 +188,9 @@ export const CONTACT: Record<Locale, ContactStrings> = {
 
   ja: {
     meta: {
-      title: 'お問い合わせ — ニューデリーまたは広州のデスクへ',
+      title: 'Route to Abroad へのお問い合わせ | WhatsApp・電話・メール',
       description:
-        'RouteToAbroad へのご連絡：教育・観光・貿易のお問い合わせは 1 営業日以内に回答します。ニューデリー事務所（サケート）と広州事務所（天河）、WhatsApp {phone}。',
+        'WhatsApp、電話、メールで Route to Abroad にご連絡ください。ご希望のデスクに短いお問い合わせをお送りいただければ、1 営業日以内に回答します。WhatsApp {phone}。',
     },
     crumb: 'お問い合わせ',
     hero: {
@@ -198,8 +198,8 @@ export const CONTACT: Record<Locale, ContactStrings> = {
       title: '一緒に、あなたの未来をつくりましょう。',
       lede: 'デスクを選んでメッセージを送る、またはお電話を。責任を持つ担当者が 1 営業日以内に返信します。',
     },
-    delhiDesk: 'ニューデリー · インドデスク',
-    chinaDesk: '広州 · 中国デスク',
+    delhiDesk: '重慶 · 中国オフィス',
+    chinaDesk: '私たちのチーム · 中国',
     registeredOffice: '登記オフィス · 米国',
     chinaLabel: '中国',
     direct: {
@@ -211,9 +211,9 @@ export const CONTACT: Record<Locale, ContactStrings> = {
 
   pt: {
     meta: {
-      title: 'Contato — Fale com a mesa de Nova Délhi ou de Guangzhou',
+      title: 'Contato com a Route to Abroad | WhatsApp, telefone, e-mail',
       description:
-        'Fale com a RouteToAbroad: consultas de educação, turismo ou comércio respondidas em um dia útil. Escritório de Nova Délhi (Saket) e escritório de Guangzhou (Tianhe), WhatsApp {phone}.',
+        'Fale com a Route to Abroad por WhatsApp, telefone ou e-mail. Envie uma consulta curta para a sua área e a nossa equipe responde em um dia útil. WhatsApp {phone}.',
     },
     crumb: 'Contato',
     hero: {
@@ -221,8 +221,8 @@ export const CONTACT: Record<Locale, ContactStrings> = {
       title: 'Vamos construir o seu futuro, juntos.',
       lede: 'Escolha uma mesa, envie uma mensagem ou simplesmente ligue. Alguém responsável responde em um dia útil.',
     },
-    delhiDesk: 'Nova Délhi · Mesa Índia',
-    chinaDesk: 'Guangzhou · Mesa China',
+    delhiDesk: 'Chongqing · Escritório da China',
+    chinaDesk: 'Nossa equipe · China',
     registeredOffice: 'Escritório registrado · EUA',
     chinaLabel: 'China',
     direct: {
@@ -234,9 +234,9 @@ export const CONTACT: Record<Locale, ContactStrings> = {
 
   hi: {
     meta: {
-      title: 'संपर्क — नई दिल्ली या ग्वांगज़ू डेस्क से बात करें',
+      title: 'Route to Abroad से संपर्क करें | WhatsApp, फ़ोन, ईमेल',
       description:
-        'RouteToAbroad से जुड़ें: शिक्षा, पर्यटन या व्यापार की पूछताछ का उत्तर एक व्यावसायिक दिन में। नई दिल्ली कार्यालय (साकेत) और ग्वांगज़ू कार्यालय (तिआनहे), WhatsApp {phone}।',
+        'WhatsApp, फ़ोन या ईमेल से Route to Abroad से संपर्क करें। अपने विभाग के लिए एक छोटी पूछताछ भेजें और हमारी टीम एक व्यावसायिक दिन में उत्तर देगी। WhatsApp {phone}।',
     },
     crumb: 'संपर्क',
     hero: {
@@ -244,8 +244,8 @@ export const CONTACT: Record<Locale, ContactStrings> = {
       title: 'आइए, मिलकर आपका भविष्य बनाएँ।',
       lede: 'कोई डेस्क चुनें, संदेश भेजें, या सीधे कॉल करें। ज़िम्मेदार कोई व्यक्ति एक व्यावसायिक दिन में जवाब देता है।',
     },
-    delhiDesk: 'नई दिल्ली · इंडिया डेस्क',
-    chinaDesk: 'ग्वांगज़ू · चाइना डेस्क',
+    delhiDesk: 'चोंगछिंग · चीन कार्यालय',
+    chinaDesk: 'हमारी टीम · चीन',
     registeredOffice: 'पंजीकृत कार्यालय · अमेरिका',
     chinaLabel: 'चीन',
     direct: {

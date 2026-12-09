@@ -57,4 +57,4 @@ Bolsas mudam a conta: uma concessão integral da CSC zera mensalidade, dormitór
 
 ## O que cuidamos para você
 
-Listagem, candidaturas, dossiês de bolsa, papelada de visto, logística de chegada e configuração da primeira semana — além de um conselheiro em Delhi acessível pelo +91 96330 61109 e uma equipe em Guangzhou. Comece pelo fit check de quatro perguntas para uma leitura honesta do seu perfil.
+Listagem, candidaturas, dossiês de bolsa, papelada de visto, logística de chegada e configuração da primeira semana — além de um conselheiro acessível pelo +91 96330 61109 e uma equipe em Chongqing. Comece pelo fit check de quatro perguntas para uma leitura honesta do seu perfil.

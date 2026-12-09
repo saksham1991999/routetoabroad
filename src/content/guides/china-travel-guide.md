@@ -46,7 +46,7 @@ High-speed rail (300+ km/h) beats flying under ~1,200 km: Beijing→Xi'an ≈ 4.
 - **Best:** April–May and September–October (mild, blossom/foliage)
 - **Avoid:** Golden Weeks (1–7 Oct, CNY) — crowds and peak prices
 - **Cheapest:** November–March (cold, but clear and quiet)
-- **Japan pairing:** [April for sakura in Kyoto](/guides/japan-travel-guide/) after northern China warms
+- **Spring pairing:** April for blossom season in Beijing and the Yangtze delta once northern China warms
 
 ## Visa and paperwork
 

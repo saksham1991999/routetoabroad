@@ -71,7 +71,7 @@ const corridor = SITE.offices.map((o) => ({
     <path d="M-30 340 C 250 340, 300 120, 700 130 S 1140 44, 1470 44" />
   </svg>
 
-  <div class="container-wide">
+  <div class="wrap">
     <div class="hero-rail">
       {crumbs && crumbs.length > 0 && <Breadcrumbs crumbs={crumbs} />}
       <span class="hero-index num">{index}</span>
@@ -80,8 +80,8 @@ const corridor = SITE.offices.map((o) => ({
     <div class="hero-main-grid">
       <div class="hero-copy">
         <p class="eyebrow">{eyebrow}</p>
-        <h1>{title}</h1>
-        {lede && <p class="lede">{lede}</p>}
+        <h1 class="h-display">{title}</h1>
+        {lede && <p class="lead">{lede}</p>}
         {actions && actions.length > 0 && (
           <div class="hero-actions">
             {actions.map((a) => (
@@ -89,7 +89,7 @@ const corridor = SITE.offices.map((o) => ({
                 href={a.href}
                 class:list={[
                   'btn',
-                  a.variant === 'outline' ? 'btn-outline' : a.variant === 'ghost' ? 'btn-ghost' : 'btn-primary',
+                  a.variant === 'outline' ? 'btn-soft' : a.variant === 'ghost' ? 'btn-ghost' : 'btn-primary',
                 ]}
               >
                 {a.label}
@@ -164,7 +164,7 @@ const corridor = SITE.offices.map((o) => ({
     position: relative;
     overflow: hidden;
     padding-block: clamp(1.5rem, 3vw, 2.25rem) clamp(3rem, 6vw, 5rem);
-    border-bottom: 1px solid var(--line);
+    border-bottom: 1px solid var(--color-line);
   }
 
   .hero-route {
@@ -178,7 +178,7 @@ const corridor = SITE.offices.map((o) => ({
 
   .hero-route path {
     fill: none;
-    stroke: var(--line-strong);
+    stroke: var(--color-stone);
     stroke-width: 1;
     stroke-dasharray: 4 8;
     vector-effect: non-scaling-stroke;
@@ -192,7 +192,7 @@ const corridor = SITE.offices.map((o) => ({
     justify-content: space-between;
     gap: 1rem;
     padding-bottom: 0.85rem;
-    border-bottom: 1px solid var(--line);
+    border-bottom: 1px solid var(--color-line);
   }
 
   .hero-index {
@@ -200,11 +200,11 @@ const corridor = SITE.offices.map((o) => ({
     font-size: 0.68rem;
     letter-spacing: 0.09em;
     text-transform: uppercase;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   .hero-index {
-    color: var(--accent-text);
+    color: var(--color-blue);
   }
 
   .hero-main-grid {
@@ -223,21 +223,7 @@ const corridor = SITE.offices.map((o) => ({
 
   .page-hero h1 {
     margin-top: 1.15rem;
-    font-size: clamp(2.8rem, 6.2vw, 6.1rem);
-    font-weight: 500;
-    letter-spacing: -0.04em;
-    line-height: 0.92;
     max-width: 15ch;
-    text-wrap: balance;
-  }
-
-  .lede {
-    margin-top: 1.5rem;
-    max-width: 46ch;
-    font-size: clamp(1.0625rem, 1rem + 0.4vw, 1.1875rem);
-    line-height: 1.6;
-    color: var(--ink-label);
-    text-wrap: pretty;
   }
 
   .hero-actions {
@@ -253,7 +239,7 @@ const corridor = SITE.offices.map((o) => ({
 
   /* Facts rail */
   .hero-facts {
-    border-top: 1px solid var(--line);
+    border-top: 1px solid var(--color-line);
   }
 
   .hero-facts > div {
@@ -262,7 +248,7 @@ const corridor = SITE.offices.map((o) => ({
     justify-content: space-between;
     gap: 1rem;
     padding: 0.72rem 0;
-    border-bottom: 1px solid var(--line);
+    border-bottom: 1px solid var(--color-line);
   }
 
   .hero-facts dt {
@@ -270,20 +256,20 @@ const corridor = SITE.offices.map((o) => ({
     font-size: 0.64rem;
     letter-spacing: 0.09em;
     text-transform: uppercase;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   .hero-facts dd {
     margin: 0;
     font-family: var(--font-mono);
     font-size: 0.78rem;
-    color: var(--ink);
+    color: var(--color-ink);
     text-align: right;
   }
 
   /* Coordinates stamp */
   .hero-coords {
-    border-top: 1px solid var(--line);
+    border-top: 1px solid var(--color-line);
     padding-top: 0.85rem;
   }
 
@@ -292,14 +278,14 @@ const corridor = SITE.offices.map((o) => ({
     font-size: 0.64rem;
     letter-spacing: 0.09em;
     text-transform: uppercase;
-    color: var(--accent-text);
+    color: var(--color-blue);
   }
 
   .coord-track {
     position: relative;
     height: 2.6rem;
     margin: 0.9rem 0 0.4rem;
-    border-left: 1px dashed var(--line-strong);
+    border-left: 1px dashed var(--color-stone);
     margin-left: 0.28rem;
   }
 
@@ -309,8 +295,8 @@ const corridor = SITE.offices.map((o) => ({
     width: 0.55rem;
     height: 0.55rem;
     border-radius: 999px;
-    background: var(--accent);
-    box-shadow: 0 0 0 4px var(--paper);
+    background: var(--color-blue);
+    box-shadow: 0 0 0 4px var(--color-paper);
   }
 
   .coord-track span:first-child {
@@ -319,7 +305,7 @@ const corridor = SITE.offices.map((o) => ({
 
   .coord-track span:last-child {
     bottom: 0;
-    background: var(--ink);
+    background: var(--color-ink);
   }
 
   .coord-row {
@@ -328,21 +314,21 @@ const corridor = SITE.offices.map((o) => ({
     gap: 0.5rem;
     align-items: baseline;
     padding: 0.55rem 0;
-    border-bottom: 1px solid var(--line);
+    border-bottom: 1px solid var(--color-line);
     font-family: var(--font-mono);
     font-size: 0.7rem;
   }
 
   .coord-code {
-    color: var(--accent-text);
+    color: var(--color-blue);
   }
 
   .coord-city {
-    color: var(--ink);
+    color: var(--color-ink);
   }
 
   .coord-lat {
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
     text-align: right;
     font-size: 0.66rem;
   }
@@ -350,7 +336,7 @@ const corridor = SITE.offices.map((o) => ({
   .coord-note {
     margin-top: 0.8rem;
     font-size: 0.8rem;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   /* Optional image */
@@ -361,8 +347,8 @@ const corridor = SITE.offices.map((o) => ({
   .hero-figure-media {
     aspect-ratio: 4 / 5;
     overflow: hidden;
-    border: 1px solid var(--line);
-    background: var(--paper-sunken);
+    border: 1px solid var(--color-line);
+    background: var(--color-paper-2);
   }
 
   .hero-figure-media :global(img) {
@@ -375,7 +361,7 @@ const corridor = SITE.offices.map((o) => ({
   .hero-figure figcaption {
     margin-top: 0.6rem;
     font-size: 0.78rem;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   /* Jump nav */
@@ -387,7 +373,7 @@ const corridor = SITE.offices.map((o) => ({
     gap: 0.25rem;
     margin-top: clamp(2rem, 4vw, 3rem);
     padding-top: 0.9rem;
-    border-top: 1px solid var(--line);
+    border-top: 1px solid var(--color-line);
   }
 
   .hero-jumps a {
@@ -396,23 +382,23 @@ const corridor = SITE.offices.map((o) => ({
     gap: 0.45rem;
     padding: 0.45rem 0.7rem;
     border: 1px solid transparent;
-    border-radius: var(--radius-s);
+    border-radius: var(--radius-md);
     font-family: var(--font-mono);
     font-size: 0.66rem;
     letter-spacing: 0.07em;
     text-transform: uppercase;
-    color: var(--ink-label);
+    color: var(--color-ink-3);
     text-decoration: none;
-    transition: border-color 0.2s var(--ease-out), color 0.2s var(--ease-out);
+    transition: border-color 0.2s var(--ease-out-soft), color 0.2s var(--ease-out-soft);
   }
 
   .hero-jumps a span {
-    color: var(--accent-text);
+    color: var(--color-blue);
   }
 
   .hero-jumps a:hover {
-    border-color: var(--line-strong);
-    color: var(--ink);
+    border-color: var(--color-stone);
+    color: var(--color-ink);
   }
 
   @media (max-width: 64rem) {
@@ -433,7 +419,6 @@ const corridor = SITE.offices.map((o) => ({
 
   @media (max-width: 40rem) {
     .page-hero h1 {
-      font-size: clamp(2.6rem, 11.5vw, 4rem);
       max-width: 18ch;
     }
 
@@ -455,7 +440,7 @@ const corridor = SITE.offices.map((o) => ({
 
     .hero-jumps a {
       flex: none;
-      border-color: var(--line);
+      border-color: var(--color-line);
       /* 44px tap targets on the mobile jump strip — the bordered chips get
          slightly taller but the scroll-rail layout is unchanged. */
       padding-block: 0.8rem;

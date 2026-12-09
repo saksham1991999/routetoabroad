@@ -1,25 +1,17 @@
 ---
 /**
- * About page — shared by all five locales (route shells under src/pages/
- * and src/pages/<locale>/ pass `locale`). All copy comes from the
- * ABOUT dictionary in src/i18n/pages/about.ts; chrome strings come from
- * uiFor(locale) and internal links are localized through translatePath.
- * The founders array lives in src/data/founders.ts (single source — it was
- * once deleted from the per-page copies by a bad edit); names/roles/bios
- * resolve per locale from src/data/authors.ts.
+ * About page — shared by all nine locales. Copy comes from ABOUT in
+ * src/i18n/pages/about.ts; chrome strings from uiFor(locale); internal links
+ * localize through translatePath. Founders live in src/data/founders.ts.
+ * Layout follows the new site: hero + sticky TOC aside and four anchored
+ * sections (who / principles / leadership / legal).
  */
-import { Picture } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../PageHero.astro';
-import SectionHead from '../SectionHead.astro';
-import CtaBand from '../CtaBand.astro';
 import { uiFor } from '../../i18n/ui';
 import { ABOUT } from '../../i18n/pages/about';
 import { SITE, CLAIMS } from '../../lib/site';
 import { FOUNDERS } from '../../data/founders';
-import { AUTHORS } from '../../data/authors';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
-import { personSchema } from '../../lib/schema';
 
 interface Props {
   locale?: Locale;
@@ -27,9 +19,14 @@ interface Props {
 const { locale = DEFAULT_LOCALE } = Astro.props;
 const ui = uiFor(locale);
 const t = ABOUT[locale];
-
 const founders = FOUNDERS[locale];
-const founderLead = AUTHORS.minhaj;
+
+const toc = [
+  { href: '#who', label: t.hero.eyebrow },
+  { href: '#principles', label: t.values.eyebrow },
+  { href: '#leadership', label: t.team.eyebrow },
+  { href: '#legal', label: t.nap.eyebrow },
+];
 ---
 
 <BaseLayout
@@ -38,336 +35,394 @@ const founderLead = AUTHORS.minhaj;
   path="/about"
   locale={locale}
   crumbs={[{ name: t.crumb, url: translatePath('/about', locale) }]}
-  jsonLd={founders.map((f) => ({
-    ...personSchema({
-      name: f.name,
-      jobTitle: f.role,
-      url: f.linkedin,
-      sameAs: f.linkedin ? [f.linkedin] : undefined,
-      description: f.bio,
-    }),
-    '@id': `${SITE.url}/about#founder-${f.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`,
-  }))}
 >
-  <PageHero
-    eyebrow={t.hero.eyebrow}
-    index={t.hero.index}
-    title={t.hero.title}
-    lede={t.hero.lede}
-    crumbs={[{ name: t.crumb, url: translatePath('/about', locale) }]}
-    facts={t.hero.facts}
-    actions={[
-      { href: '#team', label: t.hero.actionTeam },
-      { href: translatePath('/contact', locale), label: t.hero.actionTalk, variant: 'outline' },
-    ]}
-    jumps={[
-      { href: '#story', label: t.hero.jumps[0] },
-      { href: '#values', label: t.hero.jumps[1] },
-      { href: '#team', label: t.hero.jumps[2] },
-    ]}
-  />
-
-  <section class="section" id="story">
-    <div class="container story-grid">
-      <div class="story" data-reveal>
-        <p class="story-lead">
-          {t.story.lead}
-        </p>
-        <p set:html={t.story.built} />
-        <blockquote>
-          {t.story.quote}
-          <cite>— {founderLead.name}, {founderLead.role[locale]}</cite>
-        </blockquote>
-        <p>
-          {t.story.after}
-        </p>
+  <section class="section hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <nav class="breadcrumb" aria-label={ui.breadcrumbsAria}>
+          <a href={translatePath('/', locale)}>{ui.breadcrumbsHome}</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{t.crumb}</span>
+        </nav>
+        <h1 class="h-display">{t.hero.title}</h1>
+        <p class="lead hero-lede">{t.hero.lede}</p>
+        <p class="sky-note">{t.story.lead}</p>
+        <a class="btn btn-primary hero-btn" href={translatePath('/contact', locale)}>
+          {t.hero.actionTalk} <span class="arrow" aria-hidden="true">→</span>
+        </a>
       </div>
-
-      <aside class="nap card card-pad" data-reveal="right" aria-label={t.nap.aria}>
-        <p class="eyebrow">{t.nap.eyebrow}</p>
-        <dl class="nap-list num">
-          <div><dt>{t.nap.officesLabel}</dt><dd>{SITE.offices[0].city} · {SITE.offices[1].city}</dd></div>
-          <div><dt>{t.nap.registeredLabel}</dt><dd>{SITE.registeredOffice.street}, {SITE.registeredOffice.city}, {SITE.registeredOffice.region} {SITE.registeredOffice.postal}</dd></div>
-          <div><dt>{t.nap.emailLabel}</dt><dd>{SITE.email}</dd></div>
-          <div><dt>{t.nap.phoneLabel}</dt><dd><bdi>{SITE.phoneIndia}</bdi></dd></div>
-          <div><dt>{t.nap.hoursLabel}</dt><dd><bdi>{ui.footer.hoursValue}</bdi></dd></div>
-          <div><dt>{t.nap.studentsLabel}</dt><dd>{CLAIMS.studentsPlaced}</dd></div>
-        </dl>
-        <p class="nap-note">{t.nap.note}</p>
+      <aside class="hero-aside">
+        <div class="card toc-card">
+          <p class="toc-title">{t.tocTitle}</p>
+          <ul>{toc.map((x) => <li><a href={x.href}>{x.label}</a></li>)}</ul>
+        </div>
       </aside>
     </div>
   </section>
 
-  <section class="section section-sunken" id="values">
-    <div class="container">
-      <SectionHead
-        eyebrow={t.values.eyebrow}
-        index={t.values.index}
-        title={t.values.title}
-        lede={t.values.lede}
-      />
-      <div class="values-grid">
-        {t.values.items.map((v, i) => (
-          <article class="value card card-pad" data-reveal style={`--reveal-delay: ${i * 80}ms`}>
-            <h3>{v.title}</h3>
-            <p>{v.text}</p>
-          </article>
-        ))}
+  <section class="section body">
+    <div class="wrap body-grid">
+      <div class="main">
+        <details class="card toc-mobile">
+          <summary>{t.tocTitle}<span class="plus" aria-hidden="true">+</span></summary>
+          <ul>{toc.map((x) => <li><a href={x.href}>{x.label}</a></li>)}</ul>
+        </details>
+
+        <section id="who" class="block">
+          <h2 class="h-section">{t.hero.eyebrow}</h2>
+          <div class="who-copy">
+            <p set:html={t.story.built} />
+            <p>{t.story.after}</p>
+            <blockquote>{t.story.quote}</blockquote>
+          </div>
+        </section>
+
+        <section id="principles" class="block">
+          <h2 class="h-section">{t.values.title}</h2>
+          <p class="lead block-lede">{t.values.lede}</p>
+          <ol class="principles">
+            {t.values.items.map((v, i) => (
+              <li class="principle">
+                <div class="principle-head">
+                  <span class="numeral tnum">{String(i + 1).padStart(2, '0')}</span>
+                </div>
+                <h3>{v.title}</h3>
+                <p>{v.text}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section id="leadership" class="block">
+          <h2 class="h-section">{t.team.title}</h2>
+          <p class="lead block-lede">{t.team.lede}</p>
+          {founders.map((f) => (
+            <article class="card leader">
+              <span class="leader-icon" aria-hidden="true">◍</span>
+              <p class="leader-name">{f.name}</p>
+              <p class="leader-role">{f.role}</p>
+              <p class="leader-bio">{f.bio}</p>
+              <ul class="leader-points">{f.points.map((pt) => <li>{pt}</li>)}</ul>
+            </article>
+          ))}
+          <p class="team-note">
+            {t.team.notePre}<a class="link" href={translatePath('/blog', locale)}>{t.team.noteLink}</a>{t.team.notePost}
+          </p>
+        </section>
+
+        <section id="legal" class="block">
+          <h2 class="h-section">{t.nap.eyebrow}</h2>
+          <p class="lead block-lede">{t.nap.note}</p>
+          <div class="card legal-card">
+            <dl class="legal-list">
+              <div><dt>{t.nap.registeredLabel}</dt><dd>{SITE.registeredOffice.street}, {SITE.registeredOffice.city}, {SITE.registeredOffice.region} {SITE.registeredOffice.postal}</dd></div>
+              <div><dt>{t.nap.officesLabel}</dt><dd>{SITE.registeredOffice.city} · {SITE.offices[0].city}</dd></div>
+              <div><dt>{t.nap.emailLabel}</dt><dd><a class="link" href={`mailto:${SITE.email}`}>{SITE.email}</a></dd></div>
+              <div><dt>{t.nap.phoneLabel}</dt><dd><a class="link" href={SITE.phoneIndiaHref}><bdi>{SITE.phoneIndia}</bdi></a></dd></div>
+              <div><dt>{t.nap.hoursLabel}</dt><dd><bdi>{ui.footer.hoursValue}</bdi></dd></div>
+              <div><dt>{t.nap.studentsLabel}</dt><dd>{CLAIMS.studentsPlaced}</dd></div>
+            </dl>
+          </div>
+        </section>
       </div>
     </div>
   </section>
-
-  <section class="section" id="team">
-    <div class="container">
-      <SectionHead
-        eyebrow={t.team.eyebrow}
-        index={t.team.index}
-        title={t.team.title}
-        lede={t.team.lede}
-      />
-      <div class="team-grid">
-        {founders.map((f, i) => (
-          <article class="member card" data-reveal style={`--reveal-delay: ${i * 90}ms`}>
-            <div class="member-photo">
-              <Picture src={f.image} alt={t.team.portraitAlt.replace('{name}', f.name)} widths={[480, 800]} sizes="(max-width: 48rem) min(100vw, 28rem), 20rem" formats={['avif', 'webp']} loading="lazy" />
-            </div>
-            <div class="member-body">
-              <h3>{f.name}</h3>
-              <p class="member-role">{f.role}</p>
-              <p class="member-bio">{f.bio}</p>
-              <ul class="member-points">
-                {f.points.map((pt) => <li>{pt}</li>)}
-              </ul>
-              {/* Social profile links are commented out for now — restore when
-                  the team's LinkedIn pages go live.
-              {f.linkedin && (
-                <a href={f.linkedin} class="arrow-link member-link" rel="noopener">LinkedIn profile</a>
-              )}
-              */}
-            </div>
-          </article>
-        ))}
-      </div>
-      <p class="team-note">
-        {t.team.notePre}<a href={translatePath('/blog', locale)}>{t.team.noteLink}</a>{t.team.notePost}
-      </p>
-    </div>
-  </section>
-
-  <CtaBand locale={locale} ctaKey="about" />
 </BaseLayout>
 
 <style>
-  .story-grid {
+  .hero {
+    border-bottom: 1px solid var(--color-line);
+  }
+
+  .hero-grid {
     display: grid;
-    grid-template-columns: 1.4fr 0.6fr;
-    gap: clamp(2rem, 5vw, 4rem);
-    align-items: start;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
   }
 
-  .story {
-    font-size: var(--step-0);
-    line-height: 1.75;
-    color: var(--ink-soft);
+  .hero-lede {
+    margin-top: 1.25rem;
+    max-width: 50ch;
+    font-size: 15px;
   }
 
-  .story-lead {
-    font-size: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);
-    font-weight: 500;
-    letter-spacing: -0.02em;
-    line-height: 1.45;
-    color: var(--ink);
+  @media (min-width: 768px) {
+    .hero-lede {
+      font-size: 16px;
+    }
   }
 
-  .story p + p {
-    margin-top: 1.2rem;
-  }
-
-  .story blockquote {
-    margin: 1.8rem 0;
-    padding-left: 1.4rem;
-    border-left: 2px solid var(--accent);
-    font-size: var(--step-1);
-    font-weight: 500;
-    letter-spacing: -0.015em;
-    line-height: 1.4;
-    color: var(--ink);
-  }
-
-  .story cite {
-    display: block;
-    margin-top: 0.6rem;
-    font-style: normal;
-    font-weight: 400;
-    letter-spacing: 0;
-    font-size: 0.75rem;
-    color: var(--ink-faint);
-  }
-
-  .nap {
-    position: sticky;
-    top: 6rem;
-    background: var(--paper-raised);
-  }
-
-  .nap-list {
-    margin: 1rem 0 0;
-  }
-
-  .nap-list div {
-    display: flex;
-    justify-content: space-between;
-    gap: 1rem;
-    padding: 0.55rem 0;
-    border-bottom: 1px solid var(--line);
-    font-size: 0.85rem;
-  }
-
-  .nap-list div:last-of-type {
-    border-bottom: 0;
-  }
-
-  .nap-list dt {
-    color: var(--ink-faint);
-    font-weight: 500;
-  }
-
-  .nap-list dd {
-    margin: 0;
-    text-align: end;
-    font-weight: 600;
-  }
-
-  .nap-note {
+  .sky-note {
     margin-top: 1rem;
-    font-size: 0.78rem;
-    color: var(--ink-faint);
-    font-family: var(--font-body);
+    max-width: 56ch;
+    border-radius: 1rem;
+    background: color-mix(in srgb, var(--color-sky) 55%, transparent);
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    line-height: 1.625;
+    color: var(--color-ink-2);
   }
 
-  .values-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.3rem;
+  .hero-btn {
+    margin-top: 1.75rem;
   }
 
-  .value h3 {
-    font-size: 1.25rem;
+  .toc-card {
+    padding: 1.5rem;
   }
 
-  .value p {
-    margin-top: 0.6rem;
-    color: var(--ink-soft);
-    font-size: 0.94rem;
-    line-height: 1.65;
-  }
-
-  .team-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-  }
-
-  .member {
-    overflow: hidden;
-    max-width: 52rem;
-    margin-inline: auto;
-    display: grid;
-    grid-template-columns: minmax(16rem, 20rem) 1fr;
-    align-items: stretch;
-  }
-
-  .member-photo {
-    aspect-ratio: 4 / 5;
-    overflow: hidden;
-    background: var(--paper-sunken);
-  }
-
-  .member-photo :global(img) {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: top;
-    filter: grayscale(15%) contrast(1.05);
-  }
-
-  .member-body {
-    padding: 1.75rem 2rem;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-
-  .member-body h3 {
-    font-size: 1.4rem;
-  }
-
-  .member-role {
-    margin-top: 0.25rem;
-    font-size: 0.6875rem;
+  .toc-title {
+    font-size: 0.9375rem;
     font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--accent-text);
   }
 
-  .member-bio {
-    margin-top: 0.8rem;
-    color: var(--ink-soft);
-    font-size: 0.94rem;
-    line-height: 1.65;
-  }
-
-  .member-points {
+  .toc-card ul,
+  .toc-mobile ul {
     margin: 1rem 0 0;
     padding: 0;
     list-style: none;
     display: grid;
-    gap: 0.35rem;
-    font-size: 0.88rem;
-    color: var(--ink-soft);
+    gap: 0.375rem;
+    font-size: 0.9375rem;
   }
 
-  .member-points li::before {
+  .toc-card a,
+  .toc-mobile a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--color-ink-2);
+    text-decoration: none;
+  }
+
+  .toc-card a:hover,
+  .toc-mobile a:hover {
+    color: var(--color-blue);
+  }
+
+  .body {
+    padding-block: 2rem 4rem;
+  }
+
+  .main {
+    display: grid;
+    gap: 4rem;
+    min-width: 0;
+  }
+
+  .toc-mobile {
+    padding: 0.375rem 1.25rem;
+  }
+
+  .toc-mobile summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    min-height: 48px;
+    cursor: pointer;
+    list-style: none;
+    font-size: 0.9375rem;
+    font-weight: 600;
+  }
+
+  .toc-mobile summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .plus {
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 999px;
+    background: var(--color-paper-2);
+    color: var(--color-blue);
+  }
+
+  .block {
+    scroll-margin-top: 7rem;
+  }
+
+  .block-lede {
+    margin-top: 1rem;
+  }
+
+  .who-copy {
+    margin-top: 1.5rem;
+    display: grid;
+    gap: 1rem;
+    max-width: 65ch;
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    color: var(--color-ink-2);
+  }
+
+  .who-copy blockquote {
+    margin: 0;
+    padding-left: 1.25rem;
+    border-left: 2px solid var(--color-blue);
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: -0.015em;
+    color: var(--color-ink);
+  }
+
+  .principles {
+    margin: 2.5rem 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 1.75rem;
+  }
+
+  .principle {
+    border-top: 2px solid var(--color-ink);
+    padding-top: 1.5rem;
+  }
+
+  .numeral {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-blue);
+  }
+
+  .principle h3 {
+    margin-top: 1rem;
+    font-size: 1.35rem;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+  }
+
+  .principle p {
+    margin-top: 0.75rem;
+    font-size: 1rem;
+    line-height: 1.625;
+    color: var(--color-ink-2);
+  }
+
+  .leader {
+    margin-top: 2rem;
+    padding: 1.5rem;
+  }
+
+  .leader-icon {
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--color-sky) 70%, transparent);
+    color: var(--color-blue);
+    font-size: 1.25rem;
+  }
+
+  .leader-name {
+    margin-top: 1rem;
+    font-size: 1.3rem;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+  }
+
+  .leader-role {
+    font-size: 0.9375rem;
+    color: var(--color-ink-3);
+  }
+
+  .leader-bio {
+    margin-top: 1.25rem;
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    color: var(--color-ink-2);
+  }
+
+  .leader-points {
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 0.375rem;
+    font-size: 0.9375rem;
+    color: var(--color-ink-2);
+  }
+
+  .leader-points li::before {
     content: '—';
-    color: var(--accent-text);
     margin-right: 0.5rem;
-  }
-
-  .member-link {
-    display: inline-block;
-    margin-top: 1.1rem;
-    font-size: 0.9rem;
+    color: var(--color-blue);
   }
 
   .team-note {
+    margin-top: 1.5rem;
+    font-size: 0.9375rem;
+    color: var(--color-ink-3);
+  }
+
+  .legal-card {
     margin-top: 2rem;
-    font-size: 0.9rem;
-    color: var(--ink-faint);
+    padding: 1.5rem;
   }
 
-  .team-note a {
-    color: var(--accent-text);
+  .legal-list {
+    margin: 0;
+    display: grid;
+    gap: 0.75rem;
   }
 
-  @media (max-width: 64rem) {
-    .story-grid,
-    .values-grid,
-    .team-grid {
-      grid-template-columns: 1fr;
-    }
-    .nap {
-      position: static;
-    }
+  .legal-list div {
+    display: grid;
+    gap: 0.125rem;
   }
 
-  @media (max-width: 48rem) {
-    .member {
-      grid-template-columns: 1fr;
-      max-width: 28rem;
+  .legal-list dt {
+    font-size: 0.8125rem;
+    color: var(--color-ink-3);
+  }
+
+  .legal-list dd {
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.375;
+  }
+
+  .stat-pill {
+    margin-top: 1.5rem;
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    border-radius: 1rem;
+    background: color-mix(in srgb, var(--color-sky) 65%, transparent);
+    padding: 1rem 1.25rem;
+    font-size: 1rem;
+  }
+
+  .stat-num {
+    font-size: 1.9rem;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1;
+    color: var(--color-blue);
+  }
+
+  @media (min-width: 1024px) {
+    .hero-grid {
+      grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+      gap: 2.5rem;
     }
-    .member-body {
-      padding: 1.5rem 1.6rem 1.7rem;
+
+    .hero-aside .toc-card {
+      position: sticky;
+      top: 6.625rem;
+    }
+
+    .toc-mobile {
+      display: none;
+    }
+
+    .principles {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: 2rem;
     }
   }
 </style>

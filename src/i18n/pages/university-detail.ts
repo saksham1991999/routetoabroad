@@ -329,3 +329,209 @@ export const UNIVERSITY_DETAIL: Record<Locale, UniversityDetailStrings> = {
     },
   },
 };
+
+/* Profile-template copy for the new-site detail design (see
+   universities-index.ts for the rationale). */
+export interface UniversityDetailProfileStrings {
+  lastUpdated: string;
+  tocLabel: string;
+  relatedHeading: string;
+  shortlistPrefix: string;
+  inlineHeading: string;
+  inlineBody: string;
+  bottomHeading: string;
+  bottomBody: string;
+  waStudyDesk: string;
+  callPrompt: string;
+  stickyWhatsapp: string;
+  stickyCall: string;
+  serviceName: string;
+  serviceDescription: string;
+}
+
+export const UNIVERSITY_DETAIL_PROFILE: Record<Locale, UniversityDetailProfileStrings> = {
+  en: {
+    lastUpdated: 'Last updated',
+    tocLabel: 'On this page',
+    relatedHeading: 'Related next steps',
+    shortlistPrefix: 'This route is usually shortlisted for ',
+    inlineHeading: 'Want an honest shortlist for {name}?',
+    inlineBody:
+      'Message the study desk with your programme, budget, and intake target. You get a realistic route, not a guaranteed-admission claim.',
+    bottomHeading: 'Ready to move from profile reading to application planning?',
+    bottomBody:
+      'Send your target university and intended intake. We will map admission checks, scholarship path options, and visa document timing.',
+    waStudyDesk: 'WhatsApp the Study Desk',
+    callPrompt: 'Need to call instead?',
+    stickyWhatsapp: 'WhatsApp',
+    stickyCall: 'Call',
+    serviceName: 'Study in China support for {name}',
+    serviceDescription: 'Admissions and scholarship guidance for international students considering {name}.',
+  },
+  zh: {
+    lastUpdated: '最后更新',
+    tocLabel: '本页内容',
+    relatedHeading: '相关下一步',
+    shortlistPrefix: '这条路径通常适合 ',
+    inlineHeading: '想要一份关于 {name} 的诚实候选名单？',
+    inlineBody: '把专业、预算和目标入学季发给学习顾问。你会得到切实可行的路径，而不是保证录取的承诺。',
+    bottomHeading: '准备好从阅读资料进入申请规划了吗？',
+    bottomBody: '发送目标大学和意向入学季。我们会梳理录取核查、奖学金路径选项和签证材料时间线。',
+    waStudyDesk: '通过 WhatsApp 联系学习顾问',
+    callPrompt: '需要打电话？',
+    stickyWhatsapp: 'WhatsApp',
+    stickyCall: '电话',
+    serviceName: '{name} 的中国留学支持',
+    serviceDescription: '为考虑 {name} 的国际学生提供录取与奖学金指导。',
+  },
+  fr: {
+    lastUpdated: 'Dernière mise à jour',
+    tocLabel: 'Sur cette page',
+    relatedHeading: 'Étapes suivantes',
+    shortlistPrefix: 'Ce parcours est généralement présélectionné pour ',
+    inlineHeading: 'Vous voulez une sélection honnête pour {name} ?',
+    inlineBody:
+      'Envoyez votre programme, budget et rentrée cible au desk études. Vous obtenez un parcours réaliste, pas une promesse d’admission.',
+    bottomHeading: 'Prêt à passer de la lecture du profil à la préparation de la candidature ?',
+    bottomBody:
+      'Envoyez l’université visée et la rentrée prévue. Nous cartographierons les vérifications d’admission, les options de bourse et le calendrier des documents de visa.',
+    waStudyDesk: 'WhatsApp du desk études',
+    callPrompt: 'Besoin d’appeler plutôt ?',
+    stickyWhatsapp: 'WhatsApp',
+    stickyCall: 'Appeler',
+    serviceName: 'Accompagnement études en Chine pour {name}',
+    serviceDescription: 'Conseils d’admission et de bourse pour les étudiants internationaux qui envisagent {name}.',
+  },
+  ar: {
+    lastUpdated: 'آخر تحديث',
+    tocLabel: 'في هذه الصفحة',
+    relatedHeading: 'الخطوات التالية ذات الصلة',
+    shortlistPrefix: 'غالبًا ما يُدرج هذا المسار لـ ',
+    inlineHeading: 'تريد قائمة مختصرة صادقة لـ {name}؟',
+    inlineBody:
+      'أرسل برنامجك وميزانيتك وموعد القبول المستهدف إلى مكتب الدراسة. ستحصل على مسار واقعي، لا وعد بقبول مضمون.',
+    bottomHeading: 'جاهز للانتقال من قراءة الملف إلى تخطيط التقديم؟',
+    bottomBody:
+      'أرسل الجامعة المستهدفة والقبول المقصود. سنرسم فحوصات القبول وخيارات مسار المنحة وتوقيت مستندات التأشيرة.',
+    waStudyDesk: 'واتساب مكتب الدراسة',
+    callPrompt: 'تحتاج إلى الاتصال بدلًا من ذلك؟',
+    stickyWhatsapp: 'واتساب',
+    stickyCall: 'اتصال',
+    serviceName: 'دعم الدراسة في الصين لـ {name}',
+    serviceDescription: 'إرشاد القبول والمنح للطلاب الدوليين الذين يفكرون في {name}.',
+  },
+  es: {
+    lastUpdated: 'Última actualización',
+    tocLabel: 'En esta página',
+    relatedHeading: 'Siguientes pasos',
+    shortlistPrefix: 'Esta ruta suele preseleccionarse para ',
+    inlineHeading: '¿Quieres una preselección honesta para {name}?',
+    inlineBody:
+      'Envía tu programa, presupuesto y convocatoria objetivo al equipo de estudios. Recibirás una ruta realista, no una promesa de admisión.',
+    bottomHeading: '¿Listo para pasar de leer el perfil a planificar la solicitud?',
+    bottomBody:
+      'Envía la universidad objetivo y la convocatoria prevista. Trazaremos las comprobaciones de admisión, las opciones de beca y los plazos de los documentos de visado.',
+    waStudyDesk: 'WhatsApp del equipo de estudios',
+    callPrompt: '¿Prefieres llamar?',
+    stickyWhatsapp: 'WhatsApp',
+    stickyCall: 'Llamar',
+    serviceName: 'Apoyo para estudiar en China en {name}',
+    serviceDescription: 'Orientación sobre admisión y becas para estudiantes internacionales que consideran {name}.',
+  },
+  de: {
+    lastUpdated: 'Zuletzt aktualisiert',
+    tocLabel: 'Auf dieser Seite',
+    relatedHeading: 'Nächste Schritte',
+    shortlistPrefix: 'Diese Route wird häufig vorgemerkt für ',
+    inlineHeading: 'Möchten Sie eine ehrliche Auswahl für {name}?',
+    inlineBody:
+      'Senden Sie Programm, Budget und Zielsemester an das Studien-Desk. Sie erhalten eine realistische Route, kein Garantie-Zulassungsversprechen.',
+    bottomHeading: 'Bereit, vom Profil-Lesen zur Bewerbungsplanung zu wechseln?',
+    bottomBody:
+      'Senden Sie die Zieluniversität und das geplante Semester. Wir skizzieren Zulassungsprüfungen, Stipendienoptionen und den Zeitplan der Visadokumente.',
+    waStudyDesk: 'WhatsApp an das Studien-Desk',
+    callPrompt: 'Lieber anrufen?',
+    stickyWhatsapp: 'WhatsApp',
+    stickyCall: 'Anrufen',
+    serviceName: 'Studienunterstützung in China für {name}',
+    serviceDescription: 'Beratung zu Zulassung und Stipendien für internationale Studierende, die {name} erwägen.',
+  },
+  ja: {
+    lastUpdated: '最終更新',
+    tocLabel: 'このページの内容',
+    relatedHeading: '関連する次のステップ',
+    shortlistPrefix: 'このルートは通常、次の目的で候補に挙がります：',
+    inlineHeading: '{name} の正直な候補リストが欲しいですか？',
+    inlineBody:
+      'プログラム・予算・目標入学時期を学習デスクにお送りください。保証ではなく、現実的なルートをご提案します。',
+    bottomHeading: 'プロフィールを読む段階から出願計画へ進みますか？',
+    bottomBody:
+      '目標大学と希望入学時期をお送りください。出願要件の確認、奨学金ルートの選択肢、ビザ書類の時期を整理します。',
+    waStudyDesk: '学習デスクに WhatsApp',
+    callPrompt: '電話が必要ですか？',
+    stickyWhatsapp: 'WhatsApp',
+    stickyCall: '電話',
+    serviceName: '{name} の中国留学サポート',
+    serviceDescription: '{name} を検討する留学生向けの入学・奨学金ガイダンス。',
+  },
+  pt: {
+    lastUpdated: 'Última atualização',
+    tocLabel: 'Nesta página',
+    relatedHeading: 'Próximos passos',
+    shortlistPrefix: 'Esta rota costuma ser pré-selecionada para ',
+    inlineHeading: 'Quer uma pré-seleção honesta para {name}?',
+    inlineBody:
+      'Envie seu programa, orçamento e ingresso desejado ao desk de estudos. Você recebe uma rota realista, não uma promessa de admissão.',
+    bottomHeading: 'Pronto para passar da leitura do perfil ao planejamento da candidatura?',
+    bottomBody:
+      'Envie a universidade-alvo e o ingresso pretendido. Vamos mapear verificações de admissão, opções de bolsa e o calendário dos documentos de visto.',
+    waStudyDesk: 'WhatsApp para o desk de estudos',
+    callPrompt: 'Prefere ligar?',
+    stickyWhatsapp: 'WhatsApp',
+    stickyCall: 'Ligar',
+    serviceName: 'Apoio para estudar na China em {name}',
+    serviceDescription: 'Orientação de admissão e bolsas para estudantes internacionais que consideram {name}.',
+  },
+  hi: {
+    lastUpdated: 'अंतिम अद्यतन',
+    tocLabel: 'इस पेज पर',
+    relatedHeading: 'संबंधित अगले कदम',
+    shortlistPrefix: 'यह मार्ग आमतौर पर इसके लिए शॉर्टलिस्ट होता है: ',
+    inlineHeading: '{name} के लिए एक ईमानदार शॉर्टलिस्ट चाहिए?',
+    inlineBody:
+      'अपना कार्यक्रम, बजट और लक्षित प्रवेश स्टडी डेस्क को भेजें। आपको वास्तविक मार्ग मिलेगा, गारंटीशुदा प्रवेश का दावा नहीं।',
+    bottomHeading: 'प्रोफ़ाइल पढ़ने से आवेदन योजना की ओर बढ़ने के लिए तैयार हैं?',
+    bottomBody:
+      'अपना लक्ष्य विश्वविद्यालय और इच्छित प्रवेश भेजें। हम प्रवेश जाँच, छात्रवृत्ति विकल्प और वीज़ा दस्तावेज़ समय-रेखा तैयार करेंगे।',
+    waStudyDesk: 'स्टडी डेस्क को WhatsApp करें',
+    callPrompt: 'इसके बजाय कॉल करना है?',
+    stickyWhatsapp: 'WhatsApp',
+    stickyCall: 'कॉल',
+    serviceName: '{name} के लिए चीन में अध्ययन सहायता',
+    serviceDescription: '{name} पर विचार करने वाले अंतरराष्ट्रीय छात्रों के लिए प्रवेश और छात्रवृत्ति मार्गदर्शन।',
+  },
+};
+
+/* Generic, localized section labels used on non-English locale pages, where
+   the English-only profile content from the base entry is not rendered. */
+export interface UniversityDetailLabelStrings {
+  positioning: string;
+  programmes: string;
+  costs: string;
+  scholarships: string;
+  intakes: string;
+  city: string;
+  cityContext: string;
+}
+
+export const UNIVERSITY_DETAIL_LABELS: Record<Locale, UniversityDetailLabelStrings> = {
+  en: { positioning: 'Positioning and fit', programmes: 'Programmes', costs: 'Estimated costs', scholarships: 'Scholarships', intakes: 'Intakes and admission', city: 'City context', cityContext: 'Read the {city} city guide for transport, cost rhythm, and daily-life context.' },
+  zh: { positioning: '定位与匹配', programmes: '专业', costs: '费用估算', scholarships: '奖学金', intakes: '入学与录取', city: '城市背景', cityContext: '阅读 {city} 城市指南，了解交通、生活成本节奏和日常生活背景。' },
+  fr: { positioning: 'Positionnement et adéquation', programmes: 'Programmes', costs: 'Coûts estimés', scholarships: 'Bourses', intakes: 'Admissions et rentrées', city: 'Contexte urbain', cityContext: 'Consultez le guide de la ville de {city} pour les transports, le rythme des coûts et la vie quotidienne.' },
+  ar: { positioning: 'التموقع والملاءمة', programmes: 'البرامج', costs: 'التكاليف التقديرية', scholarships: 'المنح', intakes: 'القبول ومواعيد الالتحاق', city: 'سياق المدينة', cityContext: 'اقرأ دليل مدينة {city} للنقل وإيقاع التكاليف والحياة اليومية.' },
+  es: { positioning: 'Posicionamiento y ajuste', programmes: 'Programas', costs: 'Costes estimados', scholarships: 'Becas', intakes: 'Admisión y convocatorias', city: 'Contexto de la ciudad', cityContext: 'Consulta la guía de la ciudad de {city} para transporte, ritmo de costes y vida diaria.' },
+  de: { positioning: 'Positionierung und Passung', programmes: 'Programme', costs: 'Geschätzte Kosten', scholarships: 'Stipendien', intakes: 'Zulassung und Semester', city: 'Stadtkontext', cityContext: 'Lesen Sie den Stadtführer {city} für Verkehr, Kostenrhythmus und Alltag.' },
+  ja: { positioning: '位置づけと適合', programmes: 'プログラム', costs: '費用の目安', scholarships: '奨学金', intakes: '入学と出願時期', city: '都市の状況', cityContext: '交通・費用のリズム・暮らしについては {city} 都市ガイドをご覧ください。' },
+  pt: { positioning: 'Posicionamento e adequação', programmes: 'Programas', costs: 'Custos estimados', scholarships: 'Bolsas', intakes: 'Admissão e ingressos', city: 'Contexto da cidade', cityContext: 'Leia o guia da cidade de {city} para transporte, ritmo de custos e vida diária.' },
+  hi: { positioning: 'स्थिति और उपयुक्तता', programmes: 'कार्यक्रम', costs: 'अनुमानित लागत', scholarships: 'छात्रवृत्तियाँ', intakes: 'प्रवेश और सत्र', city: 'शहर का संदर्भ', cityContext: 'परिवहन, लागत की लय और दैनिक जीवन के लिए {city} शहर गाइड पढ़ें।' },
+};

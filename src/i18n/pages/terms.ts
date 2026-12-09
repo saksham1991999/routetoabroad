@@ -12,6 +12,8 @@ export interface TermsStrings {
   meta: { title: string; description: string };
   hero: { eyebrow: string; title: string; lede: string };
   updated: string;
+  /** Sticky table-of-contents title. */
+  tocTitle: string;
   sections: {
     services: { h: string; p: string };
     /** Bullet list; each item renders a <strong> lead followed by text. */
@@ -41,10 +43,11 @@ export const TERMS: Record<Locale, TermsStrings> = {
       lede: 'The honest disclaimers that should be on every consultancy’s site, on ours they actually are.',
     },
     updated: 'Last updated: November 2026',
+    tocTitle: 'On this page',
     sections: {
       services: {
         h: '1. Services',
-        p: 'RouteToAbroad provides education placement (admissions, scholarship applications, visa preparation and arrival support), travel design (private, group and business travel across China and Japan), and trade services (sourcing, quality control, compliance and logistics) between India and East Asia.',
+        p: 'RouteToAbroad provides education placement (admissions, scholarship applications, visa preparation and arrival support), travel design (private, group and business travel across China), and trade services (sourcing, quality control, compliance and logistics) for clients worldwide.',
       },
       noGuarantee: {
         h: '2. What we do not guarantee',
@@ -91,7 +94,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       },
       law: {
         h: '8. Governing law',
-        p: 'These terms are governed by the laws of India, with jurisdiction in New Delhi.',
+        p: 'These terms are governed by the laws of the State of Wyoming, USA, unless a signed service agreement specifies otherwise. They are entered into with Route to Abroad LLC, a Wyoming limited liability company.',
       },
       contact: {
         h: '9. Contact',
@@ -110,10 +113,11 @@ export const TERMS: Record<Locale, TermsStrings> = {
       lede: '每家咨询机构网站上都该有的坦诚免责声明——在我们这里，它们真的在。',
     },
     updated: '最后更新：2026 年 11 月',
+    tocTitle: '本页内容',
     sections: {
       services: {
         h: '1. 服务内容',
-        p: 'RouteToAbroad 在印度与东亚之间提供留学申请服务（录取、奖学金申请、签证准备与落地支持）、旅行设计（中国和日本的私人、团体及商务出行）和贸易服务（采购、质量控制、合规与物流）。',
+        p: 'RouteToAbroad 为全球客户提供留学申请服务（录取、奖学金申请、签证准备与落地支持）、旅行设计（中国的私人、团体及商务出行）和贸易服务（采购、质量控制、合规与物流）。',
       },
       noGuarantee: {
         h: '2. 我们不保证什么',
@@ -148,7 +152,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       },
       law: {
         h: '8. 适用法律',
-        p: '本条款受印度法律管辖，司法管辖地为新德里。',
+        p: '本条款受美国怀俄明州法律管辖，除非签署的服务协议另有规定。本条款的缔约方为 Route to Abroad LLC，一家怀俄明州有限责任公司。',
       },
       contact: {
         h: '9. 联系我们',
@@ -168,10 +172,11 @@ export const TERMS: Record<Locale, TermsStrings> = {
       lede: 'Les avertissements honnêtes qui devraient figurer sur le site de chaque cabinet de conseil — sur le nôtre, ils y sont vraiment.',
     },
     updated: 'Dernière mise à jour : novembre 2026',
+    tocTitle: 'Sur cette page',
     sections: {
       services: {
         h: '1. Services',
-        p: 'RouteToAbroad propose, entre l’Inde et l’Asie de l’Est : le placement d’étudiants (admissions, candidatures aux bourses, préparation des visas et accompagnement à l’arrivée), la conception de voyages (privés, en groupe et d’affaires en Chine et au Japon) et des services de commerce (sourcing, contrôle qualité, conformité et logistique).',
+        p: 'RouteToAbroad propose, pour des clients du monde entier : le placement d’étudiants (admissions, candidatures aux bourses, préparation des visas et accompagnement à l’arrivée), la conception de voyages (privés, en groupe et d’affaires en Chine) et des services de commerce (sourcing, contrôle qualité, conformité et logistique).',
       },
       noGuarantee: {
         h: '2. Ce que nous ne garantissons pas',
@@ -206,7 +211,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       },
       law: {
         h: '8. Droit applicable',
-        p: 'Les présentes conditions sont régies par le droit indien, avec compétence pour les tribunaux de New Delhi.',
+        p: 'Les présentes conditions sont régies par le droit de l’État du Wyoming, aux États-Unis, sauf accord de service signé en disposant autrement. Elles sont conclues avec Route to Abroad LLC, une société à responsabilité limitée du Wyoming.',
       },
       contact: {
         h: '9. Contact',
@@ -225,10 +230,11 @@ export const TERMS: Record<Locale, TermsStrings> = {
       lede: 'الإخلاءات الصادقة التي ينبغي أن تظهر على موقع كل شركة استشارات — في موقعنا هي موجودة فعلًا.',
     },
     updated: 'آخر تحديث: نوفمبر 2026',
+    tocTitle: 'في هذه الصفحة',
     sections: {
       services: {
         h: '1. الخدمات',
-        p: 'تقدم RouteToAbroad بين الهند وشرق آسيا: خدمات القبول الجامعي (القبول وطلبات المنح والتأشيرات والدعم عند الوصول)، وتصميم الرحلات (سفر خاص وجماعي وأعمال عبر الصين واليابان)، وخدمات التجارة (التوريد ومراقبة الجودة والامتثال واللوجستيات).',
+        p: 'تقدم RouteToAbroad لعملاء من جميع أنحاء العالم: خدمات القبول الجامعي (القبول وطلبات المنح والتأشيرات والدعم عند الوصول)، وتصميم الرحلات (سفر خاص وجماعي وأعمال عبر الصين)، وخدمات التجارة (التوريد ومراقبة الجودة والامتثال واللوجستيات).',
       },
       noGuarantee: {
         h: '2. ما لا نضمنه',
@@ -263,7 +269,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       },
       law: {
         h: '8. القانون الحاكم',
-        p: 'تخضع هذه الشروط لقوانين الهند، مع الاختصاص القضائي في نيودلهي.',
+        p: 'تخضع هذه الشروط لقوانين ولاية وايومنغ بالولايات المتحدة، ما لم ينص اتفاق خدمة موقّع على خلاف ذلك. تُبرم هذه الشروط مع Route to Abroad LLC، شركة ذات مسؤولية محدودة في وايومنغ.',
       },
       contact: {
         h: '9. تواصل',
@@ -283,10 +289,11 @@ export const TERMS: Record<Locale, TermsStrings> = {
       lede: 'Las advertencias honestas que deberían estar en la web de cada consultoría; en la nuestra, de verdad lo están.',
     },
     updated: 'Última actualización: noviembre de 2026',
+    tocTitle: 'En esta página',
     sections: {
       services: {
         h: '1. Servicios',
-        p: 'RouteToAbroad ofrece, entre India y Asia Oriental: colocación educativa (admisiones, solicitudes de becas, preparación de visados y apoyo a la llegada), diseño de viajes (privados, en grupo y de negocios por China y Japón) y servicios de comercio (sourcing, control de calidad, cumplimiento y logística).',
+        p: 'RouteToAbroad ofrece, para clientes de todo el mundo: colocación educativa (admisiones, solicitudes de becas, preparación de visados y apoyo a la llegada), diseño de viajes (privados, en grupo y de negocios por China) y servicios de comercio (sourcing, control de calidad, cumplimiento y logística).',
       },
       noGuarantee: {
         h: '2. Lo que no garantizamos',
@@ -321,7 +328,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       },
       law: {
         h: '8. Ley aplicable',
-        p: 'Estos términos se rigen por las leyes de India, con jurisdicción en Nueva Delhi.',
+        p: 'Estos términos se rigen por las leyes del Estado de Wyoming, EE. UU., salvo que un acuerdo de servicio firmado disponga lo contrario. Se celebran con Route to Abroad LLC, una sociedad de responsabilidad limitada de Wyoming.',
       },
       contact: {
         h: '9. Contacto',
@@ -341,10 +348,11 @@ export const TERMS: Record<Locale, TermsStrings> = {
       lede: 'Die ehrlichen Haftungsausschlüsse, die auf der Website jeder Beratung stehen sollten — auf unserer stehen sie wirklich.',
     },
     updated: 'Zuletzt aktualisiert: November 2026',
+    tocTitle: 'Auf dieser Seite',
     sections: {
       services: {
         h: '1. Leistungen',
-        p: 'RouteToAbroad bietet zwischen Indien und Ostasien: Studienvermittlung (Zulassungen, Stipendienbewerbungen, Visavorbereitung und Ankunftssupport), Reisedesign (private, Gruppen- und Geschäftsreisen durch China und Japan) und Handelsdienstleistungen (Beschaffung, Qualitätskontrolle, Konformität und Logistik).',
+        p: 'RouteToAbroad bietet zwischen Indien und China: Studienvermittlung (Zulassungen, Stipendienbewerbungen, Visavorbereitung und Ankunftssupport), Reisedesign (private, Gruppen- und Geschäftsreisen durch China) und Handelsdienstleistungen (Beschaffung, Qualitätskontrolle, Konformität und Logistik).',
       },
       noGuarantee: {
         h: '2. Was wir nicht garantieren',
@@ -379,7 +387,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       },
       law: {
         h: '8. Anwendbares Recht',
-        p: 'Diese Bedingungen unterliegen indischem Recht; Gerichtsstand ist Neu-Delhi.',
+        p: 'Diese Bedingungen unterliegen dem Recht des Staates Wyoming, USA, sofern eine unterzeichnete Leistungsvereinbarung nichts anderes vorsieht. Sie werden mit Route to Abroad LLC, einer Gesellschaft mit beschränkter Haftung aus Wyoming, geschlossen.',
       },
       contact: {
         h: '9. Kontakt',
@@ -398,10 +406,11 @@ export const TERMS: Record<Locale, TermsStrings> = {
       lede: 'どのコンサルティング会社のサイトにも載っているべき、率直な免責事項 — 当社のサイトには、実際に載っています。',
     },
     updated: '最終更新：2026 年 11 月',
+    tocTitle: 'このページ',
     sections: {
       services: {
         h: '1. サービス',
-        p: 'RouteToAbroad は、インドと東アジアの間で次のサービスを提供します：進学サポート（入学手配、奨学金出願、ビザ準備、到着後サポート）、旅行企画（中国・日本への個人・グループ・ビジネス旅行）、貿易サービス（調達、品質管理、コンプライアンス、ロジスティクス）。',
+        p: 'RouteToAbroad は、世界中のクライアントに次のサービスを提供します：進学サポート（入学手配、奨学金出願、ビザ準備、到着後サポート）、旅行企画（中国での個人・グループ・ビジネス旅行）、貿易サービス（調達、品質管理、コンプライアンス、ロジスティクス）。',
       },
       noGuarantee: {
         h: '2. 保証できないこと',
@@ -436,7 +445,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       },
       law: {
         h: '8. 準拠法',
-        p: '本規約はインド法に準拠し、管轄はニューデリーとします。',
+        p: '本規約は米国ワイオミング州法に準拠し、署名済みのサービス契約に別段の定めがある場合はそれに従います。本規約はワイオミング州の有限責任会社 Route to Abroad LLC との間で締結されます。',
       },
       contact: {
         h: '9. お問い合わせ',
@@ -456,10 +465,11 @@ export const TERMS: Record<Locale, TermsStrings> = {
       lede: 'Os avisos honestos que deveriam estar no site de cada consultoria — no nosso, de fato estão.',
     },
     updated: 'Última atualização: novembro de 2026',
+    tocTitle: 'Nesta página',
     sections: {
       services: {
         h: '1. Serviços',
-        p: 'A RouteToAbroad oferece, entre Índia e Ásia Oriental: colocação educacional (admissões, candidaturas a bolsas, preparação de vistos e apoio na chegada), desenho de viagens (viagens privadas, em grupo e a negócios pela China e pelo Japão) e serviços de comércio (suprimentos, controle de qualidade, conformidade e logística).',
+        p: 'A RouteToAbroad oferece, para clientes de todo o mundo: colocação educacional (admissões, candidaturas a bolsas, preparação de vistos e apoio na chegada), desenho de viagens (viagens privadas, em grupo e a negócios pela China) e serviços de comércio (suprimentos, controle de qualidade, conformidade e logística).',
       },
       noGuarantee: {
         h: '2. O que não garantimos',
@@ -494,7 +504,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       },
       law: {
         h: '8. Lei aplicável',
-        p: 'Estes termos são regidos pelas leis da Índia, com jurisdição em Nova Délhi.',
+        p: 'Estes termos são regidos pelas leis do Estado do Wyoming, EUA, salvo se um contrato de serviço assinado dispuser de outra forma. São celebrados com a Route to Abroad LLC, uma sociedade de responsabilidade limitada do Wyoming.',
       },
       contact: {
         h: '9. Contato',
@@ -514,10 +524,11 @@ export const TERMS: Record<Locale, TermsStrings> = {
       lede: 'वे ईमानदार अस्वीकरण जो हर कंसल्टेंसी की साइट पर होने चाहिए थे — हमारी साइट पर वे वाक़ई हैं।',
     },
     updated: 'अंतिम अपडेट: नवंबर 2026',
+    tocTitle: 'इस पृष्ठ पर',
     sections: {
       services: {
         h: '1. सेवाएँ',
-        p: 'RouteToAbroad भारत और पूर्वी एशिया के बीच प्रदान करता है: शिक्षा प्लेसमेंट (प्रवेश, छात्रवृत्ति आवेदन, वीज़ा तैयारी और आगमन सहायता), यात्रा डिज़ाइन (चीन और जापान में निजी, समूह और व्यावसायिक यात्राएँ), और व्यापार सेवाएँ (सोर्सिंग, गुणवत्ता नियंत्रण, अनुपालन और लॉजिस्टिक्स)।',
+        p: 'RouteToAbroad दुनिया भर के ग्राहकों को प्रदान करता है: शिक्षा प्लेसमेंट (प्रवेश, छात्रवृत्ति आवेदन, वीज़ा तैयारी और आगमन सहायता), यात्रा डिज़ाइन (चीन में निजी, समूह और व्यावसायिक यात्राएँ), और व्यापार सेवाएँ (सोर्सिंग, गुणवत्ता नियंत्रण, अनुपालन और लॉजिस्टिक्स)।',
       },
       noGuarantee: {
         h: '2. हम क्या गारंटी नहीं देते',
@@ -552,7 +563,7 @@ export const TERMS: Record<Locale, TermsStrings> = {
       },
       law: {
         h: '8. लागू क़ानून',
-        p: 'ये शर्तें भारत के क़ानूनों के अधीन हैं, क्षेत्राधिकार नई दिल्ली में।',
+        p: 'ये शर्तें अमेरिका के वायोमिंग राज्य के क़ानूनों के अधीन हैं, जब तक कि हस्ताक्षरित सेवा अनुबंध कुछ और निर्धारित न करे। ये शर्तें Route to Abroad LLC, वायोमिंग की एक सीमित देयता कंपनी, के साथ की गई हैं।',
       },
       contact: {
         h: '9. संपर्क',

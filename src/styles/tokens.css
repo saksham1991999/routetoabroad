@@ -1,137 +1,125 @@
-/* ------------------------------------------------------------------
-   RouteToAbroad — colour tokens
-   Five-colour kit (branding/05_Colour):
-   Route Blue #2142E6 (accent, links, eyebrows, primary buttons),
-   Corridor Ink #0B1533 (text, and the dark bands),
-   Paper #F4F2EC (page background),
-   Sky #DCE4FF (panel tints only — never body text or button labels),
-   Stone #B9B6AD (rules, captions, secondary UI).
-   One Helvetica stack. No webfonts.
-------------------------------------------------------------------- */
+/* ==========================================================================
+   RouteToAbroad design tokens
+   Ported from the new site's Tailwind v4 theme (see docs/css-vocabulary.md).
+   Light-only: there is no dark theme and no [data-theme] switch.
+   PP Mori is the brand typeface; Arial-metric fallbacks limit layout shift.
+   ========================================================================== */
 
+/* ---------- Fonts ------------------------------------------------------- */
+/* PP Mori (Pangram Pangram). Two faces: Regular 400 and SemiBold 600. */
+@font-face {
+  font-family: 'mori';
+  src: url('/fonts/9226e62f1732d4d8-s.p.woff2') format('woff2');
+  font-display: swap;
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'moriSemi';
+  src: url('/fonts/c5023360300d1ca9-s.woff2') format('woff2');
+  font-display: swap;
+  font-weight: 600;
+  font-style: normal;
+}
+/* Metric-compatible fallbacks (Next.js generated, Arial based). */
+@font-face {
+  font-family: 'mori Fallback';
+  src: local('Arial');
+  ascent-override: 70.87%;
+  descent-override: 18.9%;
+  line-gap-override: 9.45%;
+  size-adjust: 105.82%;
+}
+@font-face {
+  font-family: 'moriSemi Fallback';
+  src: local('Arial');
+  ascent-override: 69.72%;
+  descent-override: 18.59%;
+  line-gap-override: 9.3%;
+  size-adjust: 107.57%;
+}
+
+/* ---------- Tokens ------------------------------------------------------ */
 :root {
   color-scheme: light;
 
-  /* Surfaces */
-  --paper: #F4F2EC;
-  --paper-raised: #FFFdf8;
-  --paper-sunken: #E8E6DE;
+  /* Brand palette */
+  --color-white: #fff;
+  --color-paper: #f4f2ec;
+  --color-paper-2: #ece9e1;
+  --color-card: #fbfaf6;
+  --color-ink: #0b1533;
+  --color-ink-2: #3a425c;
+  --color-ink-3: #5b627a;
+  --color-blue: #2142e6;
+  --color-blue-deep: #1733c2;
+  --color-sky: #dce4ff;
+  --color-stone: #b9b6ad;
+  --color-line: #d9d5cb;
+  --color-whatsapp: #25d366;
 
-  /* Ink — Corridor Ink, softened for body and labels */
-  --ink: #0B1533;
-  --ink-soft: #2A3354;
-  --ink-label: rgba(11, 21, 51, 0.6);
-  --ink-faint: rgba(11, 21, 51, 0.6);
-  --line: rgba(11, 21, 51, 0.1);
-  --line-strong: #B9B6AD;
+  /* Status (forms / tools) */
+  --color-ok-surface: #e7f7ee;
+  --color-ok-ink: #0f5132;
+  --color-info-surface: #ecf1ff;
+  --color-err-surface: #fde9ea;
+  --color-err-ink: #b42318;
+  --color-err-ink-strong: #912018;
+  --color-warn-surface: #fff4dc;
+  --color-warn-ink: #7a5318;
 
-  /* Accent — Route Blue. Small text on Paper is 6.3:1, so the text
-     token stays the brand blue. Button labels are Paper on this blue. */
-  --accent: #2142E6;
-  --accent-text: #2142E6;
-  --accent-surface: #2142E6;
-  --accent-strong: #3A58EA;
-  --accent-btn: #2142E6;
-  --accent-btn-hover: #1A35B8;
-  --on-accent: #F4F2EC;
-  /* Type on the ink bands. Those bands stay Corridor Ink in both themes. */
-  --accent-on-ink: #6A80EE;
-
-  /* Gold — retired; aliased to Route Blue so stragglers render correctly */
-  --gold: #2142E6;
-
-  /* Pillars — inside the five-colour set (tags and 2px rules) */
-  --edu: #2142E6;
-  --tourism: #0B1533;
-  --trade: #6F6C64;
-
-  /* Status — AA on their own 10% tinted surfaces (.form-status), not just
-     on plain paper (#15803d/#dc2626 measured 4.39/4.14 on the tint). */
-  --ok: #166534;
-  --warn: #b45309;
-  --err: #b91c1c;
-
-  /* Type — one Helvetica stack + a real system mono for instrument text.
-     No webfonts: the mono stack resolves to SF Mono / Menlo / Consolas. */
-  --font-body: 'Helvetica Neue', Helvetica, Arial, ui-sans-serif, system-ui, sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
-
-  /* Fluid type scale (retuned: display hits ~96px+ desktop) */
-  --step--1: clamp(0.72rem, 0.71rem + 0.08vw, 0.78rem);
-  --step-0: clamp(0.9rem, 0.88rem + 0.13vw, 1rem);
-  --step-1: clamp(1.05rem, 1rem + 0.3vw, 1.25rem);
-  --step-2: clamp(1.25rem, 1.14rem + 0.55vw, 1.55rem);
-  --step-3: clamp(1.5rem, 1.3rem + 0.95vw, 2.1rem);
-  --step-4: clamp(1.8rem, 1.44rem + 1.6vw, 2.9rem);
-  --step-5: clamp(2.2rem, 1.6rem + 2.7vw, 3.9rem);
-  --step-6: clamp(2.6rem, 1.7rem + 4.2vw, 4.75rem);
-  --step-hero: clamp(2.75rem, 8vw, 6.75rem);
+  /* Type */
+  --font-mori: 'mori', 'mori Fallback', ui-sans-serif, system-ui, 'Segoe UI', Arial, sans-serif;
+  --font-mori-semibold: 'moriSemi', 'moriSemi Fallback', ui-sans-serif, system-ui, 'Segoe UI', Arial, sans-serif;
+  --font-sans: var(--font-locale, var(--font-mori)), ui-sans-serif, system-ui, sans-serif;
+  --font-sans-semibold: var(--font-locale, var(--font-mori-semibold)), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+  --weight-regular: 400;
+  --weight-semibold: 600;
+  --leading-tight: 1.25;
+  --leading-snug: 1.375;
+  --leading-relaxed: 1.625;
 
   /* Layout */
-  --container: 72rem;
-  --container-wide: 82rem;
-  --container-text: 43rem;
-  --gutter: clamp(1.25rem, 4vw, 2.5rem);
-  --section: clamp(4rem, 9vw, 8rem);
+  --spacing: 0.25rem;
+  --container: 1280px;
+  --container-text: 65ch;
+  --gutter: 20px;
+  --section-pad: 72px;
+  --header-h: 68px;
 
-  /* Shape & depth — flat, sharp editorial geometry. Hairlines replace shadows. */
-  --radius-s: 4px;
-  --radius-m: 6px;
-  --radius-l: 10px;
-  --shadow-pop: 0 8px 40px rgba(0, 0, 0, 0.12);
-  --shadow-fab: 0 1px 18px rgba(33, 66, 230, 0.28);
-  --glow-accent: 0 0 0 4px rgba(33, 66, 230, 0.14);
+  /* Radii */
+  --radius-md: 0.375rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --radius-card: 20px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-card: 0 0 0 1px var(--color-line), 0 18px 40px -28px #0b153340;
+  --shadow-btn-primary: inset 0 1px #ffffff40, 0 8px 20px -10px #2142e68c;
 
   /* Motion */
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-  --dur-slow: 0.7s;
-  --dur-med: 0.4s;
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --default-transition-duration: 0.15s;
+  --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-[data-theme='dark'] {
-  color-scheme: dark;
-
-  --paper: #0B1533;
-  --paper-raised: #152044;
-  --paper-sunken: #070E22;
-
-  --ink: #F4F2EC;
-  --ink-soft: rgba(244, 242, 236, 0.78);
-  --ink-label: rgba(244, 242, 236, 0.6);
-  --ink-faint: rgba(244, 242, 236, 0.6);
-  --line: rgba(244, 242, 236, 0.12);
-  --line-strong: #B9B6AD;
-
-  /* Route Blue on Corridor Ink is 2.6:1, so small accent text uses a
-     lighter blue on the same hue (#6A80EE, 5.1:1). Fills stay #2142E6.
-     Button labels stay Paper. */
-  --accent: #2142E6;
-  --accent-text: #6A80EE;
-  --accent-surface: #2142E6;
-  --accent-strong: #3A58EA;
-  --accent-btn: #2142E6;
-  --accent-btn-hover: #3A58EA;
-  --on-accent: #F4F2EC;
-
-  --gold: #2142E6;
-
-  /* Pillars */
-  --edu: #2142E6;
-  --tourism: #F4F2EC;
-  --trade: #B9B6AD;
-
-  --ok: #4ade80;
-  --warn: #fbbf24;
-  --err: #f87171;
-
-  --shadow-pop: 0 8px 40px rgba(0, 0, 0, 0.5);
-  --shadow-fab: 0 1px 18px rgba(33, 66, 230, 0.3);
-  --glow-accent: 0 0 0 4px rgba(33, 66, 230, 0.18);
+@media (max-width: 390px) {
+  :root {
+    --gutter: 16px;
+  }
 }
 
-/* ------------------------------------------------------------------
-   Homepage: fully theme-aware. Sections read the same paper/ink
-   tokens as the inner pages; the instrument bands (stats, CTA,
-   footer) stay Corridor Ink #0B1533 in both themes, and the
-   header/HUD chrome follows each section's data-tone.
-------------------------------------------------------------------- */
+@media (min-width: 768px) {
+  :root {
+    --gutter: 40px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --section-pad: 112px;
+    --header-h: 76px;
+  }
+}

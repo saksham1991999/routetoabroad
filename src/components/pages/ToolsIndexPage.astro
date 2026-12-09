@@ -1,9 +1,10 @@
 ---
 /**
- * Tools index — shared by all five locales; copy from src/i18n/tools/index.ts.
+ * Tools index — shared by all nine locales; copy from src/i18n/tools/index.ts.
+ * Layout follows the new site's tools hub (hero, answer-first note, tool grid).
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../PageHero.astro';
+import CtaBand from '../CtaBand.astro';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { TOOLS_INDEX_STRINGS } from '../../i18n/tools/index';
 
@@ -14,132 +15,150 @@ const { locale = DEFAULT_LOCALE } = Astro.props;
 const t = TOOLS_INDEX_STRINGS[locale];
 
 const HREFS = ['/tools/fit-check', '/tools/scholarship-eligibility', '/tools/cost-calculator', '/tools/document-checklist', '/tools/timeline-planner', '/tools/trade-cost-calculator'] as const;
-const tools = t.tools.map((tool, i) => ({ ...tool, href: translatePath(HREFS[i]!, locale) }));
+const ICONS = [
+  ['M5 19.5c0-4 3-6 7-6s7-2 7-6', 'M5 19.5a1.5 1.5 0 1 0 0 .01', 'M19 4.5l0 3'],
+  ['M2.5 9.5 12 5l9.5 4.5L12 14 2.5 9.5Z', 'M6.5 11.5v4.2c0 1.6 2.5 3.3 5.5 3.3s5.5-1.7 5.5-3.3v-4.2', 'M21.5 9.5v5.5'],
+  ['M5 5.5h14A1.5 1.5 0 0 1 20.5 7v11.5A1.5 1.5 0 0 1 19 20H5a1.5 1.5 0 0 1-1.5-1.5V7A1.5 1.5 0 0 1 5 5.5Z', 'M3.5 10h17', 'M8 3.5v4', 'M16 3.5v4', 'M8 14h2', 'M14 14h2'],
+  ['M5 12.5l4.5 4.5L19 7.5'],
+  ['M5 5.5h14A1.5 1.5 0 0 1 20.5 7v11.5A1.5 1.5 0 0 1 19 20H5a1.5 1.5 0 0 1-1.5-1.5V7A1.5 1.5 0 0 1 5 5.5Z', 'M3.5 10h17', 'M8 3.5v4', 'M16 3.5v4', 'M8 14h2', 'M14 14h2'],
+  ['M3 15.5h18l-2.2 4H5.2L3 15.5Z', 'M5.5 15.5v-4h13v4', 'M8.5 11.5v-3h7v3', 'M12 8.5V4.5'],
+] as const;
+const tools = t.tools.map((tool, i) => ({ ...tool, href: translatePath(HREFS[i]!, locale), icon: ICONS[i]! }));
+const crumb = [{ name: t.crumb, url: translatePath('/tools', locale) }];
 ---
 
-<BaseLayout
-  title={t.title}
-  description={t.description}
-  path="/tools"
-  locale={locale}
-  crumbs={[{ name: t.crumb, url: translatePath('/tools', locale) }]}
->
-  <PageHero
-    eyebrow={t.hero.eyebrow}
-    index="TLS / 06"
-    title={t.hero.title}
-    lede={t.hero.lede}
-    crumbs={[{ name: t.crumb, url: translatePath('/tools', locale) }]}
-    facts={t.hero.facts}
-    actions={[{ href: translatePath('/tools/fit-check', locale), label: t.hero.action }]}
-  />
+<BaseLayout title={t.title} description={t.description} path="/tools" locale={locale} crumbs={crumb}>
+  <main id="main">
+    <section class="section tools-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href={translatePath('/', locale)}>Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{t.crumb}</span>
+        </nav>
+        <p class="eyebrow">{t.hero.eyebrow}</p>
+        <h1 class="h-display">{t.hero.title}</h1>
+        <p class="lead">{t.hero.lede}</p>
+        <p class="tools-answer">{t.note.bold} {t.note.before} <a href={translatePath('/contact', locale)}>{t.note.link}</a> {t.note.after}</p>
+      </div>
+    </section>
 
-  <section class="section">
-    <div class="container tools-list">
-      {tools.map((tool, i) => (
-        <a href={tool.href} class="tool" data-reveal style={`--reveal-delay: ${i * 60}ms`}>
-          <span class="tool-index num">{String(i + 1).padStart(2, '0')}</span>
-          <div class="tool-main">
-            <h2>{tool.name}</h2>
-            <p>{tool.desc}</p>
-          </div>
-          <div class="tool-side">
-            <span class="num tool-time">{tool.time}</span>
-            <span class="arrow-link">{t.open}</span>
-          </div>
-        </a>
-      ))}
-    </div>
-
-    <div class="container tools-note" data-reveal>
-      <p>
-        <strong>{t.note.bold}</strong> {t.note.before} <a href={translatePath('/contact', locale)}>{t.note.link}</a> {t.note.after}
-      </p>
-    </div>
-  </section>
+    <section class="section tools-grid-section" aria-labelledby="tool-grid-h">
+      <div class="wrap">
+        <div class="tools-grid-head">
+          <h2 id="tool-grid-h" class="h-section">{t.hero.title}</h2>
+        </div>
+        <div class="tools-grid">
+          {tools.map((tool, i) => (
+            <a href={tool.href} class="card tool-card" data-reveal style={`--reveal-delay: ${i * 50}ms`}>
+              <span class="tool-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  {tool.icon.map((d) => <path d={d} />)}
+                </svg>
+              </span>
+              <h3 class="h-card">{tool.name}</h3>
+              <p class="tool-desc">{tool.desc}</p>
+              <span class="tool-foot">
+                <span class="micro tnum">{tool.time}</span>
+                <span class="link-arrow">{t.open}</span>
+              </span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+    <CtaBand locale={locale} />
+  </main>
 </BaseLayout>
 
 <style>
-  .tools-list {
-    display: grid;
-    max-width: 52rem;
-    border-top: 1px solid var(--line);
+  .tools-hero {
+    padding-bottom: 0;
   }
 
-  .tool {
+  .tools-hero .breadcrumb {
+    margin-bottom: 1.5rem;
+  }
+
+  .tools-hero .eyebrow {
+    margin-bottom: 1rem;
+  }
+
+  .tools-hero .lead {
+    margin-top: 1.25rem;
+  }
+
+  .tools-answer {
+    margin-top: 1.5rem;
+    max-width: 60ch;
+    border-radius: var(--radius-card);
+    background: color-mix(in srgb, var(--color-sky) 55%, transparent);
+    padding: 0.85rem 1.1rem;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--color-ink-2);
+  }
+
+  .tools-answer a {
+    color: var(--color-blue);
+    text-decoration: underline;
+  }
+
+  .tools-grid-section {
+    border-top: 1px solid var(--color-line);
+  }
+
+  .tools-grid-head {
+    max-width: 760px;
+  }
+
+  .tools-grid {
+    margin-top: 2.5rem;
     display: grid;
-    grid-template-columns: auto 1fr auto;
-    gap: 1.6rem;
-    align-items: center;
-    padding: 1.5rem 1rem;
-    margin-inline: -1rem;
-    border-bottom: 1px solid var(--line);
+    gap: 0.85rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  }
+
+  .tool-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    min-height: 150px;
+    padding: 1.4rem;
     text-decoration: none;
     color: inherit;
-    transition: background 0.15s;
+    transition: background-color 0.2s var(--ease-out-soft);
   }
 
-  .tool:hover {
-    background: color-mix(in srgb, var(--ink) 2%, transparent);
+  .tool-card:hover {
+    background: var(--color-paper-2);
   }
 
-  .tool:hover .arrow-link::after {
-    transform: translateX(0.25rem);
-  }
-
-  .tool-index {
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: var(--accent-text);
-  }
-
-  .tool-main h2 {
-    font-size: clamp(1.25rem, 1.15rem + 0.5vw, 1.375rem);
-    font-weight: 500;
-    letter-spacing: -0.02em;
-  }
-
-  .tool-main p {
-    margin-top: 0.4rem;
-    font-size: 0.93rem;
-    color: var(--ink-soft);
-    line-height: 1.55;
-    max-width: 52ch;
-  }
-
-  .tool-side {
+  .tool-icon {
     display: grid;
-    justify-items: end;
-    gap: 0.5rem;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 999px;
+    background: var(--color-sky);
+    color: var(--color-blue);
   }
 
-  .tool-time {
-    font-size: 0.6875rem;
-    color: var(--ink-faint);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+  .tool-card h3 {
+    margin: 0;
   }
 
-  .tools-note {
-    margin-top: 2.5rem;
-    max-width: 52rem;
+  .tool-desc {
     font-size: 0.95rem;
-    color: var(--ink-soft);
+    line-height: 1.55;
+    color: var(--color-ink-2);
   }
 
-  .tools-note a {
-    color: var(--accent-text);
-  }
-
-  @media (max-width: 40rem) {
-    .tool {
-      grid-template-columns: 1fr;
-      gap: 0.8rem;
-    }
-    .tool-side {
-      justify-items: start;
-      grid-auto-flow: column;
-      align-items: center;
-    }
+  .tool-foot {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
   }
 </style>

@@ -13,7 +13,7 @@ import SiteSchemas from '../components/SiteSchemas.astro';
 import Analytics from '../components/Analytics.astro';
 import ChatWidget from '../components/ChatWidget.astro';
 import { SITE } from '../lib/site';
-import { localeFromPath, LOCALE_META, stripLocalePrefix, translatePath, type Locale } from '../lib/i18n';
+import { localeFromPath, LOCALE_META, stripLocalePrefix, type Locale } from '../lib/i18n';
 import { uiFor } from '../i18n/ui';
 
 interface Props {
@@ -60,10 +60,20 @@ const isRtl = LOCALE_META[pageLocale].dir === 'rtl';
 /** Chrome strings for this page's locale (en pages keep their inline copy). */
 const ui = uiFor(pageLocale);
 
-/** Homepage gets the loader, HUD and tone-switching chrome. Locale homepages
- * (/, /zh, /fr, /ar, /es, /de, /ja, /pt, /hi) count as home too — the
- * loader/HUD live here. */
-const isHome = ['', '/'].includes(stripLocalePrefix(Astro.url.pathname) || '/');
+/** Locale script faces layered ahead of PP Mori (see specs/i18n.md §6).
+ * Latin-script locales keep Mori; CJK/Arabic/Devanagari fall through to a
+ * system face that actually has the glyphs. */
+const LOCALE_FONT: Partial<Record<Locale, string>> = {
+  zh: 'Noto Sans SC',
+  ar: 'IBM Plex Sans Arabic',
+  ja: 'Noto Sans JP',
+  hi: 'Noto Sans Devanagari',
+};
+const localeFont = LOCALE_FONT[pageLocale];
+
+/** /contact omits the fixed mobile action bar (its form provides the CTAs). */
+const isContactPage =
+  (stripLocalePrefix(Astro.url.pathname).replace(/\/$/, '') || '/') === '/contact';
 ---
 
 <!doctype html>
@@ -71,6 +81,7 @@ const isHome = ['', '/'].includes(stripLocalePrefix(Astro.url.pathname) || '/');
   lang={pageLocale}
   dir={isRtl ? 'rtl' : 'ltr'}
   class="no-js"
+  style={localeFont ? `--font-locale: '${localeFont}'` : undefined}
   data-form-success={ui.form.success}
   data-form-fail={ui.form.fail}
   data-form-network={ui.form.network}
@@ -86,8 +97,22 @@ const isHome = ['', '/'].includes(stripLocalePrefix(Astro.url.pathname) || '/');
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="alternate" type="application/rss+xml" title="RouteToAbroad Insights" href="/rss.xml" />
     <meta name="generator" content={Astro.generator} />
-    <meta name="theme-color" content="#F4F2EC" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0B1533" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#F4F2EC" />
+    {/* PP Mori: preload both faces to avoid a flash of the metric fallback. */}
+    <link
+      rel="preload"
+      href="/fonts/9226e62f1732d4d8-s.p.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/c5023360300d1ca9-s.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
 
     <Seo {title} {description} {path} {image} {type} {noindex} {crumbs} {publishedTime} {modifiedTime} {jsonLd} locale={pageLocale}>
       {Astro.slots.has('head-extra') && <slot name="head-extra" />}
@@ -100,342 +125,47 @@ const isHome = ['', '/'].includes(stripLocalePrefix(Astro.url.pathname) || '/');
     {isRtl && <style is:inline set:html={rtlCss} />}
 
     <script is:inline>
-      // Pre-paint theme to avoid flash-of-wrong-theme. Resolves stored
-      // choice → system preference, then syncs the browser UI color to the
-      // RESOLVED theme (the media-query metas below only reflect the system,
-      // which disagrees when the user has explicitly picked the other side).
-      (function () {
-        try {
-          var stored = localStorage.getItem('rta-theme');
-          var theme = stored || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-          document.documentElement.setAttribute('data-theme', theme);
-          document
-            .querySelectorAll('meta[name="theme-color"]')
-            .forEach(function (m) { m.remove(); });
-          var meta = document.createElement('meta');
-          meta.name = 'theme-color';
-          meta.content = theme === 'dark' ? '#0B1533' : '#F4F2EC';
-          document.head.appendChild(meta);
-        } catch (e) {}
-      })();
+      // The site is light-only; just drop the no-js guard before first paint.
       document.documentElement.classList.remove('no-js');
     </script>
 
-    <script is:inline>
-      // Pre-paint loader decision, made purely from state — the loader element
-      // lives in <body> and is unreachable from <head>, so there is no element
-      // lookup here. html[data-loader] holds the homepage hero until the
-      // loader dispatches 'rta:loaded' (see index.astro handoff). Repeat
-      // visits (sessionStorage) and reduced-motion never see the loader.
-      (function () {
-        // Reduced motion first — it must hold even if storage access throws.
-        var willPlay = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        try {
-          if (sessionStorage.getItem('rta-loader') === '1') willPlay = false;
-        } catch (e) {}
-        if (willPlay) document.documentElement.setAttribute('data-loader', '');
-      })();
-    </script>
 
     {progress && (
       <div class="scroll-progress" aria-hidden="true"><span></span></div>
     )}
   </head>
-  <body data-chrome={isHome ? 'home' : 'inner'} data-tone="light">
+  <body>
     <a class="skip-link" href="#main">{ui.skipLink}</a>
     <Header locale={pageLocale} hideSwitcher={hideSwitcher} />
     <main id="main">
       <slot />
+      {!isContactPage && (
+        <div class="bottom-bar" data-bottom-bar>
+          <div class="bottom-bar-grid">
+            <a
+              class="btn btn-primary"
+              href={`${SITE.whatsapp}?text=${encodeURIComponent('Hello RouteToAbroad, I have a question about China.')}`}
+              target="_blank"
+              rel="noopener"
+            >
+              <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="12" fill="#25d366"></circle><path fill="#fff" d="M12.04 4.5a7.46 7.46 0 0 0-6.4 11.3L4.5 19.5l3.82-1.1a7.46 7.46 0 1 0 3.72-13.9Zm4.33 10.55c-.18.51-1.05 1-1.45 1.03-.39.04-.75.18-2.52-.66-2.14-1.02-3.48-3.27-3.58-3.42-.1-.15-.85-1.18-.85-2.25 0-1.07.55-1.6.75-1.82.2-.22.44-.28.59-.28h.42c.14 0 .32-.05.5.38.18.44.63 1.53.68 1.64.05.11.09.24.01.39-.07.15-.11.24-.22.37-.11.13-.23.29-.33.39-.11.11-.22.23-.1.45.12.22.55.9 1.17 1.46.8.71 1.48.93 1.69 1.04.22.11.34.09.47-.05.13-.15.54-.63.69-.85.15-.22.29-.18.49-.11.2.07 1.29.61 1.51.72.22.11.37.16.42.25.05.09.05.53-.13 1.04Z"></path></svg>
+              {ui.chrome!.barWa}
+            </a>
+            <a class="btn btn-quiet" href={SITE.phoneIndiaHref}>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="bottom-call-icon"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"></path></svg>
+              {ui.chrome!.barCall}
+            </a>
+          </div>
+        </div>
+      )}
     </main>
     <Footer locale={pageLocale} />
     <ChatWidget locale={pageLocale} />
 
-    {
-      isHome && (
-        <div class="rta-loader" id="rta-loader" aria-hidden="true" data-loader-words={ui.hud.loaderWords.join('|')}>
-          <div class="rta-loader-cover rta-loader-cover--top" />
-          <div class="rta-loader-cover rta-loader-cover--bottom" />
-          <div class="rta-loader-stack">
-            <svg
-              class="rta-loader-mark"
-              data-loader-mark
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 507.677 425.523"
-              focusable="false"
-            >
-              <defs>
-                <clipPath id="rta-clip-bowl">
-                  <polygon points="79.693,62.762 420,62.762 420,400 50,400 50,220 141.387,94.012" />
-                </clipPath>
-                <clipPath id="rta-clip-leg">
-                  <polygon points="79.693,62.762 141.387,94.012 420,94.012 420,400 50,400" />
-                </clipPath>
-              </defs>
-              <path
-                data-plane-guide
-                fill="none"
-                stroke="none"
-                d="M 78.555 361.512 C 93 287 125 245.887 243.665 245.887 A 83.75 83.75 0 1 0 243.665 78.387 L 126 78.387 Q 110.54 78.387 119.65 90.8 L 243.657 259.784 C 274.42 301.71 288 346.512 384.916 346.512"
-              />
-              <path
-                data-rta-leg
-                clip-path="url(#rta-clip-leg)"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="31.25"
-                stroke-linecap="butt"
-                d="M 91.608 52.588 L 243.657 259.784 C 274.42 301.71 288 346.512 384.916 346.512"
-              />
-              <path
-                data-rta-halo
-                fill="none"
-                stroke="var(--paper)"
-                stroke-width="39.5"
-                stroke-linecap="butt"
-                d="M 78.555 361.512 C 93 287 125 245.887 243.665 245.887"
-              />
-              <path
-                data-rta-bowl
-                clip-path="url(#rta-clip-bowl)"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="31.25"
-                stroke-linecap="butt"
-                d="M 78.555 361.512 C 93 287 125 245.887 243.665 245.887 A 83.75 83.75 0 1 0 243.665 78.387 L 79.693 78.387"
-              />
-              <g data-rta-plane>
-                <g transform="rotate(25.02) translate(-393.04, -335.887)">
-                  <polygon fill="currentColor" points="375.54,312.137 390.54,331.512 444.915,310.262" />
-                  <polygon fill="currentColor" points="411.165,362.762 444.29,313.387 395.54,340.262" />
-                </g>
-              </g>
-            </svg>
-            <p class="rta-loader-line">
-              <span class="rta-loader-word" data-loader-word>
-                {ui.hud.loaderWords[0]}
-              </span>
-            </p>
-          </div>
-        </div>
-      )
-    }
-    {
-      isHome && (
-        <div class="rta-hud">
-          <span class="rta-hud-item" aria-hidden="true">
-            {ui.hud.tagline}
-          </span>
-          <div class="rta-hud-right">
-            <a
-              class="rta-hud-link"
-              href={`${SITE.whatsapp}?text=${encodeURIComponent(ui.chat.whatsappPrefill)}`}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              WhatsApp <bdi>{SITE.phoneIndia}</bdi>
-            </a>
-            <span class="rta-hud-item" aria-hidden="true">{ui.hud.scroll}</span>
-            <span class="rta-hud-percent" role="status">
-              <span data-scroll-percent>0%</span>
-            </span>
-          </div>
-        </div>
-      )
-    }
-
-    <a class="rta-tab" id="rta-tab" href={translatePath('/tools/fit-check', pageLocale)}>{ui.headerCta}</a>
 
     <script>
       // Single source of truth for the Formspree endpoint (src/lib/site.ts).
       import { FORMSPREE_ENDPOINT as FORMSPREE } from '../lib/site';
-
-      // ---- Theme toggle (syncs the browser UI color too) ----
-      document.getElementById('theme-toggle')?.addEventListener('click', () => {
-        const root = document.documentElement;
-        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-        root.setAttribute('data-theme', next);
-        document
-          .querySelectorAll('meta[name="theme-color"]')
-          .forEach((m) => m.remove());
-        const meta = document.createElement('meta');
-        meta.name = 'theme-color';
-        meta.content = next === 'dark' ? '#0B1533' : '#F4F2EC';
-        document.head.appendChild(meta);
-        try {
-          localStorage.setItem('rta-theme', next);
-        } catch {}
-      });
-
-      // ---- Homepage loader: masked word timeline, then covers split ----
-      // Suppression lives here (the old body guard script is gone): repeat
-      // visits and reduced-motion get the loader removed without a replay,
-      // and the hero never holds because html[data-loader] was not set.
-      const loader = document.getElementById('rta-loader');
-      if (loader) {
-        let skip = false;
-        try {
-          skip = sessionStorage.getItem('rta-loader') === '1';
-        } catch {
-          /* storage unavailable — let the loader play */
-        }
-        if (skip || matchMedia('(prefers-reduced-motion: reduce)').matches) {
-          loader.remove();
-          window.dispatchEvent(new CustomEvent('rta:loaded'));
-        } else {
-          const wait = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
-          const easeInOut = (t: number) =>
-            t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
-          const easeOutCubic = (t: number) => 1 - Math.pow(1 - t, 3);
-          const easeInQuad = (t: number) => t * t;
-          const sliceStroke = (el: SVGPathElement, total: number, start: number, end: number) => {
-            const len = end - start;
-            if (len <= 0.5) {
-              el.style.strokeDasharray = `0 ${total.toFixed(2)}`;
-              el.style.strokeDashoffset = '0';
-              return;
-            }
-            el.style.strokeDasharray = `${len.toFixed(2)} ${total.toFixed(2)}`;
-            el.style.strokeDashoffset = `${(-start).toFixed(2)}`;
-          };
-
-          const startLogoMotion = (totalMs: number) => {
-            const mark = loader.querySelector<SVGSVGElement>('[data-loader-mark]');
-            const bowl = loader.querySelector<SVGPathElement>('[data-rta-bowl]');
-            const halo = loader.querySelector<SVGPathElement>('[data-rta-halo]');
-            const leg = loader.querySelector<SVGPathElement>('[data-rta-leg]');
-            const guide = loader.querySelector<SVGPathElement>('[data-plane-guide]');
-            const plane = loader.querySelector<SVGGElement>('[data-rta-plane]');
-            if (!mark || !bowl || !halo || !leg || !guide || !plane) return;
-
-            const lBowl = bowl.getTotalLength();
-            const lCorner = lBowl - 30.85;
-            const lHalo = halo.getTotalLength();
-            const lLeg = leg.getTotalLength();
-            const lGuide = guide.getTotalLength();
-            const dTotal = lCorner + (lLeg - 32);
-
-            const restX = 393.04;
-            const restY = 335.887;
-            const restAngle = -25.02;
-            const rad = (restAngle * Math.PI) / 180;
-
-            const tDrawEnd = totalMs * 0.4;
-            const tHoldEnd = totalMs * 0.74;
-            const tOutEnd = totalMs * 0.985;
-            const startedAt = performance.now();
-
-            const renderFrame = (now: number) => {
-              if (!loader.isConnected) return;
-              const elapsed = now - startedAt;
-
-              let dStart = 0;
-              let dEnd = dTotal;
-              let planeX = restX;
-              let planeY = restY;
-              let planeDeg = restAngle;
-              let planeOpacity = 1;
-
-              if (elapsed < tDrawEnd) {
-                const u = Math.max(0, Math.min(1, elapsed / tDrawEnd));
-                const p = easeInOut(u);
-                dEnd = p * dTotal;
-
-                const dPlane = Math.min(lGuide, p * lGuide + 14);
-                const pt = guide.getPointAtLength(dPlane);
-                const p0 = guide.getPointAtLength(Math.max(0, dPlane - 2.5));
-                const p1 = guide.getPointAtLength(Math.min(lGuide, dPlane + 2.5));
-                let deg = Math.atan2(p1.y - p0.y, p1.x - p0.x) * (180 / Math.PI);
-
-                if (p > 0.86) {
-                  const blend = easeOutCubic((p - 0.86) / 0.14);
-                  planeX = pt.x + (restX - pt.x) * blend;
-                  planeY = pt.y + (restY - pt.y) * blend;
-                  // Normalize small tail angle near 0deg before pitching up to -25.02deg
-                  planeDeg = deg + (restAngle - deg) * blend;
-                } else {
-                  planeX = pt.x;
-                  planeY = pt.y;
-                  planeDeg = deg;
-                }
-                planeOpacity = Math.min(1, u / 0.08);
-              } else if (elapsed >= tHoldEnd) {
-                const u = Math.max(0, Math.min(1, (elapsed - tHoldEnd) / (tOutEnd - tHoldEnd)));
-                const eraseP = easeInOut(u);
-                dStart = eraseP * dTotal;
-
-                const flyDist = easeInQuad(u) * 340;
-                planeX = restX + Math.cos(rad) * flyDist;
-                planeY = restY + Math.sin(rad) * flyDist;
-                planeDeg = restAngle;
-                planeOpacity = u > 0.65 ? Math.max(0, 1 - (u - 0.65) / 0.35) : 1;
-              }
-
-              const bowlStart = dStart <= lCorner ? dStart : lCorner + Math.min(30.85, dStart - lCorner);
-              const bowlEnd = dEnd <= lCorner ? dEnd : lCorner + Math.min(30.85, dEnd - lCorner);
-              const legStart =
-                dStart < lCorner - 32
-                  ? 0
-                  : dStart <= lCorner
-                    ? ((dStart - (lCorner - 32)) / 32) * 32
-                    : Math.min(lLeg, 32 + (dStart - lCorner));
-              const legEnd =
-                dEnd < lCorner - 10
-                  ? 0
-                  : dEnd <= lCorner
-                    ? 1 + ((dEnd - (lCorner - 10)) / 10) * 31
-                    : Math.min(lLeg, 32 + (dEnd - lCorner));
-
-              sliceStroke(bowl, lBowl, bowlStart, bowlEnd);
-              sliceStroke(halo, lHalo, Math.min(lHalo, bowlStart), Math.min(lHalo, bowlEnd));
-              sliceStroke(leg, lLeg, legStart, legEnd);
-
-              plane.setAttribute(
-                'transform',
-                `translate(${planeX.toFixed(2)}, ${planeY.toFixed(2)}) rotate(${planeDeg.toFixed(2)})`
-              );
-              plane.style.opacity = planeOpacity.toFixed(3);
-              mark.classList.add('is-ready');
-
-              if (elapsed < tOutEnd) {
-                requestAnimationFrame(renderFrame);
-              }
-            };
-
-            renderFrame(startedAt);
-          };
-
-          const run = async () => {
-            const word = loader.querySelector<HTMLElement>('[data-loader-word]');
-            // Localized loader words (fallback: English), joined with '|' in
-            // the data attribute because FormData/HTML attr values are strings.
-            const words =
-              loader.dataset.loaderWords?.split('|').filter(Boolean) ?? ['Choose', 'Apply', 'Enroll'];
-            document.body.classList.add('rta-locked');
-            startLogoMotion(words.length * 360);
-            if (word) {
-              for (const next of words) {
-                word.textContent = next;
-                word.classList.add('is-in');
-                await wait(200); // in 0.20s, no hold
-                word.classList.remove('is-in');
-                word.classList.add('is-out');
-                await wait(160); // out 0.16s
-                word.classList.remove('is-out');
-              }
-            }
-            // Covers split — announce first so the hero can start as they move.
-            window.dispatchEvent(new CustomEvent('rta:loaded'));
-            loader.classList.add('is-split');
-            try {
-              sessionStorage.setItem('rta-loader', '1');
-            } catch {}
-            await wait(620);
-            loader.remove();
-            document.body.classList.remove('rta-locked');
-          };
-          requestAnimationFrame(() => requestAnimationFrame(() => void run()));
-        }
-      }
 
       // ---- Reveal on scroll (IntersectionObserver, stagger via --reveal-delay) ----
       // Fires just before elements enter the viewport so content never feels late.
@@ -443,13 +173,13 @@ const isHome = ['', '/'].includes(stripLocalePrefix(Astro.url.pathname) || '/');
       const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
       if (reduced) {
-        revealEls.forEach((el) => el.classList.add('is-visible'));
+        revealEls.forEach((el) => el.classList.add('is-revealed'));
       } else {
         const io = new IntersectionObserver(
           (entries) => {
             for (const entry of entries) {
               if (entry.isIntersecting) {
-                entry.target.classList.add('is-visible');
+                entry.target.classList.add('is-revealed');
                 io.unobserve(entry.target);
               }
             }
@@ -486,71 +216,6 @@ const isHome = ['', '/'].includes(stripLocalePrefix(Astro.url.pathname) || '/');
           { threshold: 0.5 }
         );
         counters.forEach((el) => io2.observe(el));
-      }
-
-      // ---- Scroll chrome: HUD percent, floating CTA tab, tone switching ----
-      const hud = document.querySelector<HTMLElement>('.rta-hud');
-      const hudPercent = document.querySelector<HTMLElement>('[data-scroll-percent]');
-      const ctaTab = document.getElementById('rta-tab');
-      // Exclude <body>: it carries a default data-tone and always intersects
-      // the probe, which previously pinned the chrome to "light" forever.
-      const toneSections = Array.from(
-        document.querySelectorAll<HTMLElement>('[data-tone]')
-      ).filter((el) => el !== document.body);
-
-      const writePercent = () => {
-        if (!hudPercent) return;
-        const max = document.documentElement.scrollHeight - window.innerHeight;
-        const p = max > 0 ? Math.min(Math.max(window.scrollY / max, 0), 1) : 0;
-        hudPercent.textContent = `${Math.round(p * 100)}%`;
-      };
-
-      let toneQueued = false;
-      const sampleTone = (probe: number) => {
-        let next = 'light';
-        for (const section of toneSections) {
-          const rect = section.getBoundingClientRect();
-          if (rect.top <= probe && rect.bottom >= probe) {
-            return section.dataset.tone || 'light';
-          }
-          // Below every tone region (e.g. inside the footer): keep the last tone.
-          if (rect.top > probe) break;
-          next = section.dataset.tone || next;
-        }
-        return next;
-      };
-      const updateTone = () => {
-        toneQueued = false;
-        // Sample behind the fixed header and behind the bottom HUD separately
-        // so dark-band boundaries don't desync the bottom HUD contrast.
-        const headTone = sampleTone(40);
-        if (document.body.dataset.tone !== headTone) document.body.dataset.tone = headTone;
-        if (hud) {
-          const hudTone = sampleTone(window.innerHeight - 28);
-          if (hud.dataset.tone !== hudTone) hud.dataset.tone = hudTone;
-        }
-      };
-
-      const onScrollChrome = () => {
-        writePercent();
-        ctaTab?.classList.toggle('is-in', window.scrollY > 200);
-        // Fade the HUD before it can collide with the footer's own small print.
-        if (hud) {
-          const nearBottom =
-            window.scrollY + window.innerHeight >=
-            document.documentElement.scrollHeight - 120;
-          hud.classList.toggle('is-hidden', nearBottom);
-        }
-        if (toneSections.length && !toneQueued) {
-          toneQueued = true;
-          requestAnimationFrame(updateTone);
-        }
-      };
-
-      if (hudPercent || ctaTab || toneSections.length) {
-        window.addEventListener('scroll', onScrollChrome, { passive: true });
-        window.addEventListener('resize', onScrollChrome, { passive: true });
-        onScrollChrome();
       }
 
       // ---- Scroll progress fallback (browsers without scroll-driven animations) ----
@@ -691,230 +356,25 @@ const isHome = ['', '/'].includes(stripLocalePrefix(Astro.url.pathname) || '/');
 </html>
 
 <style>
-  /* ---------- Homepage loader ---------- */
-  .rta-loader {
-    position: fixed;
-    inset: 0;
-    z-index: 90;
+  /* Fixed mobile action bar: reserve its height (matches the new site's
+     max-width:767px body padding) and size the two buttons. */
+  @media (max-width: 767px) {
+    :global(body) {
+      padding-bottom: calc(86px + env(safe-area-inset-bottom));
+    }
+  }
+
+  .bottom-bar-grid {
     display: grid;
-    place-items: center;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
   }
 
-  .rta-loader-cover {
-    position: absolute;
-    left: 0;
-    right: 0;
-    height: 50.5%;
-    background: var(--paper);
-    transition: transform 0.6s cubic-bezier(0.76, 0, 0.24, 1);
+  .bottom-bar :global(.btn) {
+    min-height: 52px;
   }
 
-  .rta-loader-cover--top {
-    top: 0;
-  }
-
-  .rta-loader-cover--bottom {
-    bottom: 0;
-  }
-
-  .rta-loader.is-split .rta-loader-cover--top {
-    transform: translateY(-101%);
-  }
-
-  .rta-loader.is-split .rta-loader-cover--bottom {
-    transform: translateY(101%);
-  }
-
-  .rta-loader-stack {
-    position: relative;
-    z-index: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: clamp(0.85rem, 2vw, 1.35rem);
-    transition: opacity 0.35s ease, transform 0.45s cubic-bezier(0.32, 0, 0.2, 1);
-  }
-
-  .rta-loader.is-split .rta-loader-stack {
-    opacity: 0;
-    transform: scale(0.96);
-  }
-
-  .rta-loader-mark {
-    width: clamp(112px, 16vw, 168px);
-    height: auto;
-    display: block;
-    direction: ltr;
-    overflow: visible;
-    color: var(--accent);
-    opacity: 0;
-  }
-
-  :global(html[data-theme='dark']) .rta-loader-mark {
-    color: #ffffff;
-  }
-
-  .rta-loader-mark.is-ready {
-    opacity: 1;
-  }
-
-  .rta-loader-line {
-    position: relative;
-    height: 1.1em;
-    overflow: hidden;
-    font-size: clamp(2.25rem, 6vw, 4.5rem);
-    font-weight: 500;
-    letter-spacing: -0.03em;
-    line-height: 1.1;
-    color: var(--ink);
-  }
-
-  .rta-loader-word {
-    display: block;
-    transform: translateY(115%);
-    opacity: 0;
-  }
-
-  .rta-loader-word.is-in {
-    transform: translateY(0);
-    opacity: 1;
-    transition: transform 0.2s cubic-bezier(0.32, 0, 0.2, 1), opacity 0.2s linear;
-  }
-
-  .rta-loader-word.is-out {
-    transform: translateY(-115%);
-    opacity: 0;
-    transition: transform 0.16s cubic-bezier(0.32, 0, 0.2, 1), opacity 0.16s linear;
-  }
-
-  .no-js .rta-loader {
-    display: none;
-  }
-
-  /* Repeat visits and reduced motion never paint the loader: the pre-paint
-     head script only sets html[data-loader] when it will actually play. */
-  :global(html:not([data-loader])) .rta-loader {
-    display: none;
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .rta-loader {
-      display: none;
-    }
-  }
-
-  /* ---------- Homepage HUD ---------- */
-  .rta-hud {
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    height: 54px;
-    z-index: 60;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    padding-inline: var(--gutter);
-    font-size: 11px;
-    letter-spacing: 0.08em;
-    color: var(--ink);
-    pointer-events: none;
-    transition: color 0.3s ease, opacity 0.4s ease, transform 0.4s var(--ease-out);
-  }
-
-  .rta-hud[data-tone='dark'] {
-    color: #F4F2EC;
-  }
-
-  .no-js .rta-hud {
-    color: #ffffff;
-    mix-blend-mode: difference;
-  }
-
-  .rta-hud.is-hidden {
-    opacity: 0;
-    transform: translateY(8px);
-    /* remove from the a11y tree + pointer routing only after the fade */
-    visibility: hidden;
-    transition: opacity 0.4s ease, transform 0.4s var(--ease-out), visibility 0s 0.4s;
-  }
-
-  .rta-hud-right {
-    display: flex;
-    align-items: center;
-    gap: 1.5rem;
-  }
-
-  .rta-hud-link {
-    pointer-events: auto;
-    color: inherit;
-    text-decoration: none;
-    /* 44px tap target inside the 54px HUD row; transparent padding keeps the
-       visible label pixel-identical and the row height untouched. */
-    padding-block: 0.85rem;
-  }
-
-  .rta-hud-link:hover {
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
-
-  .rta-hud-percent {
-    font-variant-numeric: tabular-nums;
-  }
-
-  @media (max-width: 40rem) {
-    /* Keep only the WhatsApp link + percent on small screens */
-    .rta-hud-item {
-      display: none;
-    }
-  }
-
-  /* ---------- Floating CTA tab (all pages) ---------- */
-  .rta-tab {
-    position: fixed;
-    right: 0;
-    top: 50%;
-    z-index: 80;
-    writing-mode: vertical-rl;
-    background: var(--accent-surface);
-    color: var(--on-accent);
-    font-size: 11px;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-    text-decoration: none;
-    padding: 1.25rem 0.6rem;
-    border-radius: 999px 0 0 999px;
-    box-shadow: var(--shadow-fab);
-    transform: translateX(110%);
-    visibility: hidden;
-    transition: transform 0.5s var(--ease-out), visibility 0.5s, background-color 0.2s;
-  }
-
-  html[data-theme='dark'] .rta-tab {
-    background: var(--accent-strong);
-    color: var(--on-accent);
-  }
-
-  .rta-tab:hover {
-    background: var(--accent-btn-hover);
-  }
-
-  html[data-theme='dark'] .rta-tab:hover {
-    background: var(--accent);
-  }
-
-  .rta-tab.is-in {
-    transform: translateX(0);
-    visibility: visible;
-  }
-
-  /* The mobile menu owns the screen — never float over it, and never leave
-     a focusable control invisible (opacity alone keeps it in tab order). */
-  body:has(.mobile-menu:not([hidden])) .rta-tab {
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
+  .bottom-call-icon {
+    color: var(--color-blue);
   }
 </style>

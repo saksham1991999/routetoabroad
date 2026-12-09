@@ -13,7 +13,7 @@ image: '../../../assets/images/blog-trade-corridor.jpg'
 imageAlt: 'Vista aérea de un portacontenedores cargado cruzando mar abierto'
 ---
 
-El comercio India–China es una de las relaciones bilaterales más determinantes y complejas del mundo. A pesar de las tensiones diplomáticas, el comercio bilateral superó los 100.000 millones de dólares en 2024, impulsado por la demanda india de electrónica, maquinaria, químicos y bienes intermedios. La oportunidad es enorme. La complejidad también. Esta es la imagen práctica desde nuestra oficina de Cantón (Guangzhou).
+El comercio India–China es una de las relaciones bilaterales más determinantes y complejas del mundo. A pesar de las tensiones diplomáticas, el comercio bilateral superó los 100.000 millones de dólares en 2024, impulsado por la demanda india de electrónica, maquinaria, químicos y bienes intermedios. La oportunidad es enorme. La complejidad también. Esta es la imagen práctica desde nuestro equipo en Chongqing.
 
 ## El panorama regulatorio ha cambiado
 

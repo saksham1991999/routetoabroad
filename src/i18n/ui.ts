@@ -85,10 +85,8 @@ export interface UiStrings {
   nav: { label: string }[];
   navAria: string;
   mobileNavAria: string;
-  themeAria: string;
   menuOpenAria: string;
   menuCloseAria: string;
-  headerCta: string;
   headerWordmarkAria: string;
   mobileCtaStart: string;
   mobileCtaWhatsApp: string;
@@ -231,12 +229,49 @@ export interface UiStrings {
     fail: string;
     network: string;
   };
-  hud: {
-    tagline: string;
-    scroll: string;
-    /** Words cycled by the homepage loader animation. */
-    loaderWords: string[];
-  };
+  /**
+   * Chrome labels for the header, drawer, footer and mobile action bar.
+   * Filled for every locale by CHROME in uiFor() below (see the new-site
+   * chrome spec). Optional on the interface so the 9 large locale literals
+   * above do not all have to repeat it.
+   */
+  chrome?: ChromeStrings;
+}
+
+/** Header / drawer / footer / bottom-bar labels (new-site chrome vocabulary). */
+export interface ChromeStrings {
+  /** "More" dropdown trigger + drawer section heading. */
+  more: string;
+  /** "Main" drawer section heading. */
+  main: string;
+  /** "Talk to a person" drawer label. */
+  talk: string;
+  /** "Language" label (drawer + language menu). */
+  language: string;
+  /** Primary pill CTA ("Plan my route"). */
+  plan: string;
+  /** Mobile menu trigger label. */
+  menu: string;
+  /** Mobile menu trigger label while the drawer is open. */
+  close: string;
+  /** Footer column headings. */
+  footerContact: string;
+  footerOffices: string;
+  footerExplore: string;
+  /** "Registered office" / "China office" labels. */
+  footerRegistered: string;
+  footerChina: string;
+  /** Copy-email button states. */
+  footerCopy: string;
+  footerCopied: string;
+  /** Brand column tagline ("Your route to China.") and pillars line. */
+  footerTagline: string;
+  footerPillars: string;
+  /** Mobile bottom action bar. */
+  barWa: string;
+  barCall: string;
+  /** Language menu note under the list. */
+  previewNote: string;
 }
 
 /**
@@ -263,10 +298,8 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     ],
     navAria: '主导航',
     mobileNavAria: '移动端导航',
-    themeAria: '切换深浅模式',
     menuOpenAria: '打开菜单',
     menuCloseAria: '关闭菜单',
-    headerCta: '适配检查',
     headerWordmarkAria: 'RouteToAbroad — 返回首页',
     mobileCtaStart: '开始适配检查',
     mobileCtaWhatsApp: 'WhatsApp 咨询顾问',
@@ -274,7 +307,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     statsAria: '服务成绩',
     footer: {
       eyebrow: '两个办公室 · 一个负责到底的团队',
-      desc: '连接印度与东亚的战略枢纽——教育、旅游与贸易，由常驻两侧的团队负责执行。',
+      desc: '连接世界与中国的路线——留学、旅行与采购，由一个负责到底的团队执行。',
       groups: [
         {
           heading: '服务',
@@ -321,7 +354,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       allRights: '版权所有。',
       openNote: '工作时间',
       hoursValue: `周一至周六 ${HOURS_RANGE}（IST）`,
-      loc: '新德里',
+      loc: '重庆',
     },
     cta: {
       title: '准备好迈出这一步？',
@@ -402,7 +435,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       placeholder: '咨询课程、签证、行程…',
       sendAria: '发送',
       greeting:
-        '你好！我可以解答在中国留学、东亚旅行或中国工厂采购的问题。你目前在关注什么？',
+        '你好！我可以解答在中国留学、中国旅行或中国工厂采购的问题。你目前在关注什么？',
       suggestions: [
         { label: '中国 MBBS', prompt: '印度学生可以在中国读 MBBS 吗？' },
         { label: '中国游费用', prompt: '两周的中国旅行通常要花多少钱？' },
@@ -496,7 +529,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
         phName: '您的姓名',
         phDates: '例如 10 月中旬、9 天',
         phNotes: '同行人数、饮食禁忌、必看景点……',
-        destinations: ['中国', '日本', '中国 + 日本', '其他目的地／定制'],
+        destinations: ['中国', '香港', '中国 + 香港', '其他目的地／定制'],
         tripTypes: ['文化／私人定制', '团队／研学', '商务考察'],
         errors: {
           name: '请输入您的姓名。',
@@ -513,7 +546,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
         phCompany: '您的公司',
         phName: '姓名',
         phNotes: '例如 LED 驱动电源、每月约 5,000 件、目标 FOB 价……',
-        directions: ['从中国进口到印度', '从印度出口到中国', '双向／探索中'],
+        directions: ['从中国进口', '向中国出口', '双向／探索中'],
         categories: ['电子产品与元器件', '工业机械', '纺织与服装', '消费品', '其他'],
         errors: {
           company: '请输入公司名称。',
@@ -532,7 +565,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       fail: `表单提交失败，请重试，或 WhatsApp ${SITE.phoneIndia}。`,
       network: '网络错误——请检查连接后重试。',
     },
-    hud: { tagline: '教育 · 旅游 · 贸易 — 一条走廊', scroll: '向下滚动', loaderWords: ['选择', '申请', '入学'] },
   },
   fr: {
     nav: [
@@ -546,10 +578,8 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     ],
     navAria: 'Navigation principale',
     mobileNavAria: 'Navigation mobile',
-    themeAria: 'Basculer le mode sombre',
     menuOpenAria: 'Ouvrir le menu',
     menuCloseAria: 'Fermer le menu',
-    headerCta: 'Test de compatibilité',
     headerWordmarkAria: 'RouteToAbroad — accueil',
     mobileCtaStart: 'Commencer le test',
     mobileCtaWhatsApp: 'WhatsApp un conseiller',
@@ -557,7 +587,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     statsAria: 'Bilan',
     footer: {
       eyebrow: 'Deux bureaux · une équipe responsable',
-      desc: 'Votre passerelle stratégique entre l’Inde et l’Asie de l’Est — études, tourisme et commerce, gérés par des équipes qui vivent des deux côtés.',
+      desc: 'Votre route du monde entier vers la Chine — études, voyage et sourcing gérés par une équipe responsable.',
       groups: [
         {
           heading: 'Services',
@@ -604,7 +634,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       allRights: 'Tous droits réservés.',
       openNote: 'Ouvert',
       hoursValue: `Lun–Sam, ${HOURS_RANGE} (IST)`,
-      loc: 'Nouvelle-Delhi',
+      loc: 'Chongqing',
     },
     cta: {
       title: 'Prêt à passer à l’action ?',
@@ -685,7 +715,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       placeholder: 'Posez une question sur les programmes, visas, voyages…',
       sendAria: 'Envoyer',
       greeting:
-        'Bonjour ! Je peux répondre aux questions sur les études en Chine, les voyages en Asie de l’Est ou le sourcing auprès de fabricants chinois. Que faites-vous en ce moment ?',
+        'Bonjour ! Je peux répondre aux questions sur les études en Chine, les voyages en Chine ou le sourcing auprès de fabricants chinois. Que faites-vous en ce moment ?',
       suggestions: [
         { label: 'MBBS en Chine', prompt: 'Puis-je faire du MBBS en Chine en tant qu’étudiant indien ?' },
         { label: 'Coût d’un tour de Chine', prompt: 'Combien coûte généralement un tour de Chine de deux semaines ?' },
@@ -779,7 +809,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
         phName: 'Votre nom',
         phDates: 'p. ex. mi-octobre, 9 jours',
         phNotes: 'Voyageurs, régimes alimentaires, incontournables…',
-        destinations: ['Chine', 'Japon', 'Chine + Japon', 'Ailleurs / sur mesure'],
+        destinations: ['Chine', 'Hong Kong', 'Chine + Hong Kong', 'Ailleurs / sur mesure'],
         tripTypes: ['Culturel / privé', 'Groupe / éducatif', 'Délégation d’affaires'],
         errors: {
           name: 'Veuillez saisir votre nom.',
@@ -796,7 +826,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
         phCompany: 'Votre entreprise',
         phName: 'Nom',
         phNotes: 'p. ex. drivers LED, ~5 000 unités/mois, FOB cible…',
-        directions: ['Import de Chine vers l’Inde', 'Export de l’Inde vers la Chine', 'Les deux / en exploration'],
+        directions: ['Importer de Chine', 'Exporter vers la Chine', 'Les deux / en exploration'],
         categories: ['Électronique & composants', 'Machines industrielles', 'Textiles & habillement', 'Biens de consommation', 'Autre'],
         errors: {
           company: 'Veuillez saisir le nom de votre entreprise.',
@@ -815,7 +845,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       fail: `Impossible d’envoyer le formulaire. Réessayez, ou écrivez-nous sur WhatsApp ${SITE.phoneIndia}.`,
       network: 'Erreur réseau — vérifiez votre connexion et réessayez.',
     },
-    hud: { tagline: 'Études · Tourisme · Commerce — Un corridor', scroll: 'Défiler', loaderWords: ['Choisir', 'Candidater', 'S’inscrire'] },
   },
   ar: {
     nav: [
@@ -829,10 +858,8 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     ],
     navAria: 'التنقل الرئيسي',
     mobileNavAria: 'التنقل الجوال',
-    themeAria: 'تبديل الوضع الداكن',
     menuOpenAria: 'فتح القائمة',
     menuCloseAria: 'إغلاق القائمة',
-    headerCta: 'فحص الملاءمة',
     headerWordmarkAria: 'RouteToAbroad — الرئيسية',
     mobileCtaStart: 'ابدأ فحص الملاءمة',
     mobileCtaWhatsApp: 'تواصل عبر واتساب',
@@ -840,7 +867,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     statsAria: 'سجل الإنجازات',
     footer: {
       eyebrow: 'مكتبان · فريق واحد مسؤول',
-      desc: 'بوابتك الاستراتيجية بين الهند وآسيا الشرقية — تعليم وسياحة وتجارة، بإدارة فريق يعيش على الجانبين معاً.',
+      desc: 'طريقك من أي مكان في العالم إلى الصين — التعليم والسفر والتوريد بفريق واحد مسؤول.',
       groups: [
         {
           heading: 'الخدمات',
@@ -887,7 +914,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       allRights: 'جميع الحقوق محفوظة.',
       openNote: 'ساعات العمل',
       hoursValue: `الاثنين–السبت، ${HOURS_RANGE} بتوقيت الهند`,
-      loc: 'نيودلهي',
+      loc: 'تشونغتشينغ',
     },
     cta: {
       title: 'جاهز لتجعل من رحلتك واقعاً؟',
@@ -968,7 +995,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       placeholder: 'اسأل عن البرامج أو التأشيرات أو الرحلات…',
       sendAria: 'إرسال',
       greeting:
-        'مرحباً! يمكنني الإجابة عن الأسئلة المتعلقة بالدراسة في الصين أو السفر إلى شرق آسيا أو التوريد من المصانع الصينية. ما الذي تعمل عليه؟',
+        'مرحباً! يمكنني الإجابة عن الأسئلة المتعلقة بالدراسة في الصين أو السفر إلى الصين أو التوريد من المصانع الصينية. ما الذي تعمل عليه؟',
       suggestions: [
         { label: 'MBBS في الصين', prompt: 'هل يمكنني دراسة الطب (MBBS) في الصين كطالب هندي؟' },
         { label: 'تكلفة جولة في الصين', prompt: 'كم تكلف عادةً جولة في الصين مدتها أسبوعان؟' },
@@ -1062,7 +1089,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
         phName: 'اسمك',
         phDates: 'مثل منتصف أكتوبر، 9 أيام',
         phNotes: 'المسافرون، القيود الغذائية، المعالم التي لا تريد تفويتها…',
-        destinations: ['الصين', 'اليابان', 'الصين + اليابان', 'وجهة أخرى / حسب الطلب'],
+        destinations: ['الصين', 'هونغ كونغ', 'الصين + هونغ كونغ', 'وجهة أخرى / حسب الطلب'],
         tripTypes: ['ثقافي / خاص', 'مجموعة / تعليمي', 'وفد أعمال'],
         errors: {
           name: 'يرجى إدخال اسمك.',
@@ -1079,7 +1106,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
         phCompany: 'شركتك',
         phName: 'الاسم',
         phNotes: 'مثل مشغلات LED، ~5000 وحدة/شهر، سعر FOB مستهدف…',
-        directions: ['استيراد من الصين إلى الهند', 'تصدير من الهند إلى الصين', 'كلاهما / قيد الاستكشاف'],
+        directions: ['الاستيراد من الصين', 'التصدير إلى الصين', 'كلاهما / قيد الاستكشاف'],
         categories: ['إلكترونيات ومكونات', 'آلات صناعية', 'منسوجات وملابس', 'سلع استهلاكية', 'أخرى'],
         errors: {
           company: 'يرجى إدخال اسم شركتك.',
@@ -1100,7 +1127,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       fail: `حدث خطأ أثناء إرسال النموذج. حاول مرة أخرى، أو راسلنا على واتساب \u2066${SITE.phoneIndia}\u2069.`,
       network: 'خطأ في الشبكة — تحقق من اتصالك وحاول مرة أخرى.',
     },
-    hud: { tagline: 'تعليم · سياحة · تجارة — ممر واحد', scroll: 'مرر', loaderWords: ['اختر', 'قدّم', 'التحق'] },
   },
   es: {
     nav: [
@@ -1114,10 +1140,8 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     ],
     navAria: 'Navegación principal',
     mobileNavAria: 'Navegación móvil',
-    themeAria: 'Alternar modo oscuro',
     menuOpenAria: 'Abrir menú',
     menuCloseAria: 'Cerrar menú',
-    headerCta: 'Prueba de compatibilidad',
     headerWordmarkAria: 'RouteToAbroad — inicio',
     mobileCtaStart: 'Comenzar la prueba',
     mobileCtaWhatsApp: 'WhatsApp a un asesor',
@@ -1125,7 +1149,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     statsAria: 'Historial',
     footer: {
       eyebrow: 'Dos oficinas · un equipo responsable',
-      desc: 'Su puerta estratégica entre la India y el Este de Asia — estudios, turismo y comercio, gestionados por personas que viven en ambos lados.',
+      desc: 'Su ruta desde cualquier lugar del mundo a China: educación, viajes y compras gestionados por un solo equipo responsable.',
       groups: [
         {
           heading: 'Servicios',
@@ -1172,7 +1196,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       allRights: 'Todos los derechos reservados.',
       openNote: 'Horario',
       hoursValue: `Lun–Sáb, ${HOURS_RANGE} (IST)`,
-      loc: 'Nueva Delhi',
+      loc: 'Chongqing',
     },
     cta: {
       title: '¿Listo para dar el siguiente paso?',
@@ -1253,7 +1277,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       placeholder: 'Pregunte sobre programas, visas, viajes…',
       sendAria: 'Enviar',
       greeting:
-        '¡Hola! Puedo responder preguntas sobre estudiar en China, viajar al Este de Asia o comprar a fábricas chinas. ¿En qué está trabajando?',
+        '¡Hola! Puedo responder preguntas sobre estudiar en China, viajar a China o comprar a fábricas chinas. ¿En qué está trabajando?',
       suggestions: [
         { label: 'MBBS en China', prompt: '¿Puedo estudiar MBBS en China como estudiante indio?' },
         { label: 'Costo de un tour', prompt: '¿Cuánto cuesta normalmente un tour de dos semanas a China?' },
@@ -1347,7 +1371,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
         phName: 'Su nombre',
         phDates: 'p. ej. mediados de octubre, 9 días',
         phNotes: 'Viajeros, necesidades alimentarias, imprescindibles…',
-        destinations: ['China', 'Japón', 'China + Japón', 'Otro destino / a medida'],
+        destinations: ['China', 'Hong Kong', 'China + Hong Kong', 'Otro destino / a medida'],
         tripTypes: ['Cultural / privado', 'Grupo / educativo', 'Delegación de negocios'],
         errors: {
           name: 'Ingrese su nombre.',
@@ -1364,7 +1388,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
         phCompany: 'Su empresa',
         phName: 'Nombre',
         phNotes: 'p. ej. controladores LED, ~5 000 unidades/mes, FOB objetivo…',
-        directions: ['Importar de China a India', 'Exportar de India a China', 'Ambos / explorando'],
+        directions: ['Importar de China', 'Exportar a China', 'Ambos / explorando'],
         categories: ['Electrónica y componentes', 'Maquinaria industrial', 'Textiles y confección', 'Bienes de consumo', 'Otro'],
         errors: {
           company: 'Ingrese el nombre de su empresa.',
@@ -1383,7 +1407,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       fail: `No se pudo enviar el formulario. Intente de nuevo o escríbanos por WhatsApp ${SITE.phoneIndia}.`,
       network: 'Error de red — verifique su conexión e intente de nuevo.',
     },
-    hud: { tagline: 'Estudios · Turismo · Comercio — Un corredor', scroll: 'Desplazar', loaderWords: ['Elige', 'Solicita', 'Inscríbete'] },
   },
   de: {
     nav: [
@@ -1397,10 +1420,8 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     ],
     navAria: 'Hauptnavigation',
     mobileNavAria: 'Mobile Navigation',
-    themeAria: 'Dunkelmodus umschalten',
     menuOpenAria: 'Menü öffnen',
     menuCloseAria: 'Menü schließen',
-    headerCta: 'Fit-Check',
     headerWordmarkAria: 'RouteToAbroad — Startseite',
     mobileCtaStart: 'Fit-Check starten',
     mobileCtaWhatsApp: 'Berater per WhatsApp schreiben',
@@ -1408,7 +1429,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     statsAria: 'Erfolgsbilanz',
     footer: {
       eyebrow: 'Zwei Büros · ein verantwortliches Team',
-      desc: 'Ihr strategisches Tor zwischen Indien und Ostasien — Bildung, Tourismus und Handel von Menschen, die auf beiden Seiten leben.',
+      desc: 'Ihr Weg aus aller Welt nach China — Bildung, Reisen und Beschaffung aus einer verantwortlichen Hand.',
       groups: [
         {
           heading: 'Leistungen',
@@ -1455,7 +1476,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       allRights: 'Alle Rechte vorbehalten.',
       openNote: 'Öffnungszeiten',
       hoursValue: `Mo–Sa, ${HOURS_RANGE} IST`,
-      loc: 'Neu-Delhi',
+      loc: 'Chongqing',
     },
     cta: {
       title: 'Bereit für den nächsten Schritt?',
@@ -1536,7 +1557,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       placeholder: 'Fragen zu Studiengängen, Visa, Reisen…',
       sendAria: 'Senden',
       greeting:
-        'Hallo! Ich beantworte Fragen zum Studium in China, zu Reisen nach Ostasien oder zum Sourcing bei chinesischen Herstellern. Woran arbeiten Sie gerade?',
+        'Hallo! Ich beantworte Fragen zum Studium in China, zu Reisen nach China oder zum Sourcing bei chinesischen Herstellern. Woran arbeiten Sie gerade?',
       suggestions: [
         { label: 'MBBS in China', prompt: 'Kann ich als indischer Student in China MBBS studieren?' },
         { label: 'Kosten einer China-Reise', prompt: 'Was kostet eine zweiwöchige China-Reise normalerweise?' },
@@ -1630,7 +1651,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
         phName: 'Ihr Name',
         phDates: 'z. B. Mitte Oktober, 9 Tage',
         phNotes: 'Reisende, Ernährungswünsche, Highlights…',
-        destinations: ['China', 'Japan', 'China + Japan', 'Anderswo / maßgeschneidert'],
+        destinations: ['China', 'Hongkong', 'China + Hongkong', 'Anderswo / maßgeschneidert'],
         tripTypes: ['Kulturell / privat', 'Gruppe / Bildungsreise', 'Geschäftsdelegation'],
         errors: {
           name: 'Bitte geben Sie Ihren Namen ein.',
@@ -1647,7 +1668,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
         phCompany: 'Ihr Unternehmen',
         phName: 'Name',
         phNotes: 'z. B. LED-Treiber, ~5.000 Stück/Monat, Ziel-FOB…',
-        directions: ['Import von China nach Indien', 'Export von Indien nach China', 'Beides / in Erkundung'],
+        directions: ['Import aus China', 'Export nach China', 'Beides / in Erkundung'],
         categories: ['Elektronik & Komponenten', 'Industriemaschinen', 'Textilien & Bekleidung', 'Konsumgüter', 'Sonstige'],
         errors: {
           company: 'Bitte geben Sie Ihren Firmennamen ein.',
@@ -1666,7 +1687,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       fail: `Beim Senden des Formulars ist ein Fehler aufgetreten. Versuchen Sie es erneut oder schreiben Sie uns per WhatsApp ${SITE.phoneIndia}.`,
       network: 'Netzwerkfehler — bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut.',
     },
-    hud: { tagline: 'Studium · Tourismus · Handel — Ein Korridor', scroll: 'Scrollen', loaderWords: ['Wählen', 'Bewerben', 'Einschreiben'] },
   },
   ja: {
     nav: [
@@ -1680,10 +1700,8 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     ],
     navAria: 'メインナビゲーション',
     mobileNavAria: 'モバイルナビゲーション',
-    themeAria: 'ダークモードを切り替え',
     menuOpenAria: 'メニューを開く',
     menuCloseAria: 'メニューを閉じる',
-    headerCta: '適合チェック',
     headerWordmarkAria: 'RouteToAbroad — ホーム',
     mobileCtaStart: '適合チェックを始める',
     mobileCtaWhatsApp: 'WhatsAppでアドバイザーに相談',
@@ -1691,7 +1709,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     statsAria: '実績',
     footer: {
       eyebrow: '2つのオフィス · 1つの責任あるチーム',
-      desc: 'インドと東アジアをつなぐ戦略的なゲートウェイ——教育・観光・貿易を、両側に住むチームが担当します。',
+      desc: '世界から中国へのルート——留学・旅行・調達を、責任ある一つのチームが担当します。',
       groups: [
         {
           heading: 'サービス',
@@ -1738,7 +1756,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       allRights: '全著作権所有。',
       openNote: '受付時間',
       hoursValue: `月～土 ${HOURS_RANGE}（IST）`,
-      loc: 'ニューデリー',
+      loc: '重慶',
     },
     cta: {
       title: '次の一歩を踏み出す準備はできましたか？',
@@ -1819,7 +1837,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       placeholder: 'プログラム、ビザ、旅行について質問…',
       sendAria: '送信',
       greeting:
-        'こんにちは！中国留学、東アジア旅行、中国工場からの調達についてお答えします。現在、何にお取り組みですか？',
+        'こんにちは！中国留学、中国旅行、中国工場からの調達についてお答えします。現在、何にお取り組みですか？',
       suggestions: [
         { label: '中国でMBBS', prompt: 'インド人学生として中国でMBBSを学べますか？' },
         { label: '中国ツアーの費用', prompt: '2週間の中国ツアーは通常いくらくらいですか？' },
@@ -1913,7 +1931,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
         phName: 'お名前',
         phDates: '例：10月中旬、9日間',
         phNotes: '同行者、食事の制限、外せない見どころ…',
-        destinations: ['中国', '日本', '中国＋日本', 'その他／オーダーメイド'],
+        destinations: ['中国', '香港', '中国＋香港', 'その他／オーダーメイド'],
         tripTypes: ['文化／プライベート', 'グループ／教育', '視察・ビジネスミッション'],
         errors: {
           name: 'お名前を入力してください。',
@@ -1930,7 +1948,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
         phCompany: '会社名',
         phName: '氏名',
         phNotes: '例：LEDドライバー、月約5,000個、目標FOB…',
-        directions: ['中国からインドへ輸入', 'インドから中国へ輸出', '両方／検討中'],
+        directions: ['中国から輸入', '中国へ輸出', '両方／検討中'],
         categories: ['電子部品・電子機器', '産業機械', '繊維・アパレル', '消費財', 'その他'],
         errors: {
           company: '会社名を入力してください。',
@@ -1949,7 +1967,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       fail: `フォームの送信に失敗しました。もう一度お試しいただくか、WhatsApp ${SITE.phoneIndia} までご連絡ください。`,
       network: 'ネットワークエラー——接続を確認してもう一度お試しください。',
     },
-    hud: { tagline: '教育 · 観光 · 貿易——ひとつの回廊', scroll: 'スクロール', loaderWords: ['選ぶ', '出願', '入学'] },
   },
   pt: {
     nav: [
@@ -1963,10 +1980,8 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     ],
     navAria: 'Navegação principal',
     mobileNavAria: 'Navegação móvel',
-    themeAria: 'Alternar modo escuro',
     menuOpenAria: 'Abrir menu',
     menuCloseAria: 'Fechar menu',
-    headerCta: 'Teste de compatibilidade',
     headerWordmarkAria: 'RouteToAbroad — início',
     mobileCtaStart: 'Começar o teste',
     mobileCtaWhatsApp: 'Falar com um consultor no WhatsApp',
@@ -1974,7 +1989,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     statsAria: 'Histórico',
     footer: {
       eyebrow: 'Dois escritórios · uma equipe responsável',
-      desc: 'Seu portal estratégico entre a Índia e o Leste da Ásia — educação, turismo e comércio conduzidos por pessoas que vivem dos dois lados.',
+      desc: 'A sua rota de qualquer lugar do mundo para a China — educação, viagens e sourcing por uma equipa responsável.',
       groups: [
         {
           heading: 'Serviços',
@@ -2021,7 +2036,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       allRights: 'Todos os direitos reservados.',
       openNote: 'Horário',
       hoursValue: `Seg–Sáb, ${HOURS_RANGE} (IST)`,
-      loc: 'Nova Délhi',
+      loc: 'Chongqing',
     },
     cta: {
       title: 'Pronto para dar o próximo passo?',
@@ -2102,7 +2117,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       placeholder: 'Pergunte sobre programas, vistos, viagens…',
       sendAria: 'Enviar',
       greeting:
-        'Olá! Posso responder perguntas sobre estudar na China, viajar para o Leste da Ásia ou comprar de fábricas chinesas. No que você está trabalhando?',
+        'Olá! Posso responder perguntas sobre estudar na China, viajar para a China ou comprar de fábricas chinesas. No que você está trabalhando?',
       suggestions: [
         { label: 'MBBS na China', prompt: 'Posso estudar MBBS na China como estudante indiano?' },
         { label: 'Custo de um tour pela China', prompt: 'Quanto custa normalmente um tour de duas semanas pela China?' },
@@ -2196,7 +2211,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
         phName: 'Seu nome',
         phDates: 'ex.: meados de outubro, 9 dias',
         phNotes: 'Viajantes, restrições alimentares, imperdíveis…',
-        destinations: ['China', 'Japão', 'China + Japão', 'Outro destino / sob medida'],
+        destinations: ['China', 'Hong Kong', 'China + Hong Kong', 'Outro destino / sob medida'],
         tripTypes: ['Cultural / privado', 'Grupo / educativo', 'Delegação de negócios'],
         errors: {
           name: 'Informe seu nome.',
@@ -2213,7 +2228,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
         phCompany: 'Sua empresa',
         phName: 'Nome',
         phNotes: 'ex.: drivers LED, ~5.000 unidades/mês, FOB alvo…',
-        directions: ['Importar da China para a Índia', 'Exportar da Índia para a China', 'Ambos / explorando'],
+        directions: ['Importar da China', 'Exportar para a China', 'Ambos / explorando'],
         categories: ['Eletrônicos e componentes', 'Máquinas industriais', 'Têxteis e vestuário', 'Bens de consumo', 'Outros'],
         errors: {
           company: 'Informe o nome da sua empresa.',
@@ -2232,7 +2247,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       fail: `Não foi possível enviar o formulário. Tente novamente ou fale conosco pelo WhatsApp ${SITE.phoneIndia}.`,
       network: 'Erro de rede — verifique sua conexão e tente novamente.',
     },
-    hud: { tagline: 'Educação · Turismo · Comércio — Um corredor', scroll: 'Rolar', loaderWords: ['Escolher', 'Candidatar', 'Matricular'] },
   },
   hi: {
     nav: [
@@ -2246,10 +2260,8 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     ],
     navAria: 'मुख्य नेविगेशन',
     mobileNavAria: 'मोबाइल नेविगेशन',
-    themeAria: 'डार्क मोड बदलें',
     menuOpenAria: 'मेन्यू खोलें',
     menuCloseAria: 'मेन्यू बंद करें',
-    headerCta: 'फ़िट चेक',
     headerWordmarkAria: 'RouteToAbroad — होम',
     mobileCtaStart: 'फ़िट चेक शुरू करें',
     mobileCtaWhatsApp: 'WhatsApp पर सलाहकार से बात करें',
@@ -2257,7 +2269,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
     statsAria: 'ट्रैक रिकॉर्ड',
     footer: {
       eyebrow: 'दो दफ़्तर · एक ज़िम्मेदार टीम',
-      desc: 'भारत और पूर्वी एशिया के बीच आपका रणनीतिक द्वार — शिक्षा, पर्यटन और व्यापार, दोनों पक्षों पर रहने वाले लोगों द्वारा संचालित।',
+      desc: 'दुनिया के किसी भी कोने से चीन तक आपका रास्ता — शिक्षा, यात्रा और सोर्सिंग, एक ज़िम्मेदार टीम द्वारा।',
       groups: [
         {
           heading: 'सेवाएँ',
@@ -2304,7 +2316,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       allRights: 'सर्वाधिकार सुरक्षित।',
       openNote: 'कार्य समय',
     hoursValue: `सोम–शनि, ${HOURS_RANGE} IST`,
-      loc: 'नई दिल्ली',
+      loc: 'चोंगछिंग',
     },
     cta: {
       title: 'अपना अगला कदम उठाने के लिए तैयार हैं?',
@@ -2385,7 +2397,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       placeholder: 'प्रोग्राम, वीज़ा, यात्रा के बारे में पूछें…',
       sendAria: 'भेजें',
       greeting:
-        'नमस्ते! मैं चीन में पढ़ाई, पूर्वी एशिया की यात्रा, या चीनी फ़ैक्ट्रियों से सोर्सिंग के बारे में सवालों के जवाब दे सकता हूँ। आप किस पर काम कर रहे हैं?',
+        'नमस्ते! मैं चीन में पढ़ाई, चीन की यात्रा, या चीनी फ़ैक्ट्रियों से सोर्सिंग के बारे में सवालों के जवाब दे सकता हूँ। आप किस पर काम कर रहे हैं?',
       suggestions: [
         { label: 'चीन में MBBS', prompt: 'क्या मैं भारतीय छात्र के रूप में चीन में MBBS कर सकता हूँ?' },
         { label: 'चीन टूर की लागत', prompt: 'दो हफ़्ते का चीन टूर आम तौर पर कितना खर्च होता है?' },
@@ -2479,7 +2491,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
         phName: 'आपका नाम',
         phDates: 'जैसे अक्टूबर का मध्य, 9 दिन',
         phNotes: 'यात्री, आहार संबंधी ज़रूरतें, ज़रूर देखने लायक जगहें…',
-        destinations: ['चीन', 'जापान', 'चीन + जापान', 'कहीं और / कस्टम'],
+        destinations: ['चीन', 'हांगकांग', 'चीन + हांगकांग', 'कहीं और / कस्टम'],
         tripTypes: ['सांस्कृतिक / निजी', 'समूह / शैक्षिक', 'व्यापार प्रतिनिधिमंडल'],
         errors: {
           name: 'कृपया अपना नाम दर्ज करें।',
@@ -2496,7 +2508,7 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
         phCompany: 'आपकी कंपनी',
         phName: 'नाम',
         phNotes: 'जैसे LED ड्राइवर, ~5,000 यूनिट/माह, लक्ष्य FOB…',
-        directions: ['चीन से भारत को आयात', 'भारत से चीन को निर्यात', 'दोनों / अन्वेषण में'],
+        directions: ['चीन से आयात', 'चीन को निर्यात', 'दोनों / अन्वेषण में'],
         categories: ['इलेक्ट्रॉनिक्स और कंपोनेंट्स', 'औद्योगिक मशीनरी', 'टेक्सटाइल और परिधान', 'उपभोक्ता वस्तुएँ', 'अन्य'],
         errors: {
           company: 'कृपया अपनी कंपनी का नाम दर्ज करें।',
@@ -2515,7 +2527,6 @@ export const UI: Record<Exclude<Locale, typeof DEFAULT_LOCALE>, UiStrings> = {
       fail: `फ़ॉर्म भेजने में समस्या हुई। कृपया फिर से कोशिश करें, या हमें WhatsApp ${SITE.phoneIndia} पर मैसेज करें।`,
       network: 'नेटवर्क त्रुटि — कृपया अपना कनेक्शन जाँचें और फिर से कोशिश करें।',
     },
-    hud: { tagline: 'शिक्षा · पर्यटन · व्यापार — एक गलियारा', scroll: 'स्क्रॉल करें', loaderWords: ['चुनें', 'आवेदन', 'नामांकन'] },
   },
 };
 
@@ -2563,10 +2574,8 @@ export const UI_EN: UiStrings = {
   ],
   navAria: 'Primary',
   mobileNavAria: 'Mobile',
-  themeAria: 'Toggle dark mode',
   menuOpenAria: 'Open menu',
   menuCloseAria: 'Close menu',
-  headerCta: 'Fit check',
   headerWordmarkAria: 'RouteToAbroad — home',
   mobileCtaStart: 'Start the fit check',
   mobileCtaWhatsApp: 'WhatsApp an advisor',
@@ -2574,7 +2583,7 @@ export const UI_EN: UiStrings = {
   statsAria: 'Track record',
   footer: {
     eyebrow: 'Two offices · one accountable team',
-    desc: 'Your strategic gateway between India and East Asia — education, tourism, and trade handled by people who live on both sides.',
+    desc: 'Your route from anywhere in the world to China — education, travel, and sourcing handled by one accountable team.',
     groups: [
       {
         heading: 'Services',
@@ -2621,7 +2630,7 @@ export const UI_EN: UiStrings = {
     allRights: 'All rights reserved.',
     openNote: 'Open',
     hoursValue: SITE.hours,
-    loc: 'New Delhi',
+    loc: 'Chongqing',
   },
   cta: {
     title: 'Ready to make your move?',
@@ -2702,7 +2711,7 @@ export const UI_EN: UiStrings = {
     placeholder: 'Ask about programmes, visas, trips…',
     sendAria: 'Send',
     greeting:
-      'Hi! I can answer questions about studying in China, trips to East Asia, or sourcing from Chinese factories. What are you working on?',
+      'Hi! I can answer questions about studying in China, trips to China, or sourcing from Chinese factories. What are you working on?',
     suggestions: [
       { label: 'MBBS in China', prompt: 'Can I study MBBS in China as an Indian student?' },
       { label: 'China tour costs', prompt: 'What does a two-week China tour usually cost?' },
@@ -2796,7 +2805,7 @@ export const UI_EN: UiStrings = {
       phName: 'Your name',
       phDates: 'e.g. mid-October, 9 days',
       phNotes: 'Travellers, dietary needs, must-sees…',
-      destinations: ['China', 'Japan', 'China + Japan', 'Somewhere else / custom'],
+      destinations: ['China', 'Hong Kong', 'China + Hong Kong', 'Somewhere else / custom'],
       tripTypes: ['Cultural / private', 'Group / educational', 'Business delegation'],
       errors: {
         name: 'Please enter your name.',
@@ -2813,7 +2822,7 @@ export const UI_EN: UiStrings = {
       phCompany: 'Your company',
       phName: 'Name',
       phNotes: 'e.g. LED drivers, ~5,000 units/month, target FOB…',
-      directions: ['Import from China to India', 'Export from India to China', 'Both / exploring'],
+      directions: ['Import from China', 'Export to China', 'Both / exploring'],
       categories: ['Electronics & components', 'Industrial machinery', 'Textiles & apparel', 'Consumer goods', 'Other'],
       errors: {
         company: 'Please enter your company name.',
@@ -2832,7 +2841,6 @@ export const UI_EN: UiStrings = {
     fail: `Something went wrong sending the form. Please try again, or WhatsApp ${SITE.phoneIndia}.`,
     network: 'Network error — please check your connection and try again.',
   },
-  hud: { tagline: 'Education · Tourism · Trade — One corridor', scroll: 'Scroll', loaderWords: ['Choose', 'Apply', 'Enroll'] },
 };
 
 /**
@@ -2841,8 +2849,173 @@ export const UI_EN: UiStrings = {
  * renders `undefined`.
  */
 export function uiFor(locale: Locale): UiStrings {
-  if (locale === DEFAULT_LOCALE) return UI_EN;
-  // UI is keyed by Exclude<Locale, 'en'>; every non-default locale has an
-  // entry, so an out-of-range code falls back to the English copy.
-  return (UI as Record<string, UiStrings>)[locale] ?? UI_EN;
+  const base =
+    locale === DEFAULT_LOCALE
+      ? UI_EN
+      : // UI is keyed by Exclude<Locale, 'en'>; every non-default locale has an
+        // entry, so an out-of-range code falls back to the English copy.
+        (UI as Record<string, UiStrings>)[locale] ?? UI_EN;
+  // Header / footer / chrome are owned by one table each so a route or label
+  // change is a single edit rather than nine. They override the legacy literals.
+  return {
+    ...base,
+    nav: NAV_LABELS[locale].map((label) => ({ label })),
+    footer: {
+      ...base.footer,
+      groups: [
+        {
+          heading: EXPLORE_HEADING[locale],
+          links: EXPLORE_HREFS.map((href, i) => ({ href, label: EXPLORE_LABELS[locale][i] })),
+        },
+      ],
+    },
+    chrome: CHROME[locale],
+  };
 }
+
+/** Header primary nav, in NAV_LINKS order (src/lib/site.ts). */
+const NAV_LABELS: Record<Locale, string[]> = {
+  en: ['Study in China', 'China Travel', 'China Sourcing', 'Tools', 'About', 'Contact'],
+  zh: ['来华留学', '中国旅行', '中国采购', '工具', '关于我们', '联系我们'],
+  fr: ['Étudier en Chine', 'Voyager en Chine', 'Sourcing en Chine', 'Outils', 'À propos', 'Contact'],
+  ar: ['الدراسة في الصين', 'السفر إلى الصين', 'التوريد من الصين', 'الأدوات', 'من نحن', 'تواصل معنا'],
+  es: ['Estudiar en China', 'Viajar a China', 'Importar de China', 'Herramientas', 'Quiénes somos', 'Contacto'],
+  de: ['Studium in China', 'China-Reisen', 'Beschaffung in China', 'Planungshilfen', 'Über uns', 'Kontakt'],
+  ja: ['中国留学', '中国旅行', '中国調達', 'ツール', '会社情報', 'お問い合わせ'],
+  pt: ['Estudar na China', 'Viagens à China', 'Sourcing na China', 'Ferramentas', 'Sobre', 'Contato'],
+  hi: ['चीन में पढ़ाई', 'चीन यात्रा', 'चीन सोर्सिंग', 'टूल्स', 'हमारे बारे में', 'संपर्क'],
+};
+
+/** Footer Explore column, in the new site's order. */
+const EXPLORE_HREFS = [
+  '/study-in-china',
+  '/china-travel',
+  '/china-sourcing',
+  '/universities',
+  '/cities',
+  '/guides',
+  '/compare',
+  '/glossary',
+  '/tools',
+  '/about',
+  '/contact',
+  '/for-agents',
+  '/faq',
+] as const;
+
+const EXPLORE_HEADING: Record<Locale, string> = {
+  en: 'Explore',
+  zh: '站点导航',
+  fr: 'À découvrir',
+  ar: 'استكشف الموقع',
+  es: 'Explorar el sitio',
+  de: 'Themen entdecken',
+  ja: '見る',
+  pt: 'Explorar',
+  hi: 'देखें',
+};
+
+const EXPLORE_LABELS: Record<Locale, string[]> = {
+  en: ['Study in China', 'China Travel', 'China Sourcing', 'Universities', 'Cities', 'Guides', 'Compare', 'Glossary', 'Tools', 'About', 'Contact', 'For agents', 'FAQ'],
+  zh: ['来华留学', '中国旅行', '中国采购', '高校', '城市', '指南', '对比', '术语表', '工具', '关于我们', '联系我们', '机构合作', '常见问题'],
+  fr: ['Étudier en Chine', 'Voyager en Chine', 'Sourcing en Chine', 'Universités', 'Villes', 'Guides pratiques', 'Comparatifs', 'Glossaire', 'Outils', 'À propos', 'Contact', 'Pour les agents', 'Questions fréquentes'],
+  ar: ['الدراسة في الصين', 'السفر إلى الصين', 'التوريد من الصين', 'الجامعات', 'المدن', 'الأدلة', 'المقارنات', 'المصطلحات', 'الأدوات', 'من نحن', 'تواصل معنا', 'للوكلاء', 'الأسئلة الشائعة'],
+  es: ['Estudiar en China', 'Viajar a China', 'Importar de China', 'Universidades', 'Ciudades', 'Guías', 'Comparativas', 'Glosario', 'Herramientas', 'Quiénes somos', 'Contacto', 'Para agentes', 'Preguntas frecuentes'],
+  de: ['Studium in China', 'China-Reisen', 'Beschaffung in China', 'Hochschulen', 'Städte', 'Ratgeber', 'Vergleiche', 'Glossar', 'Planungshilfen', 'Über uns', 'Kontakt', 'Für Vermittler', 'Häufige Fragen'],
+  ja: ['中国留学', '中国旅行', '中国調達', '大学', '都市', 'ガイド', '比較', '用語集', 'ツール', '会社情報', 'お問い合わせ', '代理店の方へ', 'よくある質問'],
+  pt: ['Estudar na China', 'Viagens à China', 'Sourcing na China', 'Universidades', 'Cidades', 'Guias', 'Comparar', 'Glossário', 'Ferramentas', 'Sobre', 'Contato', 'Para agentes', 'Dúvidas'],
+  hi: ['चीन में पढ़ाई', 'चीन यात्रा', 'चीन सोर्सिंग', 'विश्वविद्यालय', 'शहर', 'गाइड', 'तुलना', 'शब्दावली', 'टूल्स', 'हमारे बारे में', 'संपर्क', 'एजेंटों के लिए', 'प्रश्न'],
+};
+
+const CHROME: Record<Locale, ChromeStrings> = {
+  en: {
+    more: 'More', main: 'Main', talk: 'Talk to a person', language: 'Language',
+    plan: 'Plan my route', menu: 'Menu', close: 'Close',
+    footerContact: 'Contact', footerOffices: 'Offices', footerExplore: 'Explore',
+    footerRegistered: 'Registered office', footerChina: 'China office',
+    footerCopy: 'Copy email', footerCopied: 'Copied',
+    footerTagline: 'Your route to China.', footerPillars: 'Education · Travel · Trade',
+    barWa: 'WhatsApp', barCall: 'Call',
+    previewNote: 'Other languages are coming soon. You are seeing English.',
+  },
+  zh: {
+    more: '更多', main: '主导航', talk: '联系真人', language: '语言',
+    plan: '开始规划', menu: '菜单', close: '关闭',
+    footerContact: '联系方式', footerOffices: '办公地点', footerExplore: '站点导航',
+    footerRegistered: '注册办公室', footerChina: '中国办公室',
+    footerCopy: '复制邮箱', footerCopied: '已复制',
+    footerTagline: '您的中国之路。', footerPillars: '教育 · 旅行 · 贸易',
+    barWa: 'WhatsApp', barCall: '致电',
+    previewNote: '所选语言暂不可用，当前显示英文。',
+  },
+  fr: {
+    more: 'Plus', main: 'Principal', talk: 'Parler à une personne', language: 'Langue',
+    plan: 'Préparer mon projet', menu: 'Menu', close: 'Fermer',
+    footerContact: 'Nous joindre', footerOffices: 'Nos bureaux', footerExplore: 'À découvrir',
+    footerRegistered: 'Siège social', footerChina: 'Bureau en Chine',
+    footerCopy: 'Copier l’e-mail', footerCopied: 'Copié',
+    footerTagline: 'Votre route vers la Chine.', footerPillars: 'Éducation · Voyage · Commerce',
+    barWa: 'WhatsApp', barCall: 'Appeler',
+    previewNote: 'Cette page n’est pas encore disponible dans la langue choisie. Elle s’affiche en anglais.',
+  },
+  ar: {
+    more: 'المزيد', main: 'الرئيسية', talk: 'تحدث إلى شخص', language: 'اللغة',
+    plan: 'خطّط لمسارك', menu: 'القائمة', close: 'إغلاق',
+    footerContact: 'التواصل', footerOffices: 'المكاتب', footerExplore: 'استكشف الموقع',
+    footerRegistered: 'المكتب المسجل', footerChina: 'مكتب الصين',
+    footerCopy: 'نسخ البريد الإلكتروني', footerCopied: 'تم النسخ',
+    footerTagline: 'طريقك إلى الصين.', footerPillars: 'التعليم · السفر · التجارة',
+    barWa: 'WhatsApp', barCall: 'اتصل بنا',
+    previewNote: 'اختر اللغة التي تناسبك.',
+  },
+  es: {
+    more: 'Más', main: 'Principal', talk: 'Hablar con una persona', language: 'Idioma',
+    plan: 'Crear mi plan', menu: 'Menú', close: 'Cerrar',
+    footerContact: 'Contacto', footerOffices: 'Oficinas', footerExplore: 'Explorar el sitio',
+    footerRegistered: 'Oficina registrada', footerChina: 'Oficina en China',
+    footerCopy: 'Copiar correo', footerCopied: 'Copiado',
+    footerTagline: 'Su ruta a China.', footerPillars: 'Educación · Viajes · Comercio',
+    barWa: 'WhatsApp', barCall: 'Llamar',
+    previewNote: 'Pronto habrá más idiomas. Por ahora, esta página se muestra en inglés.',
+  },
+  de: {
+    more: 'Mehr', main: 'Hauptmenü', talk: 'Mit einem Menschen sprechen', language: 'Sprache',
+    plan: 'Jetzt planen', menu: 'Menü', close: 'Schließen',
+    footerContact: 'Kontakt', footerOffices: 'Standorte', footerExplore: 'Themen entdecken',
+    footerRegistered: 'Eingetragener Sitz', footerChina: 'China-Büro',
+    footerCopy: 'E-Mail kopieren', footerCopied: 'Kopiert',
+    footerTagline: 'Ihr Weg nach China.', footerPillars: 'Bildung · Reisen · Handel',
+    barWa: 'WhatsApp', barCall: 'Anrufen',
+    previewNote: 'Für einige Inhalte ist nur die englische Fassung verfügbar.',
+  },
+  ja: {
+    more: 'その他', main: 'メイン', talk: '担当者と話す', language: '言語',
+    plan: 'ルートを計画', menu: 'メニュー', close: '閉じる',
+    footerContact: '連絡先', footerOffices: 'オフィス', footerExplore: '見る',
+    footerRegistered: '登記上の本店', footerChina: '中国オフィス',
+    footerCopy: 'メールをコピー', footerCopied: 'コピーしました',
+    footerTagline: '中国へのルート。', footerPillars: '教育 · 旅行 · 貿易',
+    barWa: 'WhatsApp', barCall: '電話',
+    previewNote: '他の言語は順次公開しています。',
+  },
+  pt: {
+    more: 'Mais', main: 'Principal', talk: 'Falar com uma pessoa', language: 'Idioma',
+    plan: 'Planejar minha rota', menu: 'Menu', close: 'Fechar',
+    footerContact: 'Contato', footerOffices: 'Escritórios', footerExplore: 'Explorar',
+    footerRegistered: 'Escritório registrado', footerChina: 'Escritório na China',
+    footerCopy: 'Copiar e-mail', footerCopied: 'Copiado',
+    footerTagline: 'A sua rota para a China.', footerPillars: 'Educação · Viagens · Comércio',
+    barWa: 'WhatsApp', barCall: 'Ligar',
+    previewNote: 'Escolha o idioma em que quer ler o site.',
+  },
+  hi: {
+    more: 'और', main: 'मुख्य', talk: 'किसी व्यक्ति से बात करें', language: 'भाषा',
+    plan: 'मेरा रास्ता प्लान करें', menu: 'मेनू', close: 'बंद करें',
+    footerContact: 'संपर्क', footerOffices: 'ऑफ़िस', footerExplore: 'देखें',
+    footerRegistered: 'पंजीकृत कार्यालय', footerChina: 'चीन कार्यालय',
+    footerCopy: 'ईमेल कॉपी करें', footerCopied: 'कॉपी हो गया',
+    footerTagline: 'चीन तक आपका रास्ता।', footerPillars: 'शिक्षा · यात्रा · व्यापार',
+    barWa: 'WhatsApp', barCall: 'कॉल',
+    previewNote: 'बाकी भाषाएँ जल्द आ रही हैं। अभी आप अंग्रेज़ी देख रहे हैं।',
+  },
+};

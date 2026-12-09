@@ -1,18 +1,17 @@
 ---
 /**
- * FAQ hub page — shared by all five locales (route shells under src/pages/
- * and src/pages/<locale>/ pass `locale`). All copy comes from the per-locale
+ * FAQ hub page — shared by all nine locales (route shells under src/pages/
+ * and src/pages/<locale>/ pass `locale`). Copy comes from the per-locale
  * dictionary in src/i18n/pages/faq.ts; the Q&A sets come from
- * src/data/faqs.ts (Record<Locale, Faq[]>) and feed both the accordions and
- * the FAQPage JSON-LD. Internal links localize through translatePath.
+ * src/data/faqs.ts and feed both the accordions and the FAQPage JSON-LD.
+ * Layout follows the new site: sticky chip nav + TOC aside and four groups.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../PageHero.astro';
 import FaqAccordion from '../FaqAccordion.astro';
-import CtaBand from '../CtaBand.astro';
 import { EDUCATION_FAQS, TOURISM_FAQS, TRADE_FAQS, GENERAL_FAQS } from '../../data/faqs';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { faqSchema } from '../../lib/schema';
+import { uiFor } from '../../i18n/ui';
 import { FAQ } from '../../i18n/pages/faq';
 
 interface Props {
@@ -20,8 +19,17 @@ interface Props {
 }
 const { locale = DEFAULT_LOCALE } = Astro.props;
 const t = FAQ[locale];
+const ui = uiFor(locale);
 
-const all = [...GENERAL_FAQS[locale], ...EDUCATION_FAQS[locale], ...TOURISM_FAQS[locale], ...TRADE_FAQS[locale]];
+const groups = [
+  { id: 'study', label: t.groups.education.eyebrow, heading: t.groups.education.heading, faqs: EDUCATION_FAQS[locale], link: translatePath('/study-in-china/faq', locale), linkLabel: t.groups.education.link },
+  { id: 'travel', label: t.groups.tourism.eyebrow, heading: t.groups.tourism.heading, faqs: TOURISM_FAQS[locale], link: translatePath('/china-travel/faq', locale), linkLabel: t.groups.tourism.link },
+  { id: 'sourcing', label: t.groups.trade.eyebrow, heading: t.groups.trade.heading, faqs: TRADE_FAQS[locale], link: translatePath('/china-sourcing/faq', locale), linkLabel: t.groups.trade.link },
+  { id: 'company', label: t.groups.general.heading, heading: t.groups.general.heading, faqs: GENERAL_FAQS[locale] },
+];
+
+const all = groups.flatMap((g) => g.faqs);
+const cta = ui.cta.perPage.faqHub;
 ---
 
 <BaseLayout
@@ -32,68 +40,300 @@ const all = [...GENERAL_FAQS[locale], ...EDUCATION_FAQS[locale], ...TOURISM_FAQS
   crumbs={[{ name: t.crumb, url: translatePath('/faq', locale) }]}
   jsonLd={[faqSchema(all)]}
 >
-  <PageHero
-    eyebrow={t.hero.eyebrow}
-    title={t.hero.title}
-    lede={t.hero.lede}
-    crumbs={[{ name: t.crumb, url: translatePath('/faq', locale) }]}
-  />
-
-  <section class="section">
-    <div class="container-faq">
-      <section aria-labelledby="general-h">
-        <h2 id="general-h" class="faq-h">{t.groups.general.heading}</h2>
-        <FaqAccordion faqs={GENERAL_FAQS[locale]} />
-      </section>
-
-      <section aria-labelledby="edu-h" class="faq-group">
-        <p class="eyebrow">{t.groups.education.eyebrow}</p>
-        <h2 id="edu-h" class="faq-h">{t.groups.education.heading}</h2>
-        <FaqAccordion faqs={EDUCATION_FAQS[locale]} />
-        <a href={translatePath('/education/faq', locale)} class="arrow-link faq-link">{t.groups.education.link}</a>
-      </section>
-
-      <section aria-labelledby="tour-h" class="faq-group">
-        <p class="eyebrow">{t.groups.tourism.eyebrow}</p>
-        <h2 id="tour-h" class="faq-h">{t.groups.tourism.heading}</h2>
-        <FaqAccordion faqs={TOURISM_FAQS[locale]} />
-        <a href={translatePath('/tourism/faq', locale)} class="arrow-link faq-link">{t.groups.tourism.link}</a>
-      </section>
-
-      <section aria-labelledby="trade-h" class="faq-group">
-        <p class="eyebrow">{t.groups.trade.eyebrow}</p>
-        <h2 id="trade-h" class="faq-h">{t.groups.trade.heading}</h2>
-        <FaqAccordion faqs={TRADE_FAQS[locale]} />
-        <a href={translatePath('/trade/faq', locale)} class="arrow-link faq-link">{t.groups.trade.link}</a>
-      </section>
+  <section class="section hero">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label={ui.breadcrumbsAria}>
+        <a href={translatePath('/', locale)}>{ui.breadcrumbsHome}</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{t.crumb}</span>
+      </nav>
+      <h1 class="h-display">{t.hero.title}</h1>
+      <p class="lead hero-lede">{t.hero.lede}</p>
     </div>
   </section>
 
-  <CtaBand locale={locale} ctaKey="faqHub" />
+  <section class="section body">
+    <div class="wrap grid">
+      <aside class="aside">
+        <div class="sticky">
+          <details class="card toc-mobile">
+            <summary>
+              {t.toc.title}
+              <span class="plus" aria-hidden="true">+</span>
+            </summary>
+            <ul>
+              {groups.map((g) => <li><a href={`#${g.id}`}>{g.label}</a></li>)}
+            </ul>
+          </details>
+
+          <ul class="chips" aria-label={t.toc.aria}>
+            {groups.map((g) => (
+              <li><a href={`#${g.id}`}>{g.label}</a></li>
+            ))}
+          </ul>
+
+          <nav class="card toc" aria-label={t.toc.aria}>
+            <p class="toc-title">{t.toc.title}</p>
+            <ul>
+              {groups.map((g) => <li><a href={`#${g.id}`}>{g.heading}</a></li>)}
+            </ul>
+          </nav>
+        </div>
+      </aside>
+
+      <div class="main">
+        {groups.map((g) => (
+          <section id={g.id} class="group" aria-labelledby={`${g.id}-h`}>
+            <p class="kicker">{g.label}</p>
+            <h2 id={`${g.id}-h`}>{g.heading}</h2>
+            <div class="group-faqs">
+              <FaqAccordion faqs={g.faqs} />
+            </div>
+            {g.link && (
+              <a href={g.link} class="link group-link">{g.linkLabel}</a>
+            )}
+          </section>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="pb-cta">
+    <div class="wrap">
+      <div class="sky-cta">
+        <h2>{cta.title}</h2>
+        <p>{cta.text}</p>
+        <a href={translatePath('/contact', locale)} class="btn btn-primary">
+          {ui.cta.talkToAdvisor} <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
 </BaseLayout>
 
 <style>
-  .container-faq {
-    width: min(var(--container-text), 100% - var(--gutter) * 2);
-    margin-inline: auto;
+  .hero {
+    border-bottom: 1px solid var(--color-line);
   }
 
-  .faq-h {
-    font-size: var(--step-3);
-    margin-bottom: 1rem;
+  .hero-lede {
+    margin-top: 1.25rem;
+    max-width: 56ch;
   }
 
-  .faq-group {
-    margin-top: 3.5rem;
+  .body {
+    padding-block: 2rem 4rem;
   }
 
-  .faq-group .faq-h {
+  .grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+
+  .sticky {
+    display: grid;
+    gap: 1.25rem;
+  }
+
+  .chips {
+    display: flex;
+    gap: 0.625rem;
+    overflow-x: auto;
+    margin: 0;
+    padding: 0 0 0.25rem;
+    list-style: none;
+    scrollbar-width: none;
+  }
+
+  .chips::-webkit-scrollbar {
+    display: none;
+  }
+
+  .chips a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: 1rem;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--color-sky) 65%, transparent);
+    color: var(--color-ink);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .chips a:hover {
+    background: var(--color-sky);
+  }
+
+  .toc {
+    padding: 1.25rem;
+  }
+
+  .toc-title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-ink-3);
+  }
+
+  .toc ul {
+    margin: 0.75rem 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 0.25rem;
+    font-size: 0.9375rem;
+  }
+
+  .toc a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--color-ink-2);
+    text-decoration: none;
+  }
+
+  .toc a:hover {
+    color: var(--color-blue);
+  }
+
+  .toc-mobile {
+    padding: 0.5rem 1rem;
+  }
+
+  .toc-mobile summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    min-height: 44px;
+    cursor: pointer;
+    list-style: none;
+    font-size: 0.9375rem;
+    font-weight: 600;
+  }
+
+  .toc-mobile summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .toc-mobile .plus {
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 999px;
+    background: var(--color-paper-2);
+    color: var(--color-blue);
+  }
+
+  .toc-mobile ul {
+    margin: 0;
+    padding: 0 0 0.75rem;
+    list-style: none;
+    display: grid;
+    gap: 0.25rem;
+    font-size: 0.9375rem;
+  }
+
+  .toc-mobile a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--color-ink-2);
+    text-decoration: none;
+  }
+
+  .main {
+    display: grid;
+    gap: 2.5rem;
+  }
+
+  .group {
+    scroll-margin-top: 6rem;
+    border-top: 1px solid var(--color-line);
+    padding-top: 2rem;
+  }
+
+  .group h2 {
     margin-top: 0.5rem;
+    font-size: clamp(1.7rem, 3vw, 2.25rem);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
   }
 
-  .faq-link {
-    display: inline-block;
-    margin-top: 1.2rem;
-    font-size: 0.9rem;
+  .group-faqs {
+    margin-top: 1.5rem;
+    border-top: 1px solid var(--color-ink);
+  }
+
+  .group-link {
+    display: inline-flex;
+    margin-top: 1.25rem;
+    font-size: 0.9375rem;
+  }
+
+  .pb-cta {
+    padding-bottom: 4rem;
+  }
+
+  .sky-cta {
+    border-radius: 28px;
+    background: var(--color-sky);
+    padding: 2.5rem;
+  }
+
+  .sky-cta h2 {
+    font-size: clamp(1.8rem, 3vw, 2rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+
+  .sky-cta p {
+    margin-top: 0.75rem;
+    max-width: 52ch;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--color-ink-2);
+  }
+
+  .sky-cta .btn {
+    margin-top: 1.75rem;
+  }
+
+  @media (min-width: 768px) {
+    .toc-mobile {
+      display: none;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .toc,
+    .chips {
+      display: none;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .grid {
+      grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+      gap: 2.5rem;
+    }
+
+    .sticky {
+      position: sticky;
+      top: 7rem;
+    }
+
+    .chips {
+      flex-wrap: wrap;
+      overflow: visible;
+    }
+
+    .body {
+      padding-block: 3rem 5rem;
+    }
   }
 </style>

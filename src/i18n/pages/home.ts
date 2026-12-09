@@ -1,1104 +1,1269 @@
 /**
- * Homepage copy — every user-visible string on the shared HomePage component,
- * keyed by locale. English is the source of truth; zh/fr/ar/es are
- * machine-assisted translations that follow the terminology already
- * established in src/i18n/ui.ts and still need native-speaker review.
+ * Homepage copy for the rebuilt home page (route-planner hero, proof stats,
+ * the three desks, the five-stop journey, trust/registration, FAQ and CTA).
  *
- * `npm run check` enforces key parity: every locale must implement the full
- * HomeStrings interface, so a key added to `en` breaks the build until all
- * four translations carry it too.
+ * English is the source of truth. zh/fr/ar/es/de/ja/pt/hi are machine-assisted
+ * translations that follow the terminology in src/i18n/ui.ts and still need
+ * native-speaker review (the repo's known i18n gap). `npm run check` enforces
+ * key parity: every locale must implement the full HomeStrings interface.
  */
 import type { Locale } from '../../lib/i18n';
 
-export interface IlluminatedLine {
-  text: string;
-  gloss: string;
+/** One route-planner wizard, shared by the home page. */
+export interface PlannerStrings {
+  label: string;
+  /** Accessible name of the progress bar. */
+  progressLabel: string;
+  /** "Step {n} of {total}" */
+  stepOf: string;
+  back: string;
+  change: string;
+  originQ: string;
+  originGuess: string;
+  originConfirm: string;
+  originTap: string;
+  originSearch: string;
+  originPlaceholder: string;
+  originNoMatch: string;
+  originResults: string;
+  purposeQ: string;
+  purposeStudy: string;
+  purposeStudySub: string;
+  purposeTravel: string;
+  purposeTravelSub: string;
+  purposeTrade: string;
+  purposeTradeSub: string;
+  programmeQ: string;
+  intakeQ: string;
+  intakeNext: string;
+  unsure: string;
+  tripTypeQ: string;
+  monthQ: string;
+  sizeQ: string;
+  sizes: [string, string, string, string];
+  productQ: string;
+  destQ: string;
+  destSame: string;
+  destOther: string;
+  qtyQ: string;
+  qtyLabels: [string, string, string, string];
+  fromLabel: string;
+  interestLabel: string;
+  programmeLabel: string;
+  intakeLabel: string;
+  tripLabel: string;
+  monthLabel: string;
+  peopleLabel: string;
+  productLabel: string;
+  destLabel: string;
+  qtyLabel: string;
+  /** Appended to each answer chip, e.g. ", change". */
+  changeSuffix: string;
+  resultKicker: string;
+  /** "{programme}, from {origin}" */
+  studyTitle: string;
+  /** "{trip} to China, from {origin}" */
+  travelTitle: string;
+  /** "{product} from China to {dest}" */
+  tradeTitle: string;
+  ourStudents: string;
+  honestStudy: string;
+  honestTravel: string;
+  honestTrade: string;
+  waCta: string;
+  waReady: string;
+  waHint: string;
+  call: string;
+  email: string;
+  reply: string;
 }
 
 export interface HomeStrings {
-  /** <title> and meta description (must stay unique per locale — validator). */
   meta: { title: string; description: string };
-  /** Act labels in the pinned journey strip (numerals are rendered separately). */
+  hero: { h1: string; sub: string };
+  stats: { title: string; note: string; labels: [string, string, string, string, string] };
+  desks: {
+    title: string;
+    lede: string;
+    eduLabel: string;
+    eduTag: string;
+    eduTitle: string;
+    eduBody: string;
+    travelLabel: string;
+    travelTitle: string;
+    travelBody: string;
+    tradeLabel: string;
+    tradeTitle: string;
+    tradeBody: string;
+    whatsapp: string;
+    studyCta: string;
+  };
   journey: {
-    aria: string;
-    eyebrow: string;
-    titleLine1: string;
-    titleLine2: string;
-    /** Visually-hidden completion of the title (screen readers only). */
-    titleHidden: string;
-    sub: string;
-    globeAria: string;
-    originLabel: string;
-    originPlaceholder: string;
-    originHint: string;
-    campusKicker: string;
-    campusEcho: string;
-    campusImgAlt: string;
-    campusLede: string;
-    campusCtaPrimary: string;
-    campusCtaSecondary: string;
-    campusNote: string;
-    stops: [string, string, string];
+    title: string;
+    note: string;
+    steps: { title: string; body: string }[];
   };
-  illum: {
-    eyebrow: string;
-    lines: IlluminatedLine[];
-  };
-  pillars: {
-    eyebrow: string;
-    index: string;
-    /** Title text — the component wraps it in the id-carrying span itself. */
+  trust: {
     title: string;
     lede: string;
-    explore: string;
-    /** Pillar names (Education / Tourism / Trade). */
-    names: [string, string, string];
-    items: {
-      lead: string;
-      text: string;
-      stat: string;
-      alt: string;
-    }[];
+    rules: { title: string; body: string }[];
+    leadership: string;
+    quote: string;
+    registered: string;
+    registeredBody: string;
+    usLabel: string;
+    cnLabel: string;
+    legalName: string;
+    jurisdiction: string;
+    office: string;
+    offices: string;
+    verifyNote: string;
   };
-  stats: { labels: [string, string, string, string] };
-  tools: {
-    eyebrow: string;
-    index: string;
-    title: string;
-    lede: string;
-    action: string;
-    items: { label: string; desc: string }[];
-  };
-  insights: {
-    eyebrow: string;
-    index: string;
-    title: string;
-    lede: string;
-    action: string;
-    /** "{n} min read" — {n} is replaced with the post's readTime. */
-    readTime: string;
-  };
-  faq: {
-    eyebrow: string;
-    index: string;
-    title: string;
-    lede: string;
-    /** Split around the two inline links (hrefs stay in the component). */
-    notePre: string;
-    noteLink1: string;
-    noteMid: string;
-    noteLink2: string;
-    notePost: string;
-  };
+  faq: { title: string };
+  cta: { title: string; lede: string; plan: string; whatsapp: string };
+  planner: PlannerStrings;
 }
 
-export const HOME: Record<Locale, HomeStrings> = {
-  en: {
-    meta: {
-      title: 'RouteToAbroad — Study in China, Travel East Asia, Trade Across Borders',
-      description:
-        'We place students in Chinese universities, design journeys through East Asia, and run India–China trade operations. Offices in New Delhi and Guangzhou. Start with a free fit check.',
-    },
-    journey: {
-      aria: 'From anywhere to campus',
-      eyebrow: 'Education · Tourism · Trade',
-      titleLine1: 'From',
-      titleLine2: 'anywhere',
-      titleHidden: ' to campus.',
-      sub: 'Study, travel and trade between India and East Asia — run by people who live on both sides of the corridor.',
-      globeAria: 'Dotted globe highlighting RouteToAbroad’s offices in Delhi and Guangzhou',
-      originLabel: 'where do you live?',
-      originPlaceholder: 'Delhi · Kochi · Guwahati',
-      originHint: 'Press Enter to fly the route →',
-      campusKicker: '03 / Arrival',
-      campusEcho: 'to campus.',
-      campusImgAlt: 'Fine ink-line drawing of a university campus with trees and walkways',
-      campusLede:
-        'Admissions, visas, journeys and freight between India and East Asia — run by people who live on both sides.',
-      campusCtaPrimary: 'Check if you fit',
-      campusCtaSecondary: 'Explore programmes',
-      campusNote: 'No commitment · a human replies within one working day.',
-      stops: ['Origin', 'In transit', 'Campus'],
-    },
-    illum: {
-      eyebrow: 'This is what we do',
-      lines: [
-        {
-          text: 'Match you to a programme.',
-          gloss:
-            'University placement, CSC scholarships, MBBS and engineering tracks, visas and arrival — run end to end.',
-        },
-        {
-          text: 'Design the journey.',
-          gloss:
-            'Private and group travel through China and Japan — curated itineraries, bilingual guides, a 24/7 desk while you travel.',
-        },
-        {
-          text: 'Move the goods.',
-          gloss:
-            'Sourcing, factory audits, customs and freight between India and China — on a success fee tied to shipped value.',
-        },
-      ],
-    },
-    pillars: {
-      eyebrow: 'What we do',
-      index: '01 / 04',
-      title: 'Three ways across one corridor.',
-      lede: 'Three capabilities, one corridor, run by people who live on both sides of it. Pick the door — they all open.',
-      explore: 'Explore',
-      names: ['Education', 'Tourism', 'Trade'],
-      items: [
-        {
-          lead: 'Subsidised global education',
-          text: 'University placement, CSC and university scholarships, MBBS and engineering tracks, visas and arrival — run end to end from application to campus registration.',
-          stat: '500+ students placed',
-          alt: 'Students collaborating in a bright modern Chinese university laboratory',
-        },
-        {
-          lead: 'Bespoke heritage journeys',
-          text: 'Private and group travel through China and Japan — curated itineraries, bilingual guides, visa concierge, and a 24/7 desk while you travel.',
-          stat: 'China · Japan · custom groups',
-          alt: 'A traveller looking over the Great Wall of China at golden hour',
-        },
-        {
-          lead: 'Cross-border trade, handled',
-          text: 'Sourcing, factory audits, AQL quality gates, customs and freight between India and China — on a success fee tied to shipped value.',
-          stat: '200+ vetted suppliers',
-          alt: 'Container cranes working at the Guangzhou port at dawn',
-        },
-      ],
-    },
-    stats: {
-      labels: ['Students placed', 'Years in the corridor', 'Visa success rate', 'Countries served'],
-    },
-    tools: {
-      eyebrow: 'Free tools',
-      index: '02 / 04',
-      title: 'Start with facts, not brochures.',
-      lede: 'Five quick tools that give you real numbers before you ever talk to us. No email required.',
-      action: 'All tools',
-      items: [
-        { label: 'Fit check', desc: 'Four questions. A straight yes, maybe, or not this intake.' },
-        { label: 'Scholarship check', desc: 'Where your profile actually sits for CSC and university awards.' },
-        { label: 'Cost calculator', desc: 'Tuition plus living costs by city, programme and lifestyle.' },
-        { label: 'Document checklist', desc: 'Your personalised list, printable, nothing missing.' },
-        { label: 'Timeline planner', desc: 'Your intake date, worked backwards into a month-by-month plan.' },
-      ],
-    },
-    insights: {
-      eyebrow: 'Latest insights',
-      index: '03 / 04',
-      title: 'From the desk.',
-      lede: 'Field notes on studying, travelling and trading across the corridor.',
-      action: 'All articles',
-      readTime: '{n} min read',
-    },
-    faq: {
-      eyebrow: 'Common questions',
-      index: '04 / 04',
-      title: 'The honest answers.',
-      lede: 'The ones we hear most, kept short. The rest live in the FAQ.',
-      notePre: 'Still unsure? ',
-      noteLink1: 'Read every question',
-      noteMid: ' or ',
-      noteLink2: 'ask a human',
-      notePost: ' — a real advisor replies.',
-    },
+const en: HomeStrings = {
+  meta: {
+    title: 'RouteToAbroad: Study, Travel, and Trade in China',
+    description:
+      'Study in China, travel in China or source products from China with one accountable team. Plan your route in under a minute and talk to an advisor on WhatsApp.',
   },
-
-  zh: {
-    meta: {
-      title: 'RouteToAbroad — 中国留学·东亚旅游·跨境贸易',
-      description:
-        '我们为学生申请中国高校、规划东亚行程，并运营印度—中国贸易业务。办事处位于新德里和广州。从免费适配检查开始。',
-    },
-    journey: {
-      aria: '从任何地方到校园',
-      eyebrow: '教育 · 旅游 · 贸易',
-      titleLine1: '从',
-      titleLine2: '任何地方',
-      titleHidden: '到校园。',
-      sub: '连接印度与东亚的留学、旅游与贸易服务——由常驻走廊两侧的团队负责执行。',
-      globeAria: '点阵地球，标注 RouteToAbroad 位于德里和广州的办事处',
-      originLabel: '你住在哪座城市？',
-      originPlaceholder: '德里 · 科钦 · 古瓦哈提',
-      originHint: '按回车键，启程飞往目的地 →',
-      campusKicker: '03 / 抵达',
-      campusEcho: '到校园。',
-      campusImgAlt: '大学校园的精细墨线插画，有树木和步道',
-      campusLede: '印度与东亚之间的录取、签证、行程与货运——由常驻两侧的团队负责执行。',
-      campusCtaPrimary: '检查你是否适配',
-      campusCtaSecondary: '了解课程项目',
-      campusNote: '无需承诺 · 真人顾问在一个工作日内回复。',
-      stops: ['起点', '途中', '校园'],
-    },
-    illum: {
-      eyebrow: '这就是我们做的',
-      lines: [
-        {
-          text: '为你匹配课程。',
-          gloss: '大学申请、CSC 奖学金、MBBS 与工科方向、签证与落地——全流程负责到底。',
-        },
-        {
-          text: '设计整段旅程。',
-          gloss: '中国与日本的私人及团体旅行——精心策划的行程、双语导游，旅途中有 24/7 服务台。',
-        },
-        {
-          text: '把货运出去。',
-          gloss: '印度与中国之间的采购、验厂、清关与货运——按实际发货金额收取成功佣金。',
-        },
-      ],
-    },
-    pillars: {
-      eyebrow: '我们的服务',
-      index: '01 / 04',
-      title: '一条走廊，三种走法。',
-      lede: '三项能力，一条走廊，由常驻两侧的团队执行。选一扇门——每一扇都开。',
-      explore: '了解',
-      names: ['教育', '旅游', '贸易'],
-      items: [
-        {
-          lead: '有补贴的全球教育',
-          text: '大学申请、CSC 及校级奖学金、MBBS 与工科方向、签证与落地——从递交申请到校园注册全程负责。',
-          stat: '500+ 名学生成功入学',
-          alt: '学生们在明亮的中国大学实验室里协作',
-        },
-        {
-          lead: '定制文化遗产之旅',
-          text: '中国与日本的私人及团体旅行——精选行程、双语导游、签证代办，旅途中另有 24/7 服务台。',
-          stat: '中国 · 日本 · 定制团体',
-          alt: '黄昏时分，一位旅行者眺望中国长城',
-        },
-        {
-          lead: '跨境贸易，全程代办',
-          text: '印度与中国之间的采购、验厂、AQL 质检、清关与货运——按实际发货金额收取成功佣金。',
-          stat: '200+ 家认证供应商',
-          alt: '黎明时分的广州港口，集装箱吊机正在作业',
-        },
-      ],
-    },
-    stats: {
-      labels: ['成功入学', '深耕走廊年数', '签证成功率', '服务国家'],
-    },
-    tools: {
-      eyebrow: '免费工具',
-      index: '02 / 04',
-      title: '用事实开局，而不是宣传册。',
-      lede: '五个快速工具，在和我们交谈之前先拿到真实数字。无需邮箱。',
-      action: '全部工具',
-      items: [
-        { label: '适配检查', desc: '四个问题。给出直接的“是”“也许”或“本轮不适合”。' },
-        { label: '奖学金评估', desc: '你的条件在 CSC 和校级奖学金中实际处于什么位置。' },
-        { label: '费用计算器', desc: '按城市、专业和生活方式估算学费与生活成本。' },
-        { label: '文件清单', desc: '你的个性化清单，可打印，一项不缺。' },
-        { label: '时间线规划', desc: '从你的入学日期倒推，生成逐月计划。' },
-      ],
-    },
-    insights: {
-      eyebrow: '最新洞察',
-      index: '03 / 04',
-      title: '来自案头。',
-      lede: '关于沿走廊留学、旅行与贸易的一线笔记。',
-      action: '全部文章',
-      readTime: '阅读约 {n} 分钟',
-    },
-    faq: {
-      eyebrow: '常见问题',
-      index: '04 / 04',
-      title: '坦诚的回答。',
-      lede: '最多人问的几个，短作答。其余都在 FAQ 页。',
-      notePre: '还有疑问？',
-      noteLink1: '阅读全部问题',
-      noteMid: '，或',
-      noteLink2: '咨询真人顾问',
-      notePost: '——真实顾问会回复你。',
-    },
+  hero: {
+    h1: 'Your route to China.',
+    sub: 'Study, travel or source products. Four quick taps show your route, then send it to an advisor.',
   },
-
-  fr: {
-    meta: {
-      title: 'RouteToAbroad — Étudier en Chine, voyager en Asie de l’Est, trader sans frontières',
-      description:
-        'Nous plaçons des étudiants dans les universités chinoises, concevons des voyages en Asie de l’Est et opérons du commerce Inde–Chine. Bureaux à New Delhi et Canton. Commencez par un test de compatibilité gratuit.',
-    },
-    journey: {
-      aria: 'De n’importe où au campus',
-      eyebrow: 'Études · Tourisme · Commerce',
-      titleLine1: 'De',
-      titleLine2: 'n’importe où',
-      titleHidden: ' au campus.',
-      sub: 'Études, voyages et commerce entre l’Inde et l’Asie de l’Est — menés par une équipe qui vit des deux côtés du corridor.',
-      globeAria: 'Globe en pointillés soulignant les bureaux de RouteToAbroad à Delhi et Canton',
-      originLabel: 'où habitez-vous ?',
-      originPlaceholder: 'Delhi · Kochi · Guwahati',
-      originHint: 'Appuyez sur Entrée pour tracer la route →',
-      campusKicker: '03 / Arrivée',
-      campusEcho: 'au campus.',
-      campusImgAlt: 'Dessin au trait fin d’un campus universitaire avec arbres et allées',
-      campusLede:
-        'Admissions, visas, voyages et fret entre l’Inde et l’Asie de l’Est — menés par une équipe qui vit des deux côtés.',
-      campusCtaPrimary: 'Tester votre profil',
-      campusCtaSecondary: 'Explorer les programmes',
-      campusNote: 'Sans engagement · un conseiller répond sous un jour ouvré.',
-      stops: ['Départ', 'En route', 'Campus'],
-    },
-    illum: {
-      eyebrow: 'Voici ce que nous faisons',
-      lines: [
-        {
-          text: 'Vous orienter vers un programme.',
-          gloss:
-            'Placement universitaire, bourses CSC, parcours MBBS et ingénierie, visas et arrivée — pris en charge de bout en bout.',
-        },
-        {
-          text: 'Concevoir le voyage.',
-          gloss:
-            'Voyages privés et en groupe en Chine et au Japon — itinéraires sur mesure, guides bilingues, assistance 24/7 pendant le voyage.',
-        },
-        {
-          text: 'Faire circuler les marchandises.',
-          gloss:
-            'Sourcing, audits d’usine, douanes et fret entre l’Inde et la Chine — à la commission au succès indexée sur la valeur expédiée.',
-        },
-      ],
-    },
-    pillars: {
-      eyebrow: 'Nos services',
-      index: '01 / 04',
-      title: 'Trois voies, un seul corridor.',
-      lede: 'Trois expertises, un corridor, portées par une équipe qui en vit des deux côtés. Choisissez la porte — elles s’ouvrent toutes.',
-      explore: 'Explorer',
-      names: ['Études', 'Tourisme', 'Commerce'],
-      items: [
-        {
-          lead: 'Une éducation mondiale subventionnée',
-          text: 'Placement universitaire, bourses CSC et universitaires, parcours MBBS et ingénierie, visas et arrivée — de la candidature à l’inscription sur le campus.',
-          stat: '500+ étudiants placés',
-          alt: 'Étudiants collaborant dans un laboratoire universitaire chinois moderne et lumineux',
-        },
-        {
-          lead: 'Voyages patrimoniaux sur mesure',
-          text: 'Voyages privés et en groupe en Chine et au Japon — itinéraires choisis, guides bilingues, conciergerie de visas et assistance 24/7 pendant le voyage.',
-          stat: 'Chine · Japon · groupes sur mesure',
-          alt: 'Une voyageuse contemplant la Grande Muraille de Chine à l’heure dorée',
-        },
-        {
-          lead: 'Le commerce transfrontalier, géré',
-          text: 'Sourcing, audits d’usine, contrôles qualité AQL, douanes et fret entre l’Inde et la Chine — à la commission au succès indexée sur la valeur expédiée.',
-          stat: '200+ fournisseurs vérifiés',
-          alt: 'Portiques conteneurs travaillant au port de Canton à l’aube',
-        },
-      ],
-    },
-    stats: {
-      labels: ['Étudiants placés', 'Années sur le corridor', 'Taux de réussite des visas', 'Pays desservis'],
-    },
-    tools: {
-      eyebrow: 'Outils gratuits',
-      index: '02 / 04',
-      title: 'Commencez par des faits, pas des brochures.',
-      lede: 'Cinq outils rapides qui vous donnent de vrais chiffres avant même de nous parler. Sans e-mail.',
-      action: 'Tous les outils',
-      items: [
-        { label: 'Test de compatibilité', desc: 'Quatre questions. Un oui franc, un peut-être, ou pas pour cette rentrée.' },
-        { label: 'Test de bourse', desc: 'Où se situe réellement votre profil pour les bourses CSC et universitaires.' },
-        { label: 'Calculateur de coûts', desc: 'Frais de scolarité et coût de la vie par ville, programme et mode de vie.' },
-        { label: 'Liste de documents', desc: 'Votre liste personnalisée, imprimable, sans rien de manquant.' },
-        { label: 'Planificateur', desc: 'Votre date de rentrée, retravaillée à rebours en un plan mois par mois.' },
-      ],
-    },
-    insights: {
-      eyebrow: 'Dernières analyses',
-      index: '03 / 04',
-      title: 'Depuis le bureau.',
-      lede: 'Notes de terrain sur les études, les voyages et le commerce à travers le corridor.',
-      action: 'Tous les articles',
-      readTime: '{n} min de lecture',
-    },
-    faq: {
-      eyebrow: 'Questions fréquentes',
-      index: '04 / 04',
-      title: 'Les réponses honnêtes.',
-      lede: 'Celles qu’on nous pose le plus, gardées courtes. Le reste vit dans la FAQ.',
-      notePre: 'Toujours indécis ? ',
-      noteLink1: 'lisez toutes les questions',
-      noteMid: ' ou ',
-      noteLink2: 'parlez à un conseiller',
-      notePost: ' — un vrai conseiller vous répond.',
-    },
+  stats: {
+    title: 'Ten years and more, in numbers.',
+    note: "Figures are RouteToAbroad's own records.",
+    labels: [
+      'years of experience connecting the world with China',
+      'partner universities across China',
+      'students placed at universities abroad',
+      'student visa success rate',
+      'vetted suppliers in our trade network',
+    ],
   },
-
-  ar: {
-    meta: {
-      title: 'RouteToAbroad — ادرس في الصين، وسّع إلى شرق آسيا، وتاجر عبر الحدود',
-      description:
-        'نساعد الطلاب على الالتحاق بالجامعات الصينية، ونصمم رحلات إلى شرق آسيا، وندير عمليات التجارة بين الهند والصين. مكاتب في نيودلهي وقوانغتشو. ابدأ بفحص التوافق المجاني.',
-    },
-    journey: {
-      aria: 'من أي مكان إلى الحرم الجامعي',
-      eyebrow: 'تعليم · سياحة · تجارة',
-      titleLine1: 'من',
-      titleLine2: 'أي مكان',
-      titleHidden: ' إلى الحرم الجامعي.',
-      sub: 'دراسة وسفر وتجارة بين الهند وشرق آسيا — يديرها فريق يعيش على الجانبين من الممر.',
-      globeAria: 'كرة أرضية منقّطة تُبرز مكاتب RouteToAbroad في دلهي وقوانغتشو',
-      originLabel: 'أين تسكن؟',
-      originPlaceholder: 'دلهي · كوتشي · غواهاتي',
-      originHint: 'اضغط Enter لتحديد المسار →',
-      campusKicker: '03 / الوصول',
-      campusEcho: 'إلى الحرم الجامعي.',
-      campusImgAlt: 'رسم حبري دقيق لحرم جامعي بأشجار وممرات',
-      campusLede: 'القبول والتأشيرات والرحلات والشحن بين الهند وشرق آسيا — يديرها فريق يعيش على الجانبين.',
-      campusCtaPrimary: 'تحقق من توافقك',
-      campusCtaSecondary: 'استكشف البرامج',
-      campusNote: 'بلا التزام · يرد مستشار حقيقي خلال يوم عمل واحد.',
-      stops: ['الانطلاق', 'في الطريق', 'الحرم الجامعي'],
-    },
-    illum: {
-      eyebrow: 'هذا ما نقوم به',
-      lines: [
-        {
-          text: 'نُوصلك بالبرنامج المناسب.',
-          gloss: 'القبول الجامعي، منح CSC، مسارات MBBS والهندسة، التأشيرات والوصول — إدارة كاملة من البداية للنهاية.',
-        },
-        {
-          text: 'نصمم الرحلة.',
-          gloss: 'سفر خاص وجماعي عبر الصين واليابان — برامج مختارة بعناية، مرشدون ثنائيو اللغة، ومكتب دعم على مدار الساعة.',
-        },
-        {
-          text: 'ننقل البضائع.',
-          gloss: 'التوريد وتدقيق المصانع والجمارك والشحن بين الهند والصين — مقابل عمولة نجاح مرتبطة بقيمة المشحون.',
-        },
-      ],
-    },
-    pillars: {
-      eyebrow: 'خدماتنا',
-      index: '01 / 04',
-      title: 'ثلاثة طرق عبر ممر واحد.',
-      lede: 'ثلاث قدرات، ممر واحد، يديرها فريق يعيش على جانبيه. اختر الباب — كلها تُفتح.',
-      explore: 'استكشف',
-      names: ['تعليم', 'سياحة', 'تجارة'],
-      items: [
-        {
-          lead: 'تعليم عالمي مدعوم',
-          text: 'القبول الجامعي، منح CSC والجامعات، مسارات MBBS والهندسة، التأشيرات والوصول — من التقديم حتى التسجيل في الحرم.',
-          stat: 'أكثر من 500 طالب التحقوا بجامعاتهم',
-          alt: 'طلاب يتعاونون في مختبر جامعي صيني حديث ومضيء',
-        },
-        {
-          lead: 'رحلات تراثية مصممة خصيصًا',
-          text: 'سفر خاص وجماعي عبر الصين واليابان — برامج مختارة، مرشدون ثنائيو اللغة، خدمة تأشيرات، ومكتب دعم على مدار الساعة طوال رحلتك.',
-          stat: 'الصين · اليابان · مجموعات مخصصة',
-          alt: 'مسافر يطل على سور الصين العظيم في الساعة الذهبية',
-        },
-        {
-          lead: 'تجارة عابرة للحدود، نتكفل بها',
-          text: 'التوريد وتدقيق المصانع وبوابات جودة AQL والجمارك والشحن بين الهند والصين — مقابل عمولة نجاح مرتبطة بقيمة المشحون.',
-          stat: 'أكثر من 200 مورد مدقق',
-          alt: 'رافعات حاويات تعمل في ميناء قوانغتشو عند الفجر',
-        },
-      ],
-    },
-    stats: {
-      labels: ['طلاب التحقوا بجامعات', 'سنوات في الممر', 'معدل نجاح التأشيرات', 'دول نخدمها'],
-    },
-    tools: {
-      eyebrow: 'أدوات مجانية',
-      index: '02 / 04',
-      title: 'ابدأ بالحقائق، لا بالكراسات الدعائية.',
-      lede: 'خمس أدوات سريعة تمنحك أرقامًا حقيقية قبل أن تتحدث إلينا أبدًا. بلا بريد إلكتروني.',
-      action: 'كل الأدوات',
-      items: [
-        { label: 'فحص التوافق', desc: 'أربعة أسئلة. نعم صريح، أو ربما، أو ليست هذه الدفعة.' },
-        { label: 'فحص المنح', desc: 'أين يقف ملفك فعلًا بين منح CSC والجامعات.' },
-        { label: 'حاسبة التكاليف', desc: 'الرسوم الدراسية وتكاليف المعيشة حسب المدينة والبرنامج ونمط الحياة.' },
-        { label: 'قائمة المستندات', desc: 'قائمتك الشخصية، قابلة للطباعة، بلا أي نقص.' },
-        { label: 'مخطط الجدول الزمني', desc: 'تاريخ دفعتك، محسوب رجوعًا إلى خطة شهر بشهر.' },
-      ],
-    },
-    insights: {
-      eyebrow: 'أحدث المقالات',
-      index: '03 / 04',
-      title: 'من المكتب.',
-      lede: 'ملاحظات ميدانية عن الدراسة والسفر والتجارة عبر الممر.',
-      action: 'كل المقالات',
-      readTime: '{n} دقيقة قراءة',
-    },
-    faq: {
-      eyebrow: 'الأسئلة الشائعة',
-      index: '04 / 04',
-      title: 'الإجابات الصادقة.',
-      lede: 'الأكثر تكرارًا، باختصار. والباقي في صفحة الأسئلة.',
-      notePre: 'ما زلت مترددًا؟ ',
-      noteLink1: 'اقرأ كل الأسئلة',
-      noteMid: ' أو ',
-      noteLink2: 'اسأل مستشارًا',
-      notePost: ' — مستشار حقيقي يرد عليك.',
-    },
+  desks: {
+    title: 'Three desks, one team.',
+    lede: 'RouteToAbroad is a US-registered consultancy connecting students, travellers and businesses from around the world with China.',
+    eduLabel: 'Education desk',
+    eduTag: 'Our lead desk',
+    eduTitle: 'Subsidised global education',
+    eduBody:
+      'University placement, CSC and university scholarships, MBBS and engineering tracks, visas and arrival — run end to end from application to campus registration.',
+    travelLabel: 'Travel desk',
+    travelTitle: 'Bespoke heritage journeys',
+    travelBody:
+      'Private and group travel across China — curated itineraries, bilingual guides, visa concierge, and a 24/7 desk while you travel.',
+    tradeLabel: 'Trade desk',
+    tradeTitle: 'Cross-border trade, handled',
+    tradeBody:
+      'Sourcing, factory audits, AQL quality gates, customs and freight from China to your market — on a success fee tied to shipped value.',
+    whatsapp: 'WhatsApp this desk',
+    studyCta: 'Study in China',
   },
-
-  es: {
-    meta: {
-      title: 'RouteToAbroad — Estudia en China, viaja por Asia Oriental, comercia sin fronteras',
-      description:
-        'Colocamos estudiantes en universidades chinas, diseñamos viajes por Asia Oriental y operamos comercio India–China. Oficinas en Nueva Delhi y Cantón. Empieza con un fit check gratuito.',
-    },
-    journey: {
-      aria: 'Desde cualquier lugar al campus',
-      eyebrow: 'Educación · Turismo · Comercio',
-      titleLine1: 'Desde',
-      titleLine2: 'cualquier lugar',
-      titleHidden: ' al campus.',
-      sub: 'Estudio, viajes y comercio entre India y Asia Oriental — dirigidos por personas que viven a ambos lados del corredor.',
-      globeAria: 'Globo punteado que destaca las oficinas de RouteToAbroad en Delhi y Cantón',
-      originLabel: '¿dónde vives?',
-      originPlaceholder: 'Delhi · Kochi · Guwahati',
-      originHint: 'Pulsa Enter para volar la ruta →',
-      campusKicker: '03 / Llegada',
-      campusEcho: 'al campus.',
-      campusImgAlt: 'Dibujo a tinta fina de un campus universitario con árboles y paseos',
-      campusLede:
-        'Admisiones, visados, viajes y carga entre India y Asia Oriental — dirigidos por personas que viven a ambos lados.',
-      campusCtaPrimary: 'Comprueba si encajas',
-      campusCtaSecondary: 'Explora programas',
-      campusNote: 'Sin compromiso · una persona real responde en un día laborable.',
-      stops: ['Origen', 'En tránsito', 'Campus'],
-    },
-    illum: {
-      eyebrow: 'Esto es lo que hacemos',
-      lines: [
-        {
-          text: 'Te emparejamos con un programa.',
-          gloss:
-            'Admisiones universitarias, becas CSC, carreras de MBBS e ingeniería, visados y llegada — gestionado de principio a fin.',
-        },
-        {
-          text: 'Diseñamos el viaje.',
-          gloss:
-            'Viajes privados y en grupo por China y Japón — itinerarios curados, guías bilingües y asistencia 24/7 mientras viajas.',
-        },
-        {
-          text: 'Movemos la mercancía.',
-          gloss:
-            'Abastecimiento, auditorías de fábrica, aduanas y carga entre India y China — con una comisión de éxito ligada al valor enviado.',
-        },
-      ],
-    },
-    pillars: {
-      eyebrow: 'Lo que hacemos',
-      index: '01 / 04',
-      title: 'Tres caminos por un solo corredor.',
-      lede: 'Tres capacidades, un corredor, dirigidas por personas que viven a ambos lados. Elige la puerta — todas se abren.',
-      explore: 'Explorar',
-      names: ['Educación', 'Turismo', 'Comercio'],
-      items: [
-        {
-          lead: 'Educación global subvencionada',
-          text: 'Admisiones universitarias, becas CSC y universitarias, carreras de MBBS e ingeniería, visados y llegada — de la solicitud a la matrícula en el campus.',
-          stat: '500+ estudiantes colocados',
-          alt: 'Estudiantes colaborando en un moderno y luminoso laboratorio universitario chino',
-        },
-        {
-          lead: 'Viajes patrimoniales a medida',
-          text: 'Viajes privados y en grupo por China y Japón — itinerarios curados, guías bilingües, gestión de visados y asistencia 24/7 mientras viajas.',
-          stat: 'China · Japón · grupos a medida',
-          alt: 'Una viajera contemplando la Gran Muralla China a la hora dorada',
-        },
-        {
-          lead: 'Comercio transfronterizo, resuelto',
-          text: 'Abastecimiento, auditorías de fábrica, controles de calidad AQL, aduanas y carga entre India y China — con una comisión de éxito ligada al valor enviado.',
-          stat: '200+ proveedores verificados',
-          alt: 'Grúas portacontenedores trabajando en el puerto de Cantón al amanecer',
-        },
-      ],
-    },
-    stats: {
-      labels: ['Estudiantes colocados', 'Años en el corredor', 'Tasa de éxito de visados', 'Países atendidos'],
-    },
-    tools: {
-      eyebrow: 'Herramientas gratuitas',
-      index: '02 / 04',
-      title: 'Empieza con datos, no con folletos.',
-      lede: 'Cinco herramientas rápidas que te dan números reales antes de hablar con nosotros. Sin correo electrónico.',
-      action: 'Todas las herramientas',
-      items: [
-        { label: 'Fit check', desc: 'Cuatro preguntas. Un sí directo, un quizás, o no para este ingreso.' },
-        { label: 'Chequeo de becas', desc: 'Dónde está realmente tu perfil para las becas CSC y universitarias.' },
-        { label: 'Calculadora de costes', desc: 'Matrícula más coste de vida por ciudad, programa y estilo de vida.' },
-        { label: 'Lista de documentos', desc: 'Tu lista personalizada, imprimible, sin nada que falte.' },
-        { label: 'Planificador temporal', desc: 'Tu fecha de ingreso, calculada al revés en un plan mes a mes.' },
-      ],
-    },
-    insights: {
-      eyebrow: 'Últimas publicaciones',
-      index: '03 / 04',
-      title: 'Desde el escritorio.',
-      lede: 'Notas de campo sobre estudiar, viajar y comerciar por el corredor.',
-      action: 'Todos los artículos',
-      readTime: '{n} min de lectura',
-    },
-    faq: {
-      eyebrow: 'Preguntas frecuentes',
-      index: '04 / 04',
-      title: 'Las respuestas honestas.',
-      lede: 'Las que más oímos, en corto. El resto vive en la FAQ.',
-      notePre: '¿Sigues con dudas? ',
-      noteLink1: 'lee todas las preguntas',
-      noteMid: ' o ',
-      noteLink2: 'pregunta a una persona',
-      notePost: ' — un asesor real responde.',
-    },
+  journey: {
+    title: 'Five stops, one team the whole way.',
+    note: 'And after arrival: a named contact who answers when a student or parent calls.',
+    steps: [
+      { title: 'Consultation', body: 'A free call on marks, budget and goals, with an honest answer, including when a route is not right.' },
+      { title: 'University matching', body: 'A shortlist of recognised universities, with fee tables and scholarship options for each programme.' },
+      { title: 'Application', body: 'Applications and scholarship files prepared, translated, attested and submitted on time.' },
+      { title: 'Admission & visa', body: 'Admission letter and JW202 tracked; medical, embassy appointment and interview preparation.' },
+      { title: 'Arrival', body: 'Airport pickup, dormitory registration, residence permit, SIM card and bank account.' },
+    ],
   },
-
-  de: {
-    meta: {
-      title: 'RouteToAbroad — In China studieren, Ostasien bereisen, grenzüberschreitend handeln',
-      description:
-        'Wir vermitteln Studierende an chinesische Universitäten, gestalten Reisen durch Ostasien und betreiben Indien–China-Handel. Büros in Neu-Delhi und Guangzhou. Beginnen Sie mit einem kostenlosen Eignungscheck.',
-    },
-    journey: {
-      aria: 'Von überall zum Campus',
-      eyebrow: 'Bildung · Tourismus · Handel',
-      titleLine1: 'Von',
-      titleLine2: 'überall',
-      titleHidden: ' zum Campus.',
-      sub: 'Studium, Reisen und Handel zwischen Indien und Ostasien — geführt von Menschen, die auf beiden Seiten des Korridors leben.',
-      globeAria: 'Punktierte Weltkugel, die die Büros von RouteToAbroad in Delhi und Guangzhou hervorhebt',
-      originLabel: 'Wo wohnen Sie?',
-      originPlaceholder: 'Delhi · Kochi · Guwahati',
-      originHint: 'Drücken Sie Enter, um die Route zu fliegen →',
-      campusKicker: '03 / Ankunft',
-      campusEcho: 'zum Campus.',
-      campusImgAlt: 'Feine Tuschelinien-Zeichnung eines Universitätscampus mit Bäumen und Wegen',
-      campusLede:
-        'Zulassungen, Visa, Reisen und Fracht zwischen Indien und Ostasien — geführt von Menschen, die auf beiden Seiten leben.',
-      campusCtaPrimary: 'Eignung prüfen',
-      campusCtaSecondary: 'Studiengänge entdecken',
-      campusNote: 'Ohne Verpflichtung · eine echte Person antwortet innerhalb eines Werktags.',
-      stops: ['Start', 'Unterwegs', 'Campus'],
-    },
-    illum: {
-      eyebrow: 'Das machen wir',
-      lines: [
-        {
-          text: 'Wir vermitteln Sie in ein Studium.',
-          gloss:
-            'Universitätsvermittlung, CSC-Stipendien, MBBS- und Ingenieurstudiengänge, Visa und Ankunft — von Anfang bis Ende organisiert.',
-        },
-        {
-          text: 'Wir gestalten die Reise.',
-          gloss:
-            'Private und Gruppenreisen durch China und Japan — kuratierte Routen, zweisprachige Reiseleiter, ein 24/7-Desk während der Reise.',
-        },
-        {
-          text: 'Wir bewegen die Ware.',
-          gloss:
-            'Beschaffung, Fabrikaudits, Zoll und Fracht zwischen Indien und China — mit Erfolgsprovision, gekoppelt an den versandten Warenwert.',
-        },
-      ],
-    },
-    pillars: {
-      eyebrow: 'Was wir tun',
-      index: '01 / 04',
-      title: 'Drei Wege über einen Korridor.',
-      lede: 'Drei Kompetenzen, ein Korridor — geführt von Menschen, die auf beiden Seiten leben. Wählen Sie die Tür — sie öffnen sich alle.',
-      explore: 'Entdecken',
-      names: ['Bildung', 'Tourismus', 'Handel'],
-      items: [
-        {
-          lead: 'Subventionierte Bildung weltweit',
-          text: 'Universitätsvermittlung, CSC- und Universitätsstipendien, MBBS- und Ingenieurstudiengänge, Visa und Ankunft — von der Bewerbung bis zur Immatrikulation, alles aus einer Hand.',
-          stat: '500+ vermittelte Studierende',
-          alt: 'Studierende arbeiten in einem hellen modernen chinesischen Universitätslabor zusammen',
-        },
-        {
-          lead: 'Maßgeschneiderte Kulturreisen',
-          text: 'Private und Gruppenreisen durch China und Japan — kuratierte Routen, zweisprachige Reiseleiter, Visa-Service und ein 24/7-Desk während der Reise.',
-          stat: 'China · Japan · individuelle Gruppen',
-          alt: 'Eine Reisende blickt in der goldenen Stunde auf die Chinesische Mauer',
-        },
-        {
-          lead: 'Grenzüberschreitender Handel, erledigt',
-          text: 'Beschaffung, Fabrikaudits, AQL-Qualitätsschleusen, Zoll und Fracht zwischen Indien und China — mit Erfolgsprovision, gekoppelt an den versandten Warenwert.',
-          stat: '200+ geprüfte Lieferanten',
-          alt: 'Containerkrane im Hafen von Guangzhou bei Sonnenaufgang',
-        },
-      ],
-    },
-    stats: {
-      labels: ['Vermittelte Studierende', 'Jahre im Korridor', 'Visa-Erfolgsquote', 'Betreute Länder'],
-    },
-    tools: {
-      eyebrow: 'Kostenlose Tools',
-      index: '02 / 04',
-      title: 'Starten Sie mit Fakten, nicht mit Broschüren.',
-      lede: 'Fünf schnelle Tools, die Ihnen echte Zahlen liefern, bevor Sie mit uns sprechen. Keine E-Mail nötig.',
-      action: 'Alle Tools',
-      items: [
-        { label: 'Eignungscheck', desc: 'Vier Fragen. Ein klares Ja, ein Vielleicht — oder nicht für dieses Semester.' },
-        { label: 'Stipendien-Check', desc: 'Wo Ihr Profil für CSC- und Universitätsstipendien wirklich steht.' },
-        { label: 'Kostenrechner', desc: 'Studiengebühren plus Lebenshaltungskosten nach Stadt, Studiengang und Lebensstil.' },
-        { label: 'Dokumenten-Checkliste', desc: 'Ihre persönliche Liste, druckfertig, ohne Lücken.' },
-        { label: 'Zeitplaner', desc: 'Ihr Studienbeginn, rückwärts gerechnet zu einem Plan Monat für Monat.' },
-      ],
-    },
-    insights: {
-      eyebrow: 'Neueste Einblicke',
-      index: '03 / 04',
-      title: 'Vom Schreibtisch.',
-      lede: 'Feldnotizen über Studieren, Reisen und Handeln entlang des Korridors.',
-      action: 'Alle Artikel',
-      readTime: '{n} Min. Lesezeit',
-    },
-    faq: {
-      eyebrow: 'Häufige Fragen',
-      index: '04 / 04',
-      title: 'Die ehrlichen Antworten.',
-      lede: 'Die meistgestellten, knapp beantwortet. Den Rest finden Sie in der FAQ.',
-      notePre: 'Noch unsicher? ',
-      noteLink1: 'Alle Fragen lesen',
-      noteMid: ' oder ',
-      noteLink2: 'einem Menschen schreiben',
-      notePost: ' — ein echter Berater antwortet.',
-    },
+  trust: {
+    title: "Three rules we don't break.",
+    lede: 'The routes into China have never been busier, and they have never had more middlemen. Students were sold universities nobody had visited. Importers paid deposits to factories nobody had audited. We built RouteToAbroad to be the opposite: one accountable team that knows the ground.',
+    rules: [
+      { title: 'Relationships over transactions', body: 'We work for the next decade, not the next invoice.' },
+      { title: 'Both ends of the route', body: 'We answer to the people we serve, and to the universities and factories we work with.' },
+      { title: 'No shortcuts', body: 'No guaranteed admissions, no fake scholarship letters, no altered documents.' },
+    ],
+    leadership: 'Leadership',
+    quote: 'A student today is a trade partner tomorrow.',
+    registered: 'Registered and accountable',
+    registeredBody:
+      'RouteToAbroad operates through Route to Abroad LLC, a limited liability company registered with the Secretary of State of Wyoming, USA. In China, we operate through a registered business in Chongqing.',
+    usLabel: 'United States',
+    cnLabel: 'China',
+    legalName: 'Legal name',
+    jurisdiction: 'Jurisdiction',
+    office: 'Registered office',
+    offices: 'Offices',
+    verifyNote: '{{VERIFY}} Entity registration numbers are pending owner confirmation.',
   },
-
-  ja: {
-    meta: {
-      title: 'RouteToAbroad — 中国で学び、東アジアを旅し、国境を越えて取引する',
-      description:
-        '中国の大学への進学手配、東アジア旅行の企画、インド–中国間の貿易業務を提供しています。事務所はニューデリーと広州。まずは無料のマッチング診断から。',
-    },
-    journey: {
-      aria: 'どこからでも、キャンパスへ',
-      eyebrow: '教育 · 観光 · 貿易',
-      titleLine1: 'どこからでも',
-      titleLine2: 'まっすぐ',
-      titleHidden: ' キャンパスへ。',
-      sub: 'インドと東アジアを結ぶ留学・旅行・貿易 — 回廊の両側に暮らすチームが運営しています。',
-      globeAria: 'RouteToAbroad のデリーと広州の事務所を示すドットの地球儀',
-      originLabel: 'お住まいの街は？',
-      originPlaceholder: 'デリー · コーチ · グワーハーティー',
-      originHint: 'Enter キーでルートを飛行 →',
-      campusKicker: '03 / 到着',
-      campusEcho: 'キャンパスへ。',
-      campusImgAlt: '木々と歩道のある大学キャンパスの繊細な墨線画',
-      campusLede:
-        'インドと東アジアを結ぶ入学手続き、ビザ、旅行、貨物輸送 — 両側に暮らすチームが担当します。',
-      campusCtaPrimary: 'マッチングを診断する',
-      campusCtaSecondary: 'プログラムを見る',
-      campusNote: '拘束はありません · 1 営業日以内に担当者が返信します。',
-      stops: ['出発地', '移動中', 'キャンパス'],
-    },
-    illum: {
-      eyebrow: '私たちの仕事',
-      lines: [
-        {
-          text: 'あなたに合うプログラムを見つけます。',
-          gloss:
-            '大学進学手配、CSC 奨学金、MBBS・工学系コース、ビザ、到着サポート — すべて一貫して担当します。',
-        },
-        {
-          text: '旅を設計します。',
-          gloss:
-            '中国と日本の個人・グループ旅行 — 企画された旅程、バイリンガルガイド、旅行中の 24/7 サポートデスク。',
-        },
-        {
-          text: '商品を動かします。',
-          gloss:
-            'インドと中国間の調達、工場監査、通関、輸送 — 出荷額に連動する成功報酬制。',
-        },
-      ],
-    },
-    pillars: {
-      eyebrow: '私たちのサービス',
-      index: '01 / 04',
-      title: 'ひとつの回廊、三つの道。',
-      lede: '三つの力を、ひとつの回廊で。回廊の両側に暮らすチームが運営します。どの扉を選んでも — すべて開きます。',
-      explore: '詳しく見る',
-      names: ['教育', '観光', '貿易'],
-      items: [
-        {
-          lead: '支援を受けられる世界の教育',
-          text: '大学進学手配、CSC および大学奨学金、MBBS・工学系コース、ビザ、到着サポート — 出願からキャンパス登録まで一貫対応。',
-          stat: '500 名以上を進学させて実績',
-          alt: '明るく近代的な中国の大学の実験室で協働する学生たち',
-        },
-        {
-          lead: 'オーダーメイドの文化の旅',
-          text: '中国と日本の個人・グループ旅行 — 厳選された旅程、バイリンガルガイド、ビザ代行、旅行中の 24/7 サポートデスク。',
-          stat: '中国 · 日本 · カスタムグループ',
-          alt: '黄金の時間に万里の長城を見渡す旅行者',
-        },
-        {
-          lead: '越境貿易、まるごと代行',
-          text: 'インドと中国間の調達、工場監査、AQL 品質検査、通関、輸送 — 出荷額に連動する成功報酬制。',
-          stat: '200 社以上の確認済みサプライヤー',
-          alt: '夜明けの広州港で作業するコンテナクレーン',
-        },
-      ],
-    },
-    stats: {
-      labels: ['進学者数', '回廊での活動年数', 'ビザ成功率', '対応国'],
-    },
-    tools: {
-      eyebrow: '無料ツール',
-      index: '02 / 04',
-      title: 'パンフレットではなく、事実から始める。',
-      lede: 'お話しする前に実際の数字がわかる、5 つのクイックツール。メール不要。',
-      action: 'すべてのツール',
-      items: [
-        { label: 'マッチング診断', desc: '質問は 4 つ。明確な「はい」「検討」、または「この入学期は難しい」の判定。' },
-        { label: '奨学金診断', desc: 'CSC および大学奨学金において、あなたのプロフィールが実際にどの位置にあるか。' },
-        { label: '費用計算ツール', desc: '都市・プログラム・ライフスタイル別の学費と生活費。' },
-        { label: '書類チェックリスト', desc: 'あなた専用のリスト。印刷でき、漏れはありません。' },
-        { label: 'タイムラインプランナー', desc: '入学日から逆算して、月ごとの計画を作成します。' },
-      ],
-    },
-    insights: {
-      eyebrow: '最新の記事',
-      index: '03 / 04',
-      title: 'デスクから。',
-      lede: '回廊を越えて学び、旅し、取引する現場の記録。',
-      action: 'すべての記事',
-      readTime: '読了時間 約 {n} 分',
-    },
-    faq: {
-      eyebrow: 'よくある質問',
-      index: '04 / 04',
-      title: '率直な回答。',
-      lede: '特によくいただく質問に短くお答えします。残りは FAQ ページに。',
-      notePre: 'まだ迷っていますか？ ',
-      noteLink1: 'すべての質問を読む',
-      noteMid: ' または ',
-      noteLink2: '担当者に質問する',
-      notePost: ' — 実際のアドバイザーが返信します。',
-    },
+  faq: { title: 'Questions people ask first' },
+  cta: {
+    title: "Let's build the route together.",
+    lede: "Tell us where you're starting from. An advisor replies within one working day.",
+    plan: 'Plan my route',
+    whatsapp: 'WhatsApp',
   },
-
-  pt: {
-    meta: {
-      title: 'RouteToAbroad — Estude na China, viaje pela Ásia Oriental, negocie além das fronteiras',
-      description:
-        'Conectamos estudantes a universidades chinesas, planejamos viagens pela Ásia Oriental e operamos comércio entre Índia e China. Escritórios em Nova Délhi e Guangzhou. Comece com uma avaliação de perfil gratuita.',
-    },
-    journey: {
-      aria: 'De qualquer lugar ao campus',
-      eyebrow: 'Educação · Turismo · Comércio',
-      titleLine1: 'De',
-      titleLine2: 'qualquer lugar',
-      titleHidden: ' ao campus.',
-      sub: 'Estudos, viagens e comércio entre Índia e Ásia Oriental — conduzidos por uma equipe que vive dos dois lados do corredor.',
-      globeAria: 'Globo pontilhado destacando os escritórios da RouteToAbroad em Délhi e Guangzhou',
-      originLabel: 'onde você mora?',
-      originPlaceholder: 'Délhi · Kochi · Guwahati',
-      originHint: 'Pressione Enter para traçar a rota →',
-      campusKicker: '03 / Chegada',
-      campusEcho: 'ao campus.',
-      campusImgAlt: 'Desenho a traço fino de um campus universitário com árvores e caminhos',
-      campusLede:
-        'Admissões, vistos, viagens e cargas entre Índia e Ásia Oriental — conduzidos por uma equipe que vive dos dois lados.',
-      campusCtaPrimary: 'Verifique seu perfil',
-      campusCtaSecondary: 'Explorar programas',
-      campusNote: 'Sem compromisso · uma pessoa real responde em um dia útil.',
-      stops: ['Origem', 'Em trânsito', 'Campus'],
-    },
-    illum: {
-      eyebrow: 'É isto que fazemos',
-      lines: [
-        {
-          text: 'Conectamos você a um programa.',
-          gloss:
-            'Admissão universitária, bolsas CSC, carreiras de MBBS e engenharia, vistos e chegada — conduzidos de ponta a ponta.',
-        },
-        {
-          text: 'Desenhamos a viagem.',
-          gloss:
-            'Viagens privadas e em grupo pela China e pelo Japão — roteiros selecionados, guias bilíngues e suporte 24/7 durante a viagem.',
-        },
-        {
-          text: 'Movemos a mercadoria.',
-          gloss:
-            'Suprimentos, auditorias de fábrica, alfândega e frete entre Índia e China — com comissão de sucesso vinculada ao valor enviado.',
-        },
-      ],
-    },
-    pillars: {
-      eyebrow: 'O que fazemos',
-      index: '01 / 04',
-      title: 'Três caminhos por um só corredor.',
-      lede: 'Três capacidades, um corredor, conduzidas por uma equipe que vive dos dois lados. Escolha a porta — todas se abrem.',
-      explore: 'Explorar',
-      names: ['Educação', 'Turismo', 'Comércio'],
-      items: [
-        {
-          lead: 'Educação global subsidiada',
-          text: 'Admissão universitária, bolsas CSC e institucionais, carreiras de MBBS e engenharia, vistos e chegada — da candidatura à matrícula no campus.',
-          stat: '500+ estudantes matriculados',
-          alt: 'Estudantes colaborando em um laboratório universitário chinês moderno e iluminado',
-        },
-        {
-          lead: 'Viagens culturais sob medida',
-          text: 'Viagens privadas e em grupo pela China e pelo Japão — roteiros selecionados, guias bilíngues, assessoria de vistos e suporte 24/7 durante a viagem.',
-          stat: 'China · Japão · grupos personalizados',
-          alt: 'Uma viajante contemplando a Grande Muralha da China na hora dourada',
-        },
-        {
-          lead: 'Comércio transfronteiriço, resolvido',
-          text: 'Suprimentos, auditorias de fábrica, controles de qualidade AQL, alfândega e frete entre Índia e China — com comissão de sucesso vinculada ao valor enviado.',
-          stat: '200+ fornecedores verificados',
-          alt: 'Guindastes de contêineres trabalhando no porto de Guangzhou ao amanhecer',
-        },
-      ],
-    },
-    stats: {
-      labels: ['Estudantes matriculados', 'Anos no corredor', 'Taxa de aprovação de vistos', 'Países atendidos'],
-    },
-    tools: {
-      eyebrow: 'Ferramentas gratuitas',
-      index: '02 / 04',
-      title: 'Comece com fatos, não com folhetos.',
-      lede: 'Cinco ferramentas rápidas que entregam números reais antes de você falar conosco. Sem e-mail.',
-      action: 'Todas as ferramentas',
-      items: [
-        { label: 'Avaliação de perfil', desc: 'Quatro perguntas. Um sim direto, um talvez, ou não para este ciclo de ingresso.' },
-        { label: 'Avaliação de bolsas', desc: 'Onde o seu perfil realmente se situa para bolsas CSC e institucionais.' },
-        { label: 'Calculadora de custos', desc: 'Mensalidades e custo de vida por cidade, programa e estilo de vida.' },
-        { label: 'Checklist de documentos', desc: 'Sua lista personalizada, pronta para imprimir, sem nada faltando.' },
-        { label: 'Planejador de cronograma', desc: 'Sua data de ingresso, calculada de trás para frente em um plano mês a mês.' },
-      ],
-    },
-    insights: {
-      eyebrow: 'Últimas análises',
-      index: '03 / 04',
-      title: 'Da mesa de trabalho.',
-      lede: 'Notas de campo sobre estudar, viajar e negociar pelo corredor.',
-      action: 'Todos os artigos',
-      readTime: 'leitura de {n} min',
-    },
-    faq: {
-      eyebrow: 'Perguntas frequentes',
-      index: '04 / 04',
-      title: 'As respostas honestas.',
-      lede: 'As que mais ouvimos, mantidas curtas. O resto fica na FAQ.',
-      notePre: 'Ainda em dúvida? ',
-      noteLink1: 'leia todas as perguntas',
-      noteMid: ' ou ',
-      noteLink2: 'fale com uma pessoa',
-      notePost: ' — um orientador real responde.',
-    },
-  },
-
-  hi: {
-    meta: {
-      title: 'RouteToAbroad — चीन में पढ़ें, पूर्वी एशिया घूमें, सीमाओं के पार व्यापार करें',
-      description:
-        'हम विद्यार्थियों को चीनी विश्वविद्यालयों में प्रवेश दिलाते हैं, पूर्वी एशिया की यात्राएँ डिज़ाइन करते हैं और भारत–चीन व्यापार संचालित करते हैं। नई दिल्ली और ग्वांगज़ू में कार्यालय। मुफ़्त फ़िट जाँच के साथ शुरुआत करें।',
-    },
-    journey: {
-      aria: 'कहीं से भी, सीधे कैंपस तक',
-      eyebrow: 'शिक्षा · पर्यटन · व्यापार',
-      titleLine1: 'कहीं से भी',
-      titleLine2: 'सीधे',
-      titleHidden: ' कैंपस तक।',
-      sub: 'भारत और पूर्वी एशिया के बीच पढ़ाई, यात्रा और व्यापार — ऐसी टीम द्वारा संचालित जो गलियारे के दोनों ओर रहती है।',
-      globeAria: 'बिंदुओं वाला ग्लोब, जिसमें RouteToAbroad के दिल्ली और ग्वांगज़ू कार्यालय दिखाए गए हैं',
-      originLabel: 'आप कहाँ रहते हैं?',
-      originPlaceholder: 'दिल्ली · कोच्चि · गुवाहाटी',
-      originHint: 'रूट उड़ाने के लिए Enter दबाएँ →',
-      campusKicker: '03 / पहुँच',
-      campusEcho: 'कैंपस तक।',
-      campusImgAlt: 'पेड़ों और पगडंडियों वाले विश्वविद्यालय परिसर की बारीक स्याही-रेखा चित्रकारी',
-      campusLede:
-        'भारत और पूर्वी एशिया के बीच प्रवेश, वीज़ा, यात्राएँ और माल ढुलाई — दोनों ओर रहने वाली टीम द्वारा संचालित।',
-      campusCtaPrimary: 'जाँचें कि आप फ़िट हैं या नहीं',
-      campusCtaSecondary: 'प्रोग्राम देखें',
-      campusNote: 'कोई वचनबद्धता नहीं · एक व्यावसायिक दिन में जवाब।',
-      stops: ['प्रस्थान', 'रास्ते में', 'कैंपस'],
-    },
-    illum: {
-      eyebrow: 'हम यही करते हैं',
-      lines: [
-        {
-          text: 'आपके लिए सही प्रोग्राम चुनते हैं।',
-          gloss:
-            'विश्वविद्यालय प्रवेश, CSC छात्रवृत्तियाँ, MBBS और इंजीनियरिंग कोर्स, वीज़ा और आगमन — शुरू से अंत तक हमारी ज़िम्मेदारी।',
-        },
-        {
-          text: 'यात्रा डिज़ाइन करते हैं।',
-          gloss:
-            'चीन और जापान में निजी और समूह यात्राएँ — चुनिंदा यात्रा-योजनाएँ, द्विभाषी गाइड, और यात्रा के दौरान 24/7 डेस्क।',
-        },
-        {
-          text: 'माल पहुँचाते हैं।',
-          gloss:
-            'भारत और चीन के बीच सोर्सिंग, फ़ैक्टरी ऑडिट, कस्टम्स और शिपिंग — भेजे गए माल के मूल्य से जुड़ी सफलता फ़ीस पर।',
-        },
-      ],
-    },
-    pillars: {
-      eyebrow: 'हम क्या करते हैं',
-      index: '01 / 04',
-      title: 'एक गलियारा, तीन रास्ते।',
-      lede: 'तीन क्षमताएँ, एक गलियारा — ऐसी टीम द्वारा संचालित जो उसके दोनों ओर रहती है। दरवाज़ा चुनिए — सब खुलते हैं।',
-      explore: 'देखें',
-      names: ['शिक्षा', 'पर्यटन', 'व्यापार'],
-      items: [
-        {
-          lead: 'सब्सिडी वाली वैश्विक शिक्षा',
-          text: 'विश्वविद्यालय प्रवेश, CSC और विश्वविद्यालय छात्रवृत्तियाँ, MBBS और इंजीनियरिंग कोर्स, वीज़ा और आगमन — आवेदन से कैंपस पंजीकरण तक पूरी ज़िम्मेदारी।',
-          stat: '500+ विद्यार्थी प्रवेश पाए',
-          alt: 'चीनी विश्वविद्यालय की उज्ज्वल आधुनिक प्रयोगशाला में मिलकर काम करते विद्यार्थी',
-        },
-        {
-          lead: 'विरासत की निजी यात्राएँ',
-          text: 'चीन और जापान में निजी और समूह यात्राएँ — चुनिंदा योजनाएँ, द्विभाषी गाइड, वीज़ा सहायता और यात्रा के दौरान 24/7 डेस्क।',
-          stat: 'चीन · जापान · कस्टम समूह',
-          alt: 'सुनहरे समय में चीन की महान दीवार को देखता एक यात्री',
-        },
-        {
-          lead: 'सीमा-पार व्यापार, पूरी देखरेख',
-          text: 'भारत और चीन के बीच सोर्सिंग, फ़ैक्टरी ऑडिट, AQL गुणवत्ता जाँच, कस्टम्स और शिपिंग — भेजे गए माल के मूल्य से जुड़ी सफलता फ़ीस पर।',
-          stat: '200+ जाँचे हुए आपूर्तिकर्ता',
-          alt: 'भोर में ग्वांगज़ू बंदरगाह पर काम करते कंटेनर क्रेन',
-        },
-      ],
-    },
-    stats: {
-      labels: ['प्रवेश पाए विद्यार्थी', 'गलियारे में वर्ष', 'वीज़ा सफलता दर', 'देश जिनकी सेवा'],
-    },
-    tools: {
-      eyebrow: 'मुफ़्त टूल',
-      index: '02 / 04',
-      title: 'ब्रोशर नहीं, तथ्यों से शुरुआत करें।',
-      lede: 'पाँच तेज़ टूल जो बातचीत से पहले ही असली आँकड़े दे देते हैं। ईमेल की ज़रूरत नहीं।',
-      action: 'सभी टूल',
-      items: [
-        { label: 'फ़िट जाँच', desc: 'चार सवाल। सीधा हाँ, शायद, या इस सत्र के लिए नहीं।' },
-        { label: 'छात्रवृत्ति जाँच', desc: 'CSC और विश्वविद्यालय छात्रवृत्तियों में आपकी प्रोफ़ाइल असल में कहाँ खड़ी है।' },
-        { label: 'लागत कैलकुलेटर', desc: 'शहर, प्रोग्राम और जीवनशैली के अनुसार ट्यूशन और रहने की लागत।' },
-        { label: 'दस्तावेज़ चेकलिस्ट', desc: 'आपकी व्यक्तिगत सूची, प्रिंट योग्य, कुछ भी बाकी नहीं।' },
-        { label: 'समय-योजना टूल', desc: 'आपकी प्रवेश तिथि, पीछे की ओर गिनकर महीना-दर-महीना योजना।' },
-      ],
-    },
-    insights: {
-      eyebrow: 'ताज़ा लेख',
-      index: '03 / 04',
-      title: 'मेज़ से।',
-      lede: 'गलियारे के पार पढ़ने, घूमने और व्यापार करने पर मैदानी टिप्पणियाँ।',
-      action: 'सभी लेख',
-      readTime: '{n} मिनट पठन',
-    },
-    faq: {
-      eyebrow: 'सामान्य प्रश्न',
-      index: '04 / 04',
-      title: 'ईमानदार जवाब।',
-      lede: 'सबसे ज़्यादा पूछे जाने वाले, संक्षेप में। बाकी सब FAQ पृष्ठ में।',
-      notePre: 'अभी भी संदेह है? ',
-      noteLink1: 'सभी प्रश्न पढ़ें',
-      noteMid: ' या ',
-      noteLink2: 'किसी व्यक्ति से पूछें',
-      notePost: ' — असली सलाहकार जवाब देता है।',
-    },
+  planner: {
+    label: 'Route planner',
+    progressLabel: 'Progress',
+    stepOf: 'Step {n} of {total}',
+    back: 'Back',
+    change: 'Change answers',
+    originQ: 'Where are you starting from?',
+    originGuess: 'Looks like',
+    originConfirm: 'Tap to confirm, or pick another.',
+    originTap: 'Tap your country, or search below.',
+    originSearch: 'Search for your country',
+    originPlaceholder: 'Type a country',
+    originNoMatch: 'No match. Try another spelling, or pick the closest country.',
+    originResults: 'Results appear below as you type.',
+    purposeQ: 'What brings you to China?',
+    purposeStudy: 'Study',
+    purposeStudySub: 'Degrees, scholarships, language',
+    purposeTravel: 'Travel',
+    purposeTravelSub: 'Tours, delegations, private trips',
+    purposeTrade: 'Source products',
+    purposeTradeSub: 'Suppliers, quality, shipping',
+    programmeQ: 'Which programme are you looking at?',
+    intakeQ: 'When would you like to start?',
+    intakeNext: 'Next intake',
+    unsure: 'Not sure yet',
+    tripTypeQ: 'What kind of trip is it?',
+    monthQ: 'Which month are you thinking of?',
+    sizeQ: 'How many people are travelling?',
+    sizes: ['1 or 2', '3 to 9', '10 to 29', '30 or more'],
+    productQ: 'What do you want to source?',
+    destQ: 'Where should the goods go?',
+    destSame: 'Same as before',
+    destOther: 'Another country',
+    qtyQ: 'Roughly how much?',
+    qtyLabels: ['Samples first', 'Part of a container', 'One full container', 'Several containers'],
+    fromLabel: 'From',
+    interestLabel: 'Interested in',
+    programmeLabel: 'Programme',
+    intakeLabel: 'Intake',
+    tripLabel: 'Trip',
+    monthLabel: 'Month',
+    peopleLabel: 'People',
+    productLabel: 'Product',
+    destLabel: 'Deliver to',
+    qtyLabel: 'Quantity',
+    changeSuffix: ', change',
+    resultKicker: 'Your route',
+    studyTitle: '{programme}, from {origin}',
+    travelTitle: '{trip} to China, from {origin}',
+    tradeTitle: '{product} from China to {dest}',
+    ourStudents: 'Our students study in Beijing · Shanghai · Hangzhou · and more',
+    honestStudy: 'This is a potential fit, not an offer. An advisor checks your marks, budget and goals on a free call. No guaranteed admissions.',
+    honestTravel: 'This is a starting point. An advisor replies with a few questions and a first plan for your dates and group.',
+    honestTrade: 'This is a starting point. An advisor asks about specs, target price and timing. On-site audits come before any commitment.',
+    waCta: 'Send my plan on WhatsApp',
+    waReady: 'Message ready',
+    waHint: 'Opens WhatsApp with your answers filled in. You can edit before sending.',
+    call: 'Call',
+    email: 'Email me instead',
+    reply: 'We reply within one working day.',
   },
 };
+
+const zh: HomeStrings = {
+  meta: {
+    title: 'RouteToAbroad：中国留学、旅游与贸易',
+    description: '由同一支可靠的团队，帮助你在华留学、在中国旅行或从中国采购。一分钟内规划你的路线，并通过 WhatsApp 联系顾问。',
+  },
+  hero: {
+    h1: '你的中国路线。',
+    sub: '留学、旅行或采购产品。四个快速选择即可生成你的路线，然后发送给顾问。',
+  },
+  stats: {
+    title: '十余年，用数字说话。',
+    note: '数据来自 RouteToAbroad 自有记录。',
+    labels: ['连接世界与中国的发展年数', '覆盖中国的合作高校', '成功入读海外高校的学生', '学生签证成功率', '贸易网络的认证供应商'],
+  },
+  desks: {
+    title: '三个部门，一支团队。',
+    lede: 'RouteToAbroad 是一家在美国注册的咨询公司，为世界各地的学生、旅行者和企业搭建通往中国的桥梁。',
+    eduLabel: '教育部门',
+    eduTag: '我们的主力部门',
+    eduTitle: '有补贴的全球教育',
+    eduBody: '大学申请、CSC 及校级奖学金、MBBS 与工科方向、签证与落地——从递交申请到校园注册全程负责。',
+    travelLabel: '旅行部门',
+    travelTitle: '定制文化遗产之旅',
+    travelBody: '中国境内的私人及团体旅行——精选行程、双语导游、签证代办，旅途中有 24/7 服务台。',
+    tradeLabel: '贸易部门',
+    tradeTitle: '跨境贸易，全程代办',
+    tradeBody: '从中国到你的市场：采购、验厂、AQL 质检、清关与货运——按实际发货金额收取成功佣金。',
+    whatsapp: 'WhatsApp 联系该部门',
+    studyCta: '来华留学',
+  },
+  journey: {
+    title: '五个站点，全程一支团队。',
+    note: '抵达之后：一位具名联系人，在学生或家长来电时随时应答。',
+    steps: [
+      { title: '咨询', body: '围绕成绩、预算与目标的一次免费通话，给出坦诚的回答，包括某条路线并不合适的时候。' },
+      { title: '院校匹配', body: '一份受认可高校的候选名单，为每个项目附上学费表与奖学金选项。' },
+      { title: '递交申请', body: '申请与奖学金材料按时准备、翻译、公证并提交。' },
+      { title: '录取与签证', body: '跟踪录取通知书与 JW202；体检、使馆预约与面试准备。' },
+      { title: '抵达', body: '接机、宿舍登记、居留许可、手机卡与银行账户。' },
+    ],
+  },
+  trust: {
+    title: '我们坚守的三条原则。',
+    lede: '通往中国的路线从未如此繁忙，中间人也从未如此之多。学生被推销没人去过的大学，进口商把定金付给没人验过的工厂。我们创办 RouteToAbroad，就是要做相反的事：一支了解实地、真正负责的团队。',
+    rules: [
+      { title: '关系重于交易', body: '我们着眼下一个十年，而不是下一张账单。' },
+      { title: '路线的两端', body: '我们对所服务的人负责，也对合作的大学与工厂负责。' },
+      { title: '绝不走捷径', body: '不保证录取，不用虚假奖学金函，不修改文件。' },
+    ],
+    leadership: '管理团队',
+    quote: '今天的学生，是明天的贸易伙伴。',
+    registered: '注册合规，责任可查',
+    registeredBody: 'RouteToAbroad 通过 Route to Abroad LLC 运营，这是一家在美国怀俄明州州务卿处注册的有限责任公司。在中国，我们通过位于重庆的注册企业开展业务。',
+    usLabel: '美国',
+    cnLabel: '中国',
+    legalName: '法定名称',
+    jurisdiction: '注册辖区',
+    office: '注册地址',
+    offices: '办公室',
+    verifyNote: '{{VERIFY}} 企业注册编号待负责人确认。',
+  },
+  faq: { title: '大家最先问的问题' },
+  cta: {
+    title: '一起把路线规划出来。',
+    lede: '告诉我们你从哪里出发。顾问会在一个工作日内回复。',
+    plan: '规划我的路线',
+    whatsapp: 'WhatsApp',
+  },
+  planner: {
+    label: '路线规划器',
+    progressLabel: '进度',
+    stepOf: '第 {n} 步，共 {total} 步',
+    back: '返回',
+    change: '修改答案',
+    originQ: '你从哪里出发？',
+    originGuess: '看起来是',
+    originConfirm: '点击确认，或选择其他国家。',
+    originTap: '点击你的国家，或在下方搜索。',
+    originSearch: '搜索你的国家',
+    originPlaceholder: '输入国家名称',
+    originNoMatch: '没有匹配。换个拼写，或选择最接近的国家。',
+    originResults: '输入时下方会显示结果。',
+    purposeQ: '你来中国做什么？',
+    purposeStudy: '留学',
+    purposeStudySub: '学位、奖学金、语言',
+    purposeTravel: '旅行',
+    purposeTravelSub: '团队游、考察团、私人行程',
+    purposeTrade: '采购产品',
+    purposeTradeSub: '供应商、质量、物流',
+    programmeQ: '你想读哪个项目？',
+    intakeQ: '你想什么时候入学？',
+    intakeNext: '最近入学季',
+    unsure: '还不确定',
+    tripTypeQ: '这是哪种行程？',
+    monthQ: '你计划哪个月份？',
+    sizeQ: '同行几人？',
+    sizes: ['1–2 人', '3–9 人', '10–29 人', '30 人以上'],
+    productQ: '你想采购什么？',
+    destQ: '货物发往哪里？',
+    destSame: '与之前相同',
+    destOther: '另一个国家',
+    qtyQ: '大致规模？',
+    qtyLabels: ['先寄样品', '拼箱', '整柜', '多个货柜'],
+    fromLabel: '出发地',
+    interestLabel: '意向',
+    programmeLabel: '项目',
+    intakeLabel: '入学季',
+    tripLabel: '行程',
+    monthLabel: '月份',
+    peopleLabel: '人数',
+    productLabel: '产品',
+    destLabel: '收货地',
+    qtyLabel: '数量',
+    changeSuffix: '，修改',
+    resultKicker: '你的路线',
+    studyTitle: '{programme}，来自 {origin}',
+    travelTitle: '{trip}，从 {origin} 到中国',
+    tradeTitle: '{product}，从中国运往 {dest}',
+    ourStudents: '我们的学生在 北京 · 上海 · 杭州 等地就读',
+    honestStudy: '这是一个可能的方向，并非录取。顾问会在免费通话中评估你的成绩、预算和目标。不保证录取。',
+    honestTravel: '这是一个起点。顾问会回复几个问题，并根据你的日期和团队给出初步方案。',
+    honestTrade: '这是一个起点。顾问会询问规格、目标价格和时间。任何承诺之前都会先实地验厂。',
+    waCta: '通过 WhatsApp 发送我的方案',
+    waReady: '消息已就绪',
+    waHint: '打开 WhatsApp 并填入你的答案。发送前可以修改。',
+    call: '电话',
+    email: '改发邮件',
+    reply: '我们在一个工作日内回复。',
+  },
+};
+
+const fr: HomeStrings = {
+  meta: {
+    title: 'RouteToAbroad : étudier, voyager et commercer en Chine',
+    description: 'Étudiez en Chine, voyagez en Chine ou sourcez des produits en Chine avec une seule équipe responsable. Planifiez votre itinéraire en moins d’une minute et parlez à un conseiller sur WhatsApp.',
+  },
+  hero: {
+    h1: 'Votre route vers la Chine.',
+    sub: 'Étudier, voyager ou sourcer des produits. Quatre choix rapides affichent votre route, puis l’envoyez à un conseiller.',
+  },
+  stats: {
+    title: 'Dix ans et plus, en chiffres.',
+    note: 'Chiffres issus des propres relevés de RouteToAbroad.',
+    labels: ['années à relier le monde à la Chine', 'universités partenaires en Chine', 'étudiants placés dans des universités à l’étranger', 'taux de réussite des visas étudiants', 'fournisseurs vérifiés dans notre réseau'],
+  },
+  desks: {
+    title: 'Trois pôles, une équipe.',
+    lede: 'RouteToAbroad est un cabinet de conseil enregistré aux États-Unis qui relie étudiants, voyageurs et entreprises du monde entier à la Chine.',
+    eduLabel: 'Pôle études',
+    eduTag: 'Notre pôle principal',
+    eduTitle: 'Une éducation mondiale subventionnée',
+    eduBody: 'Placement universitaire, bourses CSC et universitaires, parcours MBBS et ingénierie, visas et arrivée — de la candidature à l’inscription sur le campus.',
+    travelLabel: 'Pôle voyage',
+    travelTitle: 'Voyages patrimoniaux sur mesure',
+    travelBody: 'Voyages privés et en groupe en Chine — itinéraires choisis, guides bilingues, conciergerie de visas et assistance 24/7 pendant le voyage.',
+    tradeLabel: 'Pôle commerce',
+    tradeTitle: 'Le commerce transfrontalier, géré',
+    tradeBody: 'Sourcing, audits d’usine, contrôles qualité AQL, douanes et fret de la Chine vers votre marché — à la commission au succès indexée sur la valeur expédiée.',
+    whatsapp: 'WhatsApp ce pôle',
+    studyCta: 'Étudier en Chine',
+  },
+  journey: {
+    title: 'Cinq étapes, une équipe du début à la fin.',
+    note: 'Et après l’arrivée : un contact nommé qui répond quand un étudiant ou un parent appelle.',
+    steps: [
+      { title: 'Consultation', body: 'Un appel gratuit sur les notes, le budget et les objectifs, avec une réponse honnête, y compris quand une voie ne convient pas.' },
+      { title: 'Matching universitaire', body: 'Une sélection d’universités reconnues, avec grilles de frais et bourses pour chaque programme.' },
+      { title: 'Candidature', body: 'Dossiers de candidature et de bourse préparés, traduits, légalisés et déposés à temps.' },
+      { title: 'Admission et visa', body: 'Lettre d’admission et JW202 suivis ; visite médicale, rendez-vous à l’ambassade et préparation d’entretien.' },
+      { title: 'Arrivée', body: 'Accueil à l’aéroport, inscription au dortoir, permis de séjour, carte SIM et compte bancaire.' },
+    ],
+  },
+  trust: {
+    title: 'Trois règles que nous ne brisons jamais.',
+    lede: 'Les routes vers la Chine n’ont jamais été aussi fréquentées, ni aussi remplies d’intermédiaires. Des étudiants ont acheté des universités que personne n’avait visitées. Des importateurs ont versé des acomptes à des usines que personne n’avait auditées. Nous avons créé RouteToAbroad pour faire l’inverse : une équipe responsable qui connaît le terrain.',
+    rules: [
+      { title: 'Les relations avant les transactions', body: 'Nous travaillons pour la décennie suivante, pas pour la prochaine facture.' },
+      { title: 'Les deux bouts de la route', body: 'Nous répondons aux personnes que nous servons, ainsi qu’aux universités et usines avec lesquelles nous travaillons.' },
+      { title: 'Aucun raccourci', body: 'Pas d’admission garantie, pas de fausse lettre de bourse, pas de document altéré.' },
+    ],
+    leadership: 'Direction',
+    quote: 'Un étudiant d’aujourd’hui est un partenaire commercial demain.',
+    registered: 'Enregistré et responsable',
+    registeredBody: 'RouteToAbroad opère via Route to Abroad LLC, une société à responsabilité limitée enregistrée auprès du secrétaire d’État du Wyoming, aux États-Unis. En Chine, nous opérons via une entreprise enregistrée à Chongqing.',
+    usLabel: 'États-Unis',
+    cnLabel: 'Chine',
+    legalName: 'Raison sociale',
+    jurisdiction: 'Juridiction',
+    office: 'Siège social',
+    offices: 'Bureaux',
+    verifyNote: '{{VERIFY}} Les numéros d’enregistrement des entités attendent confirmation du propriétaire.',
+  },
+  faq: { title: 'Les questions que l’on nous pose d’abord' },
+  cta: {
+    title: 'Construisons la route ensemble.',
+    lede: 'Dites-nous d’où vous partez. Un conseiller répond sous un jour ouvré.',
+    plan: 'Planifier ma route',
+    whatsapp: 'WhatsApp',
+  },
+  planner: {
+    label: 'Planificateur de route',
+    progressLabel: 'Progression',
+    stepOf: 'Étape {n} sur {total}',
+    back: 'Retour',
+    change: 'Modifier les réponses',
+    originQ: 'D’où partez-vous ?',
+    originGuess: 'On dirait',
+    originConfirm: 'Appuyez pour confirmer, ou choisissez un autre pays.',
+    originTap: 'Appuyez sur votre pays, ou recherchez ci-dessous.',
+    originSearch: 'Rechercher votre pays',
+    originPlaceholder: 'Tapez un pays',
+    originNoMatch: 'Aucun résultat. Essayez une autre orthographe, ou le pays le plus proche.',
+    originResults: 'Les résultats s’affichent ci-dessous pendant la saisie.',
+    purposeQ: 'Qu’est-ce qui vous amène en Chine ?',
+    purposeStudy: 'Étudier',
+    purposeStudySub: 'Diplômes, bourses, langue',
+    purposeTravel: 'Voyager',
+    purposeTravelSub: 'Circuits, délégations, voyages privés',
+    purposeTrade: 'Sourcer des produits',
+    purposeTradeSub: 'Fournisseurs, qualité, fret',
+    programmeQ: 'Quel programme vous intéresse ?',
+    intakeQ: 'Quand souhaitez-vous commencer ?',
+    intakeNext: 'Prochaine rentrée',
+    unsure: 'Pas encore sûr',
+    tripTypeQ: 'Quel type de voyage ?',
+    monthQ: 'À quel mois pensez-vous ?',
+    sizeQ: 'Combien de personnes voyagent ?',
+    sizes: ['1 ou 2', '3 à 9', '10 à 29', '30 ou plus'],
+    productQ: 'Que voulez-vous sourcer ?',
+    destQ: 'Où doivent aller les marchandises ?',
+    destSame: 'Comme avant',
+    destOther: 'Un autre pays',
+    qtyQ: 'Environ quelle quantité ?',
+    qtyLabels: ['Échantillons d’abord', 'Part de conteneur', 'Un conteneur complet', 'Plusieurs conteneurs'],
+    fromLabel: 'De',
+    interestLabel: 'Intérêt',
+    programmeLabel: 'Programme',
+    intakeLabel: 'Rentrée',
+    tripLabel: 'Voyage',
+    monthLabel: 'Mois',
+    peopleLabel: 'Personnes',
+    productLabel: 'Produit',
+    destLabel: 'Livrer à',
+    qtyLabel: 'Quantité',
+    changeSuffix: ', modifier',
+    resultKicker: 'Votre route',
+    studyTitle: '{programme}, depuis {origin}',
+    travelTitle: '{trip} en Chine, depuis {origin}',
+    tradeTitle: '{product} de Chine vers {dest}',
+    ourStudents: 'Nos étudiants étudient à Pékin · Shanghai · Hangzhou · et ailleurs',
+    honestStudy: 'C’est une piste, pas une offre. Un conseiller vérifie vos notes, votre budget et vos objectifs lors d’un appel gratuit. Aucune admission garantie.',
+    honestTravel: 'C’est un point de départ. Un conseiller répond avec quelques questions et un premier plan pour vos dates et votre groupe.',
+    honestTrade: 'C’est un point de départ. Un conseiller demande les spécifications, le prix cible et le calendrier. Les audits sur site précèdent tout engagement.',
+    waCta: 'Envoyer mon plan sur WhatsApp',
+    waReady: 'Message prêt',
+    waHint: 'Ouvre WhatsApp avec vos réponses remplies. Vous pouvez modifier avant d’envoyer.',
+    call: 'Appeler',
+    email: 'M’écrire plutôt',
+    reply: 'Nous répondons sous un jour ouvré.',
+  },
+};
+
+const ar: HomeStrings = {
+  meta: {
+    title: 'RouteToAbroad: الدراسة والسفر والتجارة في الصين',
+    description: 'ادرس في الصين أو سافر إليها أو استورد منها مع فريق واحد مسؤول. خطط مسارك في أقل من دقيقة وتحدث مع مستشار عبر واتساب.',
+  },
+  hero: { h1: 'مسارك إلى الصين.', sub: 'ادرس أو سافر أو استورد منتجات. أربع نقرات سريعة تُظهر مسارك، ثم أرسله إلى مستشار.' },
+  stats: {
+    title: 'عشر سنوات وأكثر، بالأرقام.',
+    note: 'الأرقام من سجلات RouteToAbroad الخاصة.',
+    labels: ['عامًا في ربط العالم بالصين', 'جامعة شريكة في الصين', 'طالبًا أُلحقوا بجامعات خارج بلدهم', 'نسبة نجاح تأشيرة الطلاب', 'مورّدًا موثوقًا في شبكتنا التجارية'],
+  },
+  desks: {
+    title: 'ثلاثة مكاتب، فريق واحد.',
+    lede: 'RouteToAbroad شركة استشارات مسجلة في الولايات المتحدة تربط الطلاب والمسافرين والشركات حول العالم بالصين.',
+    eduLabel: 'مكتب التعليم',
+    eduTag: 'مكتبنا الرئيسي',
+    eduTitle: 'تعليم عالمي مدعوم',
+    eduBody: 'القبول الجامعي، منح CSC والمنح الجامعية، مسارات الطب والهندسة، التأشيرات والوصول — من الطلب حتى التسجيل في الحرم.',
+    travelLabel: 'مكتب السفر',
+    travelTitle: 'رحلات تراثية حسب الطلب',
+    travelBody: 'رحلات خاصة وجماعية في الصين — برامج مختارة، مرشدون ثنائيو اللغة، خدمة تأشيرات، ومكتب دعم على مدار الساعة أثناء رحلتك.',
+    tradeLabel: 'مكتب التجارة',
+    tradeTitle: 'التجارة العابرة للحدود، بكل تفاصيلها',
+    tradeBody: 'الاستيراد، تدقيق المصانع، فحوصات الجودة AQL، التخليص والشحن من الصين إلى سوقك — بعمولة نجاح مرتبطة بقيمة المشحون.',
+    whatsapp: 'واتساب هذا المكتب',
+    studyCta: 'الدراسة في الصين',
+  },
+  journey: {
+    title: 'خمس محطات، فريق واحد طوال الطريق.',
+    note: 'وبعد الوصول: جهة اتصال بالاسم تستجيب عندما يتصل طالب أو والد.',
+    steps: [
+      { title: 'الاستشارة', body: 'مكالمة مجانية حول الدرجات والميزانية والأهداف، بإجابة صريحة، بما في ذلك عندما لا يناسبك المسار.' },
+      { title: 'مطابقة الجامعات', body: 'قائمة مختصرة بجامعات معترف بها، مع جداول الرسوم وخيارات المنح لكل برنامج.' },
+      { title: 'الطلب', body: 'إعداد طلبات القبول والمنح وترجمتها وتصديقها وتقديمها في الوقت المحدد.' },
+      { title: 'القبول والتأشيرة', body: 'متابعة خطاب القبول وJW202؛ الفحص الطبي وموعد السفارة والتحضير للمقابلة.' },
+      { title: 'الوصول', body: 'الاستقبال في المطار، تسجيل السكن، تصريح الإقامة، شريحة الهاتف والحساب البنكي.' },
+    ],
+  },
+  trust: {
+    title: 'ثلاث قواعد لا نكسرها.',
+    lede: 'لم تكن الطرق إلى الصين أكثر ازدحامًا، ولا أكثر وسطاءً. بيعت للطلاب جامعات لم يزرها أحد، ودفع المستوردون عربونًا لمصانع لم يدققها أحد. أنشأنا RouteToAbroad لنكون العكس: فريق واحد مسؤول يعرف الأرض.',
+    rules: [
+      { title: 'العلاقات قبل الصفقات', body: 'نعمل من أجل العقد القادم، لا الفاتورة القادمة.' },
+      { title: 'طرفا المسار', body: 'نجيب لمن نخدم، وللجامعات والمصانع التي نعمل معها.' },
+      { title: 'لا طرق مختصرة', body: 'لا قبول مضمون، ولا خطابات منح مزيفة، ولا مستندات معدّلة.' },
+    ],
+    leadership: 'القيادة',
+    quote: 'طالب اليوم هو شريك تجاري غدًا.',
+    registered: 'مسجل ومسؤول',
+    registeredBody: 'تعمل RouteToAbroad من خلال Route to Abroad LLC، وهي شركة ذات مسؤولية محدودة مسجلة لدى وزير خارجية ولاية وايومنغ بالولايات المتحدة. وفي الصين نعمل من خلال منشأة مسجلة في تشونغتشينغ.',
+    usLabel: 'الولايات المتحدة',
+    cnLabel: 'الصين',
+    legalName: 'الاسم القانوني',
+    jurisdiction: 'الاختصاص',
+    office: 'المكتب المسجل',
+    offices: 'المكاتب',
+    verifyNote: '{{VERIFY}} أرقام تسجيل الكيانات بانتظار تأكيد المالك.',
+  },
+  faq: { title: 'أسئلة يطرحها الناس أولًا' },
+  cta: { title: 'لنبنِ المسار معًا.', lede: 'أخبرنا من أين تبدأ. يجيب المستشار خلال يوم عمل واحد.', plan: 'خطط مساري', whatsapp: 'واتساب' },
+  planner: {
+    label: 'مخطط المسار',
+    progressLabel: 'التقدم',
+    stepOf: 'الخطوة {n} من {total}',
+    back: 'رجوع',
+    change: 'تغيير الإجابات',
+    originQ: 'من أين تبدأ؟',
+    originGuess: 'يبدو أنه',
+    originConfirm: 'اضغط للتأكيد، أو اختر بلدًا آخر.',
+    originTap: 'اضغط بلدك، أو ابحث أدناه.',
+    originSearch: 'ابحث عن بلدك',
+    originPlaceholder: 'اكتب اسم بلد',
+    originNoMatch: 'لا نتيجة. جرّب تهجئة أخرى، أو اختر أقرب بلد.',
+    originResults: 'تظهر النتائج أدناه أثناء الكتابة.',
+    purposeQ: 'ما الذي يأتي بك إلى الصين؟',
+    purposeStudy: 'الدراسة',
+    purposeStudySub: 'شهادات، منح، لغة',
+    purposeTravel: 'السفر',
+    purposeTravelSub: 'جولات، وفود، رحلات خاصة',
+    purposeTrade: 'استيراد منتجات',
+    purposeTradeSub: 'موردون، جودة، شحن',
+    programmeQ: 'أي برنامج تنظر إليه؟',
+    intakeQ: 'متى تريد البدء؟',
+    intakeNext: 'أقرب دفعة',
+    unsure: 'لست متأكدًا بعد',
+    tripTypeQ: 'ما نوع الرحلة؟',
+    monthQ: 'أي شهر تفكر فيه؟',
+    sizeQ: 'كم عدد المسافرين؟',
+    sizes: ['1 أو 2', '3 إلى 9', '10 إلى 29', '30 أو أكثر'],
+    productQ: 'ماذا تريد أن تستورد؟',
+    destQ: 'إلى أين تذهب البضائع؟',
+    destSame: 'كما سبق',
+    destOther: 'بلد آخر',
+    qtyQ: 'ما الكمية تقريبًا؟',
+    qtyLabels: ['عينات أولًا', 'جزء من حاوية', 'حاوية كاملة', 'عدة حاويات'],
+    fromLabel: 'من',
+    interestLabel: 'الاهتمام',
+    programmeLabel: 'البرنامج',
+    intakeLabel: 'الدفعة',
+    tripLabel: 'الرحلة',
+    monthLabel: 'الشهر',
+    peopleLabel: 'الأشخاص',
+    productLabel: 'المنتج',
+    destLabel: 'التوصيل إلى',
+    qtyLabel: 'الكمية',
+    changeSuffix: '، تغيير',
+    resultKicker: 'مسارك',
+    studyTitle: '{programme}، من {origin}',
+    travelTitle: '{trip} إلى الصين، من {origin}',
+    tradeTitle: '{product} من الصين إلى {dest}',
+    ourStudents: 'طلابنا يدرسون في بكين · شنغهاي · هانغتشو · وغيرها',
+    honestStudy: 'هذا احتمال مناسب، وليس عرضًا. يتحقق المستشار من درجاتك وميزانيتك وأهدافك في مكالمة مجانية. لا قبول مضمون.',
+    honestTravel: 'هذه نقطة بداية. يرد المستشار ببضعة أسئلة وخطة أولى لتواريخك ومجموعتك.',
+    honestTrade: 'هذه نقطة بداية. يسأل المستشار عن المواصفات والسعر المستهدف والتوقيت. التدقيق الميداني يسبق أي التزام.',
+    waCta: 'أرسل خطتي عبر واتساب',
+    waReady: 'الرسالة جاهزة',
+    waHint: 'يفتح واتساب بإجاباتك معبأة. يمكنك التعديل قبل الإرسال.',
+    call: 'اتصال',
+    email: 'أرسل لي بريدًا بدلًا من ذلك',
+    reply: 'نجيب خلال يوم عمل واحد.',
+  },
+};
+
+const es: HomeStrings = {
+  meta: {
+    title: 'RouteToAbroad: estudiar, viajar y comerciar en China',
+    description: 'Estudia en China, viaja por China o abastece productos de China con un solo equipo responsable. Planifica tu ruta en menos de un minuto y habla con un asesor por WhatsApp.',
+  },
+  hero: { h1: 'Tu ruta a China.', sub: 'Estudia, viaja o abastece productos. Cuatro toques rápidos muestran tu ruta y la envías a un asesor.' },
+  stats: {
+    title: 'Diez años y más, en cifras.',
+    note: 'Cifras de los propios registros de RouteToAbroad.',
+    labels: ['años conectando el mundo con China', 'universidades asociadas en China', 'estudiantes colocados en universidades en el extranjero', 'tasa de éxito de visas de estudiante', 'proveedores verificados en nuestra red comercial'],
+  },
+  desks: {
+    title: 'Tres áreas, un equipo.',
+    lede: 'RouteToAbroad es una consultora registrada en EE. UU. que conecta a estudiantes, viajeros y empresas de todo el mundo con China.',
+    eduLabel: 'Área de educación',
+    eduTag: 'Nuestra área principal',
+    eduTitle: 'Educación global subvencionada',
+    eduBody: 'Colocación universitaria, becas CSC y universitarias, itinerarios MBBS e ingeniería, visas y llegada — de la solicitud a la matrícula en el campus.',
+    travelLabel: 'Área de viajes',
+    travelTitle: 'Viajes patrimoniales a medida',
+    travelBody: 'Viajes privados y en grupo por China — itinerarios seleccionados, guías bilingües, conserjería de visados y asistencia 24/7 durante el viaje.',
+    tradeLabel: 'Área de comercio',
+    tradeTitle: 'Comercio transfronterizo, resuelto',
+    tradeBody: 'Abastecimiento, auditorías de fábrica, controles AQL, aduanas y flete de China a tu mercado — con éxito ligado al valor enviado.',
+    whatsapp: 'WhatsApp a esta área',
+    studyCta: 'Estudiar en China',
+  },
+  journey: {
+    title: 'Cinco paradas, un equipo todo el camino.',
+    note: 'Y tras la llegada: un contacto con nombre que responde cuando llama un estudiante o un padre.',
+    steps: [
+      { title: 'Consulta', body: 'Una llamada gratuita sobre notas, presupuesto y metas, con una respuesta honesta, incluso cuando una ruta no es la adecuada.' },
+      { title: 'Emparejamiento universitario', body: 'Una preselección de universidades reconocidas, con tablas de tasas y opciones de beca para cada programa.' },
+      { title: 'Solicitud', body: 'Solicitudes y expedientes de beca preparados, traducidos, apostillados y enviados a tiempo.' },
+      { title: 'Admisión y visa', body: 'Carta de admisión y JW202 seguidos; revisión médica, cita en la embajada y preparación de entrevista.' },
+      { title: 'Llegada', body: 'Recogida en el aeropuerto, registro de residencia, permiso, tarjeta SIM y cuenta bancaria.' },
+    ],
+  },
+  trust: {
+    title: 'Tres reglas que no rompemos.',
+    lede: 'Las rutas a China nunca han estado tan concurridas, ni con tantos intermediarios. Se vendieron a estudiantes universidades que nadie había visitado. Importadores pagaron depósitos a fábricas que nadie había auditado. Creamos RouteToAbroad para ser lo contrario: un equipo responsable que conoce el terreno.',
+    rules: [
+      { title: 'Relaciones antes que transacciones', body: 'Trabajamos para la próxima década, no para la próxima factura.' },
+      { title: 'Los dos extremos de la ruta', body: 'Respondemos a las personas a las que servimos y a las universidades y fábricas con las que trabajamos.' },
+      { title: 'Sin atajos', body: 'Sin admisiones garantizadas, sin cartas de beca falsas, sin documentos alterados.' },
+    ],
+    leadership: 'Liderazgo',
+    quote: 'Un estudiante hoy es un socio comercial mañana.',
+    registered: 'Registrados y responsables',
+    registeredBody: 'RouteToAbroad opera mediante Route to Abroad LLC, una sociedad de responsabilidad limitada registrada ante el Secretario de Estado de Wyoming, EE. UU. En China operamos mediante una empresa registrada en Chongqing.',
+    usLabel: 'Estados Unidos',
+    cnLabel: 'China',
+    legalName: 'Nombre legal',
+    jurisdiction: 'Jurisdicción',
+    office: 'Domicilio registrado',
+    offices: 'Oficinas',
+    verifyNote: '{{VERIFY}} Los números de registro de las entidades están pendientes de confirmación del propietario.',
+  },
+  faq: { title: 'Las preguntas que se hacen primero' },
+  cta: { title: 'Construyamos la ruta juntos.', lede: 'Dinos de dónde partes. Un asesor responde en un día hábil.', plan: 'Planificar mi ruta', whatsapp: 'WhatsApp' },
+  planner: {
+    label: 'Planificador de ruta',
+    progressLabel: 'Progreso',
+    stepOf: 'Paso {n} de {total}',
+    back: 'Atrás',
+    change: 'Cambiar respuestas',
+    originQ: '¿Desde dónde empiezas?',
+    originGuess: 'Parece que',
+    originConfirm: 'Toca para confirmar o elige otro país.',
+    originTap: 'Toca tu país o busca abajo.',
+    originSearch: 'Busca tu país',
+    originPlaceholder: 'Escribe un país',
+    originNoMatch: 'Sin resultados. Prueba otra ortografía o elige el país más cercano.',
+    originResults: 'Los resultados aparecen abajo mientras escribes.',
+    purposeQ: '¿Qué te trae a China?',
+    purposeStudy: 'Estudiar',
+    purposeStudySub: 'Títulos, becas, idioma',
+    purposeTravel: 'Viajar',
+    purposeTravelSub: 'Tours, delegaciones, viajes privados',
+    purposeTrade: 'Abastecer productos',
+    purposeTradeSub: 'Proveedores, calidad, envío',
+    programmeQ: '¿Qué programa te interesa?',
+    intakeQ: '¿Cuándo te gustaría empezar?',
+    intakeNext: 'Próxima admisión',
+    unsure: 'Aún no lo sé',
+    tripTypeQ: '¿Qué tipo de viaje es?',
+    monthQ: '¿Qué mes estás pensando?',
+    sizeQ: '¿Cuántas personas viajan?',
+    sizes: ['1 o 2', '3 a 9', '10 a 29', '30 o más'],
+    productQ: '¿Qué quieres abastecer?',
+    destQ: '¿A dónde deben ir los productos?',
+    destSame: 'Igual que antes',
+    destOther: 'Otro país',
+    qtyQ: '¿Aproximadamente cuánto?',
+    qtyLabels: ['Primero muestras', 'Parte de un contenedor', 'Un contenedor completo', 'Varios contenedores'],
+    fromLabel: 'Desde',
+    interestLabel: 'Interés',
+    programmeLabel: 'Programa',
+    intakeLabel: 'Admisión',
+    tripLabel: 'Viaje',
+    monthLabel: 'Mes',
+    peopleLabel: 'Personas',
+    productLabel: 'Producto',
+    destLabel: 'Entregar en',
+    qtyLabel: 'Cantidad',
+    changeSuffix: ', cambiar',
+    resultKicker: 'Tu ruta',
+    studyTitle: '{programme}, desde {origin}',
+    travelTitle: '{trip} a China, desde {origin}',
+    tradeTitle: '{product} de China a {dest}',
+    ourStudents: 'Nuestros estudiantes estudian en Pekín · Shanghái · Hangzhou · y más',
+    honestStudy: 'Es una posibilidad, no una oferta. Un asesor revisa tus notas, presupuesto y metas en una llamada gratuita. Sin admisiones garantizadas.',
+    honestTravel: 'Es un punto de partida. Un asesor responde con algunas preguntas y un primer plan para tus fechas y grupo.',
+    honestTrade: 'Es un punto de partida. Un asesor pregunta por especificaciones, precio objetivo y tiempos. Las auditorías en sitio preceden cualquier compromiso.',
+    waCta: 'Enviar mi plan por WhatsApp',
+    waReady: 'Mensaje listo',
+    waHint: 'Abre WhatsApp con tus respuestas rellenadas. Puedes editarlas antes de enviar.',
+    call: 'Llamar',
+    email: 'Prefiero un correo',
+    reply: 'Respondemos en un día hábil.',
+  },
+};
+
+const de: HomeStrings = {
+  meta: {
+    title: 'RouteToAbroad: Studieren, Reisen und Handeln in China',
+    description: 'Studiere in China, reise durch China oder beschaffe Produkte aus China – mit einem verantwortlichen Team. Plane deine Route in unter einer Minute und sprich per WhatsApp mit einem Berater.',
+  },
+  hero: { h1: 'Deine Route nach China.', sub: 'Studieren, reisen oder Produkte beschaffen. Vier schnelle Klicks zeigen deine Route, dann schickst du sie an einen Berater.' },
+  stats: {
+    title: 'Zehn Jahre und mehr, in Zahlen.',
+    note: 'Zahlen aus den eigenen Unterlagen von RouteToAbroad.',
+    labels: ['Jahre Erfahrung, die Welt mit China zu verbinden', 'Partneruniversitäten in China', 'Studierende an Universitäten im Ausland vermittelt', 'Erfolgsquote bei Studierendenvisa', 'geprüfte Lieferanten in unserem Handelsnetz'],
+  },
+  desks: {
+    title: 'Drei Desks, ein Team.',
+    lede: 'RouteToAbroad ist eine in den USA registrierte Beratung, die Studierende, Reisende und Unternehmen weltweit mit China verbindet.',
+    eduLabel: 'Bildungs-Desk',
+    eduTag: 'Unser Leit-Desk',
+    eduTitle: 'Geförderte globale Bildung',
+    eduBody: 'Studienplatzvermittlung, CSC- und Hochschulstipendien, MBBS- und Ingenieurstracks, Visa und Ankunft – vom Antrag bis zur Einschreibung.',
+    travelLabel: 'Reise-Desk',
+    travelTitle: 'Maßgeschneiderte Kulturreisen',
+    travelBody: 'Private und Gruppenreisen durch China – kuratierte Routen, zweisprachige Guides, Visumservice und ein 24/7-Desk während der Reise.',
+    tradeLabel: 'Handels-Desk',
+    tradeTitle: 'Grenzüberschreitender Handel, erledigt',
+    tradeBody: 'Beschaffung, Fabrikaudits, AQL-Qualitätskontrollen, Zoll und Fracht von China in deinen Markt – gegen eine Erfolgsgebühr auf den Versandwert.',
+    whatsapp: 'WhatsApp an diesen Desk',
+    studyCta: 'In China studieren',
+  },
+  journey: {
+    title: 'Fünf Stationen, ein Team die ganze Zeit.',
+    note: 'Und nach der Ankunft: ein fester Ansprechpartner, der antwortet, wenn ein Studierender oder Elternteil anruft.',
+    steps: [
+      { title: 'Beratung', body: 'Ein kostenloses Gespräch über Noten, Budget und Ziele – mit einer ehrlichen Antwort, auch wenn eine Route nicht passt.' },
+      { title: 'Universitäts-Matching', body: 'Eine Auswahl anerkannter Universitäten mit Gebührentabellen und Stipendienoptionen für jedes Programm.' },
+      { title: 'Bewerbung', body: 'Bewerbungs- und Stipendienunterlagen vorbereitet, übersetzt, beglaubigt und rechtzeitig eingereicht.' },
+      { title: 'Zulassung & Visum', body: 'Zulassungsschreiben und JW202 verfolgt; medizinische Prüfung, Botschaftstermin und Interviewvorbereitung.' },
+      { title: 'Ankunft', body: 'Flughafenabholung, Wohnheimregistrierung, Aufenthaltstitel, SIM-Karte und Bankkonto.' },
+    ],
+  },
+  trust: {
+    title: 'Drei Regeln, die wir nie brechen.',
+    lede: 'Die Wege nach China waren nie belebter – und nie voller Mittelsmänner. Studierenden wurden Universitäten verkauft, die niemand besucht hatte. Importeure zahlten Anzahlungen an Fabriken, die niemand geprüft hatte. Wir haben RouteToAbroad als das Gegenteil gegründet: ein verantwortliches Team, das das Terrain kennt.',
+    rules: [
+      { title: 'Beziehungen vor Transaktionen', body: 'Wir arbeiten für das nächste Jahrzehnt, nicht für die nächste Rechnung.' },
+      { title: 'Beide Enden der Route', body: 'Wir stehen für die Menschen ein, denen wir dienen, und für die Universitäten und Fabriken, mit denen wir arbeiten.' },
+      { title: 'Keine Abkürzungen', body: 'Keine garantierten Zulassungen, keine gefälschten Stipendienbriefe, keine veränderten Dokumente.' },
+    ],
+    leadership: 'Führung',
+    quote: 'Ein Studierender von heute ist der Handelspartner von morgen.',
+    registered: 'Registriert und rechenschaftspflichtig',
+    registeredBody: 'RouteToAbroad operiert über Route to Abroad LLC, eine Gesellschaft mit beschränkter Haftung, die beim Secretary of State von Wyoming, USA, eingetragen ist. In China sind wir über ein eingetragenes Unternehmen in Chongqing tätig.',
+    usLabel: 'Vereinigte Staaten',
+    cnLabel: 'China',
+    legalName: 'Rechtlicher Name',
+    jurisdiction: 'Jurisdiktion',
+    office: 'Registrierter Sitz',
+    offices: 'Büros',
+    verifyNote: '{{VERIFY}} Registrierungsnummern der Gesellschaft warten auf Bestätigung durch den Inhaber.',
+  },
+  faq: { title: 'Fragen, die zuerst gestellt werden' },
+  cta: { title: 'Bauen wir die Route gemeinsam.', lede: 'Sag uns, wo du startest. Ein Berater antwortet binnen eines Werktags.', plan: 'Route planen', whatsapp: 'WhatsApp' },
+  planner: {
+    label: 'Routenplaner',
+    progressLabel: 'Fortschritt',
+    stepOf: 'Schritt {n} von {total}',
+    back: 'Zurück',
+    change: 'Antworten ändern',
+    originQ: 'Wo startest du?',
+    originGuess: 'Sieht aus wie',
+    originConfirm: 'Tippe zum Bestätigen oder wähle ein anderes Land.',
+    originTap: 'Tippe dein Land an oder suche unten.',
+    originSearch: 'Suche dein Land',
+    originPlaceholder: 'Land eingeben',
+    originNoMatch: 'Kein Treffer. Versuche eine andere Schreibweise oder das nächstgelegene Land.',
+    originResults: 'Ergebnisse erscheinen unten während der Eingabe.',
+    purposeQ: 'Was führt dich nach China?',
+    purposeStudy: 'Studieren',
+    purposeStudySub: 'Abschlüsse, Stipendien, Sprache',
+    purposeTravel: 'Reisen',
+    purposeTravelSub: 'Touren, Delegationen, Privatreisen',
+    purposeTrade: 'Produkte beschaffen',
+    purposeTradeSub: 'Lieferanten, Qualität, Versand',
+    programmeQ: 'Welches Programm interessiert dich?',
+    intakeQ: 'Wann möchtest du beginnen?',
+    intakeNext: 'Nächster Jahrgang',
+    unsure: 'Noch unsicher',
+    tripTypeQ: 'Was für eine Reise ist es?',
+    monthQ: 'An welchen Monat denkst du?',
+    sizeQ: 'Wie viele Personen reisen?',
+    sizes: ['1 oder 2', '3 bis 9', '10 bis 29', '30 oder mehr'],
+    productQ: 'Was möchtest du beschaffen?',
+    destQ: 'Wohin sollen die Waren?',
+    destSame: 'Wie zuvor',
+    destOther: 'Ein anderes Land',
+    qtyQ: 'Ungefähr wie viel?',
+    qtyLabels: ['Erst Muster', 'Teil eines Containers', 'Ein voller Container', 'Mehrere Container'],
+    fromLabel: 'Von',
+    interestLabel: 'Interesse',
+    programmeLabel: 'Programm',
+    intakeLabel: 'Jahrgang',
+    tripLabel: 'Reise',
+    monthLabel: 'Monat',
+    peopleLabel: 'Personen',
+    productLabel: 'Produkt',
+    destLabel: 'Liefern nach',
+    qtyLabel: 'Menge',
+    changeSuffix: ', ändern',
+    resultKicker: 'Deine Route',
+    studyTitle: '{programme}, aus {origin}',
+    travelTitle: '{trip} nach China, aus {origin}',
+    tradeTitle: '{product} von China nach {dest}',
+    ourStudents: 'Unsere Studierenden lernen in Peking · Shanghai · Hangzhou · und mehr',
+    honestStudy: 'Das ist eine mögliche Passung, kein Angebot. Ein Berater prüft Noten, Budget und Ziele in einem kostenlosen Gespräch. Keine garantierte Zulassung.',
+    honestTravel: 'Das ist ein Ausgangspunkt. Ein Berater antwortet mit ein paar Fragen und einem ersten Plan für deine Termine und Gruppe.',
+    honestTrade: 'Das ist ein Ausgangspunkt. Ein Berater fragt nach Spezifikationen, Zielpreis und Zeitplan. Vor-Ort-Audits kommen vor jeder Zusage.',
+    waCta: 'Meinen Plan per WhatsApp senden',
+    waReady: 'Nachricht bereit',
+    waHint: 'Öffnet WhatsApp mit deinen ausgefüllten Antworten. Du kannst vor dem Senden bearbeiten.',
+    call: 'Anrufen',
+    email: 'Lieber per E-Mail',
+    reply: 'Wir antworten binnen eines Werktags.',
+  },
+};
+
+const ja: HomeStrings = {
+  meta: {
+    title: 'RouteToAbroad：中国への留学・旅行・貿易',
+    description: '中国への留学、中国旅行、中国からの調達を、責任あるひとつのチームで。1分以内にルートを計画し、WhatsAppでアドバイザーに相談できます。',
+  },
+  hero: { h1: 'あなたの中国ルート。', sub: '留学・旅行・製品調達。4回のタップでルートができ、そのままアドバイザーへ送れます。' },
+  stats: {
+    title: '10年とそれ以上を、数字で。',
+    note: '数値は RouteToAbroad 自身の記録に基づきます。',
+    labels: ['世界と中国をつないできた年数', '中国の提携大学', '海外大学へ進学した学生', '学生ビザの成功率', '取引ネットワークの審査済みサプライヤー'],
+  },
+  desks: {
+    title: '3つのデスク、1つのチーム。',
+    lede: 'RouteToAbroad は米国登録のコンサルタント会社で、世界中の学生・旅行者・企業を中国へつなぎます。',
+    eduLabel: '教育デスク',
+    eduTag: '主力デスク',
+    eduTitle: '支援付きのグローバル教育',
+    eduBody: '大学出願、CSC・大学奨学金、MBBS・工学コース、ビザと到着まで——出願からキャンパス登録まで一貫対応。',
+    travelLabel: '旅行デスク',
+    travelTitle: 'オーダーメイドの文化旅行',
+    travelBody: '中国国内の個人・団体旅行——厳選した行程、バイリンガルガイド、ビザ手配、旅行中の24時間デスク。',
+    tradeLabel: '貿易デスク',
+    tradeTitle: '越境貿易を丸ごと',
+    tradeBody: '中国からあなたの市場へ、調達・工場監査・AQL品質管理・通関・輸送——出荷額に連動した成功報酬制。',
+    whatsapp: 'このデスクにWhatsApp',
+    studyCta: '中国へ留学',
+  },
+  journey: {
+    title: '5つの停留所、最後まで1つのチーム。',
+    note: '到着後も：学生や保護者の電話に出る、名前のわかる担当者がいます。',
+    steps: [
+      { title: '相談', body: '成績・予算・目標について無料で相談。合わないルートも含め、正直にお答えします。' },
+      { title: '大学のマッチング', body: '認定大学の候補リストと、各プログラムの費用表・奨学金の選択肢。' },
+      { title: '出願', body: '出願・奨学金書類を期限内に作成・翻訳・認証・提出。' },
+      { title: '合格とビザ', body: '合格通知とJW202を追跡。健康診断、大使館予約、面接対策。' },
+      { title: '到着', body: '空港送迎、寮の登録、居留許可、SIMカード、銀行口座。' },
+    ],
+  },
+  trust: {
+    title: '決して破らない3つの原則。',
+    lede: '中国へのルートはかつてなく混み合い、中間業者も増えました。誰も訪れたことのない大学が学生に売られ、誰も監査していない工場に輸入業者が手付金を払いました。私たちはその逆をつくるために RouteToAbroad を立ち上げました：現場を知る、責任あるひとつのチーム。',
+    rules: [
+      { title: '取引より関係', body: '次の請求書ではなく、次の10年のために働きます。' },
+      { title: 'ルートの両端', body: '利用する人のため、そして共に働く大学や工場のために責任を負います。' },
+      { title: '近道はしない', body: '合格保証なし、偽の奨学金通知なし、改ざん書類なし。' },
+    ],
+    leadership: 'リーダーシップ',
+    quote: '今日の学生は、明日の貿易パートナー。',
+    registered: '登録され、責任を負う',
+    registeredBody: 'RouteToAbroad は、米国ワイオミング州務長官に登記された有限責任会社 Route to Abroad LLC を通じて運営されています。中国では、重慶の登録事業体を通じて業務を行っています。',
+    usLabel: 'アメリカ合衆国',
+    cnLabel: '中国',
+    legalName: '法人名',
+    jurisdiction: '管轄',
+    office: '登記上の所在地',
+    offices: 'オフィス',
+    verifyNote: '{{VERIFY}} 法人登録番号はオーナーの確認待ちです。',
+  },
+  faq: { title: '最初によくある質問' },
+  cta: { title: '一緒にルートを作りましょう。', lede: 'どこから出発するか教えてください。アドバイザーが1営業日以内に返信します。', plan: 'ルートを計画', whatsapp: 'WhatsApp' },
+  planner: {
+    label: 'ルートプランナー',
+    progressLabel: '進捗',
+    stepOf: 'ステップ {n} / {total}',
+    back: '戻る',
+    change: '回答を変更',
+    originQ: 'どこから出発しますか？',
+    originGuess: 'どうやら',
+    originConfirm: 'タップして確定するか、別の国を選んでください。',
+    originTap: '国をタップするか、下で検索してください。',
+    originSearch: '国を検索',
+    originPlaceholder: '国名を入力',
+    originNoMatch: '一致しません。別のつづりか、最も近い国を選んでください。',
+    originResults: '入力すると下に結果が表示されます。',
+    purposeQ: '中国で何をしますか？',
+    purposeStudy: '留学',
+    purposeStudySub: '学位・奨学金・語学',
+    purposeTravel: '旅行',
+    purposeTravelSub: 'ツアー・視察団・個人旅行',
+    purposeTrade: '製品を調達',
+    purposeTradeSub: 'サプライヤー・品質・輸送',
+    programmeQ: 'どのプログラムを検討していますか？',
+    intakeQ: 'いつ始めたいですか？',
+    intakeNext: '次回入学',
+    unsure: 'まだ未定',
+    tripTypeQ: 'どんな旅行ですか？',
+    monthQ: '何月を考えていますか？',
+    sizeQ: '何名で旅行しますか？',
+    sizes: ['1〜2名', '3〜9名', '10〜29名', '30名以上'],
+    productQ: '何を調達しますか？',
+    destQ: '商品はどこへ送りますか？',
+    destSame: '前と同じ',
+    destOther: '別の国',
+    qtyQ: 'おおよその数量は？',
+    qtyLabels: ['まずサンプル', 'コンテナの一部', 'コンテナ1本', '複数コンテナ'],
+    fromLabel: '出発地',
+    interestLabel: '関心',
+    programmeLabel: 'プログラム',
+    intakeLabel: '入学',
+    tripLabel: '旅行',
+    monthLabel: '月',
+    peopleLabel: '人数',
+    productLabel: '製品',
+    destLabel: '配送先',
+    qtyLabel: '数量',
+    changeSuffix: '、変更',
+    resultKicker: 'あなたのルート',
+    studyTitle: '{programme}、{origin}から',
+    travelTitle: '{origin}から中国への{trip}',
+    tradeTitle: '{product}、中国から{dest}へ',
+    ourStudents: '学生は 北京 · 上海 · 杭州 などで学んでいます',
+    honestStudy: 'これは可能性であり、オファーではありません。無料通話で成績・予算・目標を確認します。合格保証はありません。',
+    honestTravel: 'これは出発点です。アドバイザーがいくつか質問し、日程とグループに合わせた最初のプランを返します。',
+    honestTrade: 'これは出発点です。仕様・目標価格・時期を確認します。現地監査は約束の前に行います。',
+    waCta: 'WhatsAppでプランを送る',
+    waReady: 'メッセージ準備完了',
+    waHint: '回答を入れた状態でWhatsAppが開きます。送信前に編集できます。',
+    call: '電話',
+    email: 'メールで受け取る',
+    reply: '1営業日以内に返信します。',
+  },
+};
+
+const pt: HomeStrings = {
+  meta: {
+    title: 'RouteToAbroad: estudar, viajar e negociar na China',
+    description: 'Estude na China, viaje pela China ou compre produtos da China com uma só equipe responsável. Planeie a sua rota em menos de um minuto e fale com um consultor no WhatsApp.',
+  },
+  hero: { h1: 'A sua rota para a China.', sub: 'Estude, viaje ou compre produtos. Quatro toques rápidos mostram a sua rota e enviam-na a um consultor.' },
+  stats: {
+    title: 'Dez anos e mais, em números.',
+    note: 'Números dos próprios registos da RouteToAbroad.',
+    labels: ['anos a ligar o mundo à China', 'universidades parceiras na China', 'estudantes colocados em universidades no estrangeiro', 'taxa de sucesso de vistos de estudante', 'fornecedores verificados na nossa rede comercial'],
+  },
+  desks: {
+    title: 'Três mesas, uma equipe.',
+    lede: 'A RouteToAbroad é uma consultoria registada nos EUA que liga estudantes, viajantes e empresas de todo o mundo à China.',
+    eduLabel: 'Mesa de educação',
+    eduTag: 'A nossa mesa principal',
+    eduTitle: 'Educação global subsidiada',
+    eduBody: 'Colocação universitária, bolsas CSC e universitárias, percursos de MBBS e engenharia, vistos e chegada — da candidatura à matrícula no campus.',
+    travelLabel: 'Mesa de viagens',
+    travelTitle: 'Viagens patrimoniais à medida',
+    travelBody: 'Viagens privadas e em grupo pela China — itinerários selecionados, guias bilingues, concierge de vistos e assistência 24/7 durante a viagem.',
+    tradeLabel: 'Mesa de comércio',
+    tradeTitle: 'Comércio transfronteiriço, tratado',
+    tradeBody: 'Compras, auditorias a fábricas, controlo de qualidade AQL, alfândegas e frete da China para o seu mercado — com sucesso ligado ao valor expedido.',
+    whatsapp: 'WhatsApp a esta mesa',
+    studyCta: 'Estudar na China',
+  },
+  journey: {
+    title: 'Cinco paragens, uma equipe do início ao fim.',
+    note: 'E após a chegada: um contacto nomeado que responde quando um estudante ou um pai liga.',
+    steps: [
+      { title: 'Consulta', body: 'Uma chamada gratuita sobre notas, orçamento e objetivos, com uma resposta honesta, mesmo quando uma rota não serve.' },
+      { title: 'Seleção de universidades', body: 'Uma lista de universidades reconhecidas, com tabelas de custos e opções de bolsa para cada programa.' },
+      { title: 'Candidatura', body: 'Candidaturas e dossiês de bolsa preparados, traduzidos, autenticados e submetidos a tempo.' },
+      { title: 'Admissão e visto', body: 'Carta de admissão e JW202 acompanhados; exame médico, marcação na embaixada e preparação da entrevista.' },
+      { title: 'Chegada', body: 'Receção no aeroporto, registo no dormitório, autorização de residência, SIM e conta bancária.' },
+    ],
+  },
+  trust: {
+    title: 'Três regras que não quebramos.',
+    lede: 'As rotas para a China nunca estiveram tão movimentadas, nem com tantos intermediários. Universidades que ninguém visitou foram vendidas a estudantes. Importadores pagaram depósitos a fábricas que ninguém auditou. Criámos a RouteToAbroad para ser o contrário: uma equipe responsável que conhece o terreno.',
+    rules: [
+      { title: 'Relações antes de transações', body: 'Trabalhamos para a próxima década, não para a próxima fatura.' },
+      { title: 'Os dois extremos da rota', body: 'Respondemos às pessoas que servimos e às universidades e fábricas com quem trabalhamos.' },
+      { title: 'Sem atalhos', body: 'Sem admissões garantidas, sem cartas de bolsa falsas, sem documentos alterados.' },
+    ],
+    leadership: 'Liderança',
+    quote: 'Um estudante hoje é um parceiro comercial amanhã.',
+    registered: 'Registados e responsáveis',
+    registeredBody: 'A RouteToAbroad opera através da Route to Abroad LLC, uma sociedade de responsabilidade limitada registada junto do Secretário de Estado do Wyoming, EUA. Na China, operamos através de uma empresa registada em Chongqing.',
+    usLabel: 'Estados Unidos',
+    cnLabel: 'China',
+    legalName: 'Nome legal',
+    jurisdiction: 'Jurisdição',
+    office: 'Sede registada',
+    offices: 'Escritórios',
+    verifyNote: '{{VERIFY}} Os números de registo das entidades aguardam confirmação do proprietário.',
+  },
+  faq: { title: 'Perguntas que se fazem primeiro' },
+  cta: { title: 'Vamos construir a rota juntos.', lede: 'Diga-nos de onde parte. Um consultor responde em um dia útil.', plan: 'Planear a minha rota', whatsapp: 'WhatsApp' },
+  planner: {
+    label: 'Planificador de rota',
+    progressLabel: 'Progresso',
+    stepOf: 'Passo {n} de {total}',
+    back: 'Voltar',
+    change: 'Alterar respostas',
+    originQ: 'De onde parte?',
+    originGuess: 'Parece que',
+    originConfirm: 'Toque para confirmar ou escolha outro país.',
+    originTap: 'Toque no seu país ou pesquise abaixo.',
+    originSearch: 'Pesquise o seu país',
+    originPlaceholder: 'Escreva um país',
+    originNoMatch: 'Sem resultados. Tente outra grafia ou o país mais próximo.',
+    originResults: 'Os resultados aparecem abaixo enquanto escreve.',
+    purposeQ: 'O que o traz à China?',
+    purposeStudy: 'Estudar',
+    purposeStudySub: 'Diplomas, bolsas, língua',
+    purposeTravel: 'Viajar',
+    purposeTravelSub: 'Tours, delegações, viagens privadas',
+    purposeTrade: 'Comprar produtos',
+    purposeTradeSub: 'Fornecedores, qualidade, envio',
+    programmeQ: 'Que programa procura?',
+    intakeQ: 'Quando gostaria de começar?',
+    intakeNext: 'Próxima entrada',
+    unsure: 'Ainda não sei',
+    tripTypeQ: 'Que tipo de viagem é?',
+    monthQ: 'Em que mês pensa?',
+    sizeQ: 'Quantas pessoas viajam?',
+    sizes: ['1 ou 2', '3 a 9', '10 a 29', '30 ou mais'],
+    productQ: 'O que quer comprar?',
+    destQ: 'Para onde devem ir os produtos?',
+    destSame: 'Igual a antes',
+    destOther: 'Outro país',
+    qtyQ: 'Aproximadamente quanto?',
+    qtyLabels: ['Primeiro amostras', 'Parte de um contentor', 'Um contentor completo', 'Vários contentores'],
+    fromLabel: 'De',
+    interestLabel: 'Interesse',
+    programmeLabel: 'Programa',
+    intakeLabel: 'Entrada',
+    tripLabel: 'Viagem',
+    monthLabel: 'Mês',
+    peopleLabel: 'Pessoas',
+    productLabel: 'Produto',
+    destLabel: 'Entregar em',
+    qtyLabel: 'Quantidade',
+    changeSuffix: ', alterar',
+    resultKicker: 'A sua rota',
+    studyTitle: '{programme}, de {origin}',
+    travelTitle: '{trip} à China, de {origin}',
+    tradeTitle: '{product} da China para {dest}',
+    ourStudents: 'Os nossos estudantes estudam em Pequim · Xangai · Hangzhou · e mais',
+    honestStudy: 'Isto é um encaixe possível, não uma oferta. Um consultor avalia notas, orçamento e objetivos numa chamada gratuita. Sem admissões garantidas.',
+    honestTravel: 'Isto é um ponto de partida. Um consultor responde com algumas perguntas e um primeiro plano para as suas datas e grupo.',
+    honestTrade: 'Isto é um ponto de partida. Um consultor pergunta sobre especificações, preço-alvo e prazos. As auditorias no local precedem qualquer compromisso.',
+    waCta: 'Enviar o meu plano no WhatsApp',
+    waReady: 'Mensagem pronta',
+    waHint: 'Abre o WhatsApp com as suas respostas preenchidas. Pode editar antes de enviar.',
+    call: 'Ligar',
+    email: 'Prefiro e-mail',
+    reply: 'Respondemos em um dia útil.',
+  },
+};
+
+const hi: HomeStrings = {
+  meta: {
+    title: 'RouteToAbroad: चीन में पढ़ाई, यात्रा और व्यापार',
+    description: 'एक ज़िम्मेदार टीम के साथ चीन में पढ़ें, चीन घूमें या चीन से सामान मंगाएँ। एक मिनट से कम में अपना रूट बनाएँ और WhatsApp पर सलाहकार से बात करें।',
+  },
+  hero: { h1: 'चीन के लिए आपका रूट।', sub: 'पढ़ाई, यात्रा या सामान मंगाना। चार त्वरित चयन आपका रूट दिखाते हैं, फिर उसे सलाहकार को भेजें।' },
+  stats: {
+    title: 'दस वर्ष और उससे अधिक, आँकड़ों में।',
+    note: 'आँकड़े RouteToAbroad के अपने रिकॉर्ड से हैं।',
+    labels: ['दुनिया को चीन से जोड़ने के वर्ष', 'चीन में साझेदार विश्वविद्यालय', 'विदेशी विश्वविद्यालयों में प्रवेश पाए छात्र', 'छात्र वीज़ा सफलता दर', 'हमारे व्यापार नेटवर्क में सत्यापित आपूर्तिकर्ता'],
+  },
+  desks: {
+    title: 'तीन डेस्क, एक टीम।',
+    lede: 'RouteToAbroad अमेरिका में पंजीकृत परामर्श कंपनी है जो दुनिया भर के छात्रों, यात्रियों और व्यवसायों को चीन से जोड़ती है।',
+    eduLabel: 'शिक्षा डेस्क',
+    eduTag: 'हमारी प्रमुख डेस्क',
+    eduTitle: 'सहायता प्राप्त वैश्विक शिक्षा',
+    eduBody: 'विश्वविद्यालय प्रवेश, CSC और विश्वविद्यालय छात्रवृत्तियाँ, MBBS और इंजीनियरिंग ट्रैक, वीज़ा और आगमन — आवेदन से परिसर पंजीकरण तक पूरा सहयोग।',
+    travelLabel: 'यात्रा डेस्क',
+    travelTitle: 'अनुकूलित विरासत यात्राएँ',
+    travelBody: 'चीन में निजी और समूह यात्राएँ — चुने हुए कार्यक्रम, द्विभाषी गाइड, वीज़ा सहायता और यात्रा के दौरान 24/7 डेस्क।',
+    tradeLabel: 'व्यापार डेस्क',
+    tradeTitle: 'सीमा-पार व्यापार, पूरे सहयोग के साथ',
+    tradeBody: 'चीन से आपके बाज़ार तक सोर्सिंग, फैक्ट्री ऑडिट, AQL गुणवत्ता जाँच, सीमा शुल्क और माल ढुलाई — शिपमेंट मूल्य से जुड़ी सफलता फीस पर।',
+    whatsapp: 'इस डेस्क को WhatsApp करें',
+    studyCta: 'चीन में पढ़ाई',
+  },
+  journey: {
+    title: 'पाँच पड़ाव, शुरू से अंत तक एक टीम।',
+    note: 'और आगमन के बाद: एक नामित संपर्क जो छात्र या अभिभावक के फ़ोन पर जवाब देता है।',
+    steps: [
+      { title: 'परामर्श', body: 'अंक, बजट और लक्ष्यों पर मुफ़्त बातचीत, ईमानदार जवाब के साथ, तब भी जब कोई रास्ता सही न हो।' },
+      { title: 'विश्वविद्यालय मिलान', body: 'मान्यता प्राप्त विश्वविद्यालयों की सूची, हर कार्यक्रम के लिए शुल्क तालिका और छात्रवृत्ति विकल्प।' },
+      { title: 'आवेदन', body: 'आवेदन और छात्रवृत्ति दस्तावेज़ समय पर तैयार, अनुवादित, प्रमाणित और जमा।' },
+      { title: 'प्रवेश और वीज़ा', body: 'प्रवेश पत्र और JW202 पर नज़र; मेडिकल, दूतावास अपॉइंटमेंट और साक्षात्कार तैयारी।' },
+      { title: 'आगमन', body: 'एयरपोर्ट पिकअप, छात्रावास पंजीकरण, निवास परमिट, सिम कार्ड और बैंक खाता।' },
+    ],
+  },
+  trust: {
+    title: 'तीन नियम जो हम नहीं तोड़ते।',
+    lede: 'चीन के रास्ते कभी इतने व्यस्त नहीं थे, और कभी इतने बिचौलियों से भरे नहीं थे। छात्रों को ऐसे विश्वविद्यालय बेचे गए जिन्हें किसी ने देखा नहीं था। आयातकों ने ऐसी फैक्ट्रियों को एडवांस दिया जिनका किसी ने ऑडिट नहीं किया। हमने RouteToAbroad इसके उलट बनाया: एक ज़िम्मेदार टीम जो ज़मीन जानती है।',
+    rules: [
+      { title: 'लेन-देन से पहले रिश्ते', body: 'हम अगले दशक के लिए काम करते हैं, अगले बिल के लिए नहीं।' },
+      { title: 'रास्ते के दोनों सिरे', body: 'हम उन लोगों के प्रति जवाबदेह हैं जिनकी सेवा करते हैं, और उन विश्वविद्यालयों व फैक्ट्रियों के प्रति भी जिनके साथ काम करते हैं।' },
+      { title: 'कोई शॉर्टकट नहीं', body: 'कोई गारंटीड प्रवेश नहीं, कोई नकली छात्रवृत्ति पत्र नहीं, कोई बदले हुए दस्तावेज़ नहीं।' },
+    ],
+    leadership: 'नेतृत्व',
+    quote: 'आज का छात्र कल का व्यापार साझेदार है।',
+    registered: 'पंजीकृत और जवाबदेह',
+    registeredBody: 'RouteToAbroad, Route to Abroad LLC के माध्यम से संचालित होता है, जो अमेरिका के वायोमिंग राज्य के सेक्रेटरी ऑफ़ स्टेट के पास पंजीकृत एक सीमित देयता कंपनी है। चीन में हम चोंगछिंग में पंजीकृत व्यवसाय के माध्यम से काम करते हैं।',
+    usLabel: 'संयुक्त राज्य अमेरिका',
+    cnLabel: 'चीन',
+    legalName: 'कानूनी नाम',
+    jurisdiction: 'क्षेत्राधिकार',
+    office: 'पंजीकृत कार्यालय',
+    offices: 'कार्यालय',
+    verifyNote: '{{VERIFY}} इकाई पंजीकरण संख्याएँ मालिक की पुष्टि की प्रतीक्षा में हैं।',
+  },
+  faq: { title: 'सबसे पहले पूछे जाने वाले सवाल' },
+  cta: { title: 'आइए रास्ता साथ बनाएँ।', lede: 'बताइए आप कहाँ से शुरू कर रहे हैं। सलाहकार एक कार्यदिवस में जवाब देता है।', plan: 'मेरा रूट बनाएँ', whatsapp: 'WhatsApp' },
+  planner: {
+    label: 'रूट प्लानर',
+    progressLabel: 'प्रगति',
+    stepOf: 'चरण {n} / {total}',
+    back: 'वापस',
+    change: 'उत्तर बदलें',
+    originQ: 'आप कहाँ से शुरू कर रहे हैं?',
+    originGuess: 'लगता है',
+    originConfirm: 'पुष्टि के लिए टैप करें, या दूसरा देश चुनें।',
+    originTap: 'अपना देश टैप करें, या नीचे खोजें।',
+    originSearch: 'अपना देश खोजें',
+    originPlaceholder: 'देश का नाम लिखें',
+    originNoMatch: 'कोई परिणाम नहीं। दूसरी वर्तनी या निकटतम देश चुनें।',
+    originResults: 'टाइप करते ही नीचे परिणाम दिखेंगे।',
+    purposeQ: 'आप चीन क्यों आ रहे हैं?',
+    purposeStudy: 'पढ़ाई',
+    purposeStudySub: 'डिग्री, छात्रवृत्ति, भाषा',
+    purposeTravel: 'यात्रा',
+    purposeTravelSub: 'टूर, प्रतिनिधिमंडल, निजी यात्राएँ',
+    purposeTrade: 'सामान मंगाना',
+    purposeTradeSub: 'आपूर्तिकर्ता, गुणवत्ता, शिपिंग',
+    programmeQ: 'आप कौन-सा कार्यक्रम देख रहे हैं?',
+    intakeQ: 'आप कब शुरू करना चाहेंगे?',
+    intakeNext: 'अगला सेशन',
+    unsure: 'अभी तय नहीं',
+    tripTypeQ: 'यह कैसी यात्रा है?',
+    monthQ: 'आप किस महीने की सोच रहे हैं?',
+    sizeQ: 'कितने लोग यात्रा कर रहे हैं?',
+    sizes: ['1 या 2', '3 से 9', '10 से 29', '30 या अधिक'],
+    productQ: 'आप क्या मंगाना चाहते हैं?',
+    destQ: 'सामान कहाँ भेजना है?',
+    destSame: 'पहले जैसा',
+    destOther: 'दूसरा देश',
+    qtyQ: 'लगभग कितना?',
+    qtyLabels: ['पहले सैंपल', 'कंटेनर का हिस्सा', 'एक पूरा कंटेनर', 'कई कंटेनर'],
+    fromLabel: 'से',
+    interestLabel: 'रुचि',
+    programmeLabel: 'कार्यक्रम',
+    intakeLabel: 'सेशन',
+    tripLabel: 'यात्रा',
+    monthLabel: 'महीना',
+    peopleLabel: 'लोग',
+    productLabel: 'उत्पाद',
+    destLabel: 'यहाँ पहुँचाएँ',
+    qtyLabel: 'मात्रा',
+    changeSuffix: ', बदलें',
+    resultKicker: 'आपका रूट',
+    studyTitle: '{programme}, {origin} से',
+    travelTitle: '{origin} से चीन की {trip}',
+    tradeTitle: '{product}, चीन से {dest} तक',
+    ourStudents: 'हमारे छात्र बीजिंग · शंघाई · हांगझोउ · और अन्य शहरों में पढ़ते हैं',
+    honestStudy: 'यह एक संभावित मेल है, प्रस्ताव नहीं। सलाहकार मुफ़्त कॉल पर आपके अंक, बजट और लक्ष्य देखते हैं। कोई गारंटीड प्रवेश नहीं।',
+    honestTravel: 'यह एक शुरुआत है। सलाहकार कुछ सवालों और आपकी तारीख़ों व समूह के लिए पहली योजना के साथ जवाब देते हैं।',
+    honestTrade: 'यह एक शुरुआत है। सलाहकार स्पेसिफिकेशन, लक्ष्य मूल्य और समय पूछते हैं। किसी भी प्रतिबद्धता से पहले साइट ऑडिट होता है।',
+    waCta: 'WhatsApp पर मेरा प्लान भेजें',
+    waReady: 'संदेश तैयार',
+    waHint: 'आपके उत्तरों के साथ WhatsApp खुलेगा। भेजने से पहले बदल सकते हैं।',
+    call: 'कॉल',
+    email: 'ईमेल से भेजें',
+    reply: 'हम एक कार्यदिवस में जवाब देते हैं।',
+  },
+};
+
+export const HOME: Record<Locale, HomeStrings> = { en, zh, fr, ar, es, de, ja, pt, hi };

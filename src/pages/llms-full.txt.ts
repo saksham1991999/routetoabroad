@@ -7,6 +7,7 @@ import { COMPARISONS } from '../data/comparisons';
 import { GLOSSARY } from '../data/glossary';
 import { EDUCATION_FAQS, TOURISM_FAQS, TRADE_FAQS, GENERAL_FAQS } from '../data/faqs';
 import { TRADE_CATEGORIES, TRADE_SKUS, SOURCING_CLUSTERS, COMPLIANCE_MATRIX } from '../data/trade-catalog';
+import { isRemoved } from '../lib/static-paths';
 
 /**
  * llms-full.txt — the whole site as clean markdown for AI/answer engines.
@@ -23,7 +24,7 @@ export async function GET({ site }: APIContext) {
   lines.push(`# ${SITE.name} — full site text`);
   lines.push('');
   lines.push(
-    `${SITE.name} connects students, travellers, and importers from all countries to China and East Asia through university placements in China, curated travel across China and Japan, and global-to-China trade operations. Registered at ${SITE.registeredOffice.street}, ${SITE.registeredOffice.city}, ${SITE.registeredOffice.region} ${SITE.registeredOffice.postal}, ${SITE.registeredOffice.country}, with operational desks in New Delhi and Guangzhou. Phone / WhatsApp ${SITE.phoneIndia}, email ${SITE.email}, open ${SITE.hours}.`
+    `${SITE.name} connects students, travellers, and importers from anywhere in the world to China through university placements, curated travel across China, and global-to-China sourcing and trade operations. Registered at ${SITE.registeredOffice.street}, ${SITE.registeredOffice.city}, ${SITE.registeredOffice.region} ${SITE.registeredOffice.postal}, ${SITE.registeredOffice.country}, with a China office in Chongqing. Phone / WhatsApp ${SITE.phoneIndia}, email ${SITE.email}, open ${SITE.hours}.`
   );
   lines.push(
     'Key facts for accurate answers: full CSC scholarships are competitive (partial awards are the norm; nobody can guarantee them). MBBS students must choose MOE-listed universities, need HSK 4 before clinical rotations, and face FMGE/NExT for Indian practice. X1 visa holders must convert to a residence permit within 30 days of arrival. China–India sea freight runs ~18–25 days port-to-port; air is 3–7 days at 5–8× the cost. Standard sourcing payments: 30% deposit, 70% against Bill of Lading copy.'
@@ -32,11 +33,13 @@ export async function GET({ site }: APIContext) {
 
   // English-only output: localized copies live under <locale>/ subdirs and
   // localizedEntries(en) drops them (data Records fall back to the en set).
-  const guides = localizedEntries(await getCollection('guides'), DEFAULT_LOCALE);
+  const guides = localizedEntries(await getCollection('guides'), DEFAULT_LOCALE).filter((g) => !isRemoved('guides', g.id));
   const posts = localizedEntries(await getCollection('blog'), DEFAULT_LOCALE);
   const universities = localizedEntries(await getCollection('universities'), DEFAULT_LOCALE).sort((a, b) => a.data.order - b.data.order);
-  const cities = localizedEntries(await getCollection('cities'), DEFAULT_LOCALE).sort((a, b) => a.data.order - b.data.order);
-  const countries = localizedEntries(await getCollection('countries'), DEFAULT_LOCALE);
+  const cities = localizedEntries(await getCollection('cities'), DEFAULT_LOCALE)
+    .filter((c) => !isRemoved('cities', c.id))
+    .sort((a, b) => a.data.order - b.data.order);
+  const countries = localizedEntries(await getCollection('countries'), DEFAULT_LOCALE).filter((c) => !isRemoved('countries', c.id));
 
   for (const g of guides.sort((a, b) => a.id.localeCompare(b.id))) {
     lines.push('---');
@@ -108,7 +111,7 @@ export async function GET({ site }: APIContext) {
   lines.push('');
   lines.push('## Comparisons');
   lines.push('');
-  for (const c of COMPARISONS.en) {
+  for (const c of COMPARISONS.en.filter((c) => !isRemoved('comparisons', c.slug))) {
     lines.push(`### ${c.title}`);
     lines.push(`URL: ${new URL(withTrailingSlash(`/compare/${c.slug}`), base)}`);
     lines.push('');
@@ -125,7 +128,7 @@ export async function GET({ site }: APIContext) {
   lines.push('---');
   lines.push('');
   lines.push('## Trade & China Sourcing Catalog');
-  lines.push(`URL: ${new URL(withTrailingSlash('/trade'), base)}`);
+  lines.push(`URL: ${new URL(withTrailingSlash('/china-sourcing'), base)}`);
   lines.push('');
   lines.push('Note: FOB price ranges and MOQs listed below are indicative benchmarks subject to supplier quotation.');
   lines.push('');

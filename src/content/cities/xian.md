@@ -5,7 +5,7 @@ country: 'China'
 intro: 'Xi''an is the eastern terminus of the Silk Road and one of China''s most affordable major university cities. It is home to Xi''an Jiaotong University and C9-league engineering, with 3,000 years of imperial history, from the Terracotta Army to the intact Ming City Wall.'
 metaDescription: 'Xi''an guide: Silk Road terminus and affordable university city, home to Xi''an Jiaotong University, the Terracotta Army and the intact Ming City Wall.'
 image: '../../assets/images/hero-tourism.jpg'
-imageAlt: 'Historic East Asian architecture and travel scenery representing Xi''an'
+imageAlt: 'Historic Chinese architecture and travel scenery representing Xi''an'
 studentMonthly:
   low: 320
   high: 580
@@ -33,6 +33,43 @@ faqs:
 order: 5
 verify:
   - "Pending confirmation: current-year MOE listing status for Xi'an Jiaotong University's English-medium MBBS intake"
+# --- appended profile fields ---
+cityLine: "西安 · China"
+summary: "Xi'an is a lower-cost historical city with strong academic relevance and Silk Road heritage depth. Typical planning ranges place student budgets around US$320-580/month and traveller budgets around US$45-105/day."
+cityFitHeading: "Is Xi'an a good fit for study or travel in China?"
+cityFitParagraphs:
+  - "Xi'an is a lower-cost historical city with strong academic relevance and Silk Road heritage depth. Typical planning ranges place student budgets around US$320-580/month and traveller budgets around US$45-105/day."
+  - "Use this page as a route filter: compare budget, season timing, and purpose before you lock flights or admissions choices."
+costsHeading: "What does it cost to study or travel in Xi'an?"
+costsIntro: "Budget values below are planning estimates and should be reconfirmed against your current travel month, accommodation style, and intake season."
+costItems:
+  - "Student monthly estimate: US$320-580/month (planning estimate)"
+  - "Traveller daily estimate: US$45-105/day (planning estimate)"
+  - "Best season window: April-May and September-October"
+costNote: "All amounts are planning estimates, not fixed offers."
+highlightsHeading: "Why do international students and visitors choose Xi'an?"
+highlightsIntro: "These highlights help you decide if this city matches your purpose."
+universityRoutesHeading: "Which university routes connect to Xi'an?"
+universityRoutesIntro: "Xi'an is presented here mainly as a city planning page, so shortlist university options separately with your advisor."
+cautionsHeading: "What practical cautions should you plan for in Xi'an?"
+cautionsIntro: "No major caution bullets are listed for this city, but always confirm weather, event calendars, and transport load before final booking."
+relatedLinks:
+  - href: "/china-travel"
+    title: "Plan a China travel route"
+    text: "Build a trip plan for educational tours, delegations, or private groups with one travel desk."
+  - href: "/study-in-china"
+    title: "Connect city choice to study routes"
+    text: "Match your city preference with programme fit, admissions timing, and visa planning."
+  - href: "/universities"
+    title: "Compare all university profiles"
+    text: "Review programme and scholarship notes across all 17 university pages."
+  - href: "/tools/cost-calculator"
+    title: "Estimate your cost range"
+    text: "Turn city and campus assumptions into a practical monthly planning budget."
+  - href: "/tools/timeline-planner"
+    title: "Build a month-by-month timeline"
+    text: "Map intake milestones, documents, and travel preparation into one checklist."
+
 ---
 
 Xi'an was China's capital for thirteen dynasties under the name Chang'an, and the city still wears that scale comfortably. Inside the Ming-era walls, wide avenues meet quiet courtyard lanes; outside them, high-speed rail links Xi'an to Beijing in four hours and Chengdu in three. For students, it pairs C9 research prestige with inland affordability. For travellers, it is the essential historical counterweight to Shanghai and Beijing.

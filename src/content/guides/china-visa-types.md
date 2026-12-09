@@ -21,7 +21,7 @@ faqs:
 
 **Short answer: tourism = L, business meetings = M, short academic exchange = F, degree study = X1, employment = Z. Working or studying on the wrong visa type causes real legal trouble in China — match the visa to the activity. Check the category before you book any flight.**
 
-China's visa alphabet is dense but logical. These are the categories that matter for India–East Asia travel:
+China's visa alphabet is dense but logical. These are the categories that matter for travel to China:
 
 | Category | Purpose | Typical grant | Key requirement |
 | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ Apply with passport, form, photo, a simple [day-wise itinerary](/guides/china-tr
 
 ## M — the business visa
 
-For [sourcing trips](/guides/china-sourcing-guide/), [Canton Fair](/cities/guangzhou/), factory audits and contract negotiations. The invitation letter from the Chinese counterparty is the hinge document — we issue these for trade clients through the Guangzhou office. Employment is explicitly prohibited on M.
+For [sourcing trips](/guides/china-sourcing-guide/), [Canton Fair](/cities/guangzhou/), factory audits and contract negotiations. The invitation letter from the Chinese counterparty is the hinge document — we issue these for trade clients through our team in Chongqing. Employment is explicitly prohibited on M.
 
 ## F — exchange and short programmes
 

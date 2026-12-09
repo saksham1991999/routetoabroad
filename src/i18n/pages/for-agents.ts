@@ -20,6 +20,8 @@ export interface ForAgentsStrings {
   meta: { title: string; description: string };
   /** Breadcrumb label for /for-agents. */
   crumb: string;
+  /** Sticky table-of-contents title. */
+  tocTitle: string;
   hero: {
     eyebrow: string;
     title: string;
@@ -101,6 +103,7 @@ export const FOR_AGENTS: Record<Locale, ForAgentsStrings> = {
         'Already counselling students in the GCC, Africa or India? RouteToAbroad is the China desk behind you: co-branded pages, transparent file status, honest scholarship communication.',
     },
     crumb: 'For Agents',
+    tocTitle: 'On this page',
     hero: {
       eyebrow: 'For agents',
       title: 'Keep your students. We run China.',
@@ -242,6 +245,7 @@ export const FOR_AGENTS: Record<Locale, ForAgentsStrings> = {
         '已经在 GCC、非洲或印度做留学咨询？RouteToAbroad 就是你背后的中国事务团队：联合品牌页面、透明的文件进度、坦诚的奖学金沟通。',
     },
     crumb: '面向代理',
+    tocTitle: '本页内容',
     hero: {
       eyebrow: '面向代理',
       title: '学生留给你，中国交给我们。',
@@ -383,6 +387,7 @@ export const FOR_AGENTS: Record<Locale, ForAgentsStrings> = {
         'Vous conseillez déjà des étudiants au GCC, en Afrique ou en Inde ? RouteToAbroad est la cellule Chine derrière vous : pages co-brandées, statut des dossiers transparent, communication honnête sur les bourses.',
     },
     crumb: 'Pour les agents',
+    tocTitle: 'Sur cette page',
     hero: {
       eyebrow: 'Pour les agents',
       title: 'Gardez vos étudiants. Nous gérons la Chine.',
@@ -524,6 +529,7 @@ export const FOR_AGENTS: Record<Locale, ForAgentsStrings> = {
         'تستشير الطلاب بالفعل في دول الخليج أو أفريقيا أو الهند؟ RouteToAbroad هي الخلية الصينية خلفك: صفحات بعلامة مشتركة، وحالة ملفات شفافة، وتواصل صادق حول المنح.',
     },
     crumb: 'للمندوبين',
+    tocTitle: 'في هذه الصفحة',
     hero: {
       eyebrow: 'للمندوبين',
       title: 'احتفظ بطلابك. نحن ندير الصين.',
@@ -665,6 +671,7 @@ export const FOR_AGENTS: Record<Locale, ForAgentsStrings> = {
         '¿Ya asesora estudiantes en el GCC, África o India? RouteToAbroad es la mesa de China detrás de usted: páginas con marca compartida, estado de expedientes transparente y comunicación honesta sobre becas.',
     },
     crumb: 'Para agentes',
+    tocTitle: 'En esta página',
     hero: {
       eyebrow: 'Para agentes',
       title: 'Quédese con sus estudiantes. Nosotros manejamos China.',
@@ -806,6 +813,7 @@ export const FOR_AGENTS: Record<Locale, ForAgentsStrings> = {
         'Beraten Sie bereits Studierende in den GCC-Ländern, Afrika oder Indien? RouteToAbroad ist der China-Desk hinter Ihnen: Co-Branding-Seiten, transparente Aktenstände, ehrliche Stipendien-Kommunikation.',
     },
     crumb: 'Für Agenturen',
+    tocTitle: 'Auf dieser Seite',
     hero: {
       eyebrow: 'Für Agenturen',
       title: 'Behalten Sie Ihre Studierenden. Wir übernehmen China.',
@@ -947,6 +955,7 @@ export const FOR_AGENTS: Record<Locale, ForAgentsStrings> = {
         'GCC 諸国、アフリカ、インドですでに学生カウンセリングをしていますか？RouteToAbroad はあなたの背後にある中国デスクです：共同ブランドページ、透明な案件状況、誠実な奨学金コミュニケーション。',
     },
     crumb: 'エージェント向け',
+    tocTitle: 'このページ',
     hero: {
       eyebrow: 'エージェント向け',
       title: '学生はあなたに。中国は私たちが担当します。',
@@ -1088,6 +1097,7 @@ export const FOR_AGENTS: Record<Locale, ForAgentsStrings> = {
         'Já orienta estudantes no GCC, na África ou na Índia? A RouteToAbroad é a mesa da China por trás de você: páginas co-brandadas, status de processos transparente e comunicação honesta sobre bolsas.',
     },
     crumb: 'Para agentes',
+    tocTitle: 'Nesta página',
     hero: {
       eyebrow: 'Para agentes',
       title: 'Fique com seus estudantes. A China é conosco.',
@@ -1229,6 +1239,7 @@ export const FOR_AGENTS: Record<Locale, ForAgentsStrings> = {
         'GCC, अफ़्रीका या भारत में पहले से विद्यार्थियों को काउंसलिंग दे रहे हैं? RouteToAbroad आपके पीछे का चाइना डेस्क है: सह-ब्रांडेड पृष्ठ, पारदर्शी फ़ाइल स्थिति, ईमानदार छात्रवृत्ति संवाद।',
     },
     crumb: 'एजेंटों के लिए',
+    tocTitle: 'इस पृष्ठ पर',
     hero: {
       eyebrow: 'एजेंटों के लिए',
       title: 'विद्यार्थी आपके पास रहें। चीन हम सँभालें।',

@@ -55,6 +55,37 @@ function buildLastmodMap() {
 
 const lastmods = buildLastmodMap();
 
+// ---- IA migration 2026 -----------------------------------------------------
+// The China-only IA renames the three pillars, merges /countries/china into the
+// study pillar, and retires the Japan country/city/guide/comparison routes.
+// Production serves real 301s from netlify.toml; these Astro redirects emit the
+// same map as static redirect pages so `astro dev`/`astro preview` behave too
+// (Netlify `force = true` rules win over those stubs in production).
+// Keep this map and the netlify.toml block in sync (scripts/validate-site.mjs
+// cross-checks both).
+const LOCALE_PREFIXES = ['', 'zh/', 'fr/', 'ar/', 'es/', 'de/', 'ja/', 'pt/', 'hi/'];
+/** @type {Record<string, string>} */
+const IA_REDIRECTS = {};
+for (const prefix of LOCALE_PREFIXES) {
+  const p = (/** @type {string} */ path) => `/${prefix}${path}`;
+  Object.assign(IA_REDIRECTS, {
+    [p('education')]: p('study-in-china'),
+    [p('education/faq')]: p('study-in-china/faq'),
+    [p('tourism')]: p('china-travel'),
+    [p('tourism/faq')]: p('china-travel/faq'),
+    [p('trade')]: p('china-sourcing'),
+    [p('trade/faq')]: p('china-sourcing/faq'),
+    [p('countries/china')]: p('study-in-china'),
+    [p('countries/japan')]: p('china-travel'),
+    [p('cities/kyoto')]: p('cities'),
+    [p('cities/osaka')]: p('cities'),
+    [p('cities/tokyo')]: p('cities'),
+    [p('guides/japan-travel-guide')]: p('guides'),
+    [p('compare/china-vs-japan-travel')]: p('compare'),
+  });
+}
+const IA_REDIRECT_PATHS = new Set(Object.keys(IA_REDIRECTS));
+
 export default defineConfig({
   site: SITE_URL,
   output: 'static',
@@ -80,6 +111,8 @@ export default defineConfig({
   // between adjacent inline elements). `true` keeps the Astro 5 rendering the
   // 56 pages were visually verified against.
   compressHTML: true,
+  // Old pillar/country/Japan URLs. See IA_REDIRECTS above.
+  redirects: IA_REDIRECTS,
   integrations: [
     sitemap({
       changefreq: 'monthly',
@@ -108,6 +141,9 @@ export default defineConfig({
       // segment — substring matching would silently drop unrelated future
       // slugs that merely contain these words.
       filter: (page) => {
+        const pathname = new URL(page).pathname.replace(/\/+$/, '') || '/';
+        // Legacy paths that only exist as redirect stubs must not be indexed.
+        if (IA_REDIRECT_PATHS.has(pathname)) return false;
         const tail = new URL(page).pathname.replace(/\/+$/, '').split('/').pop() ?? '';
         return !['privacy', 'terms', '404'].includes(tail);
       },

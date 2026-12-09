@@ -22,7 +22,7 @@ faqs:
 
 **Respuesta corta: turismo = L, reuniones de negocios = M, intercambio académico corto = F, estudios de título = X1, empleo = Z. Trabajar o estudiar con el visado equivocado causa problemas legales reales en China — empareja el visado con la actividad.**
 
-El alfabeto de visados de China es denso pero lógico. Estas son las categorías que importan para los viajes India–Asia Oriental:
+El alfabeto de visados de China es denso pero lógico. Estas son las categorías que importan para los viajes India–China:
 
 | Categoría | Propósito | Concesión típica | Requisito clave |
 | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ Se solicita con pasaporte, formulario, foto, un itinerario día a día sencillo,
 
 ## M — el visado de negocios
 
-Para misiones de abastecimiento, la Canton Fair, auditorías de fábrica y negociaciones de contratos. La carta de invitación de la contraparte china es el documento bisagra — la emitimos para clientes de comercio a través de la oficina de Cantón (Guangzhou). El empleo está explícitamente prohibido en la M.
+Para misiones de abastecimiento, la Canton Fair, auditorías de fábrica y negociaciones de contratos. La carta de invitación de la contraparte china es el documento bisagra — la emitimos para clientes de comercio a través de nuestro equipo en Chongqing. El empleo está explícitamente prohibido en la M.
 
 ## F — intercambios y programas cortos
 

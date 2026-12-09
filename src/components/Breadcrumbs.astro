@@ -13,16 +13,15 @@ const ui = uiFor(locale);
 const withHome = [{ name: ui.breadcrumbsHome, url: translatePath('/', locale) }, ...crumbs];
 ---
 
-<nav class="breadcrumbs" aria-label={ui.breadcrumbsAria}>
-  <ol>
-    {withHome.map((c, i) => (
-      <li>
-        {i === withHome.length - 1 ? (
-          <span aria-current="page">{c.name}</span>
-        ) : (
-          <a href={c.url.replace(SITE.url, '') || '/'}>{c.name}</a>
-        )}
-      </li>
-    ))}
-  </ol>
+<nav class="breadcrumb" aria-label={ui.breadcrumbsAria}>
+  {withHome.map((c, i) =>
+    i === withHome.length - 1 ? (
+      <span aria-current="page">{c.name}</span>
+    ) : (
+      <>
+        <a href={c.url.replace(SITE.url, '') || '/'}>{c.name}</a>
+        <span aria-hidden="true">/</span>
+      </>
+    ),
+  )}
 </nav>

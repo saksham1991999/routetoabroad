@@ -56,4 +56,4 @@ Scholarships change the math: a [full CSC award](/guides/csc-scholarship/) zeroe
 
 ## What we handle for you
 
-Shortlisting, applications, scholarship files, visa paperwork, arrival logistics and first-week setup — plus an advisor in Delhi reachable at +91 96330 61109 and a team on the ground in Guangzhou. Start with the [four-question fit check](/tools/fit-check/) for an honest read on your profile.
+Shortlisting, applications, scholarship files, visa paperwork, arrival logistics and first-week setup — plus an advisor reachable at +91 96330 61109 and a team on the ground in Chongqing. Start with the [four-question fit check](/tools/fit-check/) for an honest read on your profile.

@@ -13,7 +13,7 @@ image: '../../../assets/images/blog-trade-corridor.jpg'
 imageAlt: 'Vista aérea de um navio porta-contêineres carregado cruzando mar aberto'
 ---
 
-O comércio Índia–China é uma das relações bilaterais mais consequentes e complexas do mundo. Apesar das tensões diplomáticas, o comércio bilateral ultrapassou US$ 100 bilhões em 2024, impulsionado pela demanda da Índia por eletrônicos, máquinas, produtos químicos e bens intermediários. A oportunidade é enorme. A complexidade também. Este é o panorama prático do nosso escritório em Guangzhou.
+O comércio Índia–China é uma das relações bilaterais mais consequentes e complexas do mundo. Apesar das tensões diplomáticas, o comércio bilateral ultrapassou US$ 100 bilhões em 2024, impulsionado pela demanda da Índia por eletrônicos, máquinas, produtos químicos e bens intermediários. A oportunidade é enorme. A complexidade também. Este é o panorama prático do nossa equipe em Chongqing.
 
 ## O cenário regulatório mudou
 

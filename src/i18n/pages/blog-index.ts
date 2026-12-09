@@ -57,7 +57,7 @@ export const BLOG_INDEX: Record<Locale, BlogIndexStrings> = {
     meta: {
       title: 'Insights — Field Notes on Studying, Travelling & Trading in Asia',
       description:
-        'The RouteToAbroad desk blog: MBBS decisions, CSC scholarship guides, Beijing and Kyoto travel, India–China trade practice — written by the people doing the work.',
+        'The RouteToAbroad desk blog: MBBS decisions, CSC scholarship guides, Beijing travel, China sourcing practice — written by the people doing the work.',
     },
     crumb: 'Insights',
     hero: {
@@ -91,7 +91,7 @@ export const BLOG_INDEX: Record<Locale, BlogIndexStrings> = {
     meta: {
       title: '洞察 — 留学、旅行与贸易的一线笔记',
       description:
-        'RouteToAbroad 案头博客：MBBS 决策、CSC 奖学金指南、北京与京都旅行、印中贸易实务——由一线团队亲笔撰写。',
+        'RouteToAbroad 案头博客：MBBS 决策、CSC 奖学金指南、北京旅行、中国采购实务——由一线团队亲笔撰写。',
     },
     crumb: '洞察',
     hero: {
@@ -125,7 +125,7 @@ export const BLOG_INDEX: Record<Locale, BlogIndexStrings> = {
     meta: {
       title: 'Analyses — Notes de terrain sur les études, les voyages et le commerce en Asie',
       description:
-        'Le blog du bureau RouteToAbroad : décisions MBBS, guides bourses CSC, voyages à Pékin et Kyoto, pratique du commerce Inde–Chine — écrit par ceux qui font le travail.',
+        'Le blog du bureau RouteToAbroad : décisions MBBS, guides bourses CSC, voyages à Pékin, pratique du sourcing en Chine — écrit par ceux qui font le travail.',
     },
     crumb: 'Analyses',
     hero: {
@@ -160,7 +160,7 @@ export const BLOG_INDEX: Record<Locale, BlogIndexStrings> = {
     meta: {
       title: 'رؤى — ملاحظات ميدانية عن الدراسة والسفر والتجارة في آسيا',
       description:
-        'مدونة مكتب RouteToAbroad: قرارات MBBS، أدلة منح CSC، السفر إلى بكين وكيوتو، وممارسات التجارة بين الهند والصين — بقلم من يعملون في الميدان.',
+        'مدونة مكتب RouteToAbroad: قرارات MBBS، أدلة منح CSC، السفر إلى بكين، وممارسات التوريد في الصين — بقلم من يعملون في الميدان.',
     },
     crumb: 'رؤى',
     hero: {
@@ -194,7 +194,7 @@ export const BLOG_INDEX: Record<Locale, BlogIndexStrings> = {
     meta: {
       title: 'Análisis — Notas de campo sobre estudiar, viajar y comerciar en Asia',
       description:
-        'El blog del escritorio de RouteToAbroad: decisiones de MBBS, guías de becas CSC, viajes a Pekín y Kioto, práctica del comercio India–China — escrito por quien hace el trabajo.',
+        'El blog del escritorio de RouteToAbroad: decisiones de MBBS, guías de becas CSC, viajes a Pekín, práctica de sourcing en China — escrito por quien hace el trabajo.',
     },
     crumb: 'Análisis',
     hero: {
@@ -228,7 +228,7 @@ export const BLOG_INDEX: Record<Locale, BlogIndexStrings> = {
     meta: {
       title: 'Einblicke — Feldnotizen über Studieren, Reisen & Handeln in Asien',
       description:
-        'Der RouteToAbroad-Desk-Blog: MBBS-Entscheidungen, CSC-Stipendien-Guides, Reisen nach Peking und Kyoto, Indien–China-Handelspraxis — geschrieben von den Menschen, die die Arbeit machen.',
+        'Der RouteToAbroad-Desk-Blog: MBBS-Entscheidungen, CSC-Stipendien-Guides, Reisen nach Peking, China-Sourcing-Praxis — geschrieben von den Menschen, die die Arbeit machen.',
     },
     crumb: 'Einblicke',
     hero: {
@@ -260,9 +260,9 @@ export const BLOG_INDEX: Record<Locale, BlogIndexStrings> = {
 
   ja: {
     meta: {
-      title: 'インサイト — 東アジアでの学び・旅・貿易の現場記録',
+      title: 'インサイト — 中国での学び・旅・貿易の現場記録',
       description:
-        'RouteToAbroad のデスクブログ：MBBS の意思決定、CSC 奨学金ガイド、北京と京都の旅、インド–中国貿易の実務 — 実際に働く人々が執筆しています。',
+        'RouteToAbroad のデスクブログ：MBBS の意思決定、CSC 奨学金ガイド、北京の旅、中国調達の実務 — 実際に働く人々が執筆しています。',
     },
     crumb: 'インサイト',
     hero: {

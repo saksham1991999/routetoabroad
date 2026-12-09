@@ -64,6 +64,57 @@ verify:
   - "Removed until confirmed: cost tuition 'US$5,000–10,000/yr typical; CSC covers 100% for winners'"
   - "Removed until confirmed: cost dorm 'US$1,200–2,400/yr on campus'"
   - "Removed until confirmed: cost living 'US$500–850/month in Beijing (Haidian)'"
+# --- appended profile fields ---
+cityLine: "Beijing - Haidian district"
+shortlistFor: "research pathways, humanities and social sciences, high-score applicants"
+positioningHeading: "How is Peking University positioned for international students?"
+rankingSignals:
+  - "Frequently positioned in China #1-2 and global top-15 context (QS benchmarks)."
+  - "Positioned as one of China's most selective comprehensive universities."
+programmeHeading: "Which programmes can international students take at Peking University?"
+programmeIntro: "These are the main programme clusters commonly available in this route. Final intake lists can change year to year, so always confirm current brochure and admissions notices."
+programmeClusters:
+  - "Chinese Language and Culture"
+  - "Economics and Management (English-taught master's)"
+  - "International Relations (English-taught master's)"
+  - "Computer Science and AI research tracks"
+  - "MBBS (limited international seats)"
+  - "PhD tracks with supervisor-led applications"
+costsHeading: "What are the estimated fees and living costs for Peking University?"
+costsIntro: "Fee figures below are planning estimates only. Always request current official fee sheets before making payment decisions."
+feeNote: "Fees vary by programme; ask the desk for the current fee sheet before payment."
+scholarshipsHeading: "Which scholarship paths are listed for Peking University?"
+scholarshipIntro: "Scholarships are competitive and never guaranteed. Use these route signals, then verify current eligibility and intake deadlines with the university."
+scholarshipSignals:
+  - "CSC Type A and Type B routes are commonly listed for this route."
+  - "University-specific awards are referenced and should be reconfirmed with current admissions notices."
+intakesHeading: "What intake windows and admission context should you check first?"
+intakeIntro: "Most profiles list September as the main cycle, with selected universities adding March windows. Confirm language of instruction, document timelines, and visa paperwork milestones before committing."
+intakeWindows:
+  - "Intake window: September (main)"
+  - "Intake window: March (selected programmes)"
+cityContextHeading: "Is Beijing a practical city for this university route?"
+cityContextParagraphs:
+  - "Peking University sits in Beijing, and the city guide helps compare transport, cost rhythm, and daily-life fit before you finalize your shortlist."
+cityContextLinks:
+  - "Read the Beijing city guide for route context."
+relatedLinks:
+  - href: "/study-in-china"
+    title: "Study in China route planning"
+    text: "See the full admissions, scholarship, and visa pathway used across these university profiles."
+  - href: "/tools/scholarship-eligibility"
+    title: "Check scholarship route eligibility"
+    text: "Run a first-pass scholarship fit check before preparing documents."
+  - href: "/tools/cost-calculator"
+    title: "Estimate total study costs"
+    text: "Turn tuition and living estimates into a structured monthly and yearly budget range."
+  - href: "/tools/document-checklist"
+    title: "Build your application document list"
+    text: "Prepare passport, academic, and admissions paperwork in the right order."
+  - href: "/cities/beijing"
+    title: "Read Beijing city planning notes"
+    text: "Compare living context, transport rhythm, and budget ranges before finalizing your city shortlist."
+
 ---
 
 Peking University (Bei Da) anchors the Haidian academic district in northwest Beijing. For international students it offers the country's deepest bench of English-taught master's programmes in economics, policy and China studies, and research doctoral work across the sciences. Campus life centres on Weiming Lake and the surrounding imperial-era gardens.

@@ -1,0 +1,90 @@
+---
+/**
+ * Desk hero shared by StudyInChinaPage, ChinaTravelPage and ChinaSourcingPage.
+ * The right-hand card is the same RoutePlanner as the home page, with the
+ * desk's purpose preselected; the planner starts at the origin step and ends
+ * in the WhatsApp hand-off. Page-local helper, not a site-wide primitive.
+ */
+import RoutePlanner from '../RoutePlanner.astro';
+import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
+import { uiFor } from '../../i18n/ui';
+import { HOME } from '../../i18n/pages/home';
+
+interface Props {
+  locale?: Locale;
+  crumb: string;
+  title: string;
+  lede: string;
+  qa?: { strong: string; rest: string };
+  /** Preselected planner purpose; the purpose step is skipped. */
+  purpose: 'study' | 'travel' | 'trade';
+  originLabel?: string;
+  destLabel?: string;
+  showOrigin?: boolean;
+}
+
+const {
+  locale = DEFAULT_LOCALE,
+  crumb,
+  title,
+  lede,
+  qa,
+  purpose,
+  originLabel = 'United States',
+  destLabel = 'China',
+  showOrigin = true,
+} = Astro.props;
+
+const ui = uiFor(locale);
+const plannerLabel = HOME[locale].planner.label;
+---
+
+<section id="plan" class="desk-hero" aria-label={plannerLabel}>
+  <div class="wrap desk-hero-grid">
+    <div class="desk-hero-main">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href={translatePath('/', locale)}>{ui.breadcrumbsHome}</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{crumb}</span>
+      </nav>
+      <h1 class="h-display desk-h1">{title}</h1>
+      {qa && (
+        <p class="desk-answer">
+          <strong>{qa.strong}</strong>{qa.rest}
+        </p>
+      )}
+      <p class="desk-sub">{lede}</p>
+
+      <div class="desk-map" aria-hidden="true">
+        <svg viewBox="0 0 720 150" role="presentation">
+          <path
+            d="M120 112 C 260 -10 520 6 640 104"
+            fill="none"
+            stroke="var(--color-stone)"
+            stroke-width="2"
+            stroke-dasharray="4 8"
+            stroke-linecap="round"
+          ></path>
+          <path
+            class="desk-map-draw"
+            d="M120 112 C 260 -10 520 6 640 104"
+            fill="none"
+            stroke="var(--color-blue)"
+            stroke-width="4"
+            stroke-linecap="round"
+          ></path>
+          <circle cx="120" cy="112" r="10" fill="var(--color-paper)"></circle>
+          <circle cx="120" cy="112" r="6" fill="var(--color-ink)"></circle>
+          {showOrigin && <text x="120" y="140" text-anchor="middle">{originLabel}</text>}
+          <circle cx="640" cy="104" r="10" fill="var(--color-paper)"></circle>
+          <circle cx="640" cy="104" r="6" fill="var(--color-blue)"></circle>
+          <text x="640" y="80" text-anchor="middle">{destLabel}</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="desk-hero-side">
+      <RoutePlanner locale={locale} initialPurpose={purpose} />
+    </div>
+  </div>
+</section>

@@ -57,4 +57,4 @@ Las becas cambian la matemática: una beca CSC completa pone a cero matrícula, 
 
 ## Qué gestionamos por ti
 
-Preselección, solicitudes, expedientes de becas, papeleo de visado, logística de llegada y configuración de la primera semana — además de un asesor en Delhi al que puedes llamar al +91 96330 61109 y un equipo sobre el terreno en Cantón (Guangzhou). Empieza por el chequeo de encaje de cuatro preguntas para una lectura honesta de tu perfil.
+Preselección, solicitudes, expedientes de becas, papeleo de visado, logística de llegada y configuración de la primera semana — además de un asesor al que puedes llamar al +91 96330 61109 y un equipo sobre el terreno en Chongqing. Empieza por el chequeo de encaje de cuatro preguntas para una lectura honesta de tu perfil.

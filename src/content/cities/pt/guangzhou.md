@@ -28,9 +28,9 @@ bestTime: 'Outubro–dezembro e março–abril (fora da umidade do verão; alinh
 faqs:
   - question: 'Quando visitantes de negócios devem vir a Cantão?'
     answer: 'Para a Canton Fair: a fase 1 (eletrônicos/máquinas) abre em meados de abril e meados de outubro, com as fases 2–3 (bens de consumo; têxteis) nas semanas seguintes da mesma sessão. Os hotéis triplicam de preço — reserve com meses de antecedência. As semanas fora da feira são melhores para visitas a fábricas de qualquer forma.'
-  - question: 'Por que nosso escritório de comércio fica em Cantão?'
-    answer: 'O Delta do Rio das Pérolas é o aglomerado manufatureiro mais denso do mundo — eletrônicos de Shenzhen, móveis de Foshan e fábricas de Dongguan ficam a 1–2 horas. Nosso balcão de Guangzhou (Victory Plaza, Tianhe) coloca auditorias e controle de qualidade ao alcance do mesmo dia de praticamente qualquer fornecedor.'
+  - question: 'Por que Cantão é importante para o sourcing na China?'
+    answer: 'O Delta do Rio das Pérolas é o aglomerado manufatureiro mais denso do mundo — eletrônicos de Shenzhen, móveis de Foshan e fábricas de Dongguan ficam a 1–2 horas. Nossa equipe de sourcing coordena auditorias e controle de qualidade no Delta do Rio das Pérolas, ao alcance do mesmo dia de praticamente qualquer fornecedor.'
 order: 3
 ---
 
-Cantão (Guangzhou) negocia com o mundo desde as rotas marítimas da Rota da Seda, e isso se percebe: este é o sul pragmático, obcecado por comida e por negócios fechados. Viajantes a acham menos polida que Xangai e, por isso, mais divertida. Visitantes de negócios encontram o ponto de todo o corredor comercial Índia–China a uma viagem de metrô do nosso escritório.
+Cantão (Guangzhou) negocia com o mundo desde as rotas marítimas da Rota da Seda, e isso se percebe: este é o sul pragmático, obcecado por comida e por negócios fechados. Viajantes a acham menos polida que Xangai e, por isso, mais divertida. Visitantes de negócios encontram o ponto de todo o corredor comercial Índia–China a uma viagem de metrô.

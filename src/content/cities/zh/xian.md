@@ -5,7 +5,7 @@ chineseName: '西安'
 country: 'China'
 intro: '西安是丝绸之路的东端终点，也是中国最实惠的主要大学城之一。它拥有西安交通大学、C9联盟的工程学科，以及从兵马俑到保存完好的明城墙的三千年帝都历史。'
 image: '../../../assets/images/hero-tourism.jpg'
-imageAlt: '历史悠久的东亚建筑与旅行风光，代表西安'
+imageAlt: '历史悠久的中国建筑与旅行风光，代表西安'
 studentMonthly:
   low: 320
   high: 580

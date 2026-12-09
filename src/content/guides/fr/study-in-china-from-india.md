@@ -57,4 +57,4 @@ Les bourses changent la mathématique : une bourse CSC complète met à zéro fr
 
 ## Ce que nous gérons pour vous
 
-Présélection, candidatures, dossiers de bourses, paperasse de visa, logistique d'arrivée et installation de la première semaine — plus un conseiller à Delhi joignable au +91 96330 61109 et une équipe sur le terrain à Canton (Guangzhou). Commencez par le test d'adéquation en quatre questions pour une lecture honnête de votre profil.
+Présélection, candidatures, dossiers de bourses, paperasse de visa, logistique d'arrivée et installation de la première semaine — plus un conseiller joignable au +91 96330 61109 et une équipe sur le terrain à Chongqing. Commencez par le test d'adéquation en quatre questions pour une lecture honnête de votre profil.

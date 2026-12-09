@@ -1,0 +1,738 @@
+---
+/**
+ * Shared route planner (home + the three desk heroes).
+ *
+ * The wizard is a small vanilla-TS state machine: origin → purpose → the
+ * purpose's own questions → result with a prefilled WhatsApp hand-off. Step 1
+ * is server-rendered; the client script re-renders every step from the JSON
+ * config in `[data-planner-data]`.
+ *
+ * Props:
+ *  - locale         current locale
+ *  - initialPurpose 'study' | 'travel' | 'trade' → preselected purpose; the
+ *                   purpose step is skipped until the visitor edits it
+ *  - compact        tighter card padding for the desk heroes
+ *
+ * All copy comes from HOME[locale].planner (src/i18n/pages/home.ts); option
+ * catalogues come from src/i18n/ui.ts; contact facts from src/lib/site.ts.
+ */
+import { SITE } from '../lib/site';
+import { DEFAULT_LOCALE, type Locale } from '../lib/i18n';
+import { uiFor } from '../i18n/ui';
+import { HOME } from '../i18n/pages/home';
+
+interface Props {
+  locale?: Locale;
+  initialPurpose?: 'study' | 'travel' | 'trade';
+  compact?: boolean;
+}
+const { locale = DEFAULT_LOCALE, initialPurpose, compact = false } = Astro.props;
+const t = HOME[locale].planner;
+const ui = uiFor(locale);
+
+/* ---- route map projection (shared with the home hero map) --------------
+ * Two-point linear fit against the reference map: United States
+ * (lon -98 / lat 39) → (148.4, 107.1) and China (lon 106.5 / lat 29.6) →
+ * (639, 137.6). */
+const CHINA_PT: [number, number] = [639, 137.6];
+
+/** Country centroids for the map + search. [code, lat, lon] */
+const COUNTRIES: [string, number, number][] = [
+  ['US', 39, -98], ['IN', 22, 78], ['PK', 30, 70], ['BD', 24, 90], ['NP', 28, 84],
+  ['NG', 9, 8], ['KE', 0, 37], ['AE', 24, 54], ['ID', -2, 118], ['LK', 7, 81],
+  ['GH', 8, -1], ['EG', 27, 30], ['SA', 24, 45], ['MY', 4, 102], ['TH', 15, 101],
+  ['VN', 16, 106], ['PH', 13, 122], ['KZ', 48, 67], ['UZ', 41, 64], ['RU', 60, 90],
+  ['TR', 39, 35], ['IR', 32, 53], ['IQ', 33, 44], ['AF', 34, 66], ['MV', 3, 73],
+  ['BT', 27, 90], ['MM', 21, 96], ['KH', 12, 105], ['MN', 46, 103], ['KR', 36, 128],
+  ['SG', 1, 104], ['AU', -25, 133], ['NZ', -41, 174], ['GB', 54, -2], ['IE', 53, -8],
+  ['FR', 47, 2], ['DE', 51, 10], ['ES', 40, -4], ['IT', 42, 12], ['NL', 52, 5],
+  ['PL', 52, 20], ['PT', 39, -8], ['SE', 62, 15], ['CH', 47, 8], ['CA', 56, -106],
+  ['MX', 23, -102], ['BR', -10, -52], ['AR', -34, -64], ['CO', 4, -73], ['CL', -33, -71],
+  ['PE', -10, -76], ['ZA', -30, 25], ['ET', 9, 40], ['TZ', -6, 35], ['UG', 1, 32],
+  ['RW', -2, 30], ['ZM', -13, 27], ['ZW', -20, 30], ['CM', 4, 12], ['SN', 14, -14],
+  ['CI', 8, -5], ['MA', 32, -6], ['DZ', 28, 3], ['TN', 34, 9], ['SD', 15, 30],
+  ['SO', 6, 46], ['YE', 15, 48], ['OM', 21, 57], ['QA', 25, 51], ['KW', 29, 48],
+  ['BH', 26, 50], ['JO', 31, 36], ['LB', 34, 36], ['SY', 35, 38], ['AZ', 40, 47],
+  ['TJ', 39, 71], ['KG', 41, 75], ['TM', 39, 59], ['MU', -20, 57], ['JP', 36, 138],
+  ['HK', 22, 114], ['TW', 24, 121],
+];
+const CHIP_CODES = ['US', 'IN', 'PK', 'BD', 'NP', 'NG', 'KE', 'AE'];
+const regionNames = new Intl.DisplayNames([locale], { type: 'region' });
+const chipCountries = CHIP_CODES.map((code) => ({ code, name: regionNames.of(code) ?? code }));
+
+/* ---- planner option catalogues (localized via ui.ts where possible) ---- */
+const programmes = [ui.forms.education.programmes[0], ui.forms.education.programmes[1], ui.forms.education.programmes[2], ui.forms.education.programmes[4], ui.forms.education.programmes[5], ui.forms.education.programmes[3]];
+const tripTypes = [ui.forms.tourism.tripTypes[1], ui.forms.tourism.tripTypes[2], ui.forms.tourism.tripTypes[0]];
+const tradeCategories = ui.forms.trade.categories;
+
+/* Step count on first paint: origin (+ purpose when unlocked) + detail steps. */
+const detailSteps = initialPurpose === 'travel' || initialPurpose === 'trade' ? 3 : 2;
+const totalSteps = initialPurpose ? 1 + detailSteps : 2 + detailSteps;
+const stepOf = (n: number, total: number) => t.stepOf.replace('{n}', String(n)).replace('{total}', String(total));
+
+const plannerData = {
+  locale,
+  initialPurpose: initialPurpose ?? null,
+  t,
+  countries: COUNTRIES,
+  chips: CHIP_CODES,
+  programmes,
+  tripTypes,
+  tradeCategories,
+  sizes: t.sizes,
+  qtyLabels: t.qtyLabels,
+  china: CHINA_PT,
+  originDefault: 'US',
+  phone: SITE.phoneIndiaHref.replace('tel:', ''),
+};
+---
+
+<div class:list={['card', 'plan-card', compact && 'plan-card--compact']} data-planner>
+  <div class="plan-head">
+    <span data-plan-title class="plan-title">{t.label}</span>
+    <span data-plan-counter class="plan-counter tnum" aria-live="polite">{stepOf(1, totalSteps)}</span>
+  </div>
+  <div role="progressbar" aria-label={t.progressLabel} aria-valuemin="0" aria-valuemax={totalSteps} aria-valuenow="0" class="plan-progress" data-plan-progress>
+    <svg viewBox="0 0 320 18" aria-hidden="true">
+      <path d="M4 14 C 70 14 90 4 160 4 S 260 14 316 10" fill="none" stroke="#D9D5CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 6" />
+      <path data-progress-line d="M4 14 C 70 14 90 4 160 4 S 260 14 316 10" fill="none" stroke="#2142E6" stroke-width="3" stroke-linecap="round" />
+      <g data-progress-plane>
+        <g transform="scale(0.2) rotate(24) translate(-410 -337)">
+          <polygon fill="#2142E6" points="375.54,312.137 390.54,331.512 444.915,310.262" />
+          <polygon fill="#2142E6" points="411.165,362.762 444.29,313.387 395.54,340.262" />
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <div class="plan-step" data-plan-step>
+    <fieldset>
+      <legend class="sr-only">{t.originQ}</legend>
+      <h2 tabindex="-1" class="plan-q" data-plan-q>{t.originQ}</h2>
+      <p class="plan-hint" data-plan-hint>{t.originTap}</p>
+      <div class="plan-choices plan-choices--2" data-plan-choices>
+        {chipCountries.map((c) => (
+          <button type="button" class="choice plan-choice" aria-pressed={c.code === 'US' ? 'true' : 'false'} data-country={c.code}>
+            <span class="plan-choice-label">{c.name}</span>
+            <span aria-hidden="true" class="plan-tick">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
+            </span>
+          </button>
+        ))}
+      </div>
+      <div class="plan-search">
+        <label for="country-search" class="plan-search-label">{t.originSearch}</label>
+        <div class="plan-search-wrap">
+          <svg class="plan-search-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+          <input id="country-search" type="search" role="combobox" aria-expanded="false" aria-describedby="country-search-help" autocomplete="country-name" placeholder={t.originPlaceholder} />
+        </div>
+        <p class="sr-only" id="country-search-help">{t.originResults}</p>
+        <div class="plan-results" data-country-results hidden></div>
+      </div>
+    </fieldset>
+  </div>
+</div>
+<script type="application/json" data-planner-data set:html={JSON.stringify(plannerData)} />
+
+<script>
+  // ===================== Route planner (vanilla TS) =====================
+  // Ported from the reference client bundle (specs/js/.../6821 + 8036). The
+  // wizard is a small state machine: origin -> purpose -> purpose-specific
+  // questions -> result. Step 1 is server-rendered; this script re-renders
+  // every step from the JSON config in [data-planner-data].
+  interface PlannerConfig {
+    locale: string;
+    initialPurpose: 'study' | 'travel' | 'trade' | null;
+    t: Record<string, any>;
+    countries: [string, number, number][];
+    chips: string[];
+    programmes: string[];
+    tripTypes: string[];
+    tradeCategories: string[];
+    sizes: string[];
+    qtyLabels: string[];
+    china: [number, number];
+    originDefault: string;
+    phone: string;
+  }
+  interface State {
+    origin?: string;
+    purpose?: 'study' | 'travel' | 'trade';
+    programme?: number;
+    intake?: string;
+    tripType?: number;
+    month?: string;
+    size?: number;
+    product?: number;
+    dest?: string;
+    qty?: number;
+  }
+
+  const dataEl = document.querySelector<HTMLScriptElement>('[data-planner-data]');
+  if (dataEl) {
+    const cfg: PlannerConfig = JSON.parse(dataEl.textContent || '{}');
+    const t = cfg.t;
+    const card = document.querySelector<HTMLElement>('[data-planner]');
+    const stepHost = card?.querySelector<HTMLElement>('[data-plan-step]');
+    const counter = card?.querySelector<HTMLElement>('[data-plan-counter]');
+    const titleEl = card?.querySelector<HTMLElement>('[data-plan-title]');
+    const progressHost = card?.querySelector<HTMLElement>('[data-plan-progress]');
+    const progressLine = card?.querySelector<SVGPathElement>('[data-progress-line]');
+    const progressPlane = card?.querySelector<SVGGElement>('[data-progress-plane]');
+    const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const regionNames = new Intl.DisplayNames([cfg.locale], { type: 'region' });
+    const countryName = (code: string) => regionNames.of(code) ?? code;
+    const countryMap = new Map(cfg.countries.map((c) => [c[0], c]));
+    const latLon = (code?: string) => {
+      const c = code ? countryMap.get(code) : undefined;
+      return c ? [c[1], c[2]] : [39, -98];
+    };
+
+    let state: State = { origin: cfg.originDefault, purpose: cfg.initialPurpose ?? undefined };
+    let stepKey = 'origin';
+    // Only move focus into the step after the visitor interacts. Focusing the
+    // step heading on first paint would make the first Tab skip the skip link.
+    let hasInteracted = false;
+    /** Desk heroes skip the purpose step until the visitor edits that chip. */
+    let lockPurpose = Boolean(cfg.initialPurpose);
+
+    const seq = (s: State): string[] => {
+      const base = lockPurpose ? ['origin'] : ['origin', 'purpose'];
+      if (s.purpose === 'travel') return [...base, 'tripType', 'month', 'size'];
+      if (s.purpose === 'trade') return [...base, 'product', 'dest', 'qty'];
+      return [...base, 'programme', 'intake'];
+    };
+    let sequence: string[] = seq(state);
+    const stepIndex = () => sequence.indexOf(stepKey);
+
+    const months = (n = 6): string[] => {
+      const out: string[] = [];
+      const now = new Date();
+      for (let i = 1; i <= n; i++) {
+        const d = new Date(now.getFullYear(), now.getMonth() + i, 1);
+        out.push(`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`);
+      }
+      return out;
+    };
+    const monthLabel = (key: string) => {
+      if (key === 'unsure') return t.unsure;
+      const [y, m] = key.split('-').map(Number);
+      return new Intl.DateTimeFormat(cfg.locale, { month: 'long', year: 'numeric' }).format(new Date(y, m - 1, 1));
+    };
+    const intakes = (): string[] => {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = now.getMonth() + 1;
+      return [m < 9 ? `${y}-09` : `${y + 1}-09`, m < 3 ? `${y}-03` : `${y + 1}-03`].sort();
+    };
+
+    const escapeHtml = (s: string) =>
+      s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c] as string));
+
+    const choice = (label: string, pressed: boolean, attrs = '', sub = '') => `
+      <button type="button" class="choice plan-choice" aria-pressed="${pressed}" ${attrs}>
+        <span class="plan-choice-label">${escapeHtml(label)}${sub ? `<span class="plan-choice-sub">${escapeHtml(sub)}</span>` : ''}</span>
+        <span aria-hidden="true" class="plan-tick"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+      </button>`;
+
+    let qSeq = 0;
+    const question = (q: string, body: string, hint = '') => {
+      const id = `plan-q-${++qSeq}`;
+      return `
+      <fieldset aria-labelledby="${id}">
+        <h2 id="${id}" tabindex="-1" class="plan-q" data-plan-q>${escapeHtml(q)}</h2>
+        ${hint ? `<p class="plan-hint">${hint}</p>` : ''}
+        ${body}
+      </fieldset>`;
+    };
+
+    const searchField = (id: string, label: string, placeholder: string) => `
+      <div class="plan-search">
+        <label for="${id}" class="plan-search-label">${escapeHtml(label)}</label>
+        <div class="plan-search-wrap">
+          <svg class="plan-search-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="${id}" type="search" role="combobox" aria-expanded="false" aria-describedby="${id}-help" aria-controls="${id}-results" placeholder="${escapeHtml(placeholder)}" autocomplete="country-name" />
+        </div>
+        <p class="sr-only" id="${id}-help">${escapeHtml(t.originResults)}</p>
+        <div class="plan-results" id="${id}-results" role="listbox" data-results hidden></div>
+      </div>`;
+
+    const backRow = () => (stepIndex() > 0 && stepKey !== 'result'
+      ? `<button type="button" class="plan-back" data-back>
+           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m10.5 6.5-5.5 5.5 5.5 5.5"/></svg>
+           ${escapeHtml(t.back)}
+         </button>`
+      : `<span class="plan-title">${escapeHtml(stepKey === 'result' ? t.resultKicker : t.label)}</span>`);
+
+    function render(): void {
+      if (!stepHost || !counter || !progressHost) return;
+      sequence = seq(state);
+      const total = sequence.length;
+      const idx = stepKey === 'result' ? total : Math.max(0, stepIndex());
+      const progress = stepKey === 'result' ? 1 : idx / total;
+
+      counter.textContent = stepKey === 'result' ? '' : t.stepOf.replace('{n}', String(idx + 1)).replace('{total}', String(total));
+      progressHost.setAttribute('aria-valuemax', String(total));
+      progressHost.setAttribute('aria-valuenow', String(idx));
+      if (titleEl) titleEl.textContent = stepKey === 'result' ? t.resultKicker : t.label;
+
+      const head = card?.querySelector<HTMLElement>('.plan-head');
+      const backBtn = head?.querySelector<HTMLElement>('[data-back]');
+      if (head && stepIndex() > 0 && stepKey !== 'result') {
+        if (!backBtn) head.insertAdjacentHTML('afterbegin', backRow());
+        if (titleEl) titleEl.style.display = 'none';
+      } else {
+        backBtn?.remove();
+        if (titleEl) titleEl.style.display = '';
+      }
+
+      const lineLen = progressLine ? progressLine.getTotalLength() : 0;
+      if (progressLine) {
+        progressLine.style.strokeDasharray = `${Math.max(0.1, lineLen * progress)} ${lineLen}`;
+        progressLine.style.strokeDashoffset = '0';
+      }
+      if (progressPlane && progressLine) {
+        const pt = progressLine.getPointAtLength(lineLen * progress);
+        progressPlane.setAttribute('transform', `translate(${pt.x} ${pt.y})`);
+      }
+
+      let html = '';
+      switch (stepKey) {
+        case 'origin': html = renderOrigin(); break;
+        case 'purpose': html = renderPurpose(); break;
+        case 'programme': html = renderProgramme(); break;
+        case 'intake': html = renderIntake(); break;
+        case 'tripType': html = renderTripType(); break;
+        case 'month': html = renderMonth(); break;
+        case 'size': html = renderSize(); break;
+        case 'product': html = renderProduct(); break;
+        case 'dest': html = renderDest(); break;
+        case 'qty': html = renderQty(); break;
+        case 'result': html = renderResult(); break;
+      }
+      stepHost.innerHTML = html;
+      stepHost.classList.remove('planner-step-in');
+      void stepHost.offsetWidth;
+      if (!reduced()) stepHost.classList.add('planner-step-in');
+      if (hasInteracted) {
+        stepHost.querySelector<HTMLElement>('[data-plan-q]')?.focus({ preventScroll: true });
+      }
+      bindStep();
+      updateMap();
+    }
+
+    function renderOrigin(): string {
+      const chips = [...cfg.chips];
+      if (state.origin && !chips.includes(state.origin)) chips.unshift(state.origin);
+      const grid = `<div class="plan-choices plan-choices--2">${chips
+        .map((code) => choice(countryName(code), state.origin === code, `data-pick-country="${code}"`))
+        .join('')}</div>`;
+      return question(t.originQ, grid + searchField('country-search', t.originSearch, t.originPlaceholder), escapeHtml(t.originTap));
+    }
+
+    function renderPurpose(): string {
+      const opts: [string, string, string][] = [
+        ['study', t.purposeStudy, t.purposeStudySub],
+        ['travel', t.purposeTravel, t.purposeTravelSub],
+        ['trade', t.purposeTrade, t.purposeTradeSub],
+      ];
+      return question(t.purposeQ, `<div class="plan-choices">${opts
+        .map(([id, label, sub]) => choice(label, state.purpose === id, `data-pick-purpose="${id}"`, sub))
+        .join('')}</div>`);
+    }
+
+    function renderProgramme(): string {
+      return question(t.programmeQ, `<div class="plan-choices plan-choices--2">${cfg.programmes
+        .map((p, i) => choice(p, state.programme === i, `data-pick-programme="${i}"`))
+        .join('')}</div>`);
+    }
+
+    function renderIntake(): string {
+      const list = intakes();
+      return question(t.intakeQ, `<div class="plan-choices">${list
+        .map((k, i) => choice(monthLabel(k), state.intake === k, `data-pick-intake="${k}"`, i === 0 ? t.intakeNext : ''))
+        .join('')}${choice(t.unsure, state.intake === 'unsure', 'data-pick-intake="unsure"')}</div>`);
+    }
+
+    function renderTripType(): string {
+      return question(t.tripTypeQ, `<div class="plan-choices">${cfg.tripTypes
+        .map((p, i) => choice(p, state.tripType === i, `data-pick-trip="${i}"`))
+        .join('')}</div>`);
+    }
+
+    function renderMonth(): string {
+      return question(t.monthQ, `<div class="plan-choices plan-choices--2">${months()
+        .map((k) => choice(monthLabel(k), state.month === k, `data-pick-month="${k}"`))
+        .join('')}</div><div class="plan-choices plan-choices--1">${choice(t.unsure, state.month === 'unsure', 'data-pick-month="unsure"')}</div>`);
+    }
+
+    function renderSize(): string {
+      return question(t.sizeQ, `<div class="plan-choices plan-choices--2">${cfg.sizes
+        .map((s, i) => choice(s, state.size === i, `data-pick-size="${i}"`))
+        .join('')}</div>`);
+    }
+
+    function renderProduct(): string {
+      return question(t.productQ, `<div class="plan-choices plan-choices--2">${cfg.tradeCategories
+        .map((p, i) => choice(p, state.product === i, `data-pick-product="${i}"`))
+        .join('')}</div>`);
+    }
+
+    function renderDest(): string {
+      const same = state.origin
+        ? `<div class="plan-choices">${choice(countryName(state.origin), state.dest === state.origin, `data-pick-dest="${state.origin}"`, t.destSame)}${choice(t.destOther, false, 'data-dest-other')}</div>`
+        : '';
+      return question(t.destQ, same + `<div data-dest-search hidden>${searchField('dest-search', t.originSearch, t.originPlaceholder)}</div>`);
+    }
+
+    function renderQty(): string {
+      return question(t.qtyQ, `<div class="plan-choices">${cfg.qtyLabels
+        .map((q, i) => choice(q, state.qty === i, `data-pick-qty="${i}"`))
+        .join('')}</div>`);
+    }
+
+    function renderResult(): string {
+      const origin = countryName(state.origin ?? 'US');
+      const chips: [string, string, string][] = [['origin', t.fromLabel, origin]];
+      if (state.purpose === 'study') {
+        chips.push(['purpose', t.interestLabel, t.purposeStudy], ['programme', t.programmeLabel, cfg.programmes[state.programme ?? 0]]);
+        if (state.intake) chips.push(['intake', t.intakeLabel, state.intake === 'unsure' ? t.unsure : monthLabel(state.intake)]);
+      } else if (state.purpose === 'travel') {
+        chips.push(['purpose', t.interestLabel, t.purposeTravel], ['tripType', t.tripLabel, cfg.tripTypes[state.tripType ?? 0]]);
+        if (state.month) chips.push(['month', t.monthLabel, state.month === 'unsure' ? t.unsure : monthLabel(state.month)]);
+        if (state.size !== undefined) chips.push(['size', t.peopleLabel, cfg.sizes[state.size]]);
+      } else {
+        chips.push(['purpose', t.interestLabel, t.purposeTrade], ['product', t.productLabel, cfg.tradeCategories[state.product ?? 0]]);
+        if (state.dest) chips.push(['dest', t.destLabel, countryName(state.dest)]);
+        if (state.qty !== undefined) chips.push(['qty', t.qtyLabel, cfg.qtyLabels[state.qty]]);
+      }
+      const fill = (s: string, map: Record<string, string>) => s.replace(/\{(\w+)\}/g, (_, k) => map[k] ?? '');
+      const title = state.purpose === 'study'
+        ? fill(t.studyTitle, { programme: cfg.programmes[state.programme ?? 0], origin })
+        : state.purpose === 'travel'
+          ? fill(t.travelTitle, { trip: cfg.tripTypes[state.tripType ?? 0], origin })
+          : fill(t.tradeTitle, { product: cfg.tradeCategories[state.product ?? 0], dest: countryName(state.dest ?? state.origin ?? 'US') });
+      const honest = state.purpose === 'study' ? t.honestStudy : state.purpose === 'travel' ? t.honestTravel : t.honestTrade;
+      const desk = state.purpose === 'study' ? 'Education' : state.purpose === 'travel' ? 'Travel' : 'Trade';
+      const lines: string[] = [`Hello RouteToAbroad, ${desk} desk.`, 'My plan from routetoabroad.com:'];
+      chips.forEach(([, label, value]) => { lines.push(`- ${label}: ${value}`); });
+      lines.push('Please tell me the next step.');
+      const wa = `https://wa.me/${cfg.phone.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(lines.join('\n'))}`;
+
+      return `
+        <div>
+          <ul class="plan-chip-list" aria-label="${escapeHtml(t.change)}">
+            ${chips.map(([k, label, value]) => `<li><button type="button" class="plan-chip" data-edit="${k}"><span class="plan-chip-label">${escapeHtml(label)}</span> <span class="plan-chip-value">${escapeHtml(value)}</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4Z"/><path d="M13.5 6.5l4 4"/></svg><span class="sr-only">${escapeHtml(t.changeSuffix)}</span></button></li>`).join('')}
+          </ul>
+          <h2 tabindex="-1" class="plan-q plan-result-title" data-plan-q>${escapeHtml(title)}</h2>
+          ${state.purpose === 'study' ? `<p class="plan-hint">${escapeHtml(t.ourStudents)}</p>` : ''}
+          <p class="plan-honest">${escapeHtml(honest)}</p>
+          <div class="plan-wa">
+            <a class="btn btn-primary" href="${wa}" target="_blank" rel="noopener">
+              <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#25D366"/><path fill="#fff" d="M17.47 14.38c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.15-.42-2.19-1.35-.81-.72-1.36-1.62-1.52-1.89-.16-.27-.02-.42.12-.55.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.53-.44-.46-.61-.46h-.52c-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.27s.98 2.63 1.11 2.81c.14.18 1.92 2.93 4.65 4.11.65.28 1.16.45 1.55.58.65.21 1.25.18 1.72.11.52-.08 1.6-.65 1.83-1.29.23-.63.23-1.18.16-1.29-.07-.11-.25-.18-.52-.32Z"/></svg>
+              ${escapeHtml(t.waCta)}
+            </a>
+            <p class="plan-wa-hint"><strong>${escapeHtml(t.waReady)}.</strong> ${escapeHtml(t.waHint)}</p>
+            <div class="plan-wa-alt">
+              <a href="tel:+${cfg.phone.replace(/[^0-9]/g, '')}">${escapeHtml(t.call)}</a>
+              <span aria-hidden="true">·</span>
+              <a href="mailto:info@routetoabroad.com">${escapeHtml(t.email)}</a>
+            </div>
+            <p class="plan-reply">${escapeHtml(t.reply)}</p>
+          </div>
+          <button type="button" class="btn btn-quiet plan-change" data-restart>${escapeHtml(t.change)}</button>
+        </div>`;
+    }
+
+    function bindStep(): void {
+      if (!stepHost) return;
+      stepHost.querySelectorAll<HTMLElement>('[data-pick-country]').forEach((el) =>
+        el.addEventListener('click', () => pick({ origin: el.dataset.pickCountry! })));
+      stepHost.querySelectorAll<HTMLElement>('[data-pick-purpose]').forEach((el) =>
+        el.addEventListener('click', () => pick({ purpose: el.dataset.pickPurpose as State['purpose'] })));
+      stepHost.querySelectorAll<HTMLElement>('[data-pick-programme]').forEach((el) =>
+        el.addEventListener('click', () => pick({ programme: Number(el.dataset.pickProgramme) })));
+      stepHost.querySelectorAll<HTMLElement>('[data-pick-intake]').forEach((el) =>
+        el.addEventListener('click', () => pick({ intake: el.dataset.pickIntake })));
+      stepHost.querySelectorAll<HTMLElement>('[data-pick-trip]').forEach((el) =>
+        el.addEventListener('click', () => pick({ tripType: Number(el.dataset.pickTrip) })));
+      stepHost.querySelectorAll<HTMLElement>('[data-pick-month]').forEach((el) =>
+        el.addEventListener('click', () => pick({ month: el.dataset.pickMonth })));
+      stepHost.querySelectorAll<HTMLElement>('[data-pick-size]').forEach((el) =>
+        el.addEventListener('click', () => pick({ size: Number(el.dataset.pickSize) })));
+      stepHost.querySelectorAll<HTMLElement>('[data-pick-product]').forEach((el) =>
+        el.addEventListener('click', () => pick({ product: Number(el.dataset.pickProduct) })));
+      stepHost.querySelectorAll<HTMLElement>('[data-pick-qty]').forEach((el) =>
+        el.addEventListener('click', () => pick({ qty: Number(el.dataset.pickQty) })));
+      stepHost.querySelectorAll<HTMLElement>('[data-pick-dest]').forEach((el) =>
+        el.addEventListener('click', () => pick({ dest: el.dataset.pickDest })));
+      stepHost.querySelector<HTMLElement>('[data-dest-other]')?.addEventListener('click', () => {
+        const wrap = stepHost!.querySelector<HTMLElement>('[data-dest-search]');
+        if (wrap) wrap.hidden = false;
+        bindCountrySearch('dest-search');
+      });
+      stepHost.querySelectorAll<HTMLElement>('[data-edit]').forEach((el) =>
+        el.addEventListener('click', () => {
+          hasInteracted = true;
+          if (el.dataset.edit === 'purpose') lockPurpose = false;
+          go(el.dataset.edit!);
+        }));
+      stepHost.querySelector<HTMLElement>('[data-restart]')?.addEventListener('click', () => {
+        hasInteracted = true;
+        state = { origin: state.origin ?? cfg.originDefault, purpose: cfg.initialPurpose ?? undefined };
+        lockPurpose = Boolean(cfg.initialPurpose);
+        card?.removeAttribute('data-started');
+        go('origin');
+      });
+      bindCountrySearch('country-search');
+      setupRoving();
+    }
+
+    /** Roving tabindex + arrow-key focus inside each choice group. */
+    function setupRoving(): void {
+      const rtl = getComputedStyle(document.documentElement).direction === 'rtl';
+      stepHost?.querySelectorAll<HTMLElement>('.plan-choices').forEach((group) => {
+        const btns = Array.from(group.querySelectorAll<HTMLButtonElement>('button:not([hidden])'));
+        if (!btns.length) return;
+        let active = Math.max(0, btns.findIndex((b) => b.getAttribute('aria-pressed') === 'true'));
+        const setTab = (i: number) => btns.forEach((b, j) => { b.tabIndex = j === i ? 0 : -1; });
+        setTab(active);
+        btns.forEach((b, i) => b.addEventListener('focus', () => { active = i; setTab(i); }));
+        group.addEventListener('keydown', (e) => {
+          const key = e.key;
+          const fwd = rtl ? 'ArrowLeft' : 'ArrowRight';
+          const back = rtl ? 'ArrowRight' : 'ArrowLeft';
+          let next = active;
+          if (key === fwd || key === 'ArrowDown') next = (active + 1) % btns.length;
+          else if (key === back || key === 'ArrowUp') next = (active - 1 + btns.length) % btns.length;
+          else if (key === 'Home') next = 0;
+          else if (key === 'End') next = btns.length - 1;
+          else return;
+          e.preventDefault();
+          active = next;
+          setTab(active);
+          btns[active].focus();
+        });
+      });
+    }
+
+    function bindCountrySearch(id: string): void {
+      const input = stepHost?.querySelector<HTMLInputElement>(`#${id}`);
+      const results = input?.parentElement?.parentElement?.querySelector<HTMLElement>('[data-results]');
+      if (!input || !results) return;
+      let list: { code: string; name: string }[] = [];
+      let active = -1;
+      const draw = () => {
+        if (!input.value.trim()) { results.hidden = true; results.innerHTML = ''; input.setAttribute('aria-expanded', 'false'); return; }
+        const q = input.value.trim().toLowerCase();
+        list = cfg.countries
+          .map(([code]) => ({ code, name: countryName(code) }))
+          .filter((c) => c.name.toLowerCase().includes(q))
+          .sort((a, b) => Number(b.name.toLowerCase().startsWith(q)) - Number(a.name.toLowerCase().startsWith(q)))
+          .slice(0, 8);
+        results.hidden = false;
+        input.setAttribute('aria-expanded', 'true');
+        results.innerHTML = list.length
+          ? list.map((c, i) => `<button type="button" role="option" aria-selected="${i === active}" class="plan-result ${i === active ? 'is-active' : ''}" data-result="${c.code}">${escapeHtml(c.name)}</button>`).join('')
+          : `<p class="plan-nomatch" role="status">${escapeHtml(t.originNoMatch)}</p>`;
+        results.querySelectorAll<HTMLElement>('[data-result]').forEach((el) =>
+          el.addEventListener('click', () => { chooseCountry(id, el.dataset.result!); }));
+      };
+      input.addEventListener('input', () => { active = -1; draw(); });
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+          e.preventDefault();
+          if (!list.length) return;
+          active = e.key === 'ArrowDown' ? (active + 1) % list.length : (active <= 0 ? list.length - 1 : active - 1);
+          draw();
+        } else if (e.key === 'Enter' && list[active >= 0 ? active : 0]) {
+          e.preventDefault();
+          chooseCountry(id, list[active >= 0 ? active : 0].code);
+        } else if (e.key === 'Escape') {
+          input.value = '';
+          draw();
+        }
+      });
+    }
+
+    function chooseCountry(id: string, code: string): void {
+      if (id === 'dest-search') pick({ dest: code });
+      else pick({ origin: code });
+    }
+
+    function pick(patch: Partial<State>): void {
+      hasInteracted = true;
+      const prevPurpose = state.purpose;
+      if (card && stepHost) {
+        card.style.setProperty('--plan-step-min', `${stepHost.offsetHeight}px`);
+        card.dataset.started = 'true';
+      }
+      state = { ...state, ...patch };
+      if (patch.purpose) lockPurpose = false;
+      if (patch.purpose && patch.purpose !== prevPurpose) {
+        delete state.programme; delete state.intake; delete state.tripType; delete state.month;
+        delete state.size; delete state.product; delete state.dest; delete state.qty;
+      }
+      sequence = seq(state);
+      const i = sequence.indexOf(stepKey);
+      const next = i >= 0 ? (sequence[i + 1] ?? 'result') : (sequence[1] ?? 'result');
+      window.setTimeout(() => go(next), reduced() ? 0 : 240);
+    }
+
+    function go(key: string): void {
+      stepKey = key;
+      render();
+      if (key !== 'origin' && key !== 'result') {
+        const cardTop = card?.getBoundingClientRect().top ?? 0;
+        if (cardTop < 60 || cardTop > window.innerHeight * 0.6) {
+          window.scrollTo({ top: window.scrollY + cardTop - 84, behavior: reduced() ? 'auto' : 'smooth' });
+        }
+      }
+    }
+
+    /* ---- map ---- */
+    const project = (lat: number, lon: number): [number, number] => [
+      Math.max(110, Math.min(870, 2.399 * lon + 383.5)),
+      Math.max(40, Math.min(400, -3.245 * lat + 233.7)),
+    ];
+    function updateMap(): void {
+      const [lat, lon] = latLon(state.origin);
+      const [x0, y0] = project(lat, lon);
+      const [x1, y1] = cfg.china;
+      const dist = Math.hypot(x1 - x0, y1 - y0);
+      const arc = Math.max(30, Math.min(120, dist * 0.55));
+      const dx = x1 - x0;
+      const d = `M${x0.toFixed(1)},${y0.toFixed(1)} C${(x0 + dx * 0.25).toFixed(1)},${(y0 - arc).toFixed(1)} ${(x1 - dx * 0.25).toFixed(1)},${(y1 - arc).toFixed(1)} ${x1},${y1}`;
+      document.querySelectorAll<SVGPathElement>('[data-map-dash],[data-map-solid]').forEach((p) => p.setAttribute('d', d));
+      const setC = (sel: string, cx: number, cy: number) => {
+        const el = document.querySelector(sel);
+        if (el) { el.setAttribute('cx', String(cx)); el.setAttribute('cy', String(cy)); }
+      };
+      setC('[data-map-origin-halo]', x0, y0);
+      setC('[data-map-origin-dot]', x0, y0);
+      const label = document.querySelector('[data-map-origin-label]');
+      if (label) {
+        label.setAttribute('x', String(x0));
+        label.setAttribute('y', String(y0 + 35.3));
+        label.textContent = countryName(state.origin ?? 'US');
+      }
+      const plane = document.querySelector<SVGGElement>('[data-map-plane]');
+      const solid = document.querySelector<SVGPathElement>('[data-map-solid]');
+      if (plane && solid) {
+        const pt = solid.getPointAtLength(solid.getTotalLength() * 0.5);
+        plane.setAttribute('transform', `translate(${pt.x.toFixed(1)} ${pt.y.toFixed(1)})`);
+      }
+      const mapSvg = document.querySelector<SVGSVGElement>('.hero-map-route');
+      if (mapSvg) mapSvg.setAttribute('aria-label', `Map: route from ${countryName(state.origin ?? 'US')} to China`);
+    }
+
+    card?.addEventListener('click', (e) => {
+      const back = (e.target as HTMLElement).closest('[data-back]');
+      if (back) {
+        hasInteracted = true;
+        const i = sequence.indexOf(stepKey);
+        go(i > 0 ? sequence[i - 1] : 'origin');
+      }
+    });
+
+    render();
+    updateMap();
+  }
+</script>
+
+<style>
+  /* ---------------- planner card ---------------- */
+  .plan-card { padding: 20px; }
+  @media (min-width: 640px) { .plan-card { padding: 28px; } }
+  .plan-card--compact { padding: 20px; }
+  @media (min-width: 640px) { .plan-card--compact { padding: 24px; } }
+
+  .plan-head { display: flex; align-items: center; gap: 12px; min-height: 44px; margin-bottom: 4px; }
+  .plan-title { font-size: 15px; font-weight: 600; color: var(--color-ink); }
+  .plan-counter { margin-inline-start: auto; font-size: 14px; color: var(--color-ink-3); }
+  .plan-progress { position: relative; max-width: 460px; }
+  .plan-progress svg { display: block; width: 100%; height: auto; overflow: visible; }
+  /* After the first answer, reserve the origin step's measured height so
+     intermediate steps do not shrink the card (and shift the page below).
+     The result step is taller by design. */
+  .plan-step { margin-top: 20px; }
+  .plan-card[data-started] .plan-step { min-height: var(--plan-step-min, 0px); }
+  .plan-step :global(fieldset) { border: 0; margin: 0; padding: 0; min-width: 0; }
+  .plan-card :global(.plan-q) {
+    margin: 0 0 20px;
+    font-size: 1.5rem; line-height: 1.15; letter-spacing: -0.02em; outline: none;
+    font-family: var(--font-sans-semibold); font-weight: 600;
+  }
+  @media (min-width: 640px) { .plan-card :global(.plan-q) { font-size: 1.75rem; } }
+  .plan-card :global(.plan-hint) { margin: -12px 0 16px; min-height: 22px; font-size: 15px; color: var(--color-ink-3); }
+  .plan-card :global(.plan-choices) { display: grid; gap: 10px; }
+  .plan-card :global(.plan-choices--2) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .plan-card :global(.plan-choices--1) { margin-top: 10px; }
+  .plan-card :global(.plan-choice) { min-height: 56px; padding: 10px 16px; text-align: start; }
+  .plan-card :global(.plan-choice-label) { display: block; font-weight: 600; font-size: 16px; line-height: 1.25; }
+  .plan-card :global(.plan-choice-sub) { display: block; margin-top: 2px; font-weight: 400; font-size: 13px; color: var(--color-ink-3); }
+  .plan-card :global(.plan-choice[aria-pressed='true'] .plan-choice-sub) { color: var(--color-ink-2); }
+  .plan-card :global(.plan-tick) {
+    position: absolute; top: -8px; inset-inline-end: -8px;
+    display: grid; place-items: center; width: 24px; height: 24px; border-radius: 999px;
+    box-shadow: 0 0 0 3px var(--color-card);
+    background: var(--color-blue); color: #fff;
+    opacity: 0; transform: scale(0.5);
+    transition: opacity 0.2s, transform 0.2s;
+  }
+  .plan-card :global(.plan-choice[aria-pressed='true'] .plan-tick) { opacity: 1; transform: scale(1); }
+  .plan-card :global(.plan-search) { margin-top: 16px; }
+  .plan-card :global(.plan-search-label) { display: block; margin-bottom: 8px; font-size: 15px; font-weight: 600; }
+  .plan-card :global(.plan-search-wrap) { position: relative; }
+  .plan-card :global(.plan-search-icon) { position: absolute; top: 50%; transform: translateY(-50%); inset-inline-start: 16px; color: var(--color-ink-3); pointer-events: none; }
+  .plan-card :global(.plan-search input) {
+    width: 100%; height: 52px; border: 0; border-radius: 14px;
+    background: var(--color-paper); color: var(--color-ink);
+    padding-inline: 48px 16px; font: inherit; font-size: 16px;
+    box-shadow: inset 0 0 0 1px var(--color-stone);
+  }
+  .plan-card :global(.plan-search input::placeholder) { color: var(--color-ink-3); }
+  .plan-card :global(.plan-search input:focus) { outline: none; box-shadow: inset 0 0 0 2px var(--color-blue); }
+  .plan-card :global(.plan-results) { margin-top: 10px; display: grid; gap: 8px; }
+  .plan-card :global(.plan-results[hidden]) { display: none; }
+  .plan-card :global(.plan-result) {
+    min-height: 44px; padding: 8px 14px; text-align: start; border: 0; border-radius: 12px;
+    background: var(--color-card); color: var(--color-ink); font: inherit; cursor: pointer;
+    box-shadow: inset 0 0 0 1px var(--color-line);
+  }
+  .plan-card :global(.plan-result:hover), .plan-card :global(.plan-result.is-active) { background: var(--color-sky); box-shadow: inset 0 0 0 1.5px var(--color-blue); }
+  .plan-card :global(.plan-nomatch) { font-size: 15px; color: var(--color-ink-2); }
+  .plan-card :global(.plan-chip-list) { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 20px; padding: 0; list-style: none; }
+  .plan-card :global(.plan-chip) {
+    display: inline-flex; align-items: center; gap: 6px; min-height: 44px;
+    padding: 0 10px 0 12px; border: 0; border-radius: 999px;
+    background: var(--color-paper); color: var(--color-ink); font: inherit; font-size: 14px; cursor: pointer;
+  }
+  .plan-card :global(.plan-chip:hover) { background: var(--color-sky); }
+  .plan-card :global(.plan-chip-label) { color: var(--color-ink-3); }
+  .plan-card :global(.plan-chip-value) { font-weight: 600; }
+  .plan-card :global(.plan-result-title) { margin-bottom: 8px; }
+  .plan-card :global(.plan-honest) { margin-top: 16px; font-size: 16px; line-height: 1.6; color: var(--color-ink-2); }
+  .plan-card :global(.plan-wa) { margin-top: 24px; }
+  .plan-card :global(.plan-wa .btn) { width: 100%; min-height: 60px; font-size: 17px; }
+  .plan-card :global(.plan-wa-hint) { margin-top: 10px; font-size: 14px; line-height: 1.35; color: var(--color-ink-3); text-align: center; }
+  .plan-card :global(.plan-wa-alt) { margin-top: 8px; display: flex; justify-content: center; gap: 8px; font-size: 15px; }
+  .plan-card :global(.plan-wa-alt a) { color: var(--color-blue); text-decoration: underline; text-underline-offset: 3px; }
+  .plan-card :global(.plan-reply) { margin-top: 4px; text-align: center; font-size: 14px; color: var(--color-ink-3); }
+  .plan-card :global(.plan-change) { margin-top: 16px; width: 100%; }
+  .plan-card :global(.plan-back) {
+    display: inline-flex; align-items: center; gap: 6px; margin-inline-start: -8px;
+    height: 44px; padding-inline: 8px; border-radius: 999px; border: 0; background: none;
+    font: inherit; font-size: 15px; color: var(--color-ink-2); cursor: pointer;
+  }
+  .plan-card :global(.plan-back:hover) { color: var(--color-ink); }
+  :global([dir='rtl']) .plan-card :global(.plan-back svg) { transform: scaleX(-1); }
+
+  /* ---------------- step transition ---------------- */
+  .planner-step-in { animation: plannerStepIn 0.35s var(--ease-out-soft) both; }
+  @keyframes plannerStepIn { from { opacity: 0.65; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) {
+    .planner-step-in { animation: none; }
+  }
+</style>

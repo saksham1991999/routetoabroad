@@ -1,58 +1,30 @@
 /**
- * RTL overrides — injected ONLY on Arabic pages (BaseLayout imports this
- * file with ?raw and renders it as an inline <style> when dir="rtl"; LTR
- * pages never download or parse a byte of it).
+ * RTL overrides — injected ONLY on Arabic pages (BaseLayout imports this file
+ * with ?raw and renders it as an inline <style> when dir="rtl"; LTR pages
+ * never download or parse a byte of it).
  *
- * Strategy: flip the physical (left/right) properties the LTR rules use,
- * provide an Arabic-capable font stack, and reset the Latin-tuned
- * typography (tight tracking, fixed-height masks) that breaks cursive
- * Arabic. Direction-sensitive hovers that live in *scoped* component
- * sheets are overridden there with html:global([dir='rtl']) — these
- * unscoped rules cannot outrank Astro's data-astro-cid specificity.
- *
- * The "editorial instrument" design language (hairlines, Route Blue pen,
- * 500-weight headings) is direction-neutral — no visual identity changes.
+ * The new design leans on logical properties (margin-inline, inset-inline,
+ * padding-inline, border-inline-*), so most of it mirrors for free. This file
+ * only handles what cannot: the Arabic-capable font stack, Latin-tuned
+ * typography that breaks cursive Arabic, and directional icon glyphs.
  */
 
 html[dir='rtl'] {
-  /* Arabic renders poorly on the Helvetica/Arial stack; Tahoma/Segoe UI have
-     real Arabic glyph coverage and are already system-installed. */
-  --font-body: 'Segoe UI', Tahoma, 'Noto Sans', 'Noto Sans Arabic', system-ui, sans-serif;
+  /* Arabic renders poorly on the Mori/Arial stack; IBM Plex Sans Arabic is the
+     new site's locale face, with system Arabic fallbacks behind it. */
+  --font-locale: 'IBM Plex Sans Arabic', 'Noto Sans Arabic', 'Segoe UI', Tahoma, system-ui, sans-serif;
 }
 
 html[dir='rtl'] body {
   direction: rtl;
 }
 
-html[dir='rtl'] :is(h1, h2, h3, h4, .wordmark) {
+/* Negative tracking is a Latin trick; Arabic joins need neutral spacing. */
+html[dir='rtl'] :is(h1, h2, h3, h4, .h-display, .h-section, .h-card, .wordmark) {
   letter-spacing: 0;
 }
 
-/* --- Loader: the word-mask line is tuned for Latin ascender/descender
-      ratios; Arabic descenders (ق, ي) clip at 1.1em. --- */
-html[dir='rtl'] .rta-loader-line {
-  height: 1.6em;
-  line-height: 1.4;
-  letter-spacing: 0;
-}
-
-/* --- Floating CTA tab: sit on the opposite edge so it doesn't collide
-      with the RTL flow of content. --- */
-html[dir='rtl'] .rta-tab {
-  right: auto;
-  left: 0;
-  border-radius: 0 999px 999px 0;
-  transform: translateX(-110%);
-}
-
-html[dir='rtl'] .rta-tab.is-in {
-  transform: translateX(0);
-}
-
-/* --- Chat FAB: mirror to the bottom-start (left) corner. The widget's own
-      align-items: flex-end already resolves to the correct inner edge under
-      RTL, so no cross-axis override here — adding one made the FAB teleport
-      across the panel when it opened. --- */
+/* --- Chat FAB: mirror to the bottom-start (left) corner. --- */
 html[dir='rtl'] .chat-root {
   left: 1.25rem;
   right: auto;
@@ -82,7 +54,7 @@ html[dir='rtl'] .site-footer {
   text-align: right;
 }
 
-/* --- Prose: list markers and blockquote accents sit on the start side --- */
+/* --- Prose: list markers and blockquote accents sit on the start side. --- */
 html[dir='rtl'] .prose ul,
 html[dir='rtl'] .prose ol {
   padding-right: 1.4em;
@@ -91,37 +63,35 @@ html[dir='rtl'] .prose ol {
 
 html[dir='rtl'] .prose blockquote {
   border-left: 0;
-  border-right: 2px solid var(--accent);
+  border-right: 2px solid var(--color-blue);
   padding-left: 0;
   padding-right: 1.4rem;
 }
 
-/* --- Breadcrumbs: the '/' separator must trail the start side --- */
-html[dir='rtl'] .breadcrumbs li + li::before {
+/* --- Breadcrumbs: the '/' separator must trail the start side. --- */
+html[dir='rtl'] .breadcrumb li + li::before {
   margin-right: 0;
   margin-left: 0.5rem;
 }
 
-/* --- Arrow link (global class): mirror the glyph and reverse the hover
-      nudge. These outrank global.css on specificity; page-scoped variants
-      (e.g. .pillar-go) override their hover inside their own sheets. --- */
-html[dir='rtl'] .arrow-link::after {
-  content: '←';
+/* --- Directional glyphs. --- */
+html[dir='rtl'] .rtl-arrow {
+  transform: scaleX(-1);
 }
 
-html[dir='rtl'] .arrow-link:hover::after {
+html[dir='rtl'] .link-arrow::after {
+  content: '\2190';
+}
+
+html[dir='rtl'] .link-arrow:hover::after {
   transform: translateX(-4px);
 }
 
-/* --- Carousel arrows (component-scoped base, but (0,2,1) here outranks the
-      scoped (0,2,0) rule): mirror both glyphs so prev/next point the
-      mirrored way. --- */
 html[dir='rtl'] .c-arrow {
   transform: scaleX(-1);
 }
 
-/* --- Quick-answer block: the accent bar uses border-inline-start, so the
-      flat corners must follow it to the start (right) side under RTL. --- */
+/* --- Quick-answer block: flat corners follow the accent bar to the start. --- */
 html[dir='rtl'] .quick-answer {
-  border-radius: var(--radius-m) 0 0 var(--radius-m);
+  border-radius: 14px 0 0 14px;
 }

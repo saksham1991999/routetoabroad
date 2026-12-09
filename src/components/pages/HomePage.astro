@@ -1,136 +1,79 @@
 ---
 /**
- * Homepage — shared by all five locales (route shells at src/pages/index.astro
- * and src/pages/<locale>/index.astro pass `locale`). All copy comes from the
- * per-locale dictionary in src/i18n/pages/home.ts; hrefs localize through
- * translatePath and chrome/CTA/stats/carousel take the locale prop.
+ * Homepage, shared by all nine locales (src/pages/index.astro and the
+ * src/pages/<locale>/index.astro shells pass `locale`).
+ *
+ * Design: the v3 "route planner" home. Section order mirrors the reference:
+ *   1. #plan   hero + 4-step route-planner wizard (vanilla TS, below)
+ *   2. stats   proof band
+ *   3. #desks three service desks
+ *   4. journey five-stop process
+ *   5. #about trust rules, leadership, registration
+ *   6. FAQ
+ *   7. CTA
+ *
+ * All copy lives in src/i18n/pages/home.ts; programme / trip-type / trade
+ * category labels come from src/i18n/ui.ts so they stay consistent with the
+ * enquiry forms. Facts come from src/lib/site.ts.
  */
-import { getCollection } from 'astro:content';
-import { Picture } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import Marquee from '../Marquee.astro';
-import SectionHead from '../SectionHead.astro';
-import TestimonialCarousel from '../TestimonialCarousel.astro';
-import FaqAccordion from '../FaqAccordion.astro';
-import CtaBand from '../CtaBand.astro';
-import StatsBand from '../StatsBand.astro';
+import RoutePlanner from '../RoutePlanner.astro';
+import { Picture } from 'astro:assets';
 import { GENERAL_FAQS } from '../../data/faqs';
-import { cityName } from '../../data/city-names';
-import { faqSchema } from '../../lib/schema';
-import { SITE } from '../../lib/site';
-import { translatePath, DEFAULT_LOCALE, DATE_TAG, type Locale } from '../../lib/i18n';
-import { localizedEntries, entrySlug } from '../../lib/content';
+import { faqSchema, howToSchema } from '../../lib/schema';
+import { SITE, CLAIMS } from '../../lib/site';
+import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { uiFor } from '../../i18n/ui';
+import { FOUNDERS } from '../../data/founders';
 import { HOME } from '../../i18n/pages/home';
 
 interface Props {
   locale?: Locale;
 }
 const { locale = DEFAULT_LOCALE } = Astro.props;
-/** Localized page copy. */
 const t = HOME[locale];
+const ui = uiFor(locale);
+const lp = (path: string) => translatePath(path, locale);
 
-const campusImg = (await import('../../assets/images/hero-campus-ink.jpg')).default;
-const eduImg = (await import('../../assets/images/hero-education.jpg')).default;
-const tourismImg = (await import('../../assets/images/hero-tourism.jpg')).default;
-const tradeImg = (await import('../../assets/images/hero-trade.jpg')).default;
+const campusImg = (await import('../../assets/images/campus-ink.jpg')).default;
+const travelImg = (await import('../../assets/images/travel-great-wall.jpg')).default;
+const tradeImg = (await import('../../assets/images/trade-port.jpg')).default;
 
-const posts = localizedEntries(await getCollection('blog'), locale)
-  .filter((p) => p.data.featured)
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-  .slice(0, 3);
+const founder = FOUNDERS[locale][0];
+const homeFaqs = GENERAL_FAQS[locale].slice(0, 6);
+const waHref = `${SITE.whatsapp}?text=${encodeURIComponent(ui.chat.whatsappPrefill)}`;
 
-const homeFaqs = GENERAL_FAQS[locale].slice(0, 5);
-
-// Guides and universities blocks: entries are picked by slug from the
-// collections, so titles, descriptions and images come from the entries.
-const GUIDE_PICKS = ['china-visa-types', 'csc-scholarship', 'mbbs-in-china', 'china-travel-guide', 'china-sourcing-guide'];
-const UNIVERSITY_PICKS = ['peking-university', 'tsinghua-university', 'fudan-university', 'shanghai-jiao-tong-university', 'zhejiang-university'];
-function pickBySlug<T extends { id: string }>(entries: T[], slugs: string[]): T[] {
-  return slugs.map((slug) => {
-    const hit = entries.find((e) => entrySlug(e) === slug);
-    if (!hit) throw new Error(`HomePage: no entry for slug "${slug}" in locale "${locale}"`);
-    return hit;
-  });
+/* ---- proof stats: values from CLAIMS, labels from home.ts ---------------- */
+function num(value: string): number {
+  return Number(value.replace(/[^0-9.]/g, '')) || 0;
 }
-const guidePicks = pickBySlug(localizedEntries(await getCollection('guides'), locale), GUIDE_PICKS);
-const universityPicks = pickBySlug(localizedEntries(await getCollection('universities'), locale), UNIVERSITY_PICKS);
-
-/** Block headings. Locales other than en are machine-assisted and need native review. */
-const PICK_COPY: Record<Locale, { guides: { eyebrow: string; title: string; action: string }; universities: { eyebrow: string; title: string; action: string } }> = {
-  en: {
-    guides: { eyebrow: 'Guides', title: 'Start with a guide', action: 'All guides' },
-    universities: { eyebrow: 'Universities', title: 'Five universities to start with', action: 'All universities' },
-  },
-  zh: {
-    guides: { eyebrow: '指南', title: '从一份指南开始', action: '全部指南' },
-    universities: { eyebrow: '大学', title: '先看这五所大学', action: '全部大学' },
-  },
-  fr: {
-    guides: { eyebrow: 'Guides', title: 'Commencez par un guide', action: 'Tous les guides' },
-    universities: { eyebrow: 'Universités', title: 'Cinq universités pour commencer', action: 'Toutes les universités' },
-  },
-  ar: {
-    guides: { eyebrow: 'الأدلة', title: 'ابدأ بأحد الأدلة', action: 'كل الأدلة' },
-    universities: { eyebrow: 'الجامعات', title: 'خمس جامعات للبدء', action: 'كل الجامعات' },
-  },
-  es: {
-    guides: { eyebrow: 'Guías', title: 'Empieza por una guía', action: 'Todas las guías' },
-    universities: { eyebrow: 'Universidades', title: 'Cinco universidades para empezar', action: 'Todas las universidades' },
-  },
-  de: {
-    guides: { eyebrow: 'Leitfäden', title: 'Mit einem Leitfaden beginnen', action: 'Alle Leitfäden' },
-    universities: { eyebrow: 'Universitäten', title: 'Fünf Universitäten zum Einstieg', action: 'Alle Universitäten' },
-  },
-  ja: {
-    guides: { eyebrow: 'ガイド', title: 'ガイドから始める', action: 'すべてのガイド' },
-    universities: { eyebrow: '大学', title: 'まず見る5つの大学', action: 'すべての大学' },
-  },
-  pt: {
-    guides: { eyebrow: 'Guias', title: 'Comece por um guia', action: 'Todos os guias' },
-    universities: { eyebrow: 'Universidades', title: 'Cinco universidades para começar', action: 'Todas as universidades' },
-  },
-  hi: {
-    guides: { eyebrow: 'गाइड', title: 'किसी गाइड से शुरू करें', action: 'सभी गाइड' },
-    universities: { eyebrow: 'विश्वविद्यालय', title: 'शुरू करने के लिए पाँच विश्वविद्यालय', action: 'सभी विश्वविद्यालय' },
-  },
-};
-
-// Corridor coordinates — single source of truth, same pattern as PageHero:
-// the instrument labels below and the canvas-globe markers all derive from
-// SITE.offices so the numbers can't drift from the rest of the site.
-const OFFICES = [
-  { code: 'DEL', city: cityName(SITE.offices[0].id, locale), lat: SITE.offices[0].lat, lng: SITE.offices[0].lng },
-  { code: 'CAN', city: cityName(SITE.offices[1].id, locale), lat: SITE.offices[1].lat, lng: SITE.offices[1].lng },
-];
-const [DELHI, GUANGZHOU] = OFFICES;
-// Passed to the client script via the globe canvas's data-markers attribute
-// (the bundled script can't import SITE directly).
-const globeMarkers = [
-  { name: 'Delhi', lat: DELHI.lat, lon: DELHI.lng },
-  { name: 'Guangzhou', lat: GUANGZHOU.lat, lon: GUANGZHOU.lng },
-];
-
 const stats = [
-  { value: '12+', counter: '12', suffix: '+', label: t.stats.labels[1] },
-  { value: '3', counter: '3', label: t.stats.labels[3] },
+  { display: CLAIMS.yearsExperience, count: num(CLAIMS.yearsExperience), suffix: '+', label: t.stats.labels[0] },
+  { display: CLAIMS.partnerUniversities, count: num(CLAIMS.partnerUniversities), suffix: '+', label: t.stats.labels[1] },
+  { display: CLAIMS.studentsPlaced, count: num(CLAIMS.studentsPlaced), suffix: '+', label: t.stats.labels[2] },
+  { display: CLAIMS.visaSuccessRate, count: num(CLAIMS.visaSuccessRate), suffix: '%', label: t.stats.labels[3] },
+  { display: '200+', count: 200, suffix: '+', label: t.stats.labels[4] },
 ];
 
-const pillars = [
-  { n: '01', key: t.pillars.names[0], href: translatePath('/education', locale), image: eduImg },
-  { n: '02', key: t.pillars.names[1], href: translatePath('/tourism', locale), image: tourismImg },
-  { n: '03', key: t.pillars.names[2], href: translatePath('/trade', locale), image: tradeImg },
-].map((pillar, i) => ({ ...pillar, ...t.pillars.items[i] }));
-
-const illuminated = t.illum.lines;
-
-const tools = [
-  { n: '01', href: translatePath('/tools/fit-check', locale), ...t.tools.items[0] },
-  { n: '02', href: translatePath('/tools/scholarship-eligibility', locale), ...t.tools.items[1] },
-  { n: '03', href: translatePath('/tools/cost-calculator', locale), ...t.tools.items[2] },
-  { n: '04', href: translatePath('/tools/document-checklist', locale), ...t.tools.items[3] },
-  { n: '05', href: translatePath('/tools/timeline-planner', locale), ...t.tools.items[4] },
+/* ---- route map projection -----------------------------------------------
+ * Two-point linear fit against the reference map: United States
+ * (lon -98 / lat 39) → (148.4, 107.1) and China (lon 106.5 / lat 29.6) →
+ * (639, 137.6). Both the SSR default and the client script use it. */
+const CHINA_PT: [number, number] = [639, 137.6];
+const project = (lat: number, lon: number): [number, number] => [
+  Math.max(110, Math.min(870, 2.399 * lon + 383.5)),
+  Math.max(40, Math.min(400, -3.245 * lat + 233.7)),
 ];
+const US_PT = project(39, -98);
+
+/** Programme labels shared with the education desk card. */
+const programmes = [ui.forms.education.programmes[0], ui.forms.education.programmes[1], ui.forms.education.programmes[2], ui.forms.education.programmes[4], ui.forms.education.programmes[5], ui.forms.education.programmes[3]];
+
+const howTo = howToSchema({
+  name: t.journey.title,
+  description: t.journey.note,
+  steps: t.journey.steps.map((s) => ({ name: s.title, text: s.body })),
+});
 ---
 
 <BaseLayout
@@ -138,1785 +81,472 @@ const tools = [
   title={t.meta.title}
   description={t.meta.description}
   path="/"
-  jsonLd={[faqSchema(homeFaqs)]}
+  jsonLd={[faqSchema(homeFaqs), howTo]}
 >
-  <!-- ============================================================
-       1 · PINNED JOURNEY HERO — two 100vw slides on a flex track,
-       translated by scroll progress; dashed route + paper plane
-       driven from one rAF-throttled scroll handler.
-       ============================================================ -->
-  <section class="journey" id="journey" data-tone="light" aria-label={t.journey.aria}>
-    <div class="journey-stage" id="journey-stage">
-      <div class="journey-track" id="journey-track">
-        <!-- Slide 1 · origin -->
-        <div class="journey-slide slide-origin" id="slide-origin">
-          <div class="slide-origin-inner" id="slide-origin-inner">
-            <p class="journey-eyebrow">{t.journey.eyebrow}</p>
-            <h1 class="journey-title">
-              <span class="jline"><span class="jline-inner">{t.journey.titleLine1}</span></span>
-              <span class="jline"><span class="jline-inner">{t.journey.titleLine2}</span></span>
-              <span class="visually-hidden">{t.journey.titleHidden}</span>
-            </h1>
-            <p class="journey-sub">
-              {t.journey.sub}
-            </p>
+  <!-- ============================ 1 · HERO + PLANNER ==================== -->
+  <section id="plan" aria-label={t.planner.label} class="plan">
+    <div class="wrap plan-grid">
+      <div class="plan-copy">
+        <h1 class="h-display plan-h1">{t.hero.h1}</h1>
+        <p class="plan-sub">{t.hero.sub}</p>
 
-            <div class="globe-wrap" id="globe-wrap">
-              <canvas
-                id="globe-canvas"
-                class="globe"
-                role="img"
-                aria-label={t.journey.globeAria}
-                data-markers={JSON.stringify(globeMarkers)}
-              ></canvas>
-            </div>
-
-            <form class="origin-form" id="origin-form">
-              <label class="origin-label" for="origin-input">{t.journey.originLabel}</label>
-              <input
-                class="origin-input"
-                id="origin-input"
-                name="origin"
-                type="text"
-                maxlength="60"
-                autocomplete="address-level2"
-                placeholder={t.journey.originPlaceholder}
-              />
-              <span class="origin-hint">{t.journey.originHint}</span>
-            </form>
-
-          </div>
-        </div>
-
-        <!-- Journey spacer -->
-        <div class="journey-spacer" id="journey-spacer" aria-hidden="true"></div>
-
-        <!-- Slide 2 · campus -->
-        <div class="journey-slide slide-campus" id="slide-campus">
-          <div class="slide-campus-inner">
-            <p class="campus-kicker">{t.journey.campusKicker}</p>
-            <p class="display campus-echo" aria-hidden="true">{t.journey.campusEcho}</p>
-            <div class="campus-frame" id="campus-frame">
-              <Picture
-                src={campusImg}
-                alt={t.journey.campusImgAlt}
-                widths={[480, 640, 960, 1600, 2000]}
-                sizes="(max-width: 64rem) 92vw, 66vw"
-                formats={['avif', 'webp']}
-                loading="lazy"
-                class="campus-img"
-              />
-            </div>
-            <p class="campus-coord num">{GUANGZHOU.city} · {GUANGZHOU.lat.toFixed(2)}°N / {GUANGZHOU.lng.toFixed(2)}°E</p>
-            <div class="campus-foot" id="journey-cta">
-              <p class="campus-lede">
-                {t.journey.campusLede}
-              </p>
-              <div class="campus-actions">
-                <a href={translatePath('/tools/fit-check', locale)} class="btn btn-primary">{t.journey.campusCtaPrimary}</a>
-                <a href={translatePath('/education', locale)} class="btn btn-ghost">{t.journey.campusCtaSecondary}</a>
-              </div>
-              <p class="campus-note">{t.journey.campusNote}</p>
-            </div>
-          </div>
+        <div class="hero-map" aria-hidden="true">
+          <img class="hero-map-bg" src="/img/world-map.svg" alt="" width="830" height="410" loading="eager" />
+          <svg class="hero-map-route" viewBox="80 10 830 410" role="img" aria-label="Map: route from United States to China">
+            <path data-map-dash d="" fill="none" stroke="#B9B6AD" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5.88 8.82" />
+            <path data-map-solid d="" fill="none" stroke="#2142E6" stroke-width="5.15" stroke-linecap="round" />
+            <circle data-map-china-halo cx={CHINA_PT[0]} cy={CHINA_PT[1]} r="11.76" fill="#F4F2EC" />
+            <circle data-map-china-dot cx={CHINA_PT[0]} cy={CHINA_PT[1]} r="8.09" fill="#2142E6" />
+            <text data-map-china-label x={CHINA_PT[0]} y={CHINA_PT[1] - 23.5} text-anchor="middle" font-size="19.12" font-weight="600" fill="#0B1533" paint-order="stroke" stroke="#F4F2EC" stroke-width="4" stroke-linejoin="round">China</text>
+            <circle data-map-origin-halo cx={US_PT[0]} cy={US_PT[1]} r="11.03" fill="#F4F2EC" />
+            <circle data-map-origin-dot cx={US_PT[0]} cy={US_PT[1]} r="7.35" fill="#0B1533" />
+            <text data-map-origin-label x={US_PT[0]} y={US_PT[1] + 35.3} text-anchor="middle" font-size="19.12" font-weight="600" fill="#0B1533" paint-order="stroke" stroke="#F4F2EC" stroke-width="4" stroke-linejoin="round">United States</text>
+            <g data-map-plane transform="translate(400 60)">
+              <g transform="scale(0.32) rotate(24) translate(-410 -337)">
+                <polygon fill="#2142E6" points="375.54,312.137 390.54,331.512 444.915,310.262" />
+                <polygon fill="#2142E6" points="411.165,362.762 444.29,313.387 395.54,340.262" />
+              </g>
+            </g>
+          </svg>
         </div>
       </div>
 
-      <!-- Instrument coordinates, pinned to the stage -->
-      <span class="stage-coord stage-coord--left" aria-hidden="true">{DELHI.lat.toFixed(2)}°N · {DELHI.code}</span>
-      <span class="stage-coord stage-coord--right" aria-hidden="true">{GUANGZHOU.lng.toFixed(2)}°E · {GUANGZHOU.code}</span>
-
-      <!-- Journey progress strip: fills the narrative gap between slides -->
-      <div class="journey-strip" aria-hidden="true">
-        <span class="js-stop is-active">01 {t.journey.stops[0]}</span>
-        <span class="js-stop">02 {t.journey.stops[1]}</span>
-        <span class="js-stop">03 {t.journey.stops[2]}</span>
-        <span class="journey-strip-progress" id="journey-progress"></span>
+      <div class="plan-aside">
+        <RoutePlanner locale={locale} />
       </div>
-
-      <!-- Route overlay: dashed Bézier + paper plane -->
-      <svg class="route-svg" id="route-svg" aria-hidden="true" focusable="false">
-        <path id="route-path" d="" />
-      </svg>
-      <span class="plane" id="plane" aria-hidden="true">
-        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true">
-          <path transform="rotate(-45 12 12)" d="M2.01 21 23 12 2.01 3 2 10l15 2-15 2z" fill="currentColor"></path>
-        </svg>
-      </span>
     </div>
   </section>
 
-  <div class="route-line" aria-hidden="true">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 268 1240 284">
-      <path d="M-20 520 C 240 520 300 300 560 300 L 1220 300" fill="none" stroke="currentColor" stroke-width="64"/>
-    </svg>
-  </div>
+  <!-- ============================ 2 · STATS =========================== -->
+  <section aria-labelledby="glance-h" class="section stats-band">
+    <div class="wrap">
+      <h2 class="h-section stats-h" id="glance-h" data-reveal>{t.stats.title}</h2>
+      <dl class="stats stats-home">
+        {stats.map((s) => (
+          <div class="stat" data-reveal>
+            <dt class="sr-only">{s.label}</dt>
+            <dd>
+              <span class="stat-value">
+                <span aria-hidden="true" class="count-ghost">{s.display}</span>
+                <span data-count={s.count} data-suffix={s.suffix}>{s.display}</span>
+              </span>
+              <span class="stat-label">{s.label}</span>
+            </dd>
+          </div>
+        ))}
+      </dl>
+      <p class="stats-note">{t.stats.note}</p>
+    </div>
+  </section>
 
-  <!-- ============================================================
-       2 · ILLUMINATED STATEMENT — words light up word-by-word
-       ============================================================ -->
-  <section class="illum" id="illum" data-tone="light" aria-label={t.illum.eyebrow}>
-    <div class="illum-pin">
-      <div class="illum-inner">
-        <p class="eyebrow">{t.illum.eyebrow}</p>
-        <div class="illum-lines">
-          {illuminated.map((line) => (
-            <div class="illum-row">
-              <p class="display illum-line">
-                {line.text.split(' ').map((w, i) => (
-                  <span data-word style={`--wd: ${i * 110}ms`}>{w}{' '}</span>
-                ))}
-              </p>
-              <p class="illum-gloss">{line.gloss}</p>
+  <!-- ============================ 3 · DESKS =========================== -->
+  <section id="desks" aria-labelledby="desks-h" class="section desks-band">
+    <div class="wrap">
+      <div class="desks-head" data-reveal>
+        <h2 class="h-section" id="desks-h">{t.desks.title}</h2>
+        <p class="lead">{t.desks.lede}</p>
+      </div>
+      <div class="desks-grid">
+        <article class="card desk-card desk-card--lead">
+          <div class="desk-media">
+            <Picture src={campusImg} alt="Line drawing of a Chinese university campus with a clock tower" widths={[640, 960, 1280]} sizes="(max-width: 64rem) 100vw, 56vw" formats={['avif', 'webp']} loading="lazy" />
+          </div>
+          <div class="desk-body">
+            <div class="desk-label-row">
+              <span class="icon-chip icon-chip--md" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z" /><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5" /></svg>
+              </span>
+              <p class="desk-label">{t.desks.eduLabel} · {t.desks.eduTag}</p>
             </div>
+            <h3 class="desk-title desk-title--lead">{t.desks.eduTitle}</h3>
+            <p class="desk-text">{t.desks.eduBody}</p>
+            <ul class="desk-bullets">
+              {programmes.map((p) => (
+                <li>
+                  <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
+                  {p}
+                </li>
+              ))}
+            </ul>
+            <div class="desk-actions">
+              <a class="btn btn-primary" href={waHref} target="_blank" rel="noopener">{t.desks.whatsapp}</a>
+              <a class="btn btn-ghost" href={lp('/study-in-china')}>{t.desks.studyCta}</a>
+            </div>
+          </div>
+        </article>
+
+        <article id="travel" class="card desk-card">
+          <div class="desk-media desk-media--small">
+            <Picture src={travelImg} alt="The Great Wall at sunrise, winding over green hills" widths={[480, 800, 1200]} sizes="(max-width: 64rem) 100vw, 40vw" formats={['avif', 'webp']} loading="lazy" />
+          </div>
+          <div class="desk-body">
+            <div class="desk-label-row">
+              <span class="icon-chip icon-chip--sm" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 22 3l-9 20-2.5-8.5L2 12Z" /></svg>
+              </span>
+              <p class="desk-label">{t.desks.travelLabel}</p>
+            </div>
+            <h3 class="h-card">{t.desks.travelTitle}</h3>
+            <p class="desk-text">{t.desks.travelBody}</p>
+            <div class="desk-actions">
+              <a class="btn btn-quiet" href={waHref} target="_blank" rel="noopener">{t.desks.whatsapp}</a>
+            </div>
+          </div>
+        </article>
+
+        <article id="trade" class="card desk-card">
+          <div class="desk-media desk-media--small">
+            <Picture src={tradeImg} alt="Container port in China at dawn with cranes and stacked containers" widths={[480, 800, 1200]} sizes="(max-width: 64rem) 100vw, 40vw" formats={['avif', 'webp']} loading="lazy" />
+          </div>
+          <div class="desk-body">
+            <div class="desk-label-row">
+              <span class="icon-chip icon-chip--sm" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v13H3z" /><path d="M3 7l2-4h14l2 4" /><path d="M12 11v5M9.5 13.5h5" /></svg>
+              </span>
+              <p class="desk-label">{t.desks.tradeLabel}</p>
+            </div>
+            <h3 class="h-card">{t.desks.tradeTitle}</h3>
+            <p class="desk-text">{t.desks.tradeBody}</p>
+            <div class="desk-actions">
+              <a class="btn btn-quiet" href={waHref} target="_blank" rel="noopener">{t.desks.whatsapp}</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 4 · JOURNEY ======================== -->
+  <section aria-labelledby="journey-h" class="section">
+    <div class="wrap">
+      <div class="journey-head" data-reveal>
+        <h2 class="h-section" id="journey-h">{t.journey.title}</h2>
+      </div>
+
+      <ol class="journey-mobile">
+        {t.journey.steps.map((s, i) => (
+          <li class="journey-m-item">
+            <span class="journey-badge tnum" aria-hidden="true">{i + 1}</span>
+            {i < t.journey.steps.length - 1 && <span class="journey-line" aria-hidden="true" />}
+            <h3 class="journey-step-title">{s.title}</h3>
+            <p class="journey-step-body">{s.body}</p>
+          </li>
+        ))}
+      </ol>
+
+      <div class="journey-desktop">
+        <svg aria-hidden="true" class="journey-route" viewBox="0 0 1200 70" preserveAspectRatio="none">
+          <path d="M8 58 L1040 58 C1100 58 1130 40 1176 14" fill="none" stroke="#D9D5CB" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round" />
+          <path d="M8 58 L1040 58 C1100 58 1130 40 1176 14" fill="none" stroke="#2142E6" stroke-width="3" stroke-linecap="round" />
+          {[8, 248, 488, 728, 968].map((x) => (
+            <g>
+              <circle cx={x} cy="58" r="9" fill="#F4F2EC" />
+              <circle cx={x} cy="58" r="6" fill="#2142E6" />
+            </g>
           ))}
+        </svg>
+        <ol class="journey-grid">
+          {t.journey.steps.map((s, i) => (
+            <li data-reveal>
+              <p class="journey-n tnum">0{i + 1}</p>
+              <h3 class="journey-step-title">{s.title}</h3>
+              <p class="journey-step-body">{s.body}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+
+      <p class="journey-note">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M8.5 12.5l2.5 2.5 4.5-5" /></svg>
+        {t.journey.note}
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================ 5 · TRUST ========================== -->
+  <section id="about" aria-labelledby="trust-h" class="section trust-band">
+    <div class="wrap">
+      <div class="trust-head" data-reveal>
+        <h2 class="h-section" id="trust-h">{t.trust.title}</h2>
+        <p class="lead">{t.trust.lede}</p>
+      </div>
+
+      <ol class="trust-rules">
+        {t.trust.rules.map((r, i) => (
+          <li data-reveal>
+            <div class="trust-rule-top">
+              <span class="trust-n tnum">0{i + 1}</span>
+              <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6l-8-3Z" /><path d="M9 12l2 2 4-4" /></svg>
+            </div>
+            <h3 class="trust-rule-title">{r.title}</h3>
+            <p class="trust-rule-body">{r.body}</p>
+          </li>
+        ))}
+      </ol>
+
+      <div class="trust-cards">
+        <figure class="card trust-leader">
+          <p class="trust-card-label">{t.trust.leadership}</p>
+          <div class="trust-founder">
+            <span class="trust-avatar" aria-hidden="true">{founder.initials}</span>
+            <div>
+              <p class="trust-founder-name">{founder.name}</p>
+              <p class="trust-founder-role">{founder.role}</p>
+            </div>
+          </div>
+          <blockquote class="trust-quote">“{t.trust.quote}”</blockquote>
+          <figcaption class="trust-bio">{founder.bio}</figcaption>
+        </figure>
+
+        <div class="card trust-reg">
+          <div class="trust-reg-head">
+            <span class="icon-chip icon-chip--sm" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6l-8-3Z" /><path d="M9 12l2 2 4-4" /></svg>
+            </span>
+            <h3>{t.trust.registered}</h3>
+          </div>
+          <p class="trust-reg-body">{t.trust.registeredBody}</p>
+          <div class="trust-reg-cols">
+            <div>
+              <p class="trust-col-label">{t.trust.usLabel}</p>
+              <dl class="trust-dl">
+                <dt>{t.trust.legalName}</dt><dd>{SITE.legalName}</dd>
+                <dt>{t.trust.jurisdiction}</dt><dd>State of Wyoming, USA</dd>
+                <dt>{t.trust.office}</dt><dd>{SITE.registeredOffice.street}, {SITE.registeredOffice.city}, {SITE.registeredOffice.region} {SITE.registeredOffice.postal}, USA</dd>
+              </dl>
+            </div>
+            <div>
+              <p class="trust-col-label">{t.trust.cnLabel}</p>
+              <dl class="trust-dl">
+                <dt>{t.trust.offices}</dt>
+                <dd>{SITE.offices.map((o) => `${o.city}, ${o.country === 'IN' ? 'India' : 'China'}`).join(' · ')}</dd>
+              </dl>
+            </div>
+          </div>
+          <p class="trust-verify">{t.trust.verifyNote}</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============================================================
-       3 · PILLARS — numbered ruled rows
-       ============================================================ -->
-  <section class="section pillars" data-tone="light" aria-labelledby="pillars-title">
-    <div class="container">
-      <SectionHead
-        eyebrow={t.pillars.eyebrow}
-        index={t.pillars.index}
-        title={`<span id='pillars-title'>${t.pillars.title}</span>`}
-        lede={t.pillars.lede}
-      />
-      <div class="pillar-rows">
-        {pillars.map((p, i) => (
-          <a href={p.href} class="pillar-row" data-reveal style={`--reveal-delay: ${i * 90}ms`}>
-            <div class="pillar-id">
-              <span class="pillar-n num">{p.n}</span>
-              <h3 class="pillar-name">{p.key}</h3>
-            </div>
-            <div class="pillar-desc">
-              <p class="pillar-lead">{p.lead}</p>
-              <p class="pillar-text">{p.text}</p>
-              <p class="pillar-stat num">{p.stat}</p>
-            </div>
-            <div class="pillar-media">
-              <Picture
-                src={p.image}
-                alt={p.alt}
-                widths={[480, 800]}
-                sizes="(max-width: 64rem) 100vw, 30vw"
-                formats={['avif', 'webp']}
-                loading="lazy"
-              />
-            </div>
-            <span class="pillar-go arrow-link">{t.pillars.explore}</span>
-          </a>
+  <!-- ============================ 6 · FAQ ============================ -->
+  <section aria-labelledby="faq-h" class="section faq-band">
+    <div class="wrap faq-layout">
+      <h2 class="h-section faq-title" id="faq-h">{t.faq.title}</h2>
+      <div class="faq-list">
+        {homeFaqs.map((f) => (
+          <details class="faq">
+            <summary>{f.question}<span class="faq-icon" aria-hidden="true" /></summary>
+            <p class="faq-body">{f.answer}</p>
+          </details>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- 4 · PROOF STRIP -->
-  <Marquee locale={locale} />
-
-  <!-- 5 · STATS — black instrument band -->
-  <div data-tone="dark">
-    <StatsBand stats={stats} locale={locale} />
-  </div>
-
-  <!-- ============================================================
-       6 · TOOLS — numbered ruled rows
-       ============================================================ -->
-  <section class="section tools" data-tone="light" aria-labelledby="tools-title">
-    <div class="container">
-      <SectionHead
-        eyebrow={t.tools.eyebrow}
-        index={t.tools.index}
-        title={`<span id='tools-title'>${t.tools.title}</span>`}
-        lede={t.tools.lede}
-        action={{ href: translatePath('/tools', locale), label: t.tools.action }}
-      />
-      <div class="tool-rows">
-        {tools.map((t, i) => (
-          <a href={t.href} class="tool-row" data-reveal style={`--reveal-delay: ${i * 60}ms`}>
-            <span class="tool-n num">{t.n}</span>
-            <span class="tool-body">
-              <h3 class="tool-name">{t.label}</h3>
-              <span class="tool-desc">{t.desc}</span>
-            </span>
-            <span class="tool-go" aria-hidden="true">→</span>
-          </a>
-        ))}
+  <!-- ============================ 7 · CTA ============================ -->
+  <section aria-labelledby="cta-h" class="cta-section">
+    <div class="wrap">
+      <div class="cta-panel" data-reveal>
+        <svg aria-hidden="true" class="cta-arc" viewBox="0 0 1200 800" preserveAspectRatio="xMaxYMid slice">
+          <path d="M-20 640 C 380 640 520 300 860 300 L 1220 300" fill="none" stroke="#2142E6" stroke-opacity=".16" stroke-width="64" stroke-linecap="round" />
+        </svg>
+        <div class="cta-inner">
+          <h2 class="h-section" id="cta-h">{t.cta.title}</h2>
+          <p class="lead">{t.cta.lede}</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="#plan">{t.cta.plan}</a>
+            <a class="btn btn-quiet" href={waHref} target="_blank" rel="noopener">
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#25D366" /><path fill="#fff" d="M17.47 14.38c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.15-.42-2.19-1.35-.81-.72-1.36-1.62-1.52-1.89-.16-.27-.02-.42.12-.55.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.53-.44-.46-.61-.46h-.52c-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.27s.98 2.63 1.11 2.81c.14.18 1.92 2.93 4.65 4.11.65.28 1.16.45 1.55.58.65.21 1.25.18 1.72.11.52-.08 1.6-.65 1.83-1.29.23-.63.23-1.18.16-1.29-.07-.11-.25-.18-.52-.32Z" /></svg>
+              {t.cta.whatsapp}
+            </a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ============================================================
-       7 · INSIGHTS — featured posts as ruled rows
-       ============================================================ -->
-  <section class="section insights" data-tone="light" aria-labelledby="insights-title">
-    <div class="container">
-      <SectionHead
-        eyebrow={t.insights.eyebrow}
-        index={t.insights.index}
-        title={`<span id='insights-title'>${t.insights.title}</span>`}
-        lede={t.insights.lede}
-        action={{ href: translatePath('/blog', locale), label: t.insights.action }}
-      />
-      <div class="post-rows">
-        {posts.map((post, i) => (
-          <a href={translatePath(`/blog/${entrySlug(post)}`, locale)} class="post-row" data-reveal style={`--reveal-delay: ${i * 70}ms`}>
-            <div class="post-body">
-              <h3 class="post-title">{post.data.title}</h3>
-              <p class="post-desc">{post.data.description}</p>
-              <p class="post-meta">
-                {post.data.pubDate.toLocaleDateString(DATE_TAG[locale], { month: 'short', year: 'numeric', timeZone: 'UTC' })}
-                {' '}· {uiFor(locale).categories[post.data.category]} · {t.insights.readTime.replace('{n}', String(post.data.readTime))}
-              </p>
-            </div>
-            <div class="post-thumb">
-              <Picture
-                src={post.data.image}
-                alt={post.data.imageAlt}
-                widths={[320, 480]}
-                sizes="(max-width: 64rem) 28vw, 176px"
-                formats={['avif', 'webp']}
-                loading="lazy"
-              />
-            </div>
-          </a>
-        ))}
-      </div>
-    </div>
-  </section>
 
-  <!-- 7a · GUIDES — same ruled-row markup as insights -->
-  <section class="section insights" data-tone="light" aria-labelledby="guides-title">
-    <div class="container">
-      <SectionHead
-        eyebrow={PICK_COPY[locale].guides.eyebrow}
-        title={`<span id='guides-title'>${PICK_COPY[locale].guides.title}</span>`}
-        action={{ href: translatePath('/guides', locale), label: PICK_COPY[locale].guides.action }}
-      />
-      <div class="post-rows">
-        {guidePicks.map((g, i) => (
-          <a href={translatePath(`/guides/${entrySlug(g)}`, locale)} class="post-row" data-reveal style={`--reveal-delay: ${i * 70}ms`}>
-            <div class="post-body">
-              <h3 class="post-title">{g.data.title}</h3>
-              <p class="post-desc">{g.data.description}</p>
-              <p class="post-meta">{t.insights.readTime.replace('{n}', String(g.data.readTime))}</p>
-            </div>
-            <div class="post-thumb">
-              <Picture
-                src={g.data.image}
-                alt={g.data.imageAlt}
-                widths={[320, 480]}
-                sizes="(max-width: 64rem) 28vw, 176px"
-                formats={['avif', 'webp']}
-                loading="lazy"
-              />
-            </div>
-          </a>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- 7b · UNIVERSITIES — same ruled-row markup as insights -->
-  <section class="section insights" data-tone="light" aria-labelledby="universities-title">
-    <div class="container">
-      <SectionHead
-        eyebrow={PICK_COPY[locale].universities.eyebrow}
-        title={`<span id='universities-title'>${PICK_COPY[locale].universities.title}</span>`}
-        action={{ href: translatePath('/universities', locale), label: PICK_COPY[locale].universities.action }}
-      />
-      <div class="post-rows">
-        {universityPicks.map((u, i) => (
-          <a href={translatePath(`/universities/${entrySlug(u)}`, locale)} class="post-row" data-reveal style={`--reveal-delay: ${i * 70}ms`}>
-            <div class="post-body">
-              <h3 class="post-title">{u.data.name}</h3>
-              <p class="post-desc">{u.data.intro}</p>
-              <p class="post-meta">{u.data.city}</p>
-            </div>
-            <div class="post-thumb">
-              <Picture
-                src={u.data.image}
-                alt={u.data.imageAlt}
-                widths={[320, 480]}
-                sizes="(max-width: 64rem) 28vw, 176px"
-                formats={['avif', 'webp']}
-                loading="lazy"
-              />
-            </div>
-          </a>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- 8 · TESTIMONIALS -->
-  <div data-tone="light">
-    <TestimonialCarousel locale={locale} />
-  </div>
-
-  <!-- ============================================================
-       9 · FAQ
-       ============================================================ -->
-  <section class="section faq" data-tone="light" aria-labelledby="faq-title">
-    <div class="container-wide faq-grid">
-      <div class="faq-aside">
-        <SectionHead
-          eyebrow={t.faq.eyebrow}
-          index={t.faq.index}
-          title={`<span id='faq-title'>${t.faq.title}</span>`}
-          lede={t.faq.lede}
-        />
-        <p class="faq-note">
-          {t.faq.notePre}<a href={translatePath('/faq', locale)}>{t.faq.noteLink1}</a>{t.faq.noteMid}<a href={translatePath('/contact', locale)}>{t.faq.noteLink2}</a>{t.faq.notePost}
-        </p>
-      </div>
-      <div class="faq-panel">
-        <FaqAccordion faqs={homeFaqs} />
-      </div>
-    </div>
-  </section>
-
-  <!-- 10 · CLOSE -->
-  <div data-tone="dark">
-    <CtaBand locale={locale} />
-  </div>
 </BaseLayout>
 
+
 <style>
-  /* ============================================================
-     1 · PINNED JOURNEY HERO
-     ============================================================ */
-  .journey {
-    position: relative;
-    height: 300vh;
-    background: var(--paper);
-  }
-
-  .journey-stage {
-    position: sticky;
-    top: 0;
-    height: 100vh;
-    height: 100dvh;
-    overflow: hidden;
-  }
-
-  .journey-track {
-    display: flex;
-    width: max-content;
-    height: 100%;
-    will-change: transform;
-  }
-
-  .journey-slide {
-    position: relative;
-    flex: 0 0 100vw;
-    height: 100%;
-  }
-
-  .journey-spacer {
-    flex: 0 0 18vw;
-  }
-
-  /* --- Slide 1 · origin --- */
-  .slide-origin {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    z-index: 2;
-  }
-
-  .slide-origin-inner {
-    width: min(34rem, 100%);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    padding: 6rem 1.5rem 6.5rem;
-  }
-
-  .journey-eyebrow {
-    margin-bottom: 1.1rem;
-    font-family: var(--font-mono);
-    font-size: 0.66rem;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: color-mix(in srgb, var(--ink) 70%, transparent);
-  }
-
-  .journey-title {
-    display: block;
-    margin: 0;
-    font-size: clamp(2.5rem, 8vw, 6rem);
-    font-weight: 500;
-    letter-spacing: -0.035em;
-    line-height: 0.95;
-    color: var(--ink);
-  }
-
-  .journey-sub {
-    margin-top: 1.2rem;
-    max-width: 38ch;
-    font-size: clamp(0.95rem, 1.1vw, 1.05rem);
-    line-height: 1.6;
-    color: color-mix(in srgb, var(--ink) 72%, transparent);
-    text-wrap: pretty;
-  }
-
-  .jline {
-    display: block;
-    overflow: hidden;
-    padding-bottom: 0.12em;
-    margin-bottom: -0.12em;
-  }
-
-  .jline-inner {
-    display: block;
-    transition:
-      transform 1.1s cubic-bezier(0.16, 1, 0.3, 1),
-      opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1);
-  }
-
-  .jline:nth-of-type(2) .jline-inner {
-    transition-delay: 0.1s;
-  }
-
-  /* Hidden only while Agent F's loader is set to play (html[data-loader]),
-     until it dispatches 'rta:loaded' and we add .hero-in (or the 2.5s fallback). */
-  :global(html[data-loader]) .journey:not(.hero-in) .jline-inner {
-    transform: translateY(130%);
-    opacity: 0;
-  }
-
-  .globe-wrap,
-  .origin-form {
-    opacity: 1;
-    transition: opacity 0.9s ease 0.45s;
-  }
-
-  :global(html[data-loader]) .journey:not(.hero-in) .globe-wrap,
-  :global(html[data-loader]) .journey:not(.hero-in) .origin-form {
-    opacity: 0;
-  }
-
-  .globe-wrap {
-    margin-top: clamp(1.4rem, 3.5dvh, 2.4rem);
-    /* Rides the track with slide 1; the scroll driver only fades it
-       (dissolved before the campus stage arrives). */
-    will-change: opacity;
-  }
-
-  .globe {
-    display: block;
-    width: min(28vh, 224px);
-    width: min(28dvh, 224px);
-    height: min(28vh, 224px);
-    height: min(28dvh, 224px);
-    cursor: grab;
-    touch-action: pan-y;
-  }
-
-  .globe:active {
-    cursor: grabbing;
-  }
-
-  .origin-form {
-    margin-top: clamp(1.2rem, 3dvh, 2rem);
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .origin-label {
-    font-size: 11px;
-    letter-spacing: 0.2em;
-    text-transform: lowercase;
-    color: color-mix(in srgb, var(--ink) 62%, transparent);
-  }
-
-  .origin-input {
-    margin-top: 0.8rem;
-    width: min(18rem, 100%);
-    padding: 0.45rem 0.25rem;
-    background: transparent;
-    border: 0;
-    border-bottom: 1px solid color-mix(in srgb, var(--ink) 20%, transparent);
-    border-radius: 0;
-    font-size: 15px;
-    text-align: center;
-    color: var(--ink);
-    outline: none;
-    transition: border-color 0.25s ease;
-  }
-
-  .origin-input:focus {
-    border-bottom-color: var(--ink);
-    animation: origin-caret 1.6s ease-in-out infinite;
-  }
-
-  /* A soft signal pulse on the rule while the field is focused */
-  @keyframes origin-caret {
-    0%,
-    100% {
-      box-shadow: 0 1px 0 0 rgba(33, 66, 230, 0);
-    }
-    50% {
-      box-shadow: 0 1px 0 0 rgba(33, 66, 230, 0.55);
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .origin-input:focus {
-      animation: none;
-    }
-  }
-
-  .origin-input::placeholder {
-    color: color-mix(in srgb, var(--ink) 30%, transparent);
-  }
-
-  .origin-hint {
-    margin-top: 0.7rem;
-    font-family: var(--font-mono);
-    font-size: 0.6rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: color-mix(in srgb, var(--ink) 60%, transparent);
-  }
-
-  /* --- Slide 2 · campus --- */
-  .slide-campus {
-    display: flex;
-  }
-
-  .slide-campus-inner {
-    height: 100%;
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: clamp(4.5rem, 8dvh, 6rem) clamp(1.25rem, 5vw, 4rem) clamp(5rem, 8dvh, 6.5rem);
-  }
-
-  .campus-kicker {
-    margin-bottom: 0.55rem;
-    font-family: var(--font-mono);
-    font-size: 0.64rem;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: color-mix(in srgb, var(--ink) 60%, transparent);
-  }
-
-  .campus-echo {
-    margin: 0;
-    font-size: clamp(2.4rem, 6.4vw, 5.4rem);
-    font-weight: 500;
-    letter-spacing: -0.035em;
-    line-height: 0.9;
-    color: var(--ink);
-  }
-
-  .campus-coord {
-    margin-top: 0.5rem;
-    align-self: flex-end;
-    font-size: 0.6rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: color-mix(in srgb, var(--ink) 60%, transparent);
-  }
-
-  .campus-frame {
-    margin-top: clamp(1.1rem, 2.4dvh, 1.8rem);
-    width: min(64vw, 56rem);
-    aspect-ratio: 2000 / 857;
-    border: 1px solid var(--line);
-    padding: 0.55rem;
-    background: var(--paper-raised);
-  }
-
-  .campus-img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    mix-blend-mode: multiply;
-  }
-
-  /* Dark theme: the ink-line drawing is dark ink on light paper — multiply
-     would sink it into the dark frame. Invert to light ink and screen-drop
-     the (now dark) field instead. */
-  :global(html[data-theme='dark']) .campus-img {
-    mix-blend-mode: screen;
-    filter: invert(1);
-  }
-
-  /* Footer reads as an instrument row: statement left, actions right,
-     note underneath — rather than three centred blocks stacked. */
-  .campus-foot {
-    margin-top: auto;
-    padding-top: clamp(1.1rem, 2.4dvh, 1.8rem);
-    width: min(64vw, 56rem);
+  /* ---------------- hero + planner ---------------- */
+  .plan { position: relative; scroll-margin-top: 5rem; }
+  .plan-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: center;
-    gap: 1.25rem 2rem;
-    text-align: left;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px 32px;
+    padding-block: 32px 56px;
   }
-
-  .campus-lede {
-    margin: 0;
-    max-width: 48ch;
-    font-size: 14px;
-    line-height: 1.6;
-    color: color-mix(in srgb, var(--ink) 60%, transparent);
+  @media (min-width: 768px) {
+    .plan-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .plan-copy { position: sticky; top: 92px; align-self: start; }
   }
-
-  .campus-actions {
-    display: flex;
-    justify-content: flex-end;
-    flex-wrap: wrap;
-    gap: 0.8rem;
+  @media (min-width: 1024px) {
+    .plan-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 48px; padding-block: 56px 96px; }
+    .plan-copy { grid-column: span 7; top: 100px; }
+    .plan-aside { grid-column: span 5; }
   }
-
-  .campus-note {
-    grid-column: 1 / -1;
-    font-family: var(--font-mono);
-    font-size: 0.58rem;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: color-mix(in srgb, var(--ink) 60%, transparent);
+  .plan-h1 { max-width: 11ch; }
+  .plan-sub {
+    margin-top: 16px;
+    font-size: 17px;
+    line-height: 1.5;
+    color: var(--color-ink-2);
+    max-width: 46ch;
   }
+  @media (min-width: 1024px) { .plan-sub { margin-top: 20px; font-size: 20px; } }
 
-  /* --- Stage instrument marks --- */
-  .stage-coord {
-    position: absolute;
-    /* Sits above the vertical centre so the floating "Fit check" tab, which
-       starts at 50% and hangs downward, never clips it. */
-    top: 40%;
-    z-index: 2;
-    writing-mode: vertical-rl;
-    font-family: var(--font-mono);
-    font-size: 0.58rem;
-    letter-spacing: 0.14em;
-    color: color-mix(in srgb, var(--ink) 28%, transparent);
-    transform: translateY(-50%);
-    pointer-events: none;
-  }
-
-  .stage-coord--left {
-    left: 1.25rem;
-    transform: translateY(-50%) rotate(180deg);
-  }
-
-  .stage-coord--right {
-    right: 1.25rem;
-  }
-
-  /* --- Journey strip: the three acts, always visible on desktop --- */
-  .journey-strip {
-    position: absolute;
-    left: 50%;
-    bottom: 0.95rem;
-    z-index: 5;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    width: min(42rem, calc(100% - var(--gutter) * 2));
-    transform: translateX(-50%);
-    font-family: var(--font-mono);
-    font-size: 0.6rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: color-mix(in srgb, var(--ink) 40%, transparent);
-  }
-
-  .journey-strip::before {
-    content: '';
-    position: absolute;
-    left: 0.4rem;
-    right: 0.4rem;
-    top: 50%;
-    height: 1px;
-    background: color-mix(in srgb, var(--ink) 14%, transparent);
-  }
-
-  .js-stop {
+  .hero-map {
     position: relative;
-    z-index: 1;
-    padding-inline: 0.5rem;
-    background: var(--paper);
-    transition: color 0.3s ease;
-  }
-
-  .js-stop.is-active {
-    color: var(--ink);
-  }
-
-  .js-stop.is-active::before {
-    content: '';
-    display: inline-block;
-    width: 5px;
-    height: 5px;
-    margin-right: 0.4rem;
-    border-radius: 999px;
-    background: var(--accent);
-    vertical-align: 1px;
-  }
-
-  .journey-strip-progress {
-    position: absolute;
-    left: 0.4rem;
-    right: 0.4rem;
-    top: 50%;
-    height: 1px;
-    background: var(--accent);
-    transform: scaleX(0);
-    transform-origin: 0 50%;
-  }
-
-  /* --- Route overlay + plane --- */
-  .route-svg {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 3;
-    pointer-events: none;
-    opacity: 0;
-  }
-
-  .route-svg path {
-    fill: none;
-    stroke: var(--ink);
-    stroke-width: 1.5;
-    stroke-dasharray: 5 7;
-    stroke-linecap: round;
-  }
-
-  .plane {
-    position: absolute;
-    left: 0;
-    top: 0;
-    z-index: 4;
-    width: 24px;
-    height: 24px;
-    color: var(--ink);
-    pointer-events: none;
-    opacity: 0;
-    will-change: transform;
-  }
-
-  .plane svg {
-    display: block;
-  }
-
-  /* --- Mobile --- */
-  @media (max-width: 64rem) {
-    .globe {
-      width: min(32vh, 180px);
-      width: min(32dvh, 180px);
-      height: min(32vh, 180px);
-      height: min(32dvh, 180px);
-    }
-
-    .slide-origin-inner {
-      padding: 5.5rem 1.25rem 6rem;
-    }
-
-    .campus-frame {
-      width: min(86vw, 62rem);
-    }
-
-    .stage-coord,
-    .journey-strip {
-      display: none;
-    }
-  }
-
-  @media (max-height: 760px) {
-    .globe {
-      width: min(26dvh, 150px);
-      height: min(26dvh, 150px);
-    }
-  }
-
-  @media (max-width: 48rem) {
-    .slide-campus-inner {
-      justify-content: center;
-      padding: 4.5rem 1.25rem 4rem;
-    }
-
-    .campus-frame {
-      width: 100%;
-    }
-
-    .campus-foot {
-      margin-top: 0;
-      width: 100%;
-      grid-template-columns: 1fr;
-      gap: 0.9rem;
-      text-align: left;
-    }
-
-    .campus-echo {
-      font-size: clamp(2.2rem, 11vw, 3.2rem);
-    }
-
-    .campus-actions {
-      justify-content: flex-start;
-    }
-  }
-
-  /* --- Reduced motion: static stacked narrative, no pin/plane/route --- */
-  @media (prefers-reduced-motion: reduce) {
-    .journey {
-      height: auto;
-    }
-
-    .journey-stage {
-      position: static;
-      height: auto;
-      overflow: visible;
-    }
-
-    .journey-track {
-      display: block;
-      width: auto;
-      transform: none !important;
-    }
-
-    .journey-slide {
-      flex: initial;
-      width: 100%;
-    }
-
-    .journey-spacer,
-    .route-svg,
-    .plane,
-    .stage-coord,
-    .journey-strip {
-      display: none;
-    }
-
-    .slide-origin {
-      min-height: 88vh;
-    }
-
-    .slide-origin-inner {
-      padding-block: 5rem 3rem;
-    }
-
-    .slide-campus-inner {
-      padding-top: 3rem;
-    }
-
-    .jline-inner {
-      transition: none;
-      transform: none !important;
-      opacity: 1 !important;
-    }
-
-    .globe-wrap,
-    .origin-form {
-      opacity: 1 !important;
-    }
-
-    .globe {
-      cursor: default;
-    }
-  }
-
-  /* --- No-JS fallback: same static stacked narrative --- */
-  :global(html.no-js) .journey {
-    height: auto;
-  }
-
-  :global(html.no-js) .journey-stage {
-    position: static;
-    height: auto;
-    overflow: visible;
-  }
-
-  :global(html.no-js) .journey-track {
-    display: block;
-    width: auto;
-  }
-
-  :global(html.no-js) .journey-slide {
-    flex: initial;
-    width: 100%;
-  }
-
-  :global(html.no-js) .journey-spacer,
-  :global(html.no-js) .route-svg,
-  :global(html.no-js) .plane,
-  :global(html.no-js) .stage-coord,
-  :global(html.no-js) .journey-strip {
+    margin-top: 24px;
+    aspect-ratio: 1000 / 391;
+    -webkit-mask-image: radial-gradient(ellipse 75% 70% at 50% 50%, #000 60%, transparent 100%);
+    mask-image: radial-gradient(ellipse 75% 70% at 50% 50%, #000 60%, transparent 100%);
     display: none;
   }
+  @media (min-width: 768px) { .hero-map { display: block; margin-top: 32px; } }
+  @media (min-width: 1024px) { .hero-map { margin-top: 40px; } }
+  .hero-map-bg, .hero-map-route { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .hero-map-bg { object-fit: contain; }
+
+  /* ---------------- stats ---------------- */
+  .stats-band { border-top: 1px solid var(--color-line); }
+  .stats-h { max-width: 760px; }
+  .stats-home { margin-top: 48px; }
+  @media (min-width: 1024px) { .stats-home { margin-top: 64px; } }
+  .stats-note { font-size: 14px; color: var(--color-ink-3); }
+  @media (min-width: 1024px) {
+    .stats-home .stat { padding-bottom: 48px; }
+    .stats-home .stat-label { font-size: 17px; }
+  }
+  .stat-value { display: inline-grid; }
+  .count-ghost { grid-area: 1/1; visibility: hidden; }
+  .stat-value > span:last-child { grid-area: 1/1; }
+
+  /* ---------------- desks ---------------- */
+  .desks-band { background: color-mix(in srgb, var(--color-paper-2) 60%, transparent); }
+  .desks-head { max-width: 760px; }
+  .desks-head .lead { margin-top: 20px; }
+  .desks-grid { margin-top: 48px; display: grid; gap: 20px; }
+  @media (min-width: 1024px) {
+    .desks-grid { margin-top: 64px; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; }
+    .desk-card--lead { grid-column: span 7; grid-row: span 2; }
+    .desk-card:not(.desk-card--lead) { grid-column: span 5; }
+  }
+  .desk-card { overflow: hidden; display: flex; flex-direction: column; }
+  .desk-media { position: relative; aspect-ratio: 16 / 8; background: var(--color-paper); overflow: hidden; }
+  .desk-media :global(img) { width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%; }
+  .desk-media--small { aspect-ratio: 16 / 9; }
+  @media (min-width: 1024px) { .desk-media--small { aspect-ratio: 16 / 6; } }
+  .desk-body { display: flex; flex-direction: column; flex: 1; padding: 24px; }
+  @media (min-width: 640px) { .desk-body { padding: 32px; } }
+  .desk-card:not(.desk-card--lead) .desk-body { padding: 24px; }
+  @media (min-width: 640px) { .desk-card:not(.desk-card--lead) .desk-body { padding: 28px; } }
+  .desk-label-row { display: flex; align-items: center; gap: 12px; }
+  .desk-label { font-size: 15px; font-weight: 600; color: var(--color-blue); }
+  .desk-title { margin-top: 20px; font-size: 1.75rem; line-height: 1.08; letter-spacing: -0.025em; }
+  @media (min-width: 1024px) { .desk-title--lead { font-size: 2.25rem; } }
+  .desk-text { margin-top: 16px; font-size: 16px; line-height: 1.625; color: var(--color-ink-2); max-width: 56ch; }
+  .desk-card:not(.desk-card--lead) .desk-text { margin-top: 12px; font-size: 15px; }
+  .desk-bullets {
+    margin-top: 24px; display: grid; gap: 10px 24px; padding: 0; list-style: none;
+  }
+  @media (min-width: 640px) { .desk-bullets { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .desk-bullets li { display: flex; align-items: center; gap: 10px; font-size: 15px; }
+  .desk-bullets svg { color: var(--color-blue); flex-shrink: 0; }
+  .desk-actions { margin-top: auto; padding-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; }
+  .desk-card:not(.desk-card--lead) .desk-actions { padding-top: 20px; }
+  .desk-card:not(.desk-card--lead) .btn { min-height: 48px; padding-inline: 16px; font-size: 15px; }
+
+  /* ---------------- journey ---------------- */
+  .journey-head { max-width: 760px; }
+  .journey-mobile { margin-top: 40px; padding: 0; list-style: none; display: grid; }
+  @media (min-width: 1024px) { .journey-mobile { display: none; } }
+  .journey-m-item { position: relative; padding-inline-start: 48px; padding-bottom: 32px; }
+  .journey-m-item:last-child { padding-bottom: 0; }
+  .journey-badge {
+    position: absolute; inset-inline-start: 0; top: 2px;
+    display: grid; place-items: center; width: 25px; height: 25px; border-radius: 999px;
+    background: var(--color-blue); color: #fff; font-size: 12px; font-weight: 600;
+  }
+  .journey-line { position: absolute; inset-inline-start: 11px; top: 28px; bottom: 0; width: 3px; border-radius: 999px; background: var(--color-blue); }
+  .journey-step-title { font-size: 1.25rem; line-height: 1.25; letter-spacing: -0.015em; }
+  .journey-step-body { margin-top: 8px; font-size: 16px; line-height: 1.625; color: var(--color-ink-2); }
+  .journey-desktop { display: none; margin-top: 64px; }
+  @media (min-width: 1024px) { .journey-desktop { display: block; } }
+  .journey-route { width: 100%; height: auto; overflow: visible; }
+  .journey-grid { margin-top: 24px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); list-style: none; padding: 0; }
+  .journey-grid li { padding-inline-end: 32px; }
+  .journey-n { font-size: 14px; font-weight: 600; color: var(--color-blue); }
+  .journey-grid .journey-step-title { margin-top: 8px; }
+  .journey-grid .journey-step-body { margin-top: 12px; font-size: 15px; }
+  .journey-note {
+    margin-top: 48px; display: flex; align-items: flex-start; gap: 12px;
+    max-width: 60ch; font-size: 17px; line-height: 1.375;
+  }
+  @media (min-width: 1024px) { .journey-note { font-size: 19px; } }
+  .journey-note svg { color: var(--color-blue); flex-shrink: 0; margin-top: 2px; }
+
+  /* ---------------- trust ---------------- */
+  .trust-band { border-top: 1px solid var(--color-line); }
+  .trust-head { max-width: 760px; }
+  .trust-head .lead { margin-top: 20px; }
+  .trust-rules { margin-top: 48px; display: grid; gap: 32px 40px; list-style: none; padding: 0; }
+  @media (min-width: 768px) { .trust-rules { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (min-width: 1024px) { .trust-rules { margin-top: 64px; } }
+  .trust-rules li { border-top: 2px solid var(--color-ink); padding-top: 24px; }
+  .trust-rule-top { display: flex; align-items: center; justify-content: space-between; color: var(--color-blue); }
+  .trust-n { font-size: 14px; font-weight: 600; }
+  .trust-rule-title { margin-top: 16px; font-size: 1.5rem; line-height: 1.25; letter-spacing: -0.02em; }
+  .trust-rule-body { margin-top: 12px; font-size: 16px; line-height: 1.625; color: var(--color-ink-2); }
+  .trust-cards { margin-top: 64px; display: grid; gap: 20px; }
+  @media (min-width: 1024px) { .trust-cards { margin-top: 80px; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; } .trust-leader { grid-column: span 5; } .trust-reg { grid-column: span 7; } }
+  .trust-leader, .trust-reg { padding: 24px; }
+  @media (min-width: 640px) { .trust-leader, .trust-reg { padding: 32px; } }
+  .trust-leader { display: flex; flex-direction: column; margin: 0; }
+  .trust-card-label { font-size: 15px; font-weight: 600; color: var(--color-ink-3); }
+  .trust-founder { margin-top: 20px; display: flex; align-items: center; gap: 16px; }
+  .trust-avatar {
+    display: grid; place-items: center; width: 64px; height: 64px; border-radius: 999px;
+    background: var(--color-sky); color: var(--color-blue); font-weight: 600; font-size: 20px;
+  }
+  .trust-founder-name { font-size: 1.375rem; font-weight: 600; letter-spacing: -0.015em; }
+  .trust-founder-role { font-size: 15px; color: var(--color-ink-3); }
+  .trust-quote { margin: 24px 0 0; font-size: 17px; line-height: 1.625; color: var(--color-ink); }
+  .trust-bio { margin-top: 12px; font-size: 15px; line-height: 1.625; color: var(--color-ink-2); }
+  .trust-reg-head { display: flex; align-items: center; gap: 12px; }
+  .trust-reg-head h3 { font-size: 1.375rem; letter-spacing: -0.015em; }
+  .trust-reg-body { margin-top: 16px; font-size: 15px; line-height: 1.625; color: var(--color-ink-2); }
+  .trust-reg-cols { margin-top: 24px; display: grid; gap: 24px; }
+  @media (min-width: 640px) { .trust-reg-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .trust-col-label { font-size: 14px; font-weight: 600; color: var(--color-blue); }
+  .trust-dl { margin-top: 12px; display: grid; gap: 12px; }
+  .trust-dl dt { font-size: 13px; color: var(--color-ink-3); }
+  .trust-dl dd { margin: 2px 0 0; font-size: 15px; line-height: 1.375; overflow-wrap: anywhere; }
+  .trust-verify { margin-top: 24px; font-size: 14px; color: var(--color-ink-3); }
+
+  /* ---------------- faq ---------------- */
+  .faq-band { border-top: 1px solid var(--color-line); }
+  .faq-layout { display: grid; gap: 40px; }
+  @media (min-width: 1024px) { .faq-layout { grid-template-columns: repeat(12, minmax(0, 1fr)); } .faq-title { grid-column: span 4; } .faq-list { grid-column: span 8; } }
+  .faq-title { font-size: clamp(2rem, 3.6vw, 3.25rem); align-self: start; }
+  .faq-list { border-top: 1px solid var(--color-ink); }
+
+  /* ---------------- cta ---------------- */
+  .cta-section { padding-bottom: 64px; }
+  @media (min-width: 1024px) { .cta-section { padding-bottom: 96px; } }
+  .cta-panel {
+    position: relative; overflow: hidden; border-radius: 28px; background: var(--color-sky);
+    padding: 48px 24px;
+  }
+  @media (min-width: 640px) { .cta-panel { padding-inline: 48px; } }
+  @media (min-width: 1024px) { .cta-panel { padding: 80px 64px; } }
+  .cta-arc { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; display: none; }
+  @media (min-width: 768px) { .cta-arc { display: block; } }
+  .cta-inner { position: relative; max-width: 640px; }
+  .cta-inner .lead { margin-top: 20px; color: var(--color-ink-2); }
+  .cta-actions { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; }
 
-  :global(html.no-js) .slide-origin {
-    min-height: 88vh;
-  }
-
-  :global(html.no-js) .origin-hint {
-    display: none;
-  }
-
-  :global(html.no-js) .jline-inner {
-    transform: none;
-    opacity: 1;
-  }
-
-  /* Static route rule between the journey and the illuminated statement */
-  .route-line {
-    color: var(--accent-text);
-    margin-block: 0.75rem;
-    margin-inline: auto;
-  }
-
-  .route-line svg {
-    width: min(100%, 16rem);
-    height: auto;
-    display: block;
-    margin-inline: auto;
-  }
-
-  /* ============================================================
-     2 · ILLUMINATED STATEMENT
-     ============================================================ */
-  .illum {
-    position: relative;
-    min-height: 160vh;
-    background: var(--paper);
-  }
-
-  /* The illum section is an always-light island — pin the global eyebrow to it */
-  .illum .eyebrow {
-    color: var(--accent-text);
-  }
-
-  .illum-pin {
-    position: sticky;
-    top: 0;
-    min-height: 100vh;
-    min-height: 100dvh;
-    display: flex;
-    align-items: center;
-  }
-
-  .illum-inner {
-    width: 100%;
-    max-width: 72rem;
-    margin-inline: auto;
-    padding: 6rem clamp(1.25rem, 5vw, 3rem) 5rem;
-  }
-
-  .illum-row + .illum-row {
-    margin-top: clamp(2.2rem, 6dvh, 3.8rem);
-  }
-
-  .illum-line {
-    margin: 0;
-    font-size: clamp(2rem, 5.6vw, 4.2rem);
-    font-weight: 500;
-    letter-spacing: -0.03em;
-    line-height: 1.02;
-  }
-
-  .illum-line [data-word] {
-    color: color-mix(in srgb, var(--accent-text) 72%, var(--paper));
-    transition: color 0.3s ease;
-  }
-
-  .illum-row.lit .illum-line [data-word],
-  .illum-line [data-word].is-lit {
-    color: var(--accent-text);
-  }
-
-  .illum-gloss {
-    margin: 0.7rem 0 0;
-    max-width: 40ch;
-    font-size: 14px;
-    line-height: 1.6;
-    color: color-mix(in srgb, var(--ink) 72%, transparent);
-    opacity: 1;
-    transition: opacity 0.7s ease 0.1s;
-  }
-
-  /* With JS active, glosses wait for their line to light up */
-  :global(html:not(.no-js)) .illum-gloss {
-    opacity: 0;
-  }
-
-  .illum-row.lit .illum-gloss {
-    opacity: 1;
-  }
-
-  /* No-JS: everything lit and readable */
-  :global(html.no-js) .illum-line [data-word] {
-    color: var(--accent-text) !important;
-  }
-
-  :global(html.no-js) .illum-gloss {
-    opacity: 1 !important;
-  }
-
-  /* Mobile: no pin — IO adds .lit per row, words stagger via --wd */
-  @media (max-width: 64rem) {
-    .illum {
-      min-height: 0;
-    }
-
-    .illum-pin {
-      position: static;
-      min-height: 0;
-      padding-block: 1rem 2rem;
-    }
-
-    .illum-line [data-word] {
-      transition-delay: var(--wd, 0ms);
-    }
-
-    .illum-gloss {
-      transition-delay: 0.45s;
-    }
-  }
-
-  /* Reduced motion: everything lit, no pin */
-  @media (prefers-reduced-motion: reduce) {
-    .illum {
-      min-height: 0;
-    }
-
-    .illum-pin {
-      position: static;
-      min-height: 0;
-      padding-block: 1rem 2rem;
-    }
-
-    .illum-line [data-word] {
-      color: var(--accent-text) !important;
-      transition: none;
-    }
-
-    .illum-gloss {
-      opacity: 1 !important;
-    }
-  }
-
-  /* ============================================================
-     3 · PILLARS — numbered ruled rows
-     ============================================================ */
-  .pillar-rows {
-    margin-top: clamp(2.5rem, 5vw, 4rem);
-  }
-
-  .pillar-row {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) minmax(0, 0.9fr) auto;
-    grid-template-areas: 'id desc media go';
-    gap: clamp(1.5rem, 3vw, 3rem);
-    align-items: center;
-    padding-block: clamp(1.8rem, 3.5vw, 2.6rem);
-    border-top: 1px solid var(--line);
-    text-decoration: none;
-    color: inherit;
-    transition: background-color 0.3s ease;
-  }
-
-  .pillar-row:last-child {
-    border-bottom: 1px solid var(--line);
-  }
-
-  @media (hover: hover) {
-    .pillar-row:hover {
-      background: color-mix(in srgb, var(--ink) 2%, transparent);
-    }
-  }
-
-  .pillar-id {
-    grid-area: id;
-    align-self: start;
-  }
-
-  .pillar-n {
-    display: block;
-    font-size: 0.8rem;
-    letter-spacing: 0.08em;
-    color: var(--accent-text);
-  }
-
-  .pillar-name {
-    margin: 0.5rem 0 0;
-    font-size: clamp(1.8rem, 4vw, 3rem);
-    font-weight: 500;
-    letter-spacing: -0.025em;
-    line-height: 1;
-    color: var(--ink);
-    transition: color 0.15s ease;
-  }
-
-  .pillar-row:hover .pillar-name,
-  .pillar-row:focus-visible .pillar-name {
-    color: var(--accent-text);
-  }
-
-  .pillar-desc {
-    grid-area: desc;
-  }
-
-  .pillar-lead {
-    margin: 0;
-    font-size: 15px;
-    font-weight: 550;
-    color: var(--ink);
-  }
-
-  .pillar-text {
-    margin: 0.5rem 0 0;
-    max-width: 44ch;
-    font-size: 15px;
-    line-height: 1.6;
-    color: color-mix(in srgb, var(--ink) 60%, transparent);
-  }
-
-  .pillar-stat {
-    margin: 0.9rem 0 0;
-    font-size: 12px;
-    letter-spacing: 0.05em;
-    color: color-mix(in srgb, var(--ink) 45%, transparent);
-  }
-
-  .pillar-media {
-    grid-area: media;
-    aspect-ratio: 4 / 3;
-    overflow: hidden;
-    background: color-mix(in srgb, var(--ink) 3%, transparent);
-  }
-
-  .pillar-media :global(img) {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    filter: grayscale(15%) contrast(1.05);
-    transition: transform 0.7s var(--ease-out), filter 0.5s ease;
-  }
-
-  @media (hover: hover) {
-    .pillar-row:hover .pillar-media :global(img) {
-      transform: scale(1.045);
-      filter: grayscale(0%) contrast(1.05);
-    }
-  }
-
-  .pillar-go {
-    grid-area: go;
-    align-self: end;
-  }
-
-  @media (hover: hover) {
-    .pillar-row:hover .pillar-go::after {
-      transform: translateX(4px);
-    }
-
-    /* RTL: nudge the arrow toward the reading direction (left). Scoped here
-       so it outranks the LTR rule; the glyph itself is mirrored by rtl.css. */
-    html:global([dir='rtl']) .pillar-row:hover .pillar-go::after {
-      transform: translateX(-4px);
-    }
-  }
-
-  @media (max-width: 64rem) {
-    .pillar-row {
-      grid-template-columns: 1fr auto;
-      grid-template-areas:
-        'id go'
-        'media media'
-        'desc desc';
-      gap: 1.2rem;
-    }
-
-    .pillar-go {
-      align-self: start;
-    }
-  }
-
-  /* ============================================================
-     6 · TOOLS — numbered ruled rows
-     ============================================================ */
-  .tool-rows {
-    margin-top: clamp(2.5rem, 5vw, 4rem);
-  }
-
-  .tool-row {
-    display: grid;
-    grid-template-columns: 3.25rem 1fr auto;
-    align-items: center;
-    gap: 1.25rem;
-    padding: 1.3rem 0.9rem;
-    border-top: 1px solid var(--line);
-    text-decoration: none;
-    color: inherit;
-    transition: background 0.15s ease;
-  }
-
-  .tool-row:last-child {
-    border-bottom: 1px solid var(--line);
-  }
-
-  .tool-row:hover,
-  .tool-row:focus-visible {
-    background: color-mix(in srgb, var(--ink) 2%, transparent);
-  }
-
-  .tool-n {
-    font-size: 0.8rem;
-    letter-spacing: 0.08em;
-    color: var(--accent-text);
-  }
-
-  .tool-name {
-    margin: 0;
-    font-size: clamp(1.25rem, 2vw, 1.375rem);
-    font-weight: 500;
-    letter-spacing: -0.02em;
-    color: var(--ink);
-  }
-
-  .tool-desc {
-    display: block;
-    margin-top: 0.25rem;
-    font-size: 14px;
-    line-height: 1.55;
-    color: color-mix(in srgb, var(--ink) 60%, transparent);
-  }
-
-  .tool-go {
-    font-size: 1.1rem;
-    color: var(--accent-text);
-    transition: transform 0.15s ease;
-  }
-
-  .tool-row:hover .tool-go {
-    transform: translateX(3px);
-  }
-
-  /* RTL: mirror the arrow glyph and nudge it toward the reading direction.
-     scaleX(-1) translateX(3px) renders as a 3px leftward move for a
-     left-pointing arrow. */
-  html:global([dir='rtl']) .tool-go {
-    transform: scaleX(-1);
-  }
-
-  html:global([dir='rtl']) .tool-row:hover .tool-go {
-    transform: scaleX(-1) translateX(3px);
-  }
-
-  /* ============================================================
-     7 · INSIGHTS — featured posts as ruled rows
-     ============================================================ */
-  .post-rows {
-    margin-top: clamp(2.5rem, 5vw, 4rem);
-  }
-
-  .post-row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: clamp(1.25rem, 3vw, 2.5rem);
-    padding: 1.6rem 0.9rem;
-    border-top: 1px solid var(--line);
-    text-decoration: none;
-    color: inherit;
-  }
-
-  .post-row:last-child {
-    border-bottom: 1px solid var(--line);
-  }
-
-  .post-body {
-    min-width: 0;
-  }
-
-  .post-title {
-    margin: 0;
-    font-size: clamp(1.375rem, 2.2vw, 1.75rem);
-    font-weight: 500;
-    letter-spacing: -0.025em;
-    line-height: 1.15;
-    color: var(--ink);
-    transition: color 0.15s ease;
-  }
-
-  .post-row:hover .post-title,
-  .post-row:focus-visible .post-title {
-    color: var(--accent-text);
-  }
-
-  .post-desc {
-    margin: 0.5rem 0 0;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-    font-size: 14px;
-    line-height: 1.55;
-    color: color-mix(in srgb, var(--ink) 60%, transparent);
-  }
-
-  .post-meta {
-    margin: 0.7rem 0 0;
-    font-size: 11px;
-    letter-spacing: 0.04em;
-    color: color-mix(in srgb, var(--ink) 60%, transparent);
-  }
-
-  .post-thumb {
-    flex: none;
-    width: clamp(110px, 14vw, 176px);
-    aspect-ratio: 3 / 2;
-    overflow: hidden;
-    background: color-mix(in srgb, var(--ink) 3%, transparent);
-  }
-
-  .post-thumb :global(picture) {
-    display: block;
-    width: 100%;
-    height: 100%;
-  }
-
-  .post-thumb :global(img) {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    filter: grayscale(15%) contrast(1.05);
-    transition: transform 0.7s var(--ease-out), filter 0.5s ease;
-  }
-
-  @media (hover: hover) {
-    .post-row:hover .post-thumb :global(img) {
-      transform: scale(1.045);
-      filter: grayscale(0%) contrast(1.05);
-    }
-  }
-
-  /* ============================================================
-     9 · FAQ — sticky editorial head + accordion panel
-     ============================================================ */
-  .faq-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
-    gap: clamp(2rem, 6vw, 6rem);
-    align-items: start;
-  }
-
-  .faq-aside {
-    position: sticky;
-    top: 7rem;
-  }
-
-  .faq-aside :global(.section-head) {
-    margin-bottom: 1.5rem;
-    max-width: 26rem;
-  }
-
-  .faq-note {
-    max-width: 30ch;
-    font-size: 14px;
-    line-height: 1.65;
-    color: color-mix(in srgb, var(--ink) 60%, transparent);
-  }
-
-  .faq-note a {
-    color: var(--accent-text);
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
-
-  .faq-panel {
-    min-width: 0;
-  }
-
-  @media (max-width: 64rem) {
-    .faq-grid {
-      grid-template-columns: 1fr;
-      gap: 2rem;
-    }
-
-    .faq-aside {
-      position: static;
-    }
-  }
 </style>
-
-<script>
-  // ==================================================================
-  // RouteToAbroad home — scroll narrative (vanilla TS, no libraries)
-  //   1. Loader handoff (waits for Agent F's 'rta:loaded')
-  //   2. Dotted globe (canvas, drag-to-spin, DPR-capped)
-  //   3. Journey scroll driver (track, route Bézier, paper plane)
-  //   4. Origin form → eased 2.8s flight through the journey
-  //   5. Illuminated statement (word-by-word lighting)
-  // ==================================================================
-
-  import { initGlobe } from '../../scripts/globe';
-
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const clamp01 = (v: number) => (v < 0 ? 0 : v > 1 ? 1 : v);
-  const easeInOutCubic = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
-  const easeInOutQuart = (t: number) =>
-    t < 0.5 ? 8 * t * t * t * t : 1 - Math.pow(-2 * t + 2, 4) / 2;
-
-  /* ---------------- 1 · Loader handoff ----------------
-     Starts hidden ONLY when Agent F's loader will play (html[data-loader]).
-     Rises on 'rta:loaded', or after a 2.5s fallback timeout.
-     No loader attr (repeat visit / RM) → CSS keeps everything visible. */
-  (function initLoaderHandoff() {
-    const journey = document.getElementById('journey');
-    if (!journey || reduced) return;
-    if (!document.documentElement.hasAttribute('data-loader')) return;
-    let done = false;
-    const rise = () => {
-      if (done) return;
-      done = true;
-      journey.classList.add('hero-in');
-    };
-    window.addEventListener('rta:loaded', rise, { once: true });
-    setTimeout(rise, 2500);
-  })();
-
-  /* ---------------- 2 · Dotted globe ---------------- */
-  function mountGlobe() {
-    const canvas = document.getElementById('globe-canvas') as HTMLCanvasElement | null;
-    if (!canvas) return;
-    // Marker coordinates come from SITE.offices via the canvas's data-markers
-    // attribute (built in the frontmatter) — no hardcoded lat/lng here.
-    const markers = JSON.parse(canvas.dataset.markers || '[]') as Array<{
-      name: string;
-      lat: number;
-      lon: number;
-    }>;
-    initGlobe(canvas, markers);
-  }
-
-  /* ---------------- 3 · Journey scroll driver ----------------
-     ONE rAF-throttled scroll handler drives everything:
-       p 0→0.34      slide-1 holds, globe centred under the copy
-       p 0.28→0.5    copy fades out
-       p 0.40→0.62   globe dissolves — it travels off with slide 1 and is
-                     gone well before the campus arrives
-       p 0.12→0.78   track translates -(slide1+spacer), campus arrives
-       p 0.78→0.84   HELD FRAME: dotted route · university (no globe)
-       p 0.84→0.95   plane + route dissolve onto the frame               */
-  function initJourney() {
-    if (reduced) return; // RM: static stacked layout, no driver at all
-    const journey = document.getElementById('journey');
-    const stage = document.getElementById('journey-stage');
-    const track = document.getElementById('journey-track');
-    const slideOrigin = document.getElementById('slide-origin');
-    const originInner = document.getElementById('slide-origin-inner');
-    const globeWrap = document.getElementById('globe-wrap');
-    const slideCampus = document.getElementById('slide-campus');
-    const campusFrame = document.getElementById('campus-frame');
-    const spacer = document.getElementById('journey-spacer');
-    const globeCanvas = document.getElementById('globe-canvas') as HTMLCanvasElement | null;
-    const routeSvg = document.getElementById('route-svg');
-    const routePath = document.getElementById('route-path') as SVGPathElement | null;
-    const plane = document.getElementById('plane');
-    const journeyProgress = document.getElementById('journey-progress');
-    const stops = Array.from(document.querySelectorAll<HTMLElement>('.js-stop'));
-    if (
-      !journey || !stage || !track || !slideOrigin || !originInner || !globeWrap ||
-      !slideCampus || !campusFrame || !spacer || !globeCanvas || !routeSvg ||
-      !routePath || !plane
-    ) {
-      return;
-    }
-
-    // The globe no longer docks: it stays in slide 1, travels off with the
-    // track, and dissolves mid-transit so the campus stage (act 03) is
-    // campus + route only. On narrow screens it dissolves the same way.
-    const GLOBE_FADE_START = 0.4;
-    const GLOBE_FADE_END = 0.62;
-    const HELD_FADE_START = 0.84; // plane + route dissolve onto the frame
-
-    // Copy that fades on scroll — everything in slide 1 except the globe,
-    // which gets its own later fade window (see render).
-    const fadeEls = Array.from(
-      originInner.children
-    ).filter((el): el is HTMLElement => el !== globeWrap && el instanceof HTMLElement);
-
-    let stageH = 0;
-    let shiftTotal = 0;
-    let globe = { x: 0, y: 0, r: 0 };
-    let target = { x: 0, y: 0 };
-    let copyFaded = false;
-    let ticking = false;
-
-    /** Layout offset of `el` inside `ancestor` — ignores transforms, so it
-        stays correct while the track is translated. */
-    function offsetWithin(el: HTMLElement, ancestor: HTMLElement) {
-      let x = 0;
-      let y = 0;
-      let node: HTMLElement | null = el;
-      while (node && node !== ancestor) {
-        x += node.offsetLeft;
-        y += node.offsetTop;
-        node = node.offsetParent as HTMLElement | null;
-      }
-      return { x, y };
-    }
-
-    // Cached on resize only — stage-local coordinates, independent of scroll.
-    function measure() {
-      stageH = stage!.offsetHeight;
-      shiftTotal = slideOrigin!.offsetWidth + spacer!.offsetWidth;
-      const g = offsetWithin(globeWrap!, slideOrigin!);
-      const gw = globeWrap!.offsetWidth;
-      globe = { x: g.x + gw / 2, y: g.y + globeWrap!.offsetHeight / 2, r: gw / 2 };
-
-      const f = offsetWithin(campusFrame!, slideCampus!);
-      // Land the route on the frame's top-left corner, not its top centre —
-      // at the held frame the centre sits right under the display headline and
-      // the dashed arc would cut through the type.
-      target = {
-        x: slideCampus!.offsetLeft + f.x + campusFrame!.offsetWidth * 0.08,
-        y: f.y + campusFrame!.offsetHeight * 0.1,
-      };
-    }
-
-    function render() {
-      ticking = false;
-      const rect = journey!.getBoundingClientRect();
-      const vh = window.innerHeight;
-      if (rect.bottom < -80 || rect.top > vh + 80) return; // offscreen — skip work
-
-      const span = Math.max(journey!.offsetHeight - vh, 1);
-      const p = clamp01(-rect.top / span);
-
-      // Overlap the origin fade with the track translation. The old
-      // 0.15–0.30 gap faded the first slide before the second could enter,
-      // leaving the pinned stage empty for ~45vh of scroll.
-      const fade = 1 - clamp01((p - 0.28) / 0.22);
-      if (p > 0.002) {
-        // Inline styles only once scrolling starts, so the loader's intro
-        // reveal (CSS, 0.45s delayed) is never overridden at p = 0.
-        copyFaded = true;
-        const vis = fade <= 0.01 ? 'hidden' : 'visible';
-        for (const el of fadeEls) {
-          el.style.opacity = fade.toFixed(3);
-          el.style.visibility = vis;
-        }
-      } else if (copyFaded) {
-        copyFaded = false;
-        for (const el of fadeEls) {
-          el.style.opacity = '';
-          el.style.visibility = '';
-        }
-      }
-
-      // The globe rides the track (no counter-transform) and dissolves on its
-      // own window so the campus stage is always globe-free.
-      const globeFade = 1 - clamp01((p - GLOBE_FADE_START) / (GLOBE_FADE_END - GLOBE_FADE_START));
-      globeWrap!.style.opacity = globeFade.toFixed(3);
-      globeWrap!.style.visibility = globeFade <= 0.01 ? 'hidden' : 'visible';
-
-      // Route + plane fade in from the origin, then dissolve onto the held
-      // frame so the campus view stays clean: no globe, no crossing line.
-      const heldFade = 1 - clamp01((p - HELD_FADE_START) / 0.11);
-      routeSvg!.style.opacity = (clamp01((p - 0.08) / 0.12) * heldFade).toFixed(3);
-
-      // Track translation, eased, across p 0.12 → 0.78. It finishes just
-      // before the held frame so the campus coord line is never clipped.
-      const fp = clamp01((p - 0.12) / 0.66);
-      const eased = easeInOutCubic(fp);
-      const shift = shiftTotal * eased;
-      track!.style.transform = `translate3d(${(-shift).toFixed(1)}px, 0, 0)`;
-
-      // Persistent three-act strip
-      if (journeyProgress) journeyProgress.style.transform = `scaleX(${p.toFixed(3)})`;
-      const activeStop = p < 0.28 ? 0 : p < 0.8 ? 1 : 2;
-      stops.forEach((stop, i) => stop.classList.toggle('is-active', i === activeStop));
-
-      // Quadratic Bézier: travelling globe → campus frame. The start point
-      // carries the track shift, so the dashed line keeps growing out of the
-      // globe as it drifts off the left edge.
-      const p0x = globe.x - shift + globe.r * 0.82;
-      const p0y = globe.y - globe.r * 0.38;
-      const p1x = target.x - shift;
-      const p1y = target.y;
-      const pcx = (p0x + p1x) / 2;
-      const pcy = Math.min(p0y, p1y) - stageH * 0.3;
-      routePath!.setAttribute(
-        'd',
-        `M ${p0x.toFixed(1)} ${p0y.toFixed(1)} Q ${pcx.toFixed(1)} ${pcy.toFixed(1)} ${p1x.toFixed(1)} ${p1y.toFixed(1)}`
-      );
-
-      // Plane: position P(t), rotation = tangent + 45° (glyph nose is pre-rotated -45°),
-      // scale 0.85 → 1.45 → 1 on a sin curve.
-      const planeOpacity = Math.min(clamp01((p - 0.15) / 0.15), 1 - clamp01((p - 0.84) / 0.11));
-      plane!.style.opacity = planeOpacity.toFixed(3);
-      if (planeOpacity > 0.001) {
-        // t follows the SAME eased value as the track, so the plane lands
-        // exactly on the campus frame when the translation completes.
-        const t = eased;
-        const px = (1 - t) * (1 - t) * p0x + 2 * (1 - t) * t * pcx + t * t * p1x;
-        const py = (1 - t) * (1 - t) * p0y + 2 * (1 - t) * t * pcy + t * t * p1y;
-        const dx = 2 * (1 - t) * (pcx - p0x) + 2 * t * (p1x - pcx);
-        const dy = 2 * (1 - t) * (pcy - p0y) + 2 * t * (p1y - pcy);
-        const ang = (Math.atan2(dy, dx) * 180) / Math.PI;
-        const sc = 0.85 + 0.6 * Math.sin(Math.PI * t);
-        plane!.style.transform = `translate(${(px - 12).toFixed(1)}px, ${(py - 12).toFixed(1)}px) rotate(${(ang + 45).toFixed(1)}deg) scale(${sc.toFixed(3)})`;
-      }
-    }
-
-    const onScroll = () => {
-      if (ticking) return;
-      ticking = true;
-      requestAnimationFrame(render);
-    };
-
-    measure();
-    render();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', () => {
-      measure();
-      render();
-    });
-    window.addEventListener('load', () => {
-      measure();
-      render();
-    });
-    if ('ResizeObserver' in window) {
-      new ResizeObserver(() => {
-        measure();
-        render();
-      }).observe(stage!);
-    }
-  }
-
-  /* ---------------- 4 · Origin form → the flight ----------------
-     On submit, scroll the window to the held frame (dotted route ·
-     university in one view) over ~2.8s with easeInOutQuart — the plane flies
-     their answer. User wheel/touch input cancels the flight. Reduced motion:
-     jump straight to the campus CTA. */
-  function initOriginForm() {
-    const form = document.getElementById('origin-form') as HTMLFormElement | null;
-    const journey = document.getElementById('journey');
-    const cta = document.getElementById('journey-cta');
-    if (!form || !journey || !cta) return;
-
-    // Matches the dock's resting point in initJourney.
-    const HELD_FRAME = 0.8;
-
-    let rafId = 0;
-    let flying = false;
-    const cancelFlight = () => {
-      flying = false;
-      cancelAnimationFrame(rafId);
-    };
-    window.addEventListener('wheel', cancelFlight, { passive: true });
-    window.addEventListener('touchstart', cancelFlight, { passive: true });
-
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      if (reduced || !matchMedia('(min-width: 64rem)').matches) {
-        cta.scrollIntoView({ block: 'center' }); // instant under RM / mobile
-        return;
-      }
-      const rect = journey!.getBoundingClientRect();
-      const span = Math.max(journey!.offsetHeight - window.innerHeight, 1);
-      const targetY = rect.top + window.scrollY + span * HELD_FRAME;
-      const startY = window.scrollY;
-      if (targetY - startY < 4) return; // already flown
-      cancelFlight();
-      flying = true;
-      const t0 = performance.now();
-      const DURATION = 2800;
-      const step = (now: number) => {
-        if (!flying) return;
-        const t = Math.min((now - t0) / DURATION, 1);
-        window.scrollTo(0, startY + (targetY - startY) * easeInOutQuart(t));
-        if (t < 1) rafId = requestAnimationFrame(step);
-        else flying = false;
-      };
-      rafId = requestAnimationFrame(step);
-    });
-  }
-
-  /* ---------------- 5 · Illuminated statement ----------------
-     Desktop: pinned (CSS) + scroll progress lights words sequentially.
-     Mobile: no pin — IntersectionObserver adds .lit per row, words
-     stagger via --wd transition-delay. Reduced motion: CSS forces lit. */
-  function initIlluminated() {
-    const section = document.getElementById('illum');
-    const rows = Array.from(document.querySelectorAll<HTMLElement>('#illum .illum-row'));
-    if (!section || !rows.length) return;
-    const words = Array.from(section.querySelectorAll<HTMLElement>('[data-word]'));
-    if (!words.length) return;
-
-    if (reduced) return; // CSS keeps everything lit
-
-    const pinned = matchMedia('(min-width: 64rem)').matches;
-
-    if (!pinned) {
-      const io = new IntersectionObserver(
-        (entries) => {
-          for (const entry of entries) {
-            if (!entry.isIntersecting) continue;
-            io.unobserve(entry.target);
-            entry.target.classList.add('lit');
-          }
-        },
-        { threshold: 0.35 }
-      );
-      rows.forEach((row) => io.observe(row));
-      return;
-    }
-
-    const counts = rows.map((row) => row.querySelectorAll('[data-word]').length);
-    const total = words.length;
-    let ticking = false;
-
-    function render() {
-      ticking = false;
-      const rect = section!.getBoundingClientRect();
-      const vh = window.innerHeight;
-      if (rect.bottom < 0 || rect.top > vh) return;
-
-      const span = Math.max(section!.offsetHeight - vh, 1);
-      const p = clamp01(-rect.top / span);
-      const lit = Math.round(total * clamp01((p - 0.1) / 0.72));
-
-      let seen = 0;
-      rows.forEach((row, ri) => {
-        const rowLit = Math.max(0, Math.min(counts[ri], lit - seen));
-        const ws = row.querySelectorAll<HTMLElement>('[data-word]');
-        ws.forEach((w, wi) => {
-          w.classList.toggle('is-lit', wi < rowLit);
-        });
-        row.classList.toggle('lit', rowLit >= counts[ri]);
-        seen += counts[ri];
-      });
-    }
-
-    const onScroll = () => {
-      if (ticking) return;
-      ticking = true;
-      requestAnimationFrame(render);
-    };
-
-    window.addEventListener('scroll', onScroll, { passive: true });
-    render();
-  }
-
-  mountGlobe();
-  initJourney();
-  initOriginForm();
-  initIlluminated();
-</script>

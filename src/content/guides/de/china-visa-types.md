@@ -22,7 +22,7 @@ faqs:
 
 **Kurzantwort: Tourismus = L, Geschäftstermine = M, kurzer akademischer Austausch = F, Studium = X1, Erwerbstätigkeit = Z. Wer in China mit dem falschen Visumstyp arbeitet oder studiert, gerät in echte rechtliche Schwierigkeiten – passen Sie das Visum an die Tätigkeit an.**
 
-Die Visum-Buchstabensalat Chinas ist dicht, aber logisch. Dies sind die Kategorien, die für Reisen zwischen Indien und Ostasien zählen:
+Die Visum-Buchstabensalat Chinas ist dicht, aber logisch. Dies sind die Kategorien, die für Reisen zwischen Indien und China zählen:
 
 | Kategorie | Zweck | Typische Erteilung | Wichtigste Voraussetzung |
 | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ Antrag mit Reisepass, Formular, Foto, einer einfachen tagesweisen Reiseroute, Ho
 
 ## M – das Geschäftsvisum
 
-Für Sourcing-Reisen, die Canton Fair, Werksaudits und Vertragsverhandlungen. Das Einladungsschreiben des chinesischen Gegenübers ist das Scharnierdokument – wir stellen es für Handelskunden über unser Büro in Guangzhou aus. Erwerbstätigkeit ist auf dem M-Visum ausdrücklich verboten.
+Für Sourcing-Reisen, die Canton Fair, Werksaudits und Vertragsverhandlungen. Das Einladungsschreiben des chinesischen Gegenübers ist das Scharnierdokument – wir stellen es für Handelskunden über unser Team in Chongqing aus. Erwerbstätigkeit ist auf dem M-Visum ausdrücklich verboten.
 
 ## F – Austausch und Kurzprogramme
 

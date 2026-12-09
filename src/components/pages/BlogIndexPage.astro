@@ -9,9 +9,9 @@
  */
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../PageHero.astro';
 import ArticleCard from '../ArticleCard.astro';
 import CtaBand from '../CtaBand.astro';
+import { uiFor } from '../../i18n/ui';
 import { translatePath, DEFAULT_LOCALE, DATE_TAG, type Locale } from '../../lib/i18n';
 import { localizedEntries, entrySlug } from '../../lib/content';
 import { BLOG_INDEX } from '../../i18n/pages/blog-index';
@@ -27,6 +27,7 @@ const posts = localizedEntries(await getCollection('blog'), locale).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
 );
 const countTotal = t.countTotal.replace('{total}', String(posts.length));
+const ui = uiFor(locale);
 ---
 
 <BaseLayout
@@ -36,23 +37,20 @@ const countTotal = t.countTotal.replace('{total}', String(posts.length));
   locale={locale}
   crumbs={[{ name: t.crumb, url: translatePath('/blog', locale) }]}
 >
-  <PageHero
-    eyebrow={t.hero.eyebrow}
-    index="INS / 06"
-    title={t.hero.title}
-    lede={t.hero.lede}
-    crumbs={[{ name: t.crumb, url: translatePath('/blog', locale) }]}
-    facts={[
-      { label: t.hero.facts.notesLabel, value: t.hero.facts.articlesCount.replace('{n}', String(posts.length)) },
-      { label: t.hero.facts.desksLabel, value: t.hero.facts.desksValue },
-      { label: t.hero.facts.cadenceLabel, value: t.hero.facts.cadenceValue },
-      { label: t.hero.facts.listiclesLabel, value: t.hero.facts.listiclesValue },
-    ]}
-    actions={[{ href: '#posts', label: t.action }]}
-  />
+  <section class="section hero">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label={ui.breadcrumbsAria}>
+        <a href={translatePath('/', locale)}>{ui.breadcrumbsHome}</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{t.crumb}</span>
+      </nav>
+      <h1 class="h-display">{t.hero.title}</h1>
+      <p class="lead hero-lede">{t.hero.lede}</p>
+    </div>
+  </section>
 
   <section class="section" id="posts">
-    <div class="container">
+    <div class="wrap">
       <div class="filter-bar">
         <div class="filter-row" role="group" aria-label={t.filters.aria}>
           <button class="filter-pill active" data-filter="all" aria-pressed="true">{t.filters.all}</button>
@@ -61,7 +59,7 @@ const countTotal = t.countTotal.replace('{total}', String(posts.length));
           <button class="filter-pill" data-filter="trade" aria-pressed="false">{t.filters.categories.trade}</button>
         </div>
         <form class="blog-search" role="search" id="blog-search-form">
-          <label class="visually-hidden" for="blog-search">{t.search.label}</label>
+          <label class="sr-only" for="blog-search">{t.search.label}</label>
           <input type="search" id="blog-search" name="q" placeholder={t.search.placeholder} autocomplete="off" />
         </form>
         <p class="filter-count" aria-live="polite">
@@ -94,6 +92,15 @@ const countTotal = t.countTotal.replace('{total}', String(posts.length));
 </BaseLayout>
 
 <style>
+  .hero {
+    border-bottom: 1px solid var(--color-line);
+  }
+
+  .hero-lede {
+    margin-top: 1.25rem;
+    max-width: 58ch;
+  }
+
   .filter-bar {
     display: flex;
     align-items: center;
@@ -102,7 +109,7 @@ const countTotal = t.countTotal.replace('{total}', String(posts.length));
     flex-wrap: wrap;
     margin-bottom: 2.2rem;
     padding-bottom: 1.1rem;
-    border-bottom: 1px solid var(--line);
+    border-bottom: 1px solid var(--color-line);
   }
 
   .filter-row {
@@ -116,48 +123,48 @@ const countTotal = t.countTotal.replace('{total}', String(posts.length));
     font-size: 0.66rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   .filter-count span {
-    color: var(--accent-text);
+    color: var(--color-blue);
   }
 
   .blog-search input {
     width: min(16rem, 100%);
+    min-height: 44px;
     padding: 0.55rem 0.9rem;
-    border: 1px solid var(--line-strong);
+    border: 1px solid var(--color-stone);
     border-radius: 999px;
-    background: var(--paper-raised);
-    color: var(--ink);
+    background: var(--color-card);
+    color: var(--color-ink);
     font-size: 0.9rem;
   }
 
   .blog-search input:focus {
-    outline: none;
-    border-color: var(--ink);
+    outline: 2px solid var(--color-blue);
+    outline-offset: 1px;
   }
 
   .filter-pill {
+    min-height: 44px;
     padding: 0.6rem 1.1rem;
     border-radius: 999px;
-    border: 1px solid var(--line-strong);
+    border: 0;
     font-size: 0.9rem;
-    font-weight: 500;
-    color: var(--ink-soft);
-    background: transparent;
-    transition: border-color 0.15s, background 0.15s, color 0.15s;
+    font-weight: 600;
+    color: var(--color-ink-2);
+    background: var(--color-paper-2);
+    transition: background 0.15s, color 0.15s;
   }
 
   .filter-pill:hover {
-    border-color: var(--ink);
-    color: var(--ink);
+    color: var(--color-ink);
   }
 
   .filter-pill.active {
-    background: var(--ink);
-    border-color: var(--ink);
-    color: var(--paper);
+    background: var(--color-sky);
+    color: var(--color-ink);
   }
 
   .posts-grid {
@@ -181,19 +188,19 @@ const countTotal = t.countTotal.replace('{total}', String(posts.length));
     }
   }
 
-  .post-item.is-in {
-    animation: card-in 0.45s var(--ease-out) both;
+  .post-item.is-entering {
+    animation: card-in 0.45s var(--ease-out-soft) both;
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .post-item.is-in {
+    .post-item.is-entering {
       animation: none;
     }
   }
 
   .no-results {
     margin-top: 2rem;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
     text-align: center;
   }
 
@@ -237,13 +244,13 @@ const countTotal = t.countTotal.replace('{total}', String(posts.length));
     items.forEach((item) => {
       const show = matches(item);
       item.classList.toggle('hidden', !show);
-      item.classList.remove('is-in');
+      item.classList.remove('is-entering');
       if (show) {
         visible++;
         if (animate && !reducedMotion) {
           // Re-trigger the entrance animation after the display flip.
           void item.offsetWidth;
-          item.classList.add('is-in');
+          item.classList.add('is-entering');
         }
       }
     });
