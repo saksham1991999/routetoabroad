@@ -28,8 +28,6 @@ const { locale = DEFAULT_LOCALE } = Astro.props;
 /** Localized page copy. */
 const t = EDUCATION[locale];
 
-const heroImg = (await import('../../assets/images/hero-education.jpg')).default;
-
 const universities = localizedEntries(await getCollection('universities'), locale).sort(
   (a, b) => a.data.order - b.data.order
 );
@@ -88,28 +86,6 @@ const process = t.process.steps;
     destLabel="Beijing"
   />
 
-  <section class="section">
-    <div class="wrap edu-intro">
-      <div class="quick-answer" data-reveal>
-        <p class="qa-label">{t.qa.label}</p>
-        <p>
-          <strong>{t.qa.strong}</strong>{t.qa.rest}
-        </p>
-      </div>
-      <figure class="edu-photo" data-reveal="right">
-        <Picture
-          src={heroImg}
-          alt={t.photo.alt}
-          widths={[640, 1024, 1600]}
-          sizes="(max-width: 64rem) 100vw, 50vw"
-          formats={['avif', 'webp']}
-          loading="lazy"
-        />
-        <figcaption>{t.photo.caption}</figcaption>
-      </figure>
-    </div>
-  </section>
-
   <!-- Programmes -->
   <section class="section desk-band" id="programmes">
     <div class="wrap">
@@ -128,6 +104,33 @@ const process = t.process.steps;
             <h3>{p.name}</h3>
             <p>{p.text}</p>
           </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Universities -->
+  <section class="section" id="universities">
+    <div class="wrap">
+      <SectionHead
+        eyebrow={t.unis.eyebrow}
+        index={t.unis.index}
+        title={t.unis.title}
+        lede={t.unis.lede}
+      />
+      <div class="uni-grid">
+        {universities.map((u, i) => (
+          <a href={translatePath(`/universities/${entrySlug(u)}`, locale)} class="uni-card card" data-reveal style={`--reveal-delay: ${(i % 3) * 80}ms`}>
+            <div class="uni-media">
+              <Picture src={u.data.image} alt={u.data.imageAlt} widths={[480, 800]} sizes="(max-width: 64rem) 100vw, 33vw" formats={['avif', 'webp']} loading="lazy" />
+            </div>
+            <div class="uni-body">
+              <h3>{u.data.name}</h3>
+              <p class="uni-city num">{u.data.city} · {t.unis.est} {u.data.founded}</p>
+              <p>{u.data.nickname}</p>
+              <span class="link">{t.unis.profile}</span>
+            </div>
+          </a>
         ))}
       </div>
     </div>
@@ -196,33 +199,6 @@ const process = t.process.steps;
         <div class="calc-stats">
           <div><p class="num">{t.scholarship.stats[0].num}</p><p>{t.scholarship.stats[0].label}</p></div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Universities -->
-  <section class="section" id="universities">
-    <div class="wrap">
-      <SectionHead
-        eyebrow={t.unis.eyebrow}
-        index={t.unis.index}
-        title={t.unis.title}
-        lede={t.unis.lede}
-      />
-      <div class="uni-grid">
-        {universities.map((u, i) => (
-          <a href={translatePath(`/universities/${entrySlug(u)}`, locale)} class="uni-card card" data-reveal style={`--reveal-delay: ${(i % 3) * 80}ms`}>
-            <div class="uni-media">
-              <Picture src={u.data.image} alt={u.data.imageAlt} widths={[480, 800]} sizes="(max-width: 64rem) 100vw, 33vw" formats={['avif', 'webp']} loading="lazy" />
-            </div>
-            <div class="uni-body">
-              <h3>{u.data.name}</h3>
-              <p class="uni-city num">{u.data.city} · {t.unis.est} {u.data.founded}</p>
-              <p>{u.data.nickname}</p>
-              <span class="link">{t.unis.profile}</span>
-            </div>
-          </a>
-        ))}
       </div>
     </div>
   </section>
