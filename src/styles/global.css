@@ -51,7 +51,6 @@ body {
   overflow-x: clip;
 }
 
-body.rta-locked,
 body.rta-menu-open {
   overflow: hidden;
 }
@@ -201,7 +200,7 @@ p {
 }
 
 .section-sunken {
-  background: var(--paper-sunken);
+  background: var(--color-paper-2);
 }
 
 .stack {
@@ -1356,6 +1355,13 @@ table.compare td:first-of-type {
   }
 }
 
+/* Some page components still render their own .mobile-bar. The global bar in
+   BaseLayout is the single source; suppress the page-level duplicate so two
+   fixed bars never stack on top of each other. */
+body:has(.bottom-bar) .mobile-bar {
+  display: none;
+}
+
 /* ---------- Skip link ---------- */
 .skip-link {
   position: absolute;
@@ -1445,12 +1451,6 @@ table.compare td:first-of-type {
     transform: none;
     opacity: 0.5;
   }
-}
-
-/* The dark-mode toggle is retired (light-only design). Header.astro belongs to
-   the chrome package; this hides its leftover control until that is rewritten. */
-#theme-toggle {
-  display: none !important;
 }
 
 /* Fullscreen mobile menu: suppress the chat widget while the menu owns the screen. */

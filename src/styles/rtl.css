@@ -26,27 +26,6 @@ html[dir='rtl'] :is(h1, h2, h3, h4, .h-display, .h-section, .h-card, .wordmark) 
   letter-spacing: 0;
 }
 
-/* --- Loader: the word-mask line is tuned for Latin ascender/descender
-      ratios; Arabic descenders (ق, ي) clip at 1.1em. --- */
-html[dir='rtl'] .rta-loader-line {
-  height: 1.6em;
-  line-height: 1.4;
-  letter-spacing: 0;
-}
-
-/* --- Floating CTA tab: sit on the opposite edge so it doesn't collide
-      with the RTL flow of content. --- */
-html[dir='rtl'] .rta-tab {
-  right: auto;
-  left: 0;
-  border-radius: 0 999px 999px 0;
-  transform: translateX(-110%);
-}
-
-html[dir='rtl'] .rta-tab.is-in {
-  transform: translateX(0);
-}
-
 /* --- Chat FAB: mirror to the bottom-start (left) corner. --- */
 html[dir='rtl'] .chat-root {
   left: 1.25rem;

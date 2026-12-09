@@ -62,6 +62,18 @@ export const SITE = {
   },
 } as const;
 
+/**
+ * Registration identifiers shown in the footer legal strip (and reusable by
+ * structured data). Values come from the new site's chrome spec; the owner
+ * must confirm them before they are treated as final.
+ */
+export const REGISTRATION = {
+  /** Wyoming (USA) entity ID for the LLC. {{VERIFY}} */
+  wyomingEntityId: '2026-002131071',
+  /** China Unified Social Credit Code (Chongqing entity). {{VERIFY}} */
+  chinaUscc: '92500107MAAC0EDW94',
+} as const;
+
 // Primary header nav, in the China-only IA order. Header.astro pairs these
 // positionally with ui.nav in src/i18n/ui.ts, so both lists must change together.
 export const NAV_LINKS = [

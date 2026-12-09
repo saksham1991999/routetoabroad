@@ -1,5 +1,5 @@
 ---
-import { SITE, CURRENT_YEAR } from '../lib/site';
+import { SITE, CURRENT_YEAR, REGISTRATION } from '../lib/site';
 import { DEFAULT_LOCALE, translatePath, type Locale } from '../lib/i18n';
 import { uiFor } from '../i18n/ui';
 
@@ -14,15 +14,6 @@ const waHref = `${SITE.whatsapp}?text=${encodeURIComponent(
 
 /** China-side office for the footer (the design shows registered + China). */
 const chinaOffice = SITE.offices.find((o) => o.country === 'CN') ?? SITE.offices[0];
-
-/**
- * Registration identifiers shown in the legal strip. These belong in
- * src/lib/site.ts (read-only for this package) — see the package report.
- */
-const REGISTRATION = {
-  entityId: '2026-002131071',
-  chinaUscc: '92500107MAAC0EDW94',
-};
 ---
 
 <footer id="contact" class="site-footer">
@@ -180,7 +171,7 @@ const REGISTRATION = {
 
     <div class="footer-legal">
       <p>
-        {SITE.legalName} · Wyoming, USA · Entity ID {REGISTRATION.entityId} · China USCC {REGISTRATION.chinaUscc}
+        {SITE.legalName} · Wyoming, USA · Entity ID {REGISTRATION.wyomingEntityId} · China USCC {REGISTRATION.chinaUscc}
       </p>
       <div class="legal-links">
         <a href={translatePath('/privacy', locale)}>Privacy</a>

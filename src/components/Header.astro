@@ -357,8 +357,11 @@ const waHref = `${SITE.whatsapp}?text=${encodeURIComponent(
   .mobile-menu {
     position: fixed;
     inset-inline: 0;
-    bottom: 0;
     top: 68px;
+    /* The header's backdrop-filter makes the header the containing block for
+       fixed descendants, so bottom:0 would resolve against the 69px header
+       and collapse the drawer to zero height. Size it explicitly instead. */
+    height: calc(100dvh - 68px);
     z-index: 100;
     display: flex;
     flex-direction: column;
