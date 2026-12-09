@@ -72,14 +72,12 @@ const process = t.process.steps;
 >
   <DeskHero
     locale={locale}
-    deskId="sourcing"
     crumb={t.crumb}
     title={t.hero.title}
     lede={t.hero.lede}
-    stepTotal={4}
-    enquiryHref="#enquire"
     destLabel="China"
     showOrigin={false}
+    purpose="trade"
   />
 
   <section class="hero-band">
@@ -412,17 +410,17 @@ const process = t.process.steps;
   .disc-card {
     padding: 1.7rem 1.8rem 1.8rem;
     position: relative;
-    transition: border-color 0.2s var(--ease-out);
+    transition: border-color 0.2s var(--ease-out-soft);
   }
 
   .disc-card:hover {
-    border-color: color-mix(in srgb, var(--ink) 30%, transparent);
+    border-color: color-mix(in srgb, var(--color-ink) 30%, transparent);
   }
 
   .disc-n {
     font-size: 0.8rem;
     font-weight: 600;
-    color: var(--accent-text);
+    color: var(--color-blue);
     letter-spacing: 0.1em;
   }
 
@@ -434,7 +432,7 @@ const process = t.process.steps;
   .disc-card p {
     margin-top: 0.55rem;
     font-size: 0.94rem;
-    color: var(--ink-soft);
+    color: var(--color-ink-2);
     line-height: 1.62;
   }
 
@@ -444,7 +442,7 @@ const process = t.process.steps;
     font-weight: 600;
     letter-spacing: 0.06em;
     text-transform: uppercase;
-    color: var(--ink);
+    color: var(--color-ink);
   }
 
   .timeline {
@@ -468,12 +466,12 @@ const process = t.process.steps;
     top: 2.1rem;
     bottom: 0.3rem;
     width: 0;
-    border-left: 1px dotted color-mix(in srgb, var(--ink) 20%, transparent);
+    border-left: 1px dotted color-mix(in srgb, var(--color-ink) 20%, transparent);
   }
 
   .t-num {
     text-align: center;
-    color: var(--accent-text);
+    color: var(--color-blue);
     font-weight: 600;
     font-size: 0.9rem;
     line-height: 1.5;
@@ -485,7 +483,7 @@ const process = t.process.steps;
 
   .timeline p {
     margin-top: 0.5rem;
-    color: var(--ink-soft);
+    color: var(--color-ink-2);
     line-height: 1.65;
     max-width: 58ch;
   }
@@ -500,7 +498,7 @@ const process = t.process.steps;
     margin-top: 2.5rem;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    border-block: 1px solid var(--line);
+    border-block: 1px solid var(--color-line);
   }
 
   .pay-item {
@@ -508,20 +506,20 @@ const process = t.process.steps;
   }
 
   .pay-item + .pay-item {
-    border-left: 1px solid var(--line);
+    border-left: 1px solid var(--color-line);
     padding-left: 1.5rem;
   }
 
   .pay-item .num {
     font-size: 1.7rem;
     font-weight: 600;
-    color: var(--accent-text);
+    color: var(--color-blue);
   }
 
   .pay-item p:last-child {
     margin-top: 0.3rem;
     font-size: 0.82rem;
-    color: var(--ink-soft);
+    color: var(--color-ink-2);
     line-height: 1.5;
   }
 
@@ -541,9 +539,9 @@ const process = t.process.steps;
 
   .why-trade li {
     padding: 1rem 1.2rem;
-    background: var(--paper-raised);
-    border: 1px solid var(--line);
-    border-radius: var(--radius-m);
+    background: var(--color-card);
+    border: 1px solid var(--color-line);
+    border-radius: 14px;
     font-size: 0.95rem;
     line-height: 1.55;
   }
@@ -566,7 +564,7 @@ const process = t.process.steps;
       padding-left: 0;
     }
     .pay-item:nth-child(n + 3) {
-      border-top: 1px solid var(--line);
+      border-top: 1px solid var(--color-line);
     }
   }
 
@@ -579,7 +577,7 @@ const process = t.process.steps;
       padding-left: 0;
     }
     .pay-item:nth-child(n + 2) {
-      border-top: 1px solid var(--line);
+      border-top: 1px solid var(--color-line);
     }
   }
 
@@ -602,22 +600,22 @@ const process = t.process.steps;
     padding: 0.75rem 1rem;
     font: inherit;
     font-size: 0.95rem;
-    color: var(--ink);
-    background: var(--paper-raised);
-    border: 1px solid var(--line-strong);
-    border-radius: var(--radius-m);
+    color: var(--color-ink);
+    background: var(--color-card);
+    border: 1px solid var(--color-stone);
+    border-radius: 14px;
     transition: border-color 0.15s;
   }
 
   .catalog-search:focus {
     outline: none;
-    border-color: var(--trade);
-    box-shadow: var(--glow-accent);
+    border-color: var(--color-ink-3);
+    box-shadow: 0 0 0 4px #2142e624;
   }
 
   .catalog-count {
     font-size: 0.8rem;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
     letter-spacing: 0.06em;
     text-transform: uppercase;
   }
@@ -633,23 +631,23 @@ const process = t.process.steps;
     font: inherit;
     font-size: 0.82rem;
     font-weight: 500;
-    color: var(--ink-soft);
-    background: var(--paper);
-    border: 1px solid var(--line);
-    border-radius: var(--radius-s);
+    color: var(--color-ink-2);
+    background: var(--color-paper);
+    border: 1px solid var(--color-line);
+    border-radius: 12px;
     cursor: pointer;
     transition: border-color 0.15s, background 0.15s, color 0.15s;
   }
 
   .cat-pill:hover {
-    border-color: var(--trade);
-    color: var(--ink);
+    border-color: var(--color-ink-3);
+    color: var(--color-ink);
   }
 
   .cat-pill.is-active {
-    background: var(--ink);
-    color: var(--paper);
-    border-color: var(--ink);
+    background: var(--color-ink);
+    color: var(--color-paper);
+    border-color: var(--color-ink);
   }
 
   .catalog-grid {
@@ -663,7 +661,7 @@ const process = t.process.steps;
     display: flex;
     flex-direction: column;
     gap: 0.85rem;
-    border-top: 2px solid var(--trade);
+    border-top: 2px solid var(--color-ink-3);
   }
 
   .sku-card[hidden] {
@@ -682,12 +680,12 @@ const process = t.process.steps;
     font-size: 0.75rem;
     font-weight: 600;
     letter-spacing: 0.08em;
-    color: var(--accent-text);
+    color: var(--color-blue);
   }
 
   .sku-cat {
     font-size: 0.75rem;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   .sku-name {
@@ -702,7 +700,7 @@ const process = t.process.steps;
     gap: 0.65rem 1rem;
     margin: 0;
     padding-block: 0.75rem;
-    border-block: 1px solid var(--line);
+    border-block: 1px solid var(--color-line);
   }
 
   .sku-meta dt {
@@ -710,13 +708,13 @@ const process = t.process.steps;
     font-size: 0.68rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
   }
 
   .sku-meta dd {
     margin: 0.15rem 0 0;
     font-size: 0.88rem;
-    color: var(--ink);
+    color: var(--color-ink);
   }
 
   .sku-fob {
@@ -742,10 +740,10 @@ const process = t.process.steps;
   .comp-badge {
     font-size: 0.7rem;
     padding: 0.18rem 0.5rem;
-    border: 1px solid var(--line);
-    border-radius: var(--radius-s);
-    background: var(--paper);
-    color: var(--ink-soft);
+    border: 1px solid var(--color-line);
+    border-radius: 12px;
+    background: var(--color-paper);
+    color: var(--color-ink-2);
   }
 
   .sku-cta {
@@ -756,17 +754,17 @@ const process = t.process.steps;
   .catalog-empty {
     padding: 2rem;
     text-align: center;
-    border: 1px dashed var(--line-strong);
-    border-radius: var(--radius-m);
-    color: var(--ink-soft);
+    border: 1px dashed var(--color-stone);
+    border-radius: 14px;
+    color: var(--color-ink-2);
   }
 
   .catalog-tool-bar {
     margin-top: 2rem;
     padding: 1.25rem 1.5rem;
-    background: var(--paper-raised);
-    border: 1px solid var(--line);
-    border-radius: var(--radius-m);
+    background: var(--color-card);
+    border: 1px solid var(--color-line);
+    border-radius: 14px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -777,7 +775,7 @@ const process = t.process.steps;
   .catalog-tool-bar p {
     margin: 0;
     font-size: 0.95rem;
-    color: var(--ink-soft);
+    color: var(--color-ink-2);
   }
 
   /* Sourcing Clusters */
@@ -791,7 +789,7 @@ const process = t.process.steps;
     padding: 1.5rem;
     display: grid;
     gap: 0.55rem;
-    border-top: 2px solid var(--trade);
+    border-top: 2px solid var(--color-ink-3);
   }
 
   .cluster-head {
@@ -803,7 +801,7 @@ const process = t.process.steps;
   .cluster-num {
     font-size: 0.8rem;
     font-weight: 600;
-    color: var(--accent-text);
+    color: var(--color-blue);
   }
 
   .cluster-head h3 {
@@ -812,7 +810,7 @@ const process = t.process.steps;
 
   .cluster-cities {
     font-size: 0.82rem;
-    color: var(--ink-faint);
+    color: var(--color-ink-3);
     letter-spacing: 0.04em;
   }
 
@@ -820,7 +818,7 @@ const process = t.process.steps;
   .cluster-ports,
   .cluster-notes {
     font-size: 0.92rem;
-    color: var(--ink-soft);
+    color: var(--color-ink-2);
     line-height: 1.55;
   }
 
@@ -840,7 +838,7 @@ const process = t.process.steps;
   .matrix-table td {
     text-align: start;
     padding: 0.9rem 1rem;
-    border-bottom: 1px solid var(--line);
+    border-bottom: 1px solid var(--color-line);
     vertical-align: top;
   }
 
@@ -849,8 +847,8 @@ const process = t.process.steps;
     font-size: 0.72rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: var(--ink-faint);
-    background: var(--paper);
+    color: var(--color-ink-3);
+    background: var(--color-paper);
   }
 
   .matrix-table tbody tr:last-child td {
@@ -859,12 +857,12 @@ const process = t.process.steps;
 
   .matrix-mark {
     font-weight: 600;
-    color: var(--accent-text);
+    color: var(--color-blue);
     white-space: nowrap;
   }
 
   .matrix-notes {
-    color: var(--ink-soft);
+    color: var(--color-ink-2);
     line-height: 1.5;
   }
 

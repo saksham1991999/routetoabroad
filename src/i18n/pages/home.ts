@@ -12,6 +12,8 @@ import type { Locale } from '../../lib/i18n';
 /** One route-planner wizard, shared by the home page. */
 export interface PlannerStrings {
   label: string;
+  /** Accessible name of the progress bar. */
+  progressLabel: string;
   /** "Step {n} of {total}" */
   stepOf: string;
   back: string;
@@ -203,6 +205,7 @@ const en: HomeStrings = {
   },
   planner: {
     label: 'Route planner',
+    progressLabel: 'Progress',
     stepOf: 'Step {n} of {total}',
     back: 'Back',
     change: 'Change answers',
@@ -333,6 +336,7 @@ const zh: HomeStrings = {
   },
   planner: {
     label: '路线规划器',
+    progressLabel: '进度',
     stepOf: '第 {n} 步，共 {total} 步',
     back: '返回',
     change: '修改答案',
@@ -463,6 +467,7 @@ const fr: HomeStrings = {
   },
   planner: {
     label: 'Planificateur de route',
+    progressLabel: 'Progression',
     stepOf: 'Étape {n} sur {total}',
     back: 'Retour',
     change: 'Modifier les réponses',
@@ -585,6 +590,7 @@ const ar: HomeStrings = {
   cta: { title: 'لنبنِ المسار معًا.', lede: 'أخبرنا من أين تبدأ. يجيب المستشار خلال يوم عمل واحد.', plan: 'خطط مساري', whatsapp: 'واتساب' },
   planner: {
     label: 'مخطط المسار',
+    progressLabel: 'التقدم',
     stepOf: 'الخطوة {n} من {total}',
     back: 'رجوع',
     change: 'تغيير الإجابات',
@@ -707,6 +713,7 @@ const es: HomeStrings = {
   cta: { title: 'Construyamos la ruta juntos.', lede: 'Dinos de dónde partes. Un asesor responde en un día hábil.', plan: 'Planificar mi ruta', whatsapp: 'WhatsApp' },
   planner: {
     label: 'Planificador de ruta',
+    progressLabel: 'Progreso',
     stepOf: 'Paso {n} de {total}',
     back: 'Atrás',
     change: 'Cambiar respuestas',
@@ -829,6 +836,7 @@ const de: HomeStrings = {
   cta: { title: 'Bauen wir die Route gemeinsam.', lede: 'Sag uns, wo du startest. Ein Berater antwortet binnen eines Werktags.', plan: 'Route planen', whatsapp: 'WhatsApp' },
   planner: {
     label: 'Routenplaner',
+    progressLabel: 'Fortschritt',
     stepOf: 'Schritt {n} von {total}',
     back: 'Zurück',
     change: 'Antworten ändern',
@@ -951,6 +959,7 @@ const ja: HomeStrings = {
   cta: { title: '一緒にルートを作りましょう。', lede: 'どこから出発するか教えてください。アドバイザーが1営業日以内に返信します。', plan: 'ルートを計画', whatsapp: 'WhatsApp' },
   planner: {
     label: 'ルートプランナー',
+    progressLabel: '進捗',
     stepOf: 'ステップ {n} / {total}',
     back: '戻る',
     change: '回答を変更',
@@ -1073,6 +1082,7 @@ const pt: HomeStrings = {
   cta: { title: 'Vamos construir a rota juntos.', lede: 'Diga-nos de onde parte. Um consultor responde em um dia útil.', plan: 'Planear a minha rota', whatsapp: 'WhatsApp' },
   planner: {
     label: 'Planificador de rota',
+    progressLabel: 'Progresso',
     stepOf: 'Passo {n} de {total}',
     back: 'Voltar',
     change: 'Alterar respostas',
@@ -1195,6 +1205,7 @@ const hi: HomeStrings = {
   cta: { title: 'आइए रास्ता साथ बनाएँ।', lede: 'बताइए आप कहाँ से शुरू कर रहे हैं। सलाहकार एक कार्यदिवस में जवाब देता है।', plan: 'मेरा रूट बनाएँ', whatsapp: 'WhatsApp' },
   planner: {
     label: 'रूट प्लानर',
+    progressLabel: 'प्रगति',
     stepOf: 'चरण {n} / {total}',
     back: 'वापस',
     change: 'उत्तर बदलें',
