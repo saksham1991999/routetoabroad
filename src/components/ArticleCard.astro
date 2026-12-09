@@ -20,9 +20,9 @@ interface Props {
 const { title, href, description, image, imageAlt, meta, tag, pillar, locale = DEFAULT_LOCALE } = Astro.props;
 
 const pillarColor: Record<PillarKey, string> = {
-  education: 'var(--edu)',
-  tourism: 'var(--tourism)',
-  trade: 'var(--trade)',
+  education: 'var(--color-blue)',
+  tourism: 'var(--color-ink)',
+  trade: 'var(--color-ink-3)',
 };
 
 /** Localized "Read" arrow-link label (chrome string). */
@@ -41,7 +41,7 @@ const moreLabel = uiFor(locale).articleCard?.more ?? 'Read';
     <div class="card-body">
       <p class="card-meta">
         {pillar && <span class="card-tag" style={`color: ${pillarColor[pillar]}`}>{tag || uiFor(locale).categories[pillar]}</span>}
-        {!pillar && tag && <span class="card-tag" style="color: var(--gold)">{tag}</span>}
+        {!pillar && tag && <span class="card-tag" style="color: var(--color-blue)">{tag}</span>}
         {meta && <span class="card-meta-text num">{meta}</span>}
       </p>
       <h3>{title}</h3>
