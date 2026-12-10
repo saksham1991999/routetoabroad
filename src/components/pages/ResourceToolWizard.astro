@@ -135,6 +135,7 @@ const { back, next, submit, step } = Astro.props;
   .resource-tool-chip[aria-pressed="true"] { box-shadow: inset 0 0 0 1px var(--color-blue); background: var(--color-sky); }
   @media (max-width: 767px) {
     .tool-page .calc-form:has([data-resource-nav][data-ready]) .calc-row { display: contents; }
-    .tool-page .calc-actions:has(> [data-resource-submit][hidden]) { display: none; }
+    /* Don't hide the row if the tool still exposes Reset or another action. */
+    .tool-page .calc-actions:has(> [data-resource-submit][hidden]):not(:has(> button:not([hidden]))) { display: none; }
   }
 </style>
