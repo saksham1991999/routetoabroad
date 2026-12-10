@@ -1,264 +1,251 @@
 ---
-/**
- * Contact page — shared by all nine locales. Copy comes from CONTACT in
- * src/i18n/pages/contact.ts; facts from src/lib/site.ts. Layout follows the
- * new site: hero, reach-us cards beside the enquiry form, then offices and
- * response window. The form engine lives in ContactForm.astro.
- */
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { SITE } from '../../lib/site';
+import { SITE, whatsappHref, whatsappMessageFor } from '../../lib/site';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { uiFor } from '../../i18n/ui';
 import { CONTACT } from '../../i18n/pages/contact';
+import { FOOTER } from '../../i18n/pages/footer';
+import { contactDraft } from '../../lib/contact-draft';
 
-const ContactForm = (await import('../forms/ContactForm.astro')).default;
-
-interface Props {
-  locale?: Locale;
-}
+interface Props { locale?: Locale }
 const { locale = DEFAULT_LOCALE } = Astro.props;
 const ui = uiFor(locale);
 const t = CONTACT[locale];
+const footer = FOOTER[locale];
+const china = SITE.offices[0];
+const links = [whatsappHref('china', whatsappMessageFor(locale)), whatsappHref('india', whatsappMessageFor(locale)), SITE.phoneIndiaHref, `mailto:${SITE.email}`];
+const values = [SITE.whatsappChinaDisplay, SITE.phoneIndia, SITE.phoneIndia, SITE.email];
+const initialDraft = contactDraft(t.desks[0][0], t.waIntros[0], '', '', '');
+const icons = {
+  chat: 'M21 11.5a8.5 8.5 0 0 1-8.5 8.5H5l1.5-4.5A8.5 8.5 0 1 1 21 11.5z M9 11.5h.01 M13 11.5h.01 M17 11.5h.01',
+  phone: 'M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72l.55 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45l2.81.55A2 2 0 0 1 22 16.92Z',
+  mail: 'M3 5h18v14H3z M3 6l9 7 9-7',
+  cap: 'M2.5 9.5 12 5l9.5 4.5L12 14 2.5 9.5Z M6.5 11.5v4.2c0 1.6 2.5 3.3 5.5 3.3s5.5-1.7 5.5-3.3v-4.2 M21.5 9.5V15',
+  plane: 'm2 16 20-7-4-2-6 2-5-4-2 1 3 5-6 3v2z M3 20h18',
+  ship: 'M3 14l9-4 9 4-3 5H6l-3-5z M6 12V6h12v6 M9 6V3h6v3 M1 21h22',
+  users: 'M7 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M1 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2 M17 12a3 3 0 1 0 0-6 M23 20v-2a4 4 0 0 0-4-4h-2',
+};
+const reachIcons = [icons.chat, icons.chat, icons.phone, icons.mail];
+const deskIcons = [icons.cap, icons.plane, icons.ship, icons.users];
 ---
 
-<BaseLayout
-  title={t.meta.title}
-  description={t.meta.description.replace('{phone}', SITE.phoneIndia)}
-  path="/contact"
-  locale={locale}
-  crumbs={[{ name: t.crumb, url: translatePath('/contact', locale) }]}
->
-  <section class="section hero">
-    <div class="wrap">
+<BaseLayout title={t.title} description={t.description} path="/contact" locale={locale}
+  crumbs={[{ name: t.crumb, url: translatePath('/contact', locale) }]}>
+  <section class="section contact-hero">
+    <div class="wrap contact-wrap">
       <nav class="breadcrumb" aria-label={ui.breadcrumbsAria}>
         <a href={translatePath('/', locale)}>{ui.breadcrumbsHome}</a>
         <span aria-hidden="true">/</span>
         <span aria-current="page">{t.crumb}</span>
       </nav>
-      <h1 class="h-display">{t.hero.title}</h1>
-      <p class="lead hero-lede">{t.hero.lede}</p>
+      <h1 class="h-display">{t.hero}</h1>
+      <p class="hero-lede">{t.heroLede}</p>
+      <p class="hero-summary">{t.heroSummary}</p>
     </div>
   </section>
 
-  <section class="section reach">
-    <div class="wrap reach-grid">
-      <div class="reach-copy">
-        <h2 class="h-section">{t.direct.title}</h2>
-        <ul class="reach-list">
-          <li>
-            <a class="card reach-card" href={SITE.whatsapp} target="_blank" rel="noopener">
-              <span class="reach-icon" aria-hidden="true">✆</span>
-              <span class="reach-text">
-                <span class="reach-label">{t.direct.whatsapp}</span>
-                <span class="reach-value"><bdi>{SITE.phoneIndia}</bdi></span>
-              </span>
+  <section class="section contact-reach" aria-labelledby="reach-h">
+    <div class="wrap contact-wrap reach-grid">
+      <div>
+        <h2 id="reach-h" class="h-section">{t.directTitle}</h2>
+        <div class="reach-list">
+          {t.directCards.map(([label, , copy], i) => (
+            <a class="card reach-card" href={links[i]} target={i < 2 ? '_blank' : undefined} rel={i < 2 ? 'noopener' : undefined}>
+              <span class="contact-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={reachIcons[i]}/></svg></span>
+              <span class="reach-text"><strong>{label}</strong><bdi>{values[i]}</bdi><small>{copy}</small></span>
               <span class="reach-arrow" aria-hidden="true">→</span>
             </a>
-          </li>
-          <li>
-            <a class="card reach-card" href={SITE.phoneIndiaHref}>
-              <span class="reach-icon" aria-hidden="true">☏</span>
-              <span class="reach-text">
-                <span class="reach-label">{ui.cta.call}</span>
-                <span class="reach-value"><bdi>{SITE.phoneIndia}</bdi></span>
-              </span>
-              <span class="reach-arrow" aria-hidden="true">→</span>
-            </a>
-          </li>
-          <li>
-            <a class="card reach-card" href={`mailto:${SITE.email}`}>
-              <span class="reach-icon" aria-hidden="true">✉</span>
-              <span class="reach-text">
-                <span class="reach-label">{SITE.email}</span>
-                <span class="reach-value">{ui.cta.replyValue}</span>
-              </span>
-              <span class="reach-arrow" aria-hidden="true">→</span>
-            </a>
-          </li>
-        </ul>
+          ))}
+        </div>
+        <div class="contact-social">
+          <a class="card" href={SITE.socials.facebook} aria-label={footer.socialLabels[0]} target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a class="card" href={SITE.socials.instagram} aria-label={footer.socialLabels[1]} target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01" stroke-linecap="round"/></svg>
+          </a>
+        </div>
       </div>
-
-      <div class="card form-card" data-reveal>
-        <ContactForm locale={locale} />
-      </div>
-    </div>
-  </section>
-
-  <section class="section offices">
-    <div class="wrap offices-grid">
-      <aside class="card office-card">
-        <h2>{t.registeredOffice}</h2>
-        <div class="office-body">
+      <form class="card contact-draft" novalidate data-contact-draft data-email={SITE.email} data-wa={SITE.whatsappChina}>
+        <h2>{t.formTitle}</h2>
+        <p class="form-lede">{t.formLede}</p>
+        <fieldset class="desk-fieldset">
+          <legend>{t.deskLabel}</legend>
+          <div class="desk-list">
+            {t.desks.map(([label, copy], i) => (
+              <label class="desk-choice">
+                <input type="radio" name="desk" value={label} data-intro={t.waIntros[i]} checked={i === 0}/>
+                <span class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={deskIcons[i]}/></svg></span>
+                <span class="desk-text"><strong>{label}</strong><small>{copy}</small></span>
+                <span class="desk-check" aria-hidden="true">✓</span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+        <div class="contact-fields">
           <div>
-            <p class="office-label">{t.delhiDesk}</p>
-            <address>
-              {SITE.offices[0].street}<br />
-              {SITE.offices[0].city}, {t.chinaLabel}
-            </address>
+            <label for="contact-name">{t.fieldLabels[0]}</label>
+            <input id="contact-name" name="name" autocomplete="name" required aria-describedby="contact-name-error"/>
+            <p id="contact-name-error" class="contact-error" hidden>Please add your name.</p>
           </div>
           <div>
-            <p class="office-label">{t.registeredOffice}</p>
-            <address>
-              {SITE.registeredOffice.street}<br />
-              {SITE.registeredOffice.city}, {SITE.registeredOffice.region} {SITE.registeredOffice.postal}, {SITE.registeredOffice.country}
-            </address>
+            <label for="contact-reach">{t.fieldLabels[1]}</label>
+            <input id="contact-reach" name="reach" autocomplete="email" inputmode="email" required aria-describedby="contact-reach-error"/>
+            <p id="contact-reach-error" class="contact-error" hidden>Please add a valid email or phone number.</p>
+          </div>
+          <div>
+            <label for="contact-note">{t.fieldLabels[2]}</label>
+            <textarea id="contact-note" name="note" placeholder={t.notePlaceholder} rows="4"></textarea>
           </div>
         </div>
-      </aside>
+        <div class="contact-actions">
+          <button type="submit" class="btn btn-primary"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={icons.mail}/></svg>{t.emailButton}</button>
+          <a href={whatsappHref('china', initialDraft.body)} class="btn btn-quiet" target="_blank" rel="noopener" data-contact-whatsapp><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={icons.chat}/></svg>{t.waButton}</a>
+        </div>
+        <p class="draft-note">{t.draftNote}</p>
+      </form>
+    </div>
+  </section>
 
-      <div class="card response-card">
-        <h2>{ui.cta.reply}</h2>
-        <p>{ui.cta.replyValue}</p>
-        <p class="response-hours"><bdi>{ui.footer.hoursValue}</bdi></p>
+  <section class="section" aria-labelledby="contact-offices">
+    <div class="wrap contact-wrap offices-grid">
+      <div class="card office-card">
+        <h2 id="contact-offices">{t.officeLabels[0]}</h2>
+        <div class="office-info">
+          <div><strong>{t.officeLabels[1]}</strong><p>{SITE.legalName}</p>
+            <address>{SITE.registeredOffice.street}, {SITE.registeredOffice.city}, {SITE.registeredOffice.region} {SITE.registeredOffice.postal}, {t.usCountry}</address>
+          </div>
+          <div><strong>{t.officeLabels[2]}</strong><p lang="zh">{china.localName}</p>
+            <address>{t.chinaAddress && <>{t.chinaAddress}<br/></>}<span lang="zh">{china.addressZh}</span></address>
+          </div>
+        </div>
+      </div>
+      <div class="card office-card response-card">
+        <h2>{t.officeLabels[3]}</h2>
+        <p>{t.responseText}</p>
       </div>
     </div>
   </section>
 </BaseLayout>
 
+<script>
+  import { contactDraft, isContactReachValid } from '../../lib/contact-draft';
+  const form = document.querySelector<HTMLFormElement>('form[data-contact-draft]');
+  const name = form?.querySelector<HTMLInputElement>('#contact-name');
+  const reach = form?.querySelector<HTMLInputElement>('#contact-reach');
+  const note = form?.querySelector<HTMLTextAreaElement>('#contact-note');
+  const wa = form?.querySelector<HTMLAnchorElement>('[data-contact-whatsapp]');
+  if (form && name && reach && note && wa) {
+    const draft = () => {
+      const desk = form.querySelector<HTMLInputElement>('input[name=desk]:checked');
+      return contactDraft(desk?.value ?? '', desk?.dataset.intro ?? '', name.value, reach.value, note.value);
+    };
+    const touched = new Set<HTMLInputElement>();
+    const validators = new Map([[name, () => name.value.trim().length > 1], [reach, () => isContactReachValid(reach.value)]]);
+    const showValidation = (field: HTMLInputElement) => {
+      const valid = validators.get(field)?.() ?? false;
+      const error = document.getElementById(`${field.id}-error`);
+      if (touched.has(field)) {
+        if (valid) field.removeAttribute('aria-invalid');
+        else field.setAttribute('aria-invalid', 'true');
+        if (error) error.hidden = valid;
+      }
+      return valid;
+    };
+    const sync = () => {
+      wa.href = `${form.dataset.wa}?text=${encodeURIComponent(draft().body)}`;
+      for (const field of touched) showValidation(field);
+    };
+    for (const field of [name, reach]) {
+      field.addEventListener('blur', () => {
+        touched.add(field);
+        showValidation(field);
+      });
+    }
+    form.addEventListener('input', sync);
+    form.addEventListener('change', sync);
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      touched.add(name);
+      touched.add(reach);
+      const nameValid = showValidation(name);
+      const reachValid = showValidation(reach);
+      if (!nameValid || !reachValid) {
+        (nameValid ? reach : name).focus();
+        return;
+      }
+      const { body, subject } = draft();
+      window.location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+    sync();
+  }
+</script>
+
 <style>
-  .hero {
-    border-bottom: 1px solid var(--color-line);
+  .contact-hero,.contact-reach { border-bottom:1px solid var(--color-line); }
+  .contact-wrap { max-width:1200px; }
+  .contact-hero h1 { max-width:14ch; margin-top:1.25rem; }
+  .hero-lede { margin-top:1.25rem; font-size:clamp(1.0625rem,1.4vw,1.25rem); color:var(--color-ink-2); max-width:46ch; line-height:1.5; }
+  .hero-summary { margin-top:1rem; max-width:56ch; border-radius:1rem; background:color-mix(in srgb,var(--color-sky) 55%,transparent); padding:.75rem 1rem; color:var(--color-ink-2); line-height:1.625; font-size:clamp(.9375rem,1.4vw,1rem); }
+  .reach-grid,.offices-grid { display:grid; gap:2rem; align-items:start; }
+  .reach-list { display:grid; gap:.75rem; margin-top:2rem; }
+  .reach-card { display:flex; align-items:center; gap:.75rem; min-height:3.5rem; padding:.875rem 1rem; color:inherit; text-decoration:none; }
+  .reach-card:hover { background:var(--color-paper-2); }
+  .reach-text,.desk-text { display:grid; flex:1; min-width:0; line-height:1.25; }
+  .reach-text strong { font-weight:400; letter-spacing:-.015em; }
+  .reach-text bdi { margin-top:.25rem; font-size:.9375rem; color:var(--color-ink-2); overflow-wrap:anywhere; }
+  .reach-text small,.desk-text small { margin-top:.125rem; font-size:.875rem; color:var(--color-ink-3); }
+  .contact-icon { flex:none; display:grid; place-items:center; width:2.75rem; height:2.75rem; color:var(--color-blue); background:var(--color-paper); border-radius:50%; }
+  .reach-text small { display:none; margin-top:.25rem; }
+  .reach-card .contact-icon { width:2.5rem; height:2.5rem; background:var(--color-sky); }
+  .reach-arrow { color:var(--color-blue); }
+  :global([dir="rtl"]) .reach-arrow { transform:scaleX(-1); }
+  .contact-social { display:flex; gap:.5rem; margin-top:1rem; }
+  .contact-social a { display:grid; place-items:center; width:3rem; height:3rem; color:var(--color-blue); }
+  .contact-social a:hover { background:var(--color-paper-2); }
+  .contact-draft { padding:1.25rem; min-width:0; }
+  .contact-draft h2 { font-size:1.625rem; letter-spacing:-.02em; line-height:1.15; }
+  .form-lede { margin-top:.75rem; line-height:1.625; color:var(--color-ink-2); }
+  .desk-fieldset { margin:1.5rem 0 0; padding:0; border:0; min-width:0; }
+  .desk-fieldset legend,.contact-fields label { font-size:.9375rem; font-weight:600; }
+  .desk-list { display:grid; gap:.625rem; margin-top:.75rem; }
+  .desk-choice { position:relative; display:flex; gap:.75rem; align-items:center; padding:.75rem 1rem; min-height:76px; border-radius:14px; cursor:pointer; box-shadow:inset 0 0 0 1px var(--color-line); }
+  .desk-choice input { position:absolute; width:1px; height:1px; padding:0; margin:0; opacity:0; }
+  .desk-choice:has(input:checked) { background:var(--color-sky); box-shadow:inset 0 0 0 2px var(--color-blue); }
+  .desk-choice:has(input:focus-visible) { outline:2px solid var(--color-blue); outline-offset:3px; }
+  .desk-choice:has(input:checked) .contact-icon { background:var(--color-card); }
+  .desk-check { display:none; position:absolute; inset-block-start:-.5rem; inset-inline-end:-.5rem; width:1.5rem; height:1.5rem; place-items:center; border-radius:50%; background:var(--color-blue); color:white; box-shadow:0 0 0 3px var(--color-card); }
+  .desk-choice:has(input:checked) .desk-check { display:grid; }
+  .contact-fields { margin-top:1.25rem; display:grid; gap:.75rem; }
+  .contact-fields > div { display:grid; gap:.5rem; }
+  .contact-fields input,.contact-fields textarea { border:0; min-width:0; color:var(--color-ink); background:var(--color-paper); border-radius:12px; box-shadow:inset 0 0 0 1px var(--color-stone); padding:0 1rem; font:inherit; font-size:1rem; }
+  .contact-fields input { height:52px; }
+  .contact-fields textarea { padding-block:.75rem; resize:vertical; }
+  .contact-fields :is(input,textarea):focus { outline:0; box-shadow:inset 0 0 0 2px var(--color-blue); }
+  .contact-fields [aria-invalid="true"] { box-shadow:inset 0 0 0 2px #b42318; }
+  .contact-error { color:#b42318; font-size:.875rem; }
+  .contact-actions { display:grid; gap:.625rem; margin-top:1.25rem; }
+  .contact-actions .btn { display:flex; justify-content:center; gap:.5rem; }
+  .contact-actions .btn-quiet { background:var(--color-paper); }
+  .contact-actions .btn-quiet svg { color:var(--color-blue); }
+  .draft-note { margin-top:1rem; color:var(--color-ink-3); font-size:.875rem; line-height:1.625; }
+  .offices-grid { gap:1.25rem; align-items:stretch; }
+  .office-card { padding:1.5rem; }
+  .office-card h2 { font-size:1.35rem; letter-spacing:-.015em; }
+  .office-info { display:grid; gap:1rem; margin-top:1rem; font-size:1rem; }
+  .office-info address,.office-info p,.response-card p { font-style:normal; color:var(--color-ink-2); }
+  .response-card p { margin-top:.5rem; }
+  @media (min-width:640px) {
+    .reach-card { min-height:82px; padding:1rem 1.5rem; gap:1rem; }
+    .reach-card .contact-icon { width:3rem; height:3rem; }
+    .reach-text strong { font-size:1.125rem; }
+    .reach-text small { display:block; }
+    .contact-draft { padding:1.75rem; }
   }
-
-  .hero-lede {
-    margin-top: 1.25rem;
-    max-width: 46ch;
-  }
-
-  .reach {
-    border-bottom: 1px solid var(--color-line);
-  }
-
-  .reach-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 2rem;
-  }
-
-  .reach-list {
-    margin: 2rem 0 0;
-    padding: 0;
-    list-style: none;
-    display: grid;
-    gap: 0.75rem;
-  }
-
-  .reach-card {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    min-height: 82px;
-    padding: 1rem 1.5rem;
-    text-decoration: none;
-    color: inherit;
-    transition: background-color 0.2s;
-  }
-
-  .reach-card:hover {
-    background: var(--color-paper-2);
-  }
-
-  .reach-icon {
-    display: grid;
-    place-items: center;
-    flex: none;
-    width: 3rem;
-    height: 3rem;
-    border-radius: 999px;
-    background: var(--color-sky);
-    color: var(--color-blue);
-    font-size: 1.25rem;
-  }
-
-  .reach-text {
-    display: grid;
-    gap: 0.125rem;
-    min-width: 0;
-  }
-
-  .reach-label {
-    font-weight: 600;
-    font-size: 1rem;
-    line-height: 1.25;
-  }
-
-  .reach-value {
-    font-size: 0.875rem;
-    color: var(--color-ink-3);
-  }
-
-  .reach-arrow {
-    margin-inline-start: auto;
-    color: var(--color-blue);
-  }
-
-  .form-card {
-    padding: 1.25rem;
-  }
-
-  .offices-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1.25rem;
-  }
-
-  .office-card,
-  .response-card {
-    padding: 1.5rem;
-  }
-
-  .office-card h2,
-  .response-card h2 {
-    font-size: 1.35rem;
-    letter-spacing: -0.015em;
-  }
-
-  .office-body {
-    margin-top: 1.25rem;
-    display: grid;
-    gap: 1.25rem;
-    font-size: 0.9375rem;
-    line-height: 1.625;
-  }
-
-  .office-label {
-    font-weight: 600;
-    color: var(--color-ink-3);
-    font-size: 0.8125rem;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-  }
-
-  .office-body address {
-    margin-top: 0.25rem;
-    font-style: normal;
-    color: var(--color-ink-2);
-  }
-
-  .response-card p {
-    margin-top: 0.5rem;
-    font-size: 1rem;
-    color: var(--color-ink-2);
-  }
-
-  .response-hours {
-    font-size: 0.875rem !important;
-    color: var(--color-ink-3) !important;
-  }
-
-  @media (min-width: 1024px) {
-    .reach-grid {
-      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-      gap: 2.5rem;
-    }
-
-    .form-card {
-      padding: 1.75rem;
-    }
-
-    .offices-grid {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-      gap: 1.5rem;
-    }
+  @media (min-width:1024px) {
+    .reach-grid { grid-template-columns:repeat(12,minmax(0,1fr)); gap:2.5rem; }
+    .reach-grid > :first-child { grid-column:span 5; }
+    .contact-draft { grid-column:span 7; }
+    .offices-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem; }
   }
 </style>

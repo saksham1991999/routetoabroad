@@ -1,3 +1,5 @@
+import type { Locale } from './i18n';
+
 /**
  * Single source of truth for site identity, NAP (name/address/phone)
  * and navigation. Every page, JSON-LD block and the footer read from here
@@ -23,6 +25,10 @@ export type Office = {
   addressZh?: string;
 };
 
+const PHONE_INDIA_DIGITS = '919633061109';
+const WHATSAPP_CHINA_DIGITS = '8618802329491';
+const WHATSAPP_INDIA = `https://wa.me/${PHONE_INDIA_DIGITS}`;
+
 export const SITE = {
   name: 'Route to Abroad',
   legalName: 'Route to Abroad LLC',
@@ -32,9 +38,12 @@ export const SITE = {
   url: 'https://routetoabroad.com',
   email: 'info@routetoabroad.com',
   phoneIndia: '+91 96330 61109',
-  phoneIndiaHref: 'tel:+919633061109',
+  phoneIndiaHref: `tel:+${PHONE_INDIA_DIGITS}`,
   phoneChina: '+86 400 123 4567', // {{VERIFY}} confirm the China toll-free number before launch
-  whatsapp: 'https://wa.me/919633061109',
+  whatsapp: WHATSAPP_INDIA,
+  whatsappIndia: WHATSAPP_INDIA,
+  whatsappChina: `https://wa.me/${WHATSAPP_CHINA_DIGITS}`,
+  whatsappChinaDisplay: '+86 188 0232 9491',
   hours: 'Mon–Sat, 9:00–18:00 IST',
   founded: 2012, // {{VERIFY}} site copy says 2018, schema said 2012 — confirm
   registeredOffice: {
@@ -66,13 +75,36 @@ export const SITE = {
     },
   ] as Office[],
   socials: {
-    facebook: 'https://www.facebook.com/people/Route-To-Abroad/61596993773595/',
-    instagram: 'https://www.instagram.com/routetoabroadofficial',
+    facebook: 'https://www.facebook.com/share/19PjW7qfc3/',
+    instagram: 'https://www.instagram.com/routetoabroadofficial/',
     linkedin: 'https://www.linkedin.com/company/routetoabroad',
     twitter: 'https://twitter.com/routetoabroad',
     youtube: 'https://www.youtube.com/@routetoabroad',
   },
 } as const;
+
+const GENERAL_WHATSAPP_MESSAGES = {
+  "en": "Hello RouteToAbroad, I have a question about China.",
+  "zh": "Route to Abroad 您好！我有一个和中国相关的问题想咨询。",
+  "fr": "Bonjour Route to Abroad, j’ai une question au sujet de la Chine.",
+  "ar": "مرحبًا بفريق RouteToAbroad، لدي استفسار عن الصين.",
+  "es": "Hola, Route to Abroad. Tengo una consulta sobre China.",
+  "de": "Guten Tag, Route to Abroad. Ich habe eine Frage zu China.",
+  "ja": "こんにちは、RouteToAbroadです。中国について質問があります。",
+  "pt": "Olá, RouteToAbroad, tenho uma pergunta sobre a China.",
+  "hi": "नमस्ते RouteToAbroad, चीन को लेकर एक सवाल है।"
+} satisfies Record<Locale, string>;
+
+export const GENERAL_WHATSAPP_MESSAGE = GENERAL_WHATSAPP_MESSAGES.en;
+
+export function whatsappMessageFor(locale: Locale): string {
+  return GENERAL_WHATSAPP_MESSAGES[locale];
+}
+
+export function whatsappHref(region: 'china' | 'india', message = GENERAL_WHATSAPP_MESSAGE): string {
+  const base = region === 'china' ? SITE.whatsappChina : SITE.whatsappIndia;
+  return `${base}?text=${encodeURIComponent(message)}`;
+}
 
 /**
  * Registration identifiers shown in the footer legal strip (and reusable by

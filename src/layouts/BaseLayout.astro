@@ -10,9 +10,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Seo from '../components/Seo.astro';
 import SiteSchemas from '../components/SiteSchemas.astro';
-import Analytics from '../components/Analytics.astro';
-import ChatWidget from '../components/ChatWidget.astro';
-import { SITE } from '../lib/site';
+import { SITE, whatsappHref, whatsappMessageFor } from '../lib/site';
 import { localeFromPath, LOCALE_META, stripLocalePrefix, type Locale } from '../lib/i18n';
 import { uiFor } from '../i18n/ui';
 
@@ -36,6 +34,7 @@ interface Props {
   /** Hide the language switcher (e.g. the 404 page, whose locale variants
    * intentionally do not exist to link to). */
   hideSwitcher?: boolean;
+  mobileWhatsAppHref?: string;
 }
 
 const {
@@ -52,6 +51,7 @@ const {
   progress = false,
   locale,
   hideSwitcher = false,
+  mobileWhatsAppHref,
 } = Astro.props;
 
 /** Resolve the page locale — explicit prop wins, fall back to URL detection. */
@@ -82,6 +82,7 @@ const isContactPage =
   dir={isRtl ? 'rtl' : 'ltr'}
   class="no-js"
   style={localeFont ? `--font-locale: '${localeFont}'` : undefined}
+  data-enquiry-preview={process.env.CONTEXT && process.env.CONTEXT !== 'production' ? 'true' : undefined}
   data-form-success={ui.form.success}
   data-form-fail={ui.form.fail}
   data-form-network={ui.form.network}
@@ -119,7 +120,6 @@ const isContactPage =
     </Seo>
 
     <SiteSchemas />
-    <Analytics />
 
     {/* RTL overrides ship only to Arabic pages — see the import note above. */}
     {isRtl && <style is:inline set:html={rtlCss} />}
@@ -144,7 +144,7 @@ const isContactPage =
           <div class="bottom-bar-grid">
             <a
               class="btn btn-primary"
-              href={`${SITE.whatsapp}?text=${encodeURIComponent('Hello RouteToAbroad, I have a question about China.')}`}
+              href={mobileWhatsAppHref ?? whatsappHref('china', whatsappMessageFor(pageLocale))}
               target="_blank"
               rel="noopener"
             >
@@ -160,7 +160,6 @@ const isContactPage =
       )}
     </main>
     <Footer locale={pageLocale} />
-    <ChatWidget locale={pageLocale} />
 
 
     <script>
@@ -240,6 +239,10 @@ const isContactPage =
         form.addEventListener('submit', async (e) => {
           e.preventDefault();
           if (!validate(form)) return;
+          if (document.documentElement.dataset.enquiryPreview === 'true') {
+            if (status) status.textContent = 'Preview: nothing was sent.';
+            return;
+          }
 
           const btn = form.querySelector<HTMLButtonElement>('button[type="submit"]');
           if (btn) {
@@ -264,25 +267,6 @@ const isContactPage =
             });
 
             if (status && res.ok) {
-              const formType = fd.get('serviceContext')?.toString() || form.dataset.formType || 'enquiry';
-              const win = window as Window & {
-                gtag?: (...args: unknown[]) => void;
-                posthog?: { capture?: (event: string, props?: Record<string, unknown>) => void };
-              };
-              try {
-                win.gtag?.('event', 'form_submit', {
-                  form_type: formType,
-                  locale: pageLang || 'en',
-                });
-                win.posthog?.capture?.('form_submitted', {
-                  form_type: formType,
-                  locale: pageLang || 'en',
-                  path: window.location.pathname,
-                });
-              } catch {
-                // Analytics is best effort and must not change form success.
-              }
-
               form.reset();
               status.className = 'form-status ok';
               status.textContent =

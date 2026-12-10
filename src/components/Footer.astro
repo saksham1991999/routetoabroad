@@ -1,17 +1,25 @@
 ---
-import { SITE, CURRENT_YEAR, REGISTRATION } from '../lib/site';
+import { SITE, CURRENT_YEAR, REGISTRATION, whatsappHref, whatsappMessageFor } from '../lib/site';
 import { DEFAULT_LOCALE, translatePath, type Locale } from '../lib/i18n';
 import { uiFor } from '../i18n/ui';
+import { CONTACT } from '../i18n/pages/contact';
+import { FOOTER } from '../i18n/pages/footer';
 
 const locale: Locale = (Astro.props.locale as Locale) ?? DEFAULT_LOCALE;
 const ui = uiFor(locale);
 const chrome = ui.chrome!;
-const explore = ui.footer.groups[0];
-
-const waHref = `${SITE.whatsapp}?text=${encodeURIComponent(
-  'Hello RouteToAbroad, I have a question about China.',
-)}`;
-
+const t = FOOTER[locale];
+const contact = CONTACT[locale];
+const explore = ['/study-in-china', '/china-travel', '/china-sourcing', '/universities',
+  '/cities', '/guides', '/compare', '/glossary', '/tools', '/about', '/contact', '/for-agents', '/faq'];
+const whatsapp = [
+  { href: whatsappHref('china', whatsappMessageFor(locale)), label: t.regions[0], number: SITE.whatsappChinaDisplay },
+  { href: whatsappHref('india', whatsappMessageFor(locale)), label: t.regions[1], number: SITE.phoneIndia },
+];
+const social = [
+  { href: SITE.socials.facebook, label: t.socialLabels[0], icon: 'facebook' },
+  { href: SITE.socials.instagram, label: t.socialLabels[1], icon: 'instagram' },
+];
 /** China-side office for the footer (the design shows registered + China). */
 const chinaOffice = SITE.offices.find((o) => o.country === 'CN') ?? SITE.offices[0];
 ---
@@ -29,28 +37,28 @@ const chinaOffice = SITE.offices.find((o) => o.country === 'CN') ?? SITE.offices
           loading="lazy"
           decoding="async"
         />
-        <p class="footer-tagline">{chrome.footerTagline}</p>
-        <p class="footer-pillars">{chrome.footerPillars}</p>
+        <p class="footer-tagline">{t.tagline}</p>
+        <p class="footer-pillars">{t.pillars}</p>
       </div>
 
       <!-- Contact: accordion on mobile, column on desktop -->
       <details class="footer-acc" open>
         <summary>
-          {chrome.footerContact}
+          {t.headings[0]}
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true" focusable="false" class="acc-icon"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg>
         </summary>
         <div class="footer-acc-body">
           <ul class="contact-list">
-            <li>
-              <a href={waHref} target="_blank" rel="noopener">
+            {whatsapp.map(({ href, label, number }) => (
+            <li><a href={href} target="_blank" rel="noopener">
                 <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="12" fill="#25d366"></circle><path fill="#fff" d="M12.04 4.5a7.46 7.46 0 0 0-6.4 11.3L4.5 19.5l3.82-1.1a7.46 7.46 0 1 0 3.72-13.9Zm4.33 10.55c-.18.51-1.05 1-1.45 1.03-.39.04-.75.18-2.52-.66-2.14-1.02-3.48-3.27-3.58-3.42-.1-.15-.85-1.18-.85-2.25 0-1.07.55-1.6.75-1.82.2-.22.44-.28.59-.28h.42c.14 0 .32-.05.5.38.18.44.63 1.53.68 1.64.05.11.09.24.01.39-.07.15-.11.24-.22.37-.11.13-.23.29-.33.39-.11.11-.22.23-.1.45.12.22.55.9 1.17 1.46.8.71 1.48.93 1.69 1.04.22.11.34.09.47-.05.13-.15.54-.63.69-.85.15-.22.29-.18.49-.11.2.07 1.29.61 1.51.72.22.11.37.16.42.25.05.09.05.53-.13 1.04Z"></path></svg>
-                <bdi dir="ltr">{SITE.phoneIndia}</bdi>
-              </a>
-            </li>
+                <span>{label} <bdi dir="ltr">{number}</bdi></span>
+              </a></li>
+            ))}
             <li>
               <a href={SITE.phoneIndiaHref}>
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="icon-blue"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"></path></svg>
-                {chrome.barCall}
+                {t.call}
               </a>
             </li>
             <li class="email-row">
@@ -60,35 +68,45 @@ const chinaOffice = SITE.offices.find((o) => o.country === 'CN') ?? SITE.offices
               </a>
               <button type="button" class="copy-btn" data-copy={SITE.email} data-copied={chrome.footerCopied}>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="copy-icon"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V6a2 2 0 0 1 2-2h9"></path></svg>
-                <span class="copy-label">{chrome.footerCopy}</span>
+                <span class="copy-label">{t.copy}</span>
               </button>
             </li>
           </ul>
-          <p class="reply-note">{ui.cta.replyValue}.</p>
+          <ul class="footer-social" role="list">
+          {social.map(({ href, label, icon }) => <li>
+            <a href={href} aria-label={label} target="_blank" rel="noopener">
+              {icon === 'facebook' ? (
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              ) : (
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01" stroke-linecap="round"/></svg>
+              )}
+            </a>
+          </li>)}
+        </ul>
+        <p class="reply-note">{contact.responseText}</p>
         </div>
       </details>
 
       <!-- Offices -->
       <details class="footer-acc">
         <summary>
-          {chrome.footerOffices}
+          {t.headings[1]}
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true" focusable="false" class="acc-icon"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg>
         </summary>
         <div class="footer-acc-body">
           <div class="office-list">
             <div>
-              <p class="office-label">{chrome.footerRegistered}</p>
+              <p class="office-label">{contact.officeLabels[1]}</p>
               <p class="office-name">{SITE.legalName}</p>
               <p class="office-addr">
-                {SITE.registeredOffice.street}, {SITE.registeredOffice.city}, {SITE.registeredOffice.region} {SITE.registeredOffice.postal}, {SITE.registeredOffice.country}
+                {SITE.registeredOffice.street}, {SITE.registeredOffice.city}, {SITE.registeredOffice.region} {SITE.registeredOffice.postal}, {contact.usCountry}
               </p>
             </div>
             <div>
-              <p class="office-label">{chrome.footerChina}</p>
+              <p class="office-label">{contact.officeLabels[2]}</p>
               <p class="office-name">{chinaOffice.localName}</p>
               <p class="office-addr">
-                {chinaOffice.street}, {chinaOffice.city}, China
-                <br />
+                {contact.chinaAddress && <>{contact.chinaAddress}<br /></>}
                 <span lang="zh" dir="ltr">{chinaOffice.addressZh}</span>
               </p>
             </div>
@@ -99,13 +117,13 @@ const chinaOffice = SITE.offices.find((o) => o.country === 'CN') ?? SITE.offices
       <!-- Explore -->
       <details class="footer-acc">
         <summary>
-          {explore.heading}
+          {t.headings[2]}
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true" focusable="false" class="acc-icon"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg>
         </summary>
         <div class="footer-acc-body">
           <ul class="explore-list">
-            {explore.links.map((l) => (
-              <li><a href={translatePath(l.href, locale)}>{l.label}</a></li>
+            {explore.map((path, i) => (
+              <li><a href={translatePath(path, locale)}>{t.nav[i]}</a></li>
             ))}
           </ul>
         </div>
@@ -113,18 +131,18 @@ const chinaOffice = SITE.offices.find((o) => o.country === 'CN') ?? SITE.offices
 
       <!-- Desktop columns (mirror the accordions above) -->
       <div class="footer-col footer-col--contact">
-        <h2>{chrome.footerContact}</h2>
+        <h2>{t.headings[0]}</h2>
         <ul class="contact-list">
-          <li>
-            <a href={waHref} target="_blank" rel="noopener">
+          {whatsapp.map(({ href, label, number }) => (
+          <li><a href={href} target="_blank" rel="noopener">
               <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="12" fill="#25d366"></circle><path fill="#fff" d="M12.04 4.5a7.46 7.46 0 0 0-6.4 11.3L4.5 19.5l3.82-1.1a7.46 7.46 0 1 0 3.72-13.9Zm4.33 10.55c-.18.51-1.05 1-1.45 1.03-.39.04-.75.18-2.52-.66-2.14-1.02-3.48-3.27-3.58-3.42-.1-.15-.85-1.18-.85-2.25 0-1.07.55-1.6.75-1.82.2-.22.44-.28.59-.28h.42c.14 0 .32-.05.5.38.18.44.63 1.53.68 1.64.05.11.09.24.01.39-.07.15-.11.24-.22.37-.11.13-.23.29-.33.39-.11.11-.22.23-.1.45.12.22.55.9 1.17 1.46.8.71 1.48.93 1.69 1.04.22.11.34.09.47-.05.13-.15.54-.63.69-.85.15-.22.29-.18.49-.11.2.07 1.29.61 1.51.72.22.11.37.16.42.25.05.09.05.53-.13 1.04Z"></path></svg>
-              <bdi dir="ltr">{SITE.phoneIndia}</bdi>
-            </a>
-          </li>
+              <span>{label} <bdi dir="ltr">{number}</bdi></span>
+            </a></li>
+          ))}
           <li>
             <a href={SITE.phoneIndiaHref}>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="icon-blue"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"></path></svg>
-              {chrome.barCall}
+              {t.call}
             </a>
           </li>
           <li class="email-row">
@@ -134,29 +152,39 @@ const chinaOffice = SITE.offices.find((o) => o.country === 'CN') ?? SITE.offices
             </a>
             <button type="button" class="copy-btn" data-copy={SITE.email} data-copied={chrome.footerCopied}>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="copy-icon"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V6a2 2 0 0 1 2-2h9"></path></svg>
-              <span class="copy-label">{chrome.footerCopy}</span>
+              <span class="copy-label">{t.copy}</span>
             </button>
           </li>
         </ul>
-        <p class="reply-note">{ui.cta.replyValue}.</p>
+        <ul class="footer-social" role="list">
+          {social.map(({ href, label, icon }) => <li>
+            <a href={href} aria-label={label} target="_blank" rel="noopener">
+              {icon === 'facebook' ? (
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              ) : (
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01" stroke-linecap="round"/></svg>
+              )}
+            </a>
+          </li>)}
+        </ul>
+        <p class="reply-note">{contact.responseText}</p>
       </div>
 
       <div class="footer-col footer-col--offices">
-        <h2>{chrome.footerOffices}</h2>
+        <h2>{t.headings[1]}</h2>
         <div class="office-list">
           <div>
-            <p class="office-label">{chrome.footerRegistered}</p>
+            <p class="office-label">{contact.officeLabels[1]}</p>
             <p class="office-name">{SITE.legalName}</p>
             <p class="office-addr">
-              {SITE.registeredOffice.street}, {SITE.registeredOffice.city}, {SITE.registeredOffice.region} {SITE.registeredOffice.postal}, {SITE.registeredOffice.country}
+              {SITE.registeredOffice.street}, {SITE.registeredOffice.city}, {SITE.registeredOffice.region} {SITE.registeredOffice.postal}, {contact.usCountry}
             </p>
           </div>
           <div>
-            <p class="office-label">{chrome.footerChina}</p>
+            <p class="office-label">{contact.officeLabels[2]}</p>
             <p class="office-name">{chinaOffice.localName}</p>
             <p class="office-addr">
-              {chinaOffice.street}, {chinaOffice.city}, China
-              <br />
+              {contact.chinaAddress && <>{contact.chinaAddress}<br /></>}
               <span lang="zh" dir="ltr">{chinaOffice.addressZh}</span>
             </p>
           </div>
@@ -164,10 +192,10 @@ const chinaOffice = SITE.offices.find((o) => o.country === 'CN') ?? SITE.offices
       </div>
 
       <div class="footer-col footer-col--explore">
-        <h2>{explore.heading}</h2>
+        <h2>{t.headings[2]}</h2>
         <ul class="explore-list">
-          {explore.links.map((l) => (
-            <li><a href={translatePath(l.href, locale)}>{l.label}</a></li>
+          {explore.map((path, i) => (
+            <li><a href={translatePath(path, locale)}>{t.nav[i]}</a></li>
           ))}
         </ul>
       </div>
@@ -178,9 +206,9 @@ const chinaOffice = SITE.offices.find((o) => o.country === 'CN') ?? SITE.offices
         {SITE.legalName} · Wyoming, USA · Entity ID {REGISTRATION.wyomingEntityId} · China USCC {REGISTRATION.chinaUscc}
       </p>
       <div class="legal-links">
-        <a href={translatePath('/privacy', locale)}>Privacy</a>
+        <a href={translatePath('/privacy', locale)}>{t.legal[0]}</a>
         <span aria-hidden="true">·</span>
-        <a href={translatePath('/terms', locale)}>Terms</a>
+        <a href={translatePath('/terms', locale)}>{t.legal[1]}</a>
         <span aria-hidden="true" class="legal-dot">·</span>
         <p>© {CURRENT_YEAR} {SITE.legalName}. {ui.footer.allRights}</p>
       </div>
@@ -278,6 +306,10 @@ const chinaOffice = SITE.offices.find((o) => o.country === 'CN') ?? SITE.offices
   }
 
   /* ---------- Shared lists ---------- */
+  .footer-social { display:flex; gap:.75rem; list-style:none; padding:0; margin:.75rem 0 0; }
+  .footer-social a { display:grid; width:44px; height:44px; place-items:center; background:var(--color-card); color:var(--color-blue); border:1px solid var(--color-line); border-radius:50%; }
+  .footer-social a:hover { background:var(--color-sky); }
+
   .contact-list,
   .explore-list {
     list-style: none;

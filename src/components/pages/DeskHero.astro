@@ -6,6 +6,8 @@
  * in the WhatsApp hand-off. Page-local helper, not a site-wide primitive.
  */
 import RoutePlanner from '../RoutePlanner.astro';
+import RouteMap from '../RouteMap.astro';
+import '../../styles/desks.css';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { uiFor } from '../../i18n/ui';
 import { HOME } from '../../i18n/pages/home';
@@ -18,9 +20,6 @@ interface Props {
   qa?: { strong: string; rest: string };
   /** Preselected planner purpose; the purpose step is skipped. */
   purpose: 'study' | 'travel' | 'trade';
-  originLabel?: string;
-  destLabel?: string;
-  showOrigin?: boolean;
 }
 
 const {
@@ -30,16 +29,13 @@ const {
   lede,
   qa,
   purpose,
-  originLabel = 'United States',
-  destLabel = 'China',
-  showOrigin = true,
 } = Astro.props;
 
 const ui = uiFor(locale);
 const plannerLabel = HOME[locale].planner.label;
 ---
 
-<section id="plan" class="desk-hero" aria-label={plannerLabel}>
+<section id="plan" class:list={['desk-hero', purpose === 'trade' ? 'desk-hero-trade' : 'desk-hero-standard']} aria-label={plannerLabel}>
   <div class="wrap desk-hero-grid">
     <div class="desk-hero-main">
       <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -55,32 +51,7 @@ const plannerLabel = HOME[locale].planner.label;
       )}
       <p class="desk-sub">{lede}</p>
 
-      <div class="desk-map" aria-hidden="true">
-        <svg viewBox="0 0 720 150" role="presentation">
-          <path
-            d="M120 112 C 260 -10 520 6 640 104"
-            fill="none"
-            stroke="var(--color-stone)"
-            stroke-width="2"
-            stroke-dasharray="4 8"
-            stroke-linecap="round"
-          ></path>
-          <path
-            class="desk-map-draw"
-            d="M120 112 C 260 -10 520 6 640 104"
-            fill="none"
-            stroke="var(--color-blue)"
-            stroke-width="4"
-            stroke-linecap="round"
-          ></path>
-          <circle cx="120" cy="112" r="10" fill="var(--color-paper)"></circle>
-          <circle cx="120" cy="112" r="6" fill="var(--color-ink)"></circle>
-          {showOrigin && <text x="120" y="140" text-anchor="middle">{originLabel}</text>}
-          <circle cx="640" cy="104" r="10" fill="var(--color-paper)"></circle>
-          <circle cx="640" cy="104" r="6" fill="var(--color-blue)"></circle>
-          <text x="640" y="80" text-anchor="middle">{destLabel}</text>
-        </svg>
-      </div>
+      <RouteMap locale={locale} />
     </div>
 
     <div class="desk-hero-side">
@@ -88,3 +59,12 @@ const plannerLabel = HOME[locale].planner.label;
     </div>
   </div>
 </section>
+
+<style>
+  .desk-h1 { margin-block-start: 1.25rem; }
+  .desk-hero-standard .desk-h1 { max-inline-size: 12ch; }
+  .desk-hero-trade .desk-h1 { max-inline-size: 13ch; }
+  .desk-answer { border-radius: 1rem; font-size: .9375rem; }
+  @media (min-width: 40rem) { .desk-answer { font-size: 1rem; } }
+  @media (min-width: 64rem) { .desk-sub { margin-block-start: 1.25rem; } }
+</style>

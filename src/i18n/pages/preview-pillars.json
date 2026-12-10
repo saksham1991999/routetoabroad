@@ -1,0 +1,3953 @@
+{
+  "en": {
+    "study-in-china": {
+      "meta": {
+        "title": "Study in China: Programmes, Scholarships, and Visas",
+        "description": "Study in China with Route to Abroad across 40+ universities, with support for admissions, CSC scholarships, JW202/X1 visa steps, and arrival planning."
+      },
+      "hero": {
+        "home": "Home",
+        "title": "Study in China",
+        "crumb": "Study in China",
+        "strong": "",
+        "rest": "You can study in China in English at recognised universities across medicine, engineering, business, and postgraduate routes. Route to Abroad matches your marks, budget, and goals, then handles applications, scholarships, visa, and arrival support end to end.",
+        "lede": "English-taught degrees at 40+ recognised Chinese universities. Pick a programme and intake to see your route."
+      },
+      "faq": {
+        "title": "Questions people ask first",
+        "items": [
+          {
+            "question": "Are the programmes taught in English?",
+            "answer": "Yes. We place international students on English-taught programmes. Chinese language programmes follow the HSK 1-6 pathway, with exam registration handled."
+          },
+          {
+            "question": "Is the MBBS degree recognised?",
+            "answer": "We place medical students only at universities listed by China's Ministry of Education and in the World Directory of Medical Schools. Your advisor explains what that means for licensing in your own country."
+          },
+          {
+            "question": "Can I get a scholarship?",
+            "answer": "We prepare Chinese Government (CSC) and university scholarship applications. Your shortlist shows the scholarship options for each programme. No one can promise a scholarship, and we won't."
+          },
+          {
+            "question": "What happens when I arrive?",
+            "answer": "Airport pickup, dormitory registration, residence permit, SIM card and bank account. After that you have a named contact who answers when you or your parents call."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Let's build the route together.",
+        "text": "Tell us where you're starting from. An advisor replies within one working day.",
+        "plan": {
+          "label": "Plan my route",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=Hello%20RouteToAbroad%2C%20Education%20desk.%20I'd%20like%20to%20talk%20about%20studying%20in%20China."
+        }
+      },
+      "overview": {
+        "title": "Six ways in.",
+        "text": "Our lead desk places international students at English-taught programmes in recognised Chinese universities, with scholarships, visas and arrival handled end to end.",
+        "items": [
+          {
+            "title": "Medicine (MBBS)",
+            "text": "English-medium medical degrees at universities listed by China's Ministry of Education and in the World Directory of Medical Schools."
+          },
+          {
+            "title": "Engineering & Technology",
+            "text": "Computer science, AI, robotics, civil, mechanical and electrical engineering."
+          },
+          {
+            "title": "Business & Management",
+            "text": "English-taught BBA, MBA and finance programmes with internship access."
+          },
+          {
+            "title": "Bachelor's degrees",
+            "text": "Economics, international business, design and more."
+          },
+          {
+            "title": "Master's & PhD",
+            "text": "Research placements, supervisor matching and scholarship-funded study."
+          },
+          {
+            "title": "Chinese language",
+            "text": "HSK 1–6 pathway programmes, with exam registration handled."
+          }
+        ],
+        "plan": {
+          "label": "Plan this programme",
+          "href": "#plan"
+        }
+      },
+      "study": {
+        "handle": {
+          "title": "What we handle",
+          "text": "From first message to campus gate.",
+          "items": [
+            "University matching and applications",
+            "Chinese Government (CSC) and university scholarships",
+            "Document preparation, translation and attestation",
+            "Admission letter, JW202 and student visa",
+            "Airport pickup, accommodation and residence permit",
+            "Support after arrival on campus"
+          ]
+        },
+        "universities": {
+          "title": "partner universities across China.",
+          "text": "We work directly with the international offices of more than forty Chinese universities. Every university we place students into is listed by China's Ministry of Education.",
+          "stat": "40+",
+          "imageAlt": "Line drawing of a Chinese university campus with a clock tower",
+          "cityLabel": "Where our students study:",
+          "cities": [
+            "Beijing",
+            "Shanghai",
+            "Hangzhou",
+            "and more"
+          ],
+          "items": [
+            {
+              "title": "Recognised only",
+              "text": "We place students only at universities listed by China's Ministry of Education. Medical programmes must also appear in the World Directory of Medical Schools."
+            },
+            {
+              "title": "Visited, not just listed",
+              "text": "Our team knows the campuses, the admissions staff and the cities our students live in."
+            },
+            {
+              "title": "Matched, not pushed",
+              "text": "Shortlists are built around each student's marks, budget and goals, with clear fee tables for every programme."
+            }
+          ]
+        },
+        "journey": {
+          "title": "Five stops, one team the whole way.",
+          "items": [
+            {
+              "title": "Consultation",
+              "text": "A free call on marks, budget and goals, with an honest answer, including when a route is not right."
+            },
+            {
+              "title": "University matching",
+              "text": "A shortlist of recognised universities, with fee tables and scholarship options for each programme."
+            },
+            {
+              "title": "Application",
+              "text": "Applications and scholarship files prepared, translated, attested and submitted on time."
+            },
+            {
+              "title": "Admission & visa",
+              "text": "Admission letter and JW202 tracked; medical, embassy appointment and interview preparation."
+            },
+            {
+              "title": "Arrival",
+              "text": "Airport pickup, dormitory registration, residence permit, SIM card and bank account."
+            }
+          ],
+          "note": "And after arrival: a named contact who answers when a student or parent calls."
+        },
+        "partners": {
+          "title": "A reliable partner at both ends of the route.",
+          "text": "We work with universities and recruitment agents who share our standards. Every file that leaves our desk is complete, checked and honest.",
+          "items": [
+            {
+              "title": "For universities",
+              "points": [
+                "Pre-screened applicants who meet your entry requirements",
+                "Verified, complete and translated document files",
+                "Scholarship applications prepared to your guidelines",
+                "Visa and arrival support, so admitted students enrol",
+                "A single, accountable point of contact"
+              ]
+            },
+            {
+              "title": "For agents",
+              "points": [
+                "Access to our network of 40+ partner universities",
+                "Clear programme, fee and scholarship information",
+                "Application, visa and arrival handled by our team",
+                "Transparent terms and regular status updates",
+                "Travel and trade services for your wider client base"
+              ]
+            }
+          ],
+          "note": "To discuss a partnership, write to",
+          "email": {
+            "label": "info@routetoabroad.com",
+            "href": "mailto:info@routetoabroad.com?subject=Partnership"
+          }
+        }
+      }
+    },
+    "china-travel": {
+      "meta": {
+        "title": "China Travel Planning: Tours, Delegations, and Visas",
+        "description": "Plan educational tours, business delegations, and private trips in China with visa files, logistics, and one 24/7 WhatsApp desk."
+      },
+      "hero": {
+        "home": "Home",
+        "title": "China Travel",
+        "crumb": "China Travel",
+        "strong": "",
+        "rest": "Yes, we plan China travel end to end for educational tours, business delegations, and private groups. Route to Abroad handles visa files, travel logistics, food preferences, and 24/7 support through one WhatsApp desk.",
+        "lede": "Educational tours, business delegations, and private trips with visas, logistics, and one WhatsApp desk from start to return."
+      },
+      "faq": {
+        "title": "Questions people ask first",
+        "items": [
+          {
+            "question": "What kinds of China trips do you handle?",
+            "answer": "Educational tours, business delegations, and private or group trips. We tailor the route to your dates, group profile, and goals."
+          },
+          {
+            "question": "Do you handle visa and logistics?",
+            "answer": "Yes. We prepare visa files and handle flights, high-speed rail, hotels, and local transport."
+          },
+          {
+            "question": "Can you plan food preferences in advance?",
+            "answer": "Yes. Vegetarian and halal dining can be arranged before travel so your group itinerary runs smoothly."
+          },
+          {
+            "question": "How does support work during the trip?",
+            "answer": "You get one WhatsApp desk for the whole journey, with 24/7 support while you are in China."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Let's build the route together.",
+        "text": "Tell us where you're starting from. An advisor replies within one working day.",
+        "plan": {
+          "label": "Plan my route",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=Hello%20RouteToAbroad%2C%20Travel%20desk.%20I'd%20like%20to%20plan%20a%20trip%20to%20China."
+        }
+      },
+      "overview": {
+        "title": "Which China trip are you planning?",
+        "text": "Private journeys, educational group tours and business delegations, with bilingual guides and a 24/7 desk.",
+        "items": [
+          {
+            "title": "Educational tours",
+            "text": "School and university group tours, campus visits and cultural programmes."
+          },
+          {
+            "title": "Business delegations",
+            "text": "Factory visits, supplier meetings and Canton Fair itineraries, with interpreters."
+          },
+          {
+            "title": "Private & group travel",
+            "text": "Families, corporate groups and custom trips across China."
+          }
+        ],
+        "plan": {
+          "label": "Plan this trip",
+          "href": "#plan"
+        }
+      },
+      "travel": {
+        "itinerary": {
+          "title": "What does a China trip itinerary look like?",
+          "text": "Use these sample itinerary flows to choose your trip type. Final schedules are adjusted to your dates, group profile, and visa timeline.",
+          "items": [
+            {
+              "question": "Educational tour",
+              "steps": [
+                "Day 1: Arrival, hotel check-in, and orientation with your bilingual guide.",
+                "Day 2: Campus visits and academic sessions with partner institutions.",
+                "Day 3: Cultural programme and city learning activities.",
+                "Day 4: Return planning with one WhatsApp desk active for group support."
+              ],
+              "open": true
+            },
+            {
+              "question": "Business delegation",
+              "steps": [
+                "Day 1: Arrival and agenda briefing for suppliers, factories, and meetings.",
+                "Day 2: Factory visits with interpreter support and structured note-taking.",
+                "Day 3: Supplier meetings and Canton Fair coordination where relevant.",
+                "Day 4: Debrief, follow-up actions, and onward travel support."
+              ],
+              "open": false
+            },
+            {
+              "question": "Private or group trip",
+              "steps": [
+                "Day 1: Arrival, transfer, and check-in with local support.",
+                "Day 2: Planned city visits tailored to your group interests.",
+                "Day 3: Flexible day route with pre-arranged transport and meals.",
+                "Day 4: Departure support and active WhatsApp assistance until return."
+              ],
+              "open": false
+            }
+          ]
+        },
+        "included": {
+          "title": "What is included in every trip?",
+          "text": "One WhatsApp desk for the whole trip.",
+          "stat": "24/7",
+          "statLabel": "Support desk coverage during your travel window.",
+          "items": [
+            {
+              "title": "Visa & logistics",
+              "text": "Visa files, flights, high-speed rail, hotels and local transport."
+            },
+            {
+              "title": "Food handled",
+              "text": "Vegetarian and halal dining arranged in advance."
+            },
+            {
+              "title": "24/7 support",
+              "text": "One WhatsApp desk for the whole trip."
+            }
+          ],
+          "cityLabel": "Where our students study",
+          "cities": [
+            "Beijing",
+            "Shanghai",
+            "Hangzhou",
+            "and more"
+          ]
+        }
+      }
+    },
+    "china-sourcing": {
+      "meta": {
+        "title": "China Sourcing Support: Audits, QC, and Shipping",
+        "description": "Source products from China with audited factories, AQL inspections, compliance support, and door-to-door logistics on a success-fee model."
+      },
+      "hero": {
+        "home": "Home",
+        "title": "China Sourcing",
+        "crumb": "China Sourcing",
+        "strong": "",
+        "rest": "Yes, we can source products from China with supplier shortlists, on-site factory audits, quality control, and shipping support to your destination country. The trade desk works on a success-fee model, so fees are tied to shipped goods.",
+        "lede": "Find, audit, and manage suppliers in China, then move goods to your warehouse with one accountable trade desk."
+      },
+      "faq": {
+        "title": "Questions people ask first",
+        "items": [
+          {
+            "question": "How do you find suppliers?",
+            "answer": "We build supplier shortlists from a network of 200+ vetted factories and match options to your product and quantity needs."
+          },
+          {
+            "question": "When do you charge your fee?",
+            "answer": "We work on a success-fee model: we are paid when your goods ship."
+          },
+          {
+            "question": "Do you inspect quality before shipment?",
+            "answer": "Yes. We run AQL inspections during production and again before shipment where needed."
+          },
+          {
+            "question": "Can you support customs and shipping?",
+            "answer": "Yes. We support HS classification, certificates of origin, and sea or air logistics including LCL and FCL."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Let's build the route together.",
+        "text": "Tell us where you're starting from. An advisor replies within one working day.",
+        "plan": {
+          "label": "Plan my route",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=Hello%20RouteToAbroad%2C%20Trade%20desk.%20I'd%20like%20to%20source%20products%20from%20China."
+        }
+      },
+      "overview": {
+        "title": "How does sourcing from China work with one team?",
+        "text": "Our trade desk finds, audits and manages suppliers in China, then moves goods to your warehouse, wherever it is.",
+        "items": [
+          {
+            "title": "Product sourcing",
+            "text": "Supplier shortlists from a network of 200+ vetted factories."
+          },
+          {
+            "title": "Factory audits",
+            "text": "On-site audits before any commitment is made."
+          },
+          {
+            "title": "Quality control",
+            "text": "AQL inspections during production and before shipment."
+          },
+          {
+            "title": "Customs & compliance",
+            "text": "HS classification, certificates of origin and import registrations."
+          },
+          {
+            "title": "Logistics",
+            "text": "Sea and air freight, LCL and FCL, insured door-to-door."
+          },
+          {
+            "title": "Trade consulting",
+            "text": "Market entry, payment terms and supplier contracts."
+          }
+        ]
+      },
+      "trade": {
+        "fee": "How the fee model works: Success-fee model: we are paid when your goods ship.",
+        "options": {
+          "title": "How do you estimate landed cost and request a quote?",
+          "text": "Use the calculator for a first landed-cost range, then request a quote when you want supplier shortlists, audits, and shipment planning.",
+          "items": [
+            {
+              "title": "Estimate landed cost",
+              "text": "Get a first-pass range for product cost, freight, and import-related inputs. This tool does not place orders.",
+              "link": {
+                "label": "Estimate landed cost",
+                "href": "/tools/trade-cost-calculator"
+              }
+            },
+            {
+              "title": "Request a quote",
+              "text": "Share your product, quantity, and destination in the planner to receive a sourcing route and next-step quote process.",
+              "link": {
+                "label": "Request a quote",
+                "href": "#plan"
+              }
+            }
+          ]
+        },
+        "network": {
+          "title": "Which product categories can the desk handle?",
+          "text": "Supplier shortlists from a network of 200+ vetted factories.",
+          "stat": "200+",
+          "statTitle": "Network strength",
+          "statLabel": "vetted factories in our sourcing network",
+          "categories": [
+            "Electronics",
+            "Machinery and parts",
+            "Textiles and apparel",
+            "Furniture and home goods",
+            "Building materials",
+            "Something else"
+          ],
+          "steps": [
+            "Product sourcing",
+            "Factory audits",
+            "Quality control",
+            "Customs & compliance",
+            "Logistics"
+          ]
+        }
+      }
+    }
+  },
+  "ar": {
+    "study-in-china": {
+      "meta": {
+        "title": "الدراسة في الصين: الجامعات والمنح وتأشيرة الطالب",
+        "description": "ادرس في الصين مع Route to Abroad عبر 40+ جامعة، مع دعم للقبول ومنح CSC وخطوات تأشيرة JW202/X1 والتخطيط للوصول."
+      },
+      "hero": {
+        "home": "الرئيسية",
+        "title": "الدراسة في الصين",
+        "crumb": "الدراسة في الصين",
+        "strong": "",
+        "rest": "يمكنك الدراسة في الصين بالإنجليزية في جامعات معترف بها، ضمن برامج الطب والهندسة وإدارة الأعمال والدراسات العليا. تساعدك Route to Abroad في اختيار البرنامج المناسب لدرجاتك وميزانيتك وأهدافك، وتتولى طلبات القبول والمنح الدراسية وإجراءات تأشيرة الطالب، وتدعمك عند الوصول.",
+        "lede": "برامج بالإنجليزية في 40+ جامعة صينية معترف بها. اختر البرنامج ودفعة القبول لتعرف خطواتك."
+      },
+      "faq": {
+        "title": "أول ما يسألنا عنه عملاؤنا",
+        "items": [
+          {
+            "question": "هل تُدرّس البرامج بالإنجليزية؟",
+            "answer": "نعم، نساعد الطلاب الدوليين على الالتحاق ببرامج تُدرّس بالإنجليزية. أما برامج اللغة الصينية فتتبع مستويات HSK من 1 إلى 6، ونتولى التسجيل في الاختبار."
+          },
+          {
+            "question": "هل شهادة الطب (MBBS) معترف بها؟",
+            "answer": "نساعد طلاب الطب على الالتحاق بجامعات مدرجة لدى وزارة التعليم الصينية وفي الدليل العالمي لكليات الطب. يوضّح لك مستشارك ما يعنيه ذلك لمتطلبات الترخيص المهني في بلدك."
+          },
+          {
+            "question": "هل يمكنني الحصول على منحة دراسية؟",
+            "answer": "نعدّ طلبات منح الحكومة الصينية (CSC) ومنح الجامعات. وفي قائمتك المختصرة ستجد خيارات المنح لكل برنامج. لا نَعِد بمنحة مضمونة."
+          },
+          {
+            "question": "ما الدعم الذي أحصل عليه بعد الوصول؟",
+            "answer": "نرتّب الاستقبال من المطار وتسجيل السكن وتصريح الإقامة وشريحة الهاتف والحساب المصرفي. وبعدها يبقى لك ولأسرتك شخص محدد للتواصل عند الحاجة."
+          }
+        ]
+      },
+      "cta": {
+        "title": "لنبنِ الطريق معًا.",
+        "text": "أخبرنا من أين تبدأ. يرد عليك مستشار خلال يوم عمل واحد.",
+        "plan": {
+          "label": "خطّط لمسارك",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%81%D8%B1%D9%8A%D9%82%20%D9%82%D8%B3%D9%85%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D9%81%D9%8A%20RouteToAbroad%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%8A%D9%86."
+        }
+      },
+      "overview": {
+        "title": "ما البرامج المتاحة للدراسة في الصين؟",
+        "text": "يساعد قسم التعليم الطلاب الدوليين في الالتحاق ببرامج تُدرّس بالإنجليزية في جامعات صينية معترف بها، ويتولى متابعة المنح والتأشيرات والوصول.",
+        "items": [
+          {
+            "title": "الطب (MBBS)",
+            "text": "شهادات طب بالإنجليزية في جامعات مدرجة لدى وزارة التعليم الصينية وفي الدليل العالمي لكليات الطب."
+          },
+          {
+            "title": "الهندسة والتقنية",
+            "text": "علوم الحاسوب والذكاء الاصطناعي والروبوتات والهندسة المدنية والميكانيكية والكهربائية."
+          },
+          {
+            "title": "الأعمال والإدارة",
+            "text": "بكالوريوس إدارة الأعمال (BBA) وماجستير إدارة الأعمال (MBA) وبرامج التمويل بالإنجليزية، مع فرص تدريب."
+          },
+          {
+            "title": "البكالوريوس",
+            "text": "الاقتصاد والأعمال الدولية والتصميم وغيرها."
+          },
+          {
+            "title": "الماجستير والدكتوراه",
+            "text": "فرص بحثية، واختيار المشرف المناسب، ودراسة ممولة بمنح."
+          },
+          {
+            "title": "اللغة الصينية",
+            "text": "برامج HSK من 1 إلى 6، ونتولى التسجيل في الاختبار."
+          }
+        ],
+        "plan": {
+          "label": "خطّط للتقديم لهذا البرنامج",
+          "href": "#plan"
+        }
+      },
+      "study": {
+        "handle": {
+          "title": "ما نتولاه",
+          "text": "من أول رسالة إلى بوابة الحرم الجامعي.",
+          "items": [
+            "اختيار الجامعة المناسبة والتقديم",
+            "منح الحكومة الصينية (CSC) ومنح الجامعات",
+            "إعداد المستندات وترجمتها وتصديقها",
+            "خطاب القبول ونموذج JW202 وتأشيرة الطالب",
+            "الاستقبال في المطار والسكن وتصريح الإقامة",
+            "دعم بعد الوصول إلى الحرم الجامعي"
+          ]
+        },
+        "universities": {
+          "title": "جامعة شريكة في أنحاء الصين.",
+          "text": "نعمل مباشرة مع مكاتب الطلاب الدوليين في 40+ جامعة صينية، وكل جامعة نساعد طلابنا على الالتحاق بها مدرجة لدى وزارة التعليم الصينية.",
+          "stat": "40+",
+          "imageAlt": "رسم خطّي لحرم جامعة صينية يتوسطه برج ساعة",
+          "cityLabel": "أين يدرس طلابنا:",
+          "cities": [
+            "بكين",
+            "شنغهاي",
+            "هانغتشو",
+            "وغيرها"
+          ],
+          "items": [
+            {
+              "title": "الجامعات المعترف بها فقط",
+              "text": "لا نرشّح إلا جامعات مدرجة لدى وزارة التعليم الصينية، ويجب أن تُدرج برامج الطب كذلك في الدليل العالمي لكليات الطب."
+            },
+            {
+              "title": "نعرفها عن قرب",
+              "text": "يعرف فريقنا الحرم الجامعية وموظفي القبول والمدن التي يعيش فيها طلابنا."
+            },
+            {
+              "title": "اختيار مدروس بلا ضغط",
+              "text": "نبني القوائم المختصرة حول درجات كل طالب وميزانيته وأهدافه، مع جداول رسوم واضحة لكل برنامج."
+            }
+          ]
+        },
+        "journey": {
+          "title": "خمس محطات، وفريق واحد طوال الطريق.",
+          "items": [
+            {
+              "title": "الاستشارة",
+              "text": "مكالمة مجانية حول الدرجات والميزانية والأهداف، بإجابة صادقة حتى حين لا يكون المسار مناسبًا."
+            },
+            {
+              "title": "اختيار الجامعة",
+              "text": "قائمة مختصرة بجامعات معترف بها، مع جداول الرسوم وخيارات المنح لكل برنامج."
+            },
+            {
+              "title": "التقديم",
+              "text": "إعداد طلبات الالتحاق وملفات المنح وترجمتها وتصديقها وتقديمها في موعدها."
+            },
+            {
+              "title": "القبول والتأشيرة",
+              "text": "متابعة خطاب القبول ونموذج JW202، والفحص الطبي وموعد السفارة والتحضير للمقابلة."
+            },
+            {
+              "title": "الوصول",
+              "text": "الاستقبال في المطار، وتسجيل السكن، وتصريح الإقامة، وشريحة الهاتف، والحساب المصرفي."
+            }
+          ],
+          "note": "وبعد الوصول: شخص محدد بالاسم يرد حين يتصل الطالب أو ولي أمره."
+        },
+        "partners": {
+          "title": "شريك موثوق على طرفي الطريق.",
+          "text": "نعمل مع الجامعات ووكلاء الاستقطاب الذين يشاركوننا معاييرنا. كل ملف يخرج من مكتبنا مكتمل ومُراجَع وصادق.",
+          "items": [
+            {
+              "title": "للجامعات",
+              "points": [
+                "متقدمون مفرزون مسبقًا يستوفون شروط القبول لديكم",
+                "ملفات مستندات موثقة ومكتملة ومترجمة",
+                "طلبات منح معدّة وفق إرشاداتكم",
+                "دعم التأشيرة والوصول ليلتحق المقبولون فعليًا",
+                "جهة تواصل واحدة ومسؤولة"
+              ]
+            },
+            {
+              "title": "للوكلاء",
+              "points": [
+                "الوصول إلى شبكتنا التي تضم 40+ جامعة شريكة",
+                "معلومات واضحة عن البرامج والرسوم والمنح",
+                "فريقنا يتولى التقديم والتأشيرة والوصول",
+                "شروط شفافة وتحديثات منتظمة عن سير الملفات",
+                "خدمات سفر وتجارة لقاعدة عملائكم الأوسع"
+              ]
+            }
+          ],
+          "note": "لمناقشة الشراكة، راسلونا على",
+          "email": {
+            "label": "info@routetoabroad.com",
+            "href": "mailto:info@routetoabroad.com?subject=Partnership"
+          }
+        }
+      }
+    },
+    "china-travel": {
+      "meta": {
+        "title": "رحلات الصين: جولات خاصة وتعليمية ووفود أعمال",
+        "description": "نخطّط لرحلات الصين للعائلات والمجموعات التعليمية ووفود الأعمال، وننسّق التأشيرات والتنقلات، مع مكتب واتساب متاح على مدار الساعة (24/7)."
+      },
+      "hero": {
+        "home": "الرئيسية",
+        "title": "السفر إلى الصين",
+        "crumb": "السفر إلى الصين",
+        "strong": "",
+        "rest": "ننظّم رحلات الصين الخاصة والجماعية والجولات التعليمية ووفود الأعمال من التخطيط إلى العودة. نتولى ملفات التأشيرة والتنقلات وترتيب الوجبات حسب احتياجاتكم، مع مكتب واتساب متاح على مدار الساعة (24/7).",
+        "lede": "جولات تعليمية ووفود أعمال ورحلات خاصة. ننسّق التأشيرات والتنقلات، ويرافقك مكتب واتساب واحد من التخطيط حتى العودة."
+      },
+      "faq": {
+        "title": "أول ما يسألنا عنه عملاؤنا",
+        "items": [
+          {
+            "question": "ما أنواع الرحلات التي تنظّمونها في الصين؟",
+            "answer": "ننظّم جولات تعليمية ووفود أعمال ورحلات خاصة أو جماعية. نصمّم البرنامج وفق مواعيدكم واهتمامات المجموعة وأهدافها."
+          },
+          {
+            "question": "هل تتولّون إجراءات التأشيرة والتنقل؟",
+            "answer": "نعم. نعدّ ملفات التأشيرة وننسّق الطيران والقطارات السريعة والفنادق والتنقل المحلي."
+          },
+          {
+            "question": "هل يمكن ترتيب الوجبات مسبقًا؟",
+            "answer": "نعم. نرتّب الخيارات النباتية والحلال قبل السفر ليتوافق برنامج المجموعة مع احتياجاتها."
+          },
+          {
+            "question": "كيف أتواصل معكم أثناء الرحلة؟",
+            "answer": "لكم مكتب واتساب واحد طوال الرحلة، مع دعم على مدار الساعة (24/7) أثناء وجودكم في الصين."
+          }
+        ]
+      },
+      "cta": {
+        "title": "لنبنِ الطريق معًا.",
+        "text": "أخبرنا من أين تبدأ. يرد عليك مستشار خلال يوم عمل واحد.",
+        "plan": {
+          "label": "خطّط لمسارك",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%81%D8%B1%D9%8A%D9%82%20%D9%82%D8%B3%D9%85%20%D8%A7%D9%84%D8%B3%D9%81%D8%B1%20%D9%81%D9%8A%20RouteToAbroad%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7%20%D9%84%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D8%B5%D9%8A%D9%86."
+        }
+      },
+      "overview": {
+        "title": "ما نوع رحلتك المقبلة إلى الصين؟",
+        "text": "رحلات خاصة وجولات تعليمية جماعية ووفود أعمال، مع مرشدين ثنائيي اللغة ومكتب واتساب متاح على مدار الساعة (24/7).",
+        "items": [
+          {
+            "title": "الجولات التعليمية",
+            "text": "جولات جماعية للمدارس والجامعات، وزيارات للحرم الجامعية، وبرامج ثقافية."
+          },
+          {
+            "title": "وفود الأعمال",
+            "text": "زيارات المصانع ولقاءات الموردين وبرامج معرض كانتون، مع مترجمين."
+          },
+          {
+            "title": "السفر الخاص والجماعي",
+            "text": "رحلات حسب الطلب للعائلات ومجموعات الشركات في أنحاء الصين."
+          }
+        ],
+        "plan": {
+          "label": "خطّط لهذه الرحلة",
+          "href": "#plan"
+        }
+      },
+      "travel": {
+        "itinerary": {
+          "title": "كيف يبدو برنامج رحلة إلى الصين؟",
+          "text": "تصفّح هذه النماذج لتختار نوع الرحلة. نعدّل البرنامج النهائي وفق مواعيدكم واحتياجات المجموعة والوقت اللازم للتأشيرة.",
+          "items": [
+            {
+              "question": "جولة تعليمية",
+              "steps": [
+                "اليوم 1: الوصول وتسجيل الدخول في الفندق ولقاء تعريفي مع المرشد ثنائي اللغة.",
+                "اليوم 2: زيارات للحرم الجامعي ولقاءات أكاديمية مع المؤسسات الشريكة.",
+                "اليوم 3: برنامج ثقافي وأنشطة تعليمية في المدينة.",
+                "اليوم 4: تنسيق العودة مع بقاء مكتب واتساب متاحًا للمجموعة."
+              ],
+              "open": true
+            },
+            {
+              "question": "وفد أعمال",
+              "steps": [
+                "اليوم 1: الوصول ومراجعة جدول زيارات المصانع ولقاءات الموردين.",
+                "اليوم 2: زيارات ميدانية للمصانع مع مترجم وتوثيق الملاحظات.",
+                "اليوم 3: لقاءات مع الموردين وتنسيق زيارة معرض كانتون عند الحاجة.",
+                "اليوم 4: مراجعة نتائج الزيارات وخطوات المتابعة وتنسيق التنقل التالي."
+              ],
+              "open": false
+            },
+            {
+              "question": "رحلة خاصة أو جماعية",
+              "steps": [
+                "اليوم 1: الوصول والنقل إلى الفندق وتسجيل الدخول بمساعدة الفريق المحلي.",
+                "اليوم 2: جولات في المدينة بحسب اهتمامات المجموعة.",
+                "اليوم 3: برنامج مرن مع ترتيب التنقلات والوجبات مسبقًا.",
+                "اليوم 4: تنسيق المغادرة واستمرار الدعم عبر واتساب حتى العودة."
+              ],
+              "open": false
+            }
+          ]
+        },
+        "included": {
+          "title": "ماذا تشمل كل رحلة؟",
+          "text": "مكتب واتساب واحد طوال الرحلة.",
+          "stat": "24/7",
+          "statLabel": "مكتب الدعم متاح طوال رحلتك.",
+          "items": [
+            {
+              "title": "التأشيرات والتنقل",
+              "text": "ملفات التأشيرة والطيران والقطارات السريعة والفنادق والتنقل المحلي."
+            },
+            {
+              "title": "ترتيب الوجبات",
+              "text": "وجبات نباتية وحلال تُرتّب مسبقًا."
+            },
+            {
+              "title": "دعم 24/7",
+              "text": "مكتب واتساب واحد طوال الرحلة."
+            }
+          ],
+          "cityLabel": "أين يدرس طلابنا",
+          "cities": [
+            "بكين",
+            "شنغهاي",
+            "هانغتشو",
+            "وغيرها"
+          ]
+        }
+      }
+    },
+    "china-sourcing": {
+      "meta": {
+        "title": "التوريد من الصين: تدقيق المصانع وفحص الجودة والشحن",
+        "description": "اعثر على موردين في الصين وتحقق من المصانع ميدانيًا. ننسّق فحوصات AQL والامتثال والشحن من الباب إلى الباب، بأتعاب عند النجاح."
+      },
+      "hero": {
+        "home": "الرئيسية",
+        "title": "التوريد من الصين",
+        "crumb": "التوريد من الصين",
+        "strong": "",
+        "rest": "نساعدك في توريد المنتجات من الصين: نرشّح الموردين وندقق المصانع ميدانيًا وننسّق فحص الجودة والشحن إلى بلدك. يعمل قسم التجارة بنموذج الأتعاب عند النجاح؛ فلا نستحق أتعابنا إلا عند شحن بضائعك.",
+        "lede": "نتولى البحث عن الموردين في الصين وتدقيق المصانع ومتابعة الطلبية حتى تصل إلى مستودعك، عبر قسم تجارة واحد."
+      },
+      "faq": {
+        "title": "أول ما يسألنا عنه عملاؤنا",
+        "items": [
+          {
+            "question": "كيف تجدون الموردين؟",
+            "answer": "نرشّح موردين من شبكة تضم 200+ مصنع خضع للتدقيق، وفق مواصفات المنتج والكمية المطلوبة."
+          },
+          {
+            "question": "متى تستحقون أتعابكم؟",
+            "answer": "نعمل بنموذج الأتعاب عند النجاح: نستحق أتعابنا عند شحن بضائعك."
+          },
+          {
+            "question": "هل تفحصون الجودة قبل الشحن؟",
+            "answer": "نعم. نجري فحوصات وفق معيار AQL أثناء الإنتاج، ونكرّرها قبل الشحن عند الحاجة."
+          },
+          {
+            "question": "هل تساعدون في الجمارك والشحن؟",
+            "answer": "نعم. نساعد في التصنيف الجمركي (HS) وشهادات المنشأ والشحن البحري أو الجوي، بما فيه الشحن المجمّع (LCL) والحاوية الكاملة (FCL)."
+          }
+        ]
+      },
+      "cta": {
+        "title": "لنبنِ الطريق معًا.",
+        "text": "أخبرنا من أين تبدأ. يرد عليك مستشار خلال يوم عمل واحد.",
+        "plan": {
+          "label": "خطّط لمسارك",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%81%D8%B1%D9%8A%D9%82%20%D9%82%D8%B3%D9%85%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D9%81%D9%8A%20RouteToAbroad%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AA%D9%88%D8%B1%D9%8A%D8%AF%20%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%8A%D9%86."
+        }
+      },
+      "overview": {
+        "title": "كيف يتولى فريق واحد التوريد من الصين؟",
+        "text": "يتولّى قسم التجارة البحث عن الموردين في الصين وتدقيق المصانع ومتابعة الطلبيات، ثم نقل البضائع إلى مستودعكم أينما كان.",
+        "items": [
+          {
+            "title": "توريد المنتجات",
+            "text": "قوائم مختصرة بالموردين من شبكة تضم 200+ مصنع خضع للتدقيق."
+          },
+          {
+            "title": "تدقيق المصانع",
+            "text": "تدقيق ميداني قبل أي التزام."
+          },
+          {
+            "title": "مراقبة الجودة",
+            "text": "فحوصات وفق معيار AQL أثناء الإنتاج وقبل الشحن."
+          },
+          {
+            "title": "الجمارك والامتثال",
+            "text": "التصنيف الجمركي (HS) وشهادات المنشأ وتسجيلات الاستيراد."
+          },
+          {
+            "title": "اللوجستيات",
+            "text": "شحن بحري وجوي، مجمّع (LCL) أو بحاوية كاملة (FCL)، مع تأمين من الباب إلى الباب."
+          },
+          {
+            "title": "استشارات تجارية",
+            "text": "دخول الأسواق وشروط الدفع وعقود الموردين."
+          }
+        ]
+      },
+      "trade": {
+        "fee": "كيف تُحتسب الأتعاب عند النجاح؟: نموذج الأتعاب عند النجاح: نتقاضى أتعابنا عند شحن بضائعكم.",
+        "options": {
+          "title": "كيف تقدّر تكلفة الاستيراد وتطلب عرض سعر؟",
+          "text": "استخدم الحاسبة للحصول على نطاق أولي للتكلفة الإجمالية عند الوصول، ثم اطلب عرض سعر لترشيح الموردين وتدقيق المصانع وتخطيط الشحن.",
+          "items": [
+            {
+              "title": "قدّر التكلفة الإجمالية عند الوصول",
+              "text": "احصل على تقدير أولي يشمل سعر المنتج والشحن والتكاليف المرتبطة بالاستيراد. لا تُرسل الحاسبة أي طلب شراء.",
+              "link": {
+                "label": "قدّر التكلفة الإجمالية عند الوصول",
+                "href": "/ar/tools/trade-cost-calculator"
+              }
+            },
+            {
+              "title": "اطلب عرض سعر",
+              "text": "حدّد المنتج والكمية وبلد التسليم في المخطّط لمعرفة خطوات التوريد وطريقة الحصول على عرض سعر.",
+              "link": {
+                "label": "اطلب عرض سعر",
+                "href": "#plan"
+              }
+            }
+          ]
+        },
+        "network": {
+          "title": "ما فئات المنتجات التي يمكن لقسم التجارة توريدها؟",
+          "text": "قوائم مختصرة بالموردين من شبكة تضم 200+ مصنع خضع للتدقيق.",
+          "stat": "200+",
+          "statTitle": "حجم شبكة المصانع",
+          "statLabel": "مصنع خضع للتدقيق ضمن شبكة التوريد لدينا",
+          "categories": [
+            "إلكترونيات",
+            "آلات وقطع غيار",
+            "منسوجات وملابس",
+            "أثاث ومستلزمات منزلية",
+            "مواد بناء",
+            "منتجات أخرى"
+          ],
+          "steps": [
+            "توريد المنتجات",
+            "تدقيق المصانع",
+            "مراقبة الجودة",
+            "الجمارك والامتثال",
+            "اللوجستيات"
+          ]
+        }
+      }
+    }
+  },
+  "de": {
+    "study-in-china": {
+      "meta": {
+        "title": "Studieren in China: Studiengänge, Stipendien und Visum",
+        "description": "Studium in China mit Route to Abroad an 40+ Hochschulen: Zulassung, CSC-Stipendium, Schritte für JW202 und Visum X1 sowie die Ankunft."
+      },
+      "hero": {
+        "home": "Startseite",
+        "title": "Studium in China",
+        "crumb": "Studium in China",
+        "strong": "",
+        "rest": "In China können Sie auf Englisch studieren: Medizin, Ingenieurwesen, Wirtschaft und weiterführende Abschlüsse an anerkannten Hochschulen. Route to Abroad richtet die Auswahl nach Ihren Noten, Ihrem Budget und Ihren Zielen aus und begleitet Bewerbung, Stipendium, Visum und Ankunft.",
+        "lede": "Englischsprachige Studiengänge an 40+ anerkannten Partnerhochschulen in China. Wählen Sie Studiengang und Studienstart, um Ihre nächsten Schritte zu sehen."
+      },
+      "faq": {
+        "title": "Was Sie vorab wissen sollten",
+        "items": [
+          {
+            "question": "Werden die Studiengänge auf Englisch unterrichtet?",
+            "answer": "Ja. Wir vermitteln internationale Studierende in englischsprachige Studiengänge. Die Chinesischkurse sind auf die Stufen HSK 1–6 ausgerichtet. Wir übernehmen die Prüfungsanmeldung."
+          },
+          {
+            "question": "Ist ein MBBS-Abschluss aus China anerkannt?",
+            "answer": "Wir vermitteln Medizinstudierende nur an Hochschulen, die beim chinesischen Bildungsministerium und im World Directory of Medical Schools verzeichnet sind. Unsere Studienberatung erklärt Ihnen, was das für die Berufszulassung in Ihrem Land bedeutet."
+          },
+          {
+            "question": "Kann ich ein Stipendium bekommen?",
+            "answer": "Wir bereiten Bewerbungen für das chinesische Regierungsstipendium (CSC) und für Hochschulstipendien vor. In Ihrer Hochschulauswahl sehen Sie, welche Stipendien für die einzelnen Studiengänge infrage kommen. Eine Zusage kann niemand garantieren."
+          },
+          {
+            "question": "Was passiert nach meiner Ankunft?",
+            "answer": "Wir organisieren die Abholung am Flughafen und helfen bei der Anmeldung im Wohnheim, der Aufenthaltserlaubnis, der SIM-Karte und dem Bankkonto. Auch danach haben Sie und Ihre Eltern eine feste Ansprechperson."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Planen wir gemeinsam Ihr Vorhaben in China.",
+        "text": "Sagen Sie uns, von welchem Land aus Sie starten. Unser Beratungsteam antwortet innerhalb eines Werktags.",
+        "plan": {
+          "label": "Jetzt planen",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=Guten%20Tag%2C%20ich%20m%C3%B6chte%20mich%20zum%20Studium%20in%20China%20beraten%20lassen."
+        }
+      },
+      "overview": {
+        "title": "Was können Sie in China studieren?",
+        "text": "Unsere Studienberatung vermittelt internationale Studierende in englischsprachige Studiengänge an anerkannten Hochschulen in China und begleitet sie beim Stipendium, beim Visum und bei der Ankunft.",
+        "items": [
+          {
+            "title": "Medizin (MBBS)",
+            "text": "Englischsprachiges Medizinstudium an Hochschulen, die beim chinesischen Bildungsministerium und im World Directory of Medical Schools verzeichnet sind."
+          },
+          {
+            "title": "Ingenieurwesen und Technik",
+            "text": "Informatik, KI, Robotik, Bauingenieurwesen, Maschinenbau und Elektrotechnik."
+          },
+          {
+            "title": "Wirtschaft und Management",
+            "text": "Englischsprachige BBA-, MBA- und Finanzstudiengänge mit Zugang zu Praktika."
+          },
+          {
+            "title": "Bachelorstudiengänge",
+            "text": "Volkswirtschaft, internationale Wirtschaft, Gestaltung und weitere Fächer."
+          },
+          {
+            "title": "Master und Promotion",
+            "text": "Forschungsplätze, passende Betreuung und Studium mit Stipendium."
+          },
+          {
+            "title": "Chinesischkurse",
+            "text": "Kurse zur Vorbereitung auf HSK 1–6, einschließlich Prüfungsanmeldung."
+          }
+        ],
+        "plan": {
+          "label": "Studium planen",
+          "href": "#plan"
+        }
+      },
+      "study": {
+        "handle": {
+          "title": "Das übernehmen wir",
+          "text": "Von der ersten Anfrage bis auf den Campus",
+          "items": [
+            "Hochschulauswahl und Bewerbung",
+            "Chinesisches Regierungsstipendium (CSC) und Hochschulstipendien",
+            "Unterlagen zusammenstellen, übersetzen und beglaubigen lassen",
+            "Zulassungsbescheid, JW202 und Studierendenvisum",
+            "Flughafenabholung, Unterkunft und Aufenthaltserlaubnis",
+            "Betreuung nach der Ankunft auf dem Campus"
+          ]
+        },
+        "universities": {
+          "title": "Partnerhochschulen in ganz China.",
+          "text": "Wir arbeiten direkt mit den internationalen Büros von mehr als 40 chinesischen Hochschulen. Jede Hochschule, an die wir Studierende vermitteln, ist beim chinesischen Bildungsministerium gelistet.",
+          "stat": "40+",
+          "imageAlt": "Zeichnung eines chinesischen Universitätscampus mit Uhrturm",
+          "cityLabel": "Wo die von uns vermittelten Studierenden studieren:",
+          "cities": [
+            "Peking",
+            "Shanghai",
+            "Hangzhou",
+            "weitere Städte"
+          ],
+          "items": [
+            {
+              "title": "Nur anerkannte Hochschulen",
+              "text": "Wir vermitteln ausschließlich an Hochschulen, die das chinesische Bildungsministerium führt. Medizinische Fakultäten müssen außerdem im World Directory of Medical Schools verzeichnet sein."
+            },
+            {
+              "title": "Kenntnis aus erster Hand",
+              "text": "Unser Team kennt die Hochschulgelände, die Zulassungsstellen und die Städte, in denen unsere Studierenden leben."
+            },
+            {
+              "title": "Eine Auswahl, die zu Ihnen passt",
+              "text": "Wir richten die Auswahl nach Ihren Noten, Ihrem Budget und Ihren Zielen aus. Zu jedem Studiengang erhalten Sie eine klare Gebührenübersicht."
+            }
+          ]
+        },
+        "journey": {
+          "title": "Fünf Schritte, ein festes Team",
+          "items": [
+            {
+              "title": "Beratung",
+              "text": "In einem kostenlosen Gespräch klären wir Ihre Noten, Ihr Budget und Ihre Ziele. Wir sagen Ihnen auch offen, wenn das Vorhaben nicht zu Ihnen passt."
+            },
+            {
+              "title": "Hochschulauswahl",
+              "text": "Sie erhalten eine Auswahl anerkannter Hochschulen mit Gebührenübersichten und Stipendienoptionen für jeden Studiengang."
+            },
+            {
+              "title": "Bewerbung",
+              "text": "Wir bereiten Bewerbungs- und Stipendienunterlagen vor, lassen sie übersetzen und beglaubigen und reichen sie fristgerecht ein."
+            },
+            {
+              "title": "Zulassung und Visum",
+              "text": "Wir behalten Zulassungsbescheid und JW202 im Blick und helfen bei Untersuchung, Botschaftstermin und Vorbereitung auf das Gespräch."
+            },
+            {
+              "title": "Ankunft",
+              "text": "Wir organisieren die Flughafenabholung und helfen bei der Anmeldung im Wohnheim, der Aufenthaltserlaubnis, der SIM-Karte und dem Bankkonto."
+            }
+          ],
+          "note": "Auch nach der Ankunft bleibt eine feste Ansprechperson für Studierende und Eltern erreichbar."
+        },
+        "partners": {
+          "title": "Ein verlässlicher Partner für Hochschulen und Vermittler",
+          "text": "Wir arbeiten mit Hochschulen und Studienvermittlern zusammen, die unsere Maßstäbe teilen. Jede Bewerbung, die wir weitergeben, ist vollständig, geprüft und enthält wahrheitsgemäße Angaben.",
+          "items": [
+            {
+              "title": "Für Hochschulen",
+              "points": [
+                "Vorauswahl von Bewerberinnen und Bewerbern nach Ihren Zulassungsvoraussetzungen",
+                "Vollständige, geprüfte und übersetzte Unterlagen",
+                "Stipendienbewerbungen nach Ihren Richtlinien",
+                "Visum- und Anreisehilfe bis zur Einschreibung",
+                "Eine feste Ansprechperson, die Verantwortung übernimmt"
+              ]
+            },
+            {
+              "title": "Für Vermittler",
+              "points": [
+                "Zugang zu unserem Netz von 40+ Partnerhochschulen",
+                "Klare Angaben zu Studiengängen, Gebühren und Stipendien",
+                "Bewerbung, Visum und Anreise durch unser Team",
+                "Transparente Konditionen und regelmäßige Informationen zum Stand",
+                "Reise- und Handelsberatung auch für Ihren weiteren Kundenkreis"
+              ]
+            }
+          ],
+          "note": "Wenn Sie an einer Zusammenarbeit interessiert sind, schreiben Sie uns an .",
+          "email": {
+            "label": "info@routetoabroad.com",
+            "href": "mailto:info@routetoabroad.com?subject=Partnership"
+          }
+        }
+      }
+    },
+    "china-travel": {
+      "meta": {
+        "title": "China-Reise planen: Privatreisen und Delegationen",
+        "description": "Wir planen Bildungsreisen, Geschäftsdelegationen und Privatreisen nach China: mit Visumunterlagen, Reiseorganisation und einer WhatsApp-Anlaufstelle rund."
+      },
+      "hero": {
+        "home": "Startseite",
+        "title": "China-Reisen",
+        "crumb": "China-Reisen",
+        "strong": "",
+        "rest": "Wir organisieren Bildungsreisen, Geschäftsdelegationen und Privatreisen für Gruppen nach China. Wir übernehmen Visumunterlagen, Reiseorganisation und Verpflegungswünsche; während der Reise ist unsere WhatsApp-Anlaufstelle rund um die Uhr erreichbar.",
+        "lede": "Bildungsreisen, Geschäftsdelegationen und Privatreisen mit Visumservice, Reiseorganisation und einer WhatsApp-Anlaufstelle bis zur Rückkehr."
+      },
+      "faq": {
+        "title": "Was Sie vorab wissen sollten",
+        "items": [
+          {
+            "question": "Welche China-Reisen organisieren Sie?",
+            "answer": "Bildungsreisen, Geschäftsdelegationen sowie Privat- und Gruppenreisen. Der Reiseverlauf richtet sich nach Ihren Terminen, Ihrer Gruppe und Ihren Zielen."
+          },
+          {
+            "question": "Übernehmen Sie Visumunterlagen und Reiseorganisation?",
+            "answer": "Ja. Wir bereiten die Visumunterlagen vor und kümmern uns um Flüge, Schnellzüge, Hotels und den Transport vor Ort."
+          },
+          {
+            "question": "Können Sie Wünsche zur Verpflegung vorab berücksichtigen?",
+            "answer": "Ja. Vegetarische oder Halal-Verpflegung können wir vor der Abreise für Ihre Gruppe organisieren."
+          },
+          {
+            "question": "Wie erreichen wir Sie während der Reise?",
+            "answer": "Für die gesamte Reise haben Sie eine WhatsApp-Anlaufstelle. Während Ihres Aufenthalts in China sind wir dort rund um die Uhr erreichbar."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Planen wir gemeinsam Ihr Vorhaben in China.",
+        "text": "Sagen Sie uns, von welchem Land aus Sie starten. Unser Beratungsteam antwortet innerhalb eines Werktags.",
+        "plan": {
+          "label": "Jetzt planen",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=Guten%20Tag%2C%20ich%20m%C3%B6chte%20eine%20Reise%20nach%20China%20planen."
+        }
+      },
+      "overview": {
+        "title": "Welche China-Reise planen Sie?",
+        "text": "Privatreisen, Bildungsreisen für Gruppen und Geschäftsdelegationen mit zweisprachiger Reiseleitung und einer Anlaufstelle rund um die Uhr.",
+        "items": [
+          {
+            "title": "Bildungsreisen",
+            "text": "Schul- und Hochschulreisen, Campusbesuche und Kulturprogramme."
+          },
+          {
+            "title": "Geschäftsdelegationen",
+            "text": "Werksbesuche, Lieferantengespräche und Besuche der Canton Fair mit Dolmetschbegleitung."
+          },
+          {
+            "title": "Privat- und Gruppenreisen",
+            "text": "Maßgeschneiderte Reisen durch China für Familien und Unternehmensgruppen."
+          }
+        ],
+        "plan": {
+          "label": "Reise planen",
+          "href": "#plan"
+        }
+      },
+      "travel": {
+        "itinerary": {
+          "title": "Wie kann der Ablauf einer China-Reise aussehen?",
+          "text": "Die Beispiele zeigen, wie sich die Reisearten unterscheiden. Den konkreten Ablauf stimmen wir auf Ihre Termine, Ihre Gruppe und die Visumfristen ab.",
+          "items": [
+            {
+              "question": "Bildungsreise",
+              "steps": [
+                "Tag 1: Ankunft, Einchecken im Hotel und Einführung mit Ihrer zweisprachigen Reiseleitung.",
+                "Tag 2: Hochschulbesuche und Austausch mit Partnereinrichtungen.",
+                "Tag 3: Kulturprogramm und Lernangebote in der Stadt.",
+                "Tag 4: Rückreise vorbereiten; die Gruppe erreicht uns weiterhin per WhatsApp."
+              ],
+              "open": true
+            },
+            {
+              "question": "Geschäftsdelegation",
+              "steps": [
+                "Tag 1: Ankunft und Besprechung der Werksbesuche, Lieferantentermine und weiteren Treffen.",
+                "Tag 2: Werksbesuche mit Dolmetschbegleitung und schriftlicher Dokumentation.",
+                "Tag 3: Lieferantengespräche und auf Wunsch Koordination des Besuchs der Canton Fair.",
+                "Tag 4: Auswertung der Gespräche, nächste Schritte und Unterstützung bei der Weiterreise."
+              ],
+              "open": false
+            },
+            {
+              "question": "Privat- oder Gruppenreise",
+              "steps": [
+                "Tag 1: Ankunft, Transfer und Einchecken mit Unterstützung vor Ort.",
+                "Tag 2: Stadtbesichtigungen nach den Interessen Ihrer Gruppe.",
+                "Tag 3: Flexibles Tagesprogramm mit vorab organisiertem Transport und Essen.",
+                "Tag 4: Unterstützung bei der Abreise und Betreuung per WhatsApp bis zur Rückkehr."
+              ],
+              "open": false
+            }
+          ]
+        },
+        "included": {
+          "title": "Was ist bei jeder Reise dabei?",
+          "text": "Eine WhatsApp-Anlaufstelle für die gesamte Reise.",
+          "stat": "24/7",
+          "statLabel": "Eine WhatsApp-Anlaufstelle während Ihres gesamten Reisezeitraums.",
+          "items": [
+            {
+              "title": "Visum und Reiseorganisation",
+              "text": "Visumunterlagen, Flüge, Schnellzüge, Hotels und Transport vor Ort."
+            },
+            {
+              "title": "Verpflegung nach Wunsch",
+              "text": "Vegetarische und Halal-Verpflegung organisieren wir im Voraus."
+            },
+            {
+              "title": "Rund um die Uhr erreichbar",
+              "text": "Eine WhatsApp-Anlaufstelle für die gesamte Reise."
+            }
+          ],
+          "cityLabel": "Wo die von uns vermittelten Studierenden studieren",
+          "cities": [
+            "Peking",
+            "Shanghai",
+            "Hangzhou",
+            "weitere Städte"
+          ]
+        }
+      }
+    },
+    "china-sourcing": {
+      "meta": {
+        "title": "Beschaffung in China: Lieferanten, Prüfung und Versand",
+        "description": "Finden Sie geprüfte Lieferanten in China. Wir begleiten Werksprüfungen, Qualitätskontrolle nach AQL, Einfuhr und Versand."
+      },
+      "hero": {
+        "home": "Startseite",
+        "title": "Beschaffung in China",
+        "crumb": "Beschaffung in China",
+        "strong": "",
+        "rest": "Wir stellen passende Lieferanten in China zusammen, prüfen Fabriken vor Ort, kontrollieren die Produktqualität und begleiten den Versand in Ihr Zielland. Das Erfolgshonorar unserer Handelsberatung wird erst beim Versand der Ware fällig.",
+        "lede": "Unsere Handelsberatung findet, prüft und betreut Lieferanten in China und organisiert den Transport bis zu Ihrem Lager."
+      },
+      "faq": {
+        "title": "Was Sie vorab wissen sollten",
+        "items": [
+          {
+            "question": "Wie finden Sie geeignete Lieferanten?",
+            "answer": "Wir wählen aus einem Netz von 200+ geprüften Fabriken die Lieferanten aus, die zu Ihrem Produkt und Ihrer Bestellmenge passen."
+          },
+          {
+            "question": "Wann wird Ihr Honorar fällig?",
+            "answer": "Unser Erfolgshonorar wird beim Versand Ihrer Ware fällig."
+          },
+          {
+            "question": "Prüfen Sie die Qualität vor dem Versand?",
+            "answer": "Ja. Wir prüfen nach AQL während der Fertigung und bei Bedarf erneut vor dem Versand."
+          },
+          {
+            "question": "Unterstützen Sie bei Zoll und Versand?",
+            "answer": "Ja. Wir helfen bei der HS-Einreihung, bei Ursprungszeugnissen und bei der See- oder Luftfracht, einschließlich LCL und FCL."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Planen wir gemeinsam Ihr Vorhaben in China.",
+        "text": "Sagen Sie uns, von welchem Land aus Sie starten. Unser Beratungsteam antwortet innerhalb eines Werktags.",
+        "plan": {
+          "label": "Jetzt planen",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=Guten%20Tag%2C%20ich%20m%C3%B6chte%20Produkte%20aus%20China%20beschaffen."
+        }
+      },
+      "overview": {
+        "title": "Wie läuft die Beschaffung in China mit einem Team ab?",
+        "text": "Unsere Handelsberatung findet, prüft und betreut Lieferanten in China und organisiert die Lieferung bis zu Ihrem Lager, unabhängig vom Zielland.",
+        "items": [
+          {
+            "title": "Warenbeschaffung",
+            "text": "Lieferantenauswahl aus einem Netzwerk von 200+ geprüften Fabriken."
+          },
+          {
+            "title": "Werksprüfungen",
+            "text": "Prüfung vor Ort, bevor Sie sich verpflichten."
+          },
+          {
+            "title": "Qualitätskontrolle",
+            "text": "Prüfungen nach AQL während der Fertigung und vor dem Versand."
+          },
+          {
+            "title": "Zoll und Vorschriften",
+            "text": "HS-Einreihung, Ursprungszeugnisse und Einfuhrregistrierung."
+          },
+          {
+            "title": "Logistik",
+            "text": "See- und Luftfracht, LCL und FCL, mit Versicherung von Tür zu Tür."
+          },
+          {
+            "title": "Handelsberatung",
+            "text": "Markteintritt, Zahlungsbedingungen und Lieferantenverträge."
+          }
+        ]
+      },
+      "trade": {
+        "fee": "Wann wird das Erfolgshonorar fällig?: Das Erfolgshonorar wird fällig, sobald Ihre Ware versandt wird.",
+        "options": {
+          "title": "Wie schätzen Sie die Gesamtimportkosten und holen ein Angebot ein?",
+          "text": "Der Rechner liefert eine erste Kostenspanne. Fordern Sie ein Angebot an, wenn Sie eine Lieferantenauswahl, Werksprüfungen und Versandplanung benötigen.",
+          "items": [
+            {
+              "title": "Gesamtimportkosten schätzen",
+              "text": "Ermitteln Sie eine erste Spanne für Warenpreis, Fracht und Einfuhrkosten. Mit dem Rechner lösen Sie keine Bestellung aus.",
+              "link": {
+                "label": "Gesamtimportkosten schätzen",
+                "href": "/de/tools/trade-cost-calculator"
+              }
+            },
+            {
+              "title": "Angebot anfordern",
+              "text": "Geben Sie Produkt, Menge und Zielland ein. Sie sehen, wie die Beschaffung abläuft und welche Angaben wir für ein Angebot brauchen.",
+              "link": {
+                "label": "Angebot anfordern",
+                "href": "#plan"
+              }
+            }
+          ]
+        },
+        "network": {
+          "title": "Welche Warengruppen übernimmt die Handelsberatung?",
+          "text": "Lieferantenauswahl aus einem Netzwerk von 200+ geprüften Fabriken.",
+          "stat": "200+",
+          "statTitle": "Stärke des Netzes",
+          "statLabel": "geprüfte Fabriken in unserem Beschaffungsnetz",
+          "categories": [
+            "Elektronik",
+            "Maschinen und Teile",
+            "Textilien und Bekleidung",
+            "Möbel und Haushaltswaren",
+            "Baustoffe",
+            "Sonstige Produkte"
+          ],
+          "steps": [
+            "Warenbeschaffung",
+            "Werksprüfungen",
+            "Qualitätskontrolle",
+            "Zoll und Vorschriften",
+            "Logistik"
+          ]
+        }
+      }
+    }
+  },
+  "es": {
+    "study-in-china": {
+      "meta": {
+        "title": "Estudiar en China: carreras, becas y visado",
+        "description": "Estudie en China con Route to Abroad en más de 40 universidades, con apoyo en la admisión, las becas CSC, el visado JW202/X1 y la llegada."
+      },
+      "hero": {
+        "home": "Inicio",
+        "title": "Estudiar en China",
+        "crumb": "Estudiar en China",
+        "strong": "",
+        "rest": "En China puede estudiar medicina (MBBS), ingeniería, negocios o un posgrado en inglés en universidades reconocidas. En Route to Abroad le ayudamos a elegir según sus calificaciones, presupuesto y objetivos, y le acompañamos desde la solicitud de admisión y de beca hasta el visado y la llegada al campus.",
+        "lede": "Estudie en inglés en una de las más de 40 universidades reconocidas con las que trabajamos en China. Elija un programa y una convocatoria para saber por dónde empezar."
+      },
+      "faq": {
+        "title": "Lo primero que suelen preguntarnos",
+        "items": [
+          {
+            "question": "¿Los programas se imparten en inglés?",
+            "answer": "Sí. Ayudamos a estudiantes internacionales a ingresar en programas impartidos en inglés. Los cursos de chino siguen los niveles HSK 1–6 y nos encargamos de la inscripción al examen."
+          },
+          {
+            "question": "¿Tiene reconocimiento el título de medicina (MBBS)?",
+            "answer": "Solo tramitamos solicitudes para universidades que figuran en el registro del Ministerio de Educación de China y en el World Directory of Medical Schools. Su asesor le explicará qué implica para ejercer en su país."
+          },
+          {
+            "question": "¿Puedo solicitar una beca?",
+            "answer": "Preparamos solicitudes de becas del Gobierno chino (CSC) y de las universidades. Su selección de programas incluye las becas disponibles para cada uno. La concesión no está garantizada."
+          },
+          {
+            "question": "¿Qué apoyo tendré al llegar?",
+            "answer": "Le recogemos en el aeropuerto y le ayudamos con el ingreso a la residencia, el permiso de residencia, la tarjeta SIM y la cuenta bancaria. Después, usted y su familia tendrán una persona de contacto."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Planifiquemos juntos su ruta a China.",
+        "text": "Cuéntenos desde dónde parte. Un asesor le responderá en un día hábil.",
+        "plan": {
+          "label": "Crear mi plan",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=Hola%2C%20equipo%20de%20educaci%C3%B3n%20de%20Route%20to%20Abroad.%20Me%20gustar%C3%ADa%20recibir%20orientaci%C3%B3n%20para%20estudiar%20en%20China."
+        }
+      },
+      "overview": {
+        "title": "Seis opciones de estudio.",
+        "text": "Ayudamos a estudiantes internacionales a ingresar en programas en inglés de universidades reconocidas en China. Gestionamos las solicitudes, las becas, el visado y la llegada.",
+        "items": [
+          {
+            "title": "Medicina (MBBS)",
+            "text": "Programas de medicina en inglés en universidades que figuran en el registro del Ministerio de Educación de China y en el World Directory of Medical Schools."
+          },
+          {
+            "title": "Ingeniería y tecnología",
+            "text": "Informática, inteligencia artificial, robótica e ingenierías civil, mecánica y eléctrica."
+          },
+          {
+            "title": "Negocios y gestión",
+            "text": "Programas BBA, MBA y de finanzas impartidos en inglés, con acceso a prácticas profesionales."
+          },
+          {
+            "title": "Grados universitarios",
+            "text": "Economía, negocios internacionales, diseño y otras áreas."
+          },
+          {
+            "title": "Maestrías y doctorados",
+            "text": "Estancias de investigación, búsqueda de tutores y estudios financiados mediante becas."
+          },
+          {
+            "title": "Idioma chino",
+            "text": "Cursos que siguen los niveles HSK 1–6, con inscripción al examen incluida."
+          }
+        ],
+        "plan": {
+          "label": "Planificar mis estudios",
+          "href": "#plan"
+        }
+      },
+      "study": {
+        "handle": {
+          "title": "De qué nos encargamos",
+          "text": "Del primer mensaje al primer día en el campus.",
+          "items": [
+            "Selección de universidades y solicitudes de admisión",
+            "Becas del Gobierno chino (CSC) y de las universidades",
+            "Preparación, traducción y certificación de documentos",
+            "Carta de admisión, JW202 y visado de estudiante",
+            "Traslado desde el aeropuerto, alojamiento y permiso de residencia",
+            "Asistencia en el campus después de la llegada"
+          ]
+        },
+        "universities": {
+          "title": "universidades asociadas en China.",
+          "text": "Trabajamos directamente con las oficinas internacionales de más de 40 universidades chinas. Todas las instituciones a las que orientamos a nuestros estudiantes figuran en el registro del Ministerio de Educación de China.",
+          "stat": "40+",
+          "imageAlt": "Ilustración de una universidad china con una torre del reloj",
+          "cityLabel": "Dónde estudian nuestros alumnos:",
+          "cities": [
+            "Pekín",
+            "Shanghái",
+            "Hangzhou",
+            "y otras ciudades"
+          ],
+          "items": [
+            {
+              "title": "Solo universidades reconocidas",
+              "text": "Solo tramitamos solicitudes para centros que figuran en el registro del Ministerio de Educación de China. Para medicina, también exigimos que figuren en el World Directory of Medical Schools."
+            },
+            {
+              "title": "Conocemos las universidades en persona",
+              "text": "Conocemos los campus, los equipos de admisión y las ciudades en las que viven nuestros estudiantes."
+            },
+            {
+              "title": "Opciones que encajan con su perfil",
+              "text": "Seleccionamos universidades según las calificaciones, el presupuesto y los objetivos de cada estudiante, con costos claros por programa."
+            }
+          ]
+        },
+        "journey": {
+          "title": "Cinco etapas con el mismo equipo.",
+          "items": [
+            {
+              "title": "Consulta inicial",
+              "text": "En una llamada gratuita revisamos sus calificaciones, presupuesto y objetivos. Si una opción no le conviene, se lo diremos."
+            },
+            {
+              "title": "Selección de universidades",
+              "text": "Una lista de universidades reconocidas, con costos y opciones de beca para cada programa."
+            },
+            {
+              "title": "Solicitud",
+              "text": "Preparamos, traducimos y certificamos los documentos de admisión y de becas para presentarlos a tiempo."
+            },
+            {
+              "title": "Admisión y visado",
+              "text": "Hacemos seguimiento de la carta de admisión y el JW202. Le orientamos sobre el examen médico, la cita consular y la entrevista."
+            },
+            {
+              "title": "Llegada",
+              "text": "Traslado desde el aeropuerto, ingreso a la residencia, permiso de residencia, tarjeta SIM y cuenta bancaria."
+            }
+          ],
+          "note": "Después de la llegada, el estudiante y su familia tienen una persona de contacto a la que pueden llamar."
+        },
+        "partners": {
+          "title": "Un socio que responde en ambos países.",
+          "text": "Trabajamos con universidades y agentes de captación que comparten nuestros estándares. Revisamos cada expediente antes de enviarlo: debe estar completo y ser veraz.",
+          "items": [
+            {
+              "title": "Para universidades",
+              "points": [
+                "Candidatos preseleccionados que cumplen sus requisitos de ingreso",
+                "Documentación completa, verificada y traducida",
+                "Solicitudes de beca preparadas según sus requisitos",
+                "Apoyo con el visado y la llegada para que el alumnado admitido pueda matricularse",
+                "Una sola persona de contacto que responde por el proceso"
+              ]
+            },
+            {
+              "title": "Para agentes",
+              "points": [
+                "Acceso a nuestra red de más de 40 universidades asociadas",
+                "Información clara sobre programas, costos y becas",
+                "Un solo equipo para la solicitud, el visado y la llegada",
+                "Condiciones transparentes e informes periódicos del estado de las solicitudes",
+                "Servicios de viajes y comercio para el resto de sus clientes"
+              ]
+            }
+          ],
+          "note": "Para hablar de una colaboración, escriba a",
+          "email": {
+            "label": "info@routetoabroad.com",
+            "href": "mailto:info@routetoabroad.com?subject=Partnership"
+          }
+        }
+      }
+    },
+    "china-travel": {
+      "meta": {
+        "title": "Viajes a China: circuitos, delegaciones y visados",
+        "description": "Organice un viaje privado, educativo o de negocios a China. Gestionamos el visado y la logística, con atención por WhatsApp las 24 horas."
+      },
+      "hero": {
+        "home": "Inicio",
+        "title": "Viajes a China",
+        "crumb": "Viajes a China",
+        "strong": "",
+        "rest": "Organizamos viajes a China de principio a fin: viajes educativos, delegaciones empresariales y grupos privados. Gestionamos el visado, los traslados y las preferencias de alimentación, con un único canal de atención por WhatsApp las 24 horas.",
+        "lede": "Viajes educativos, delegaciones empresariales y viajes privados. Gestionamos el visado y la logística, con atención por WhatsApp hasta el regreso."
+      },
+      "faq": {
+        "title": "Lo primero que suelen preguntarnos",
+        "items": [
+          {
+            "question": "¿Qué tipos de viaje organizan en China?",
+            "answer": "Viajes educativos, delegaciones empresariales y viajes privados o en grupo. Adaptamos el itinerario a sus fechas, al perfil del grupo y a sus objetivos."
+          },
+          {
+            "question": "¿Gestionan el visado y la logística?",
+            "answer": "Sí. Preparamos la solicitud de visado y gestionamos los vuelos, los trenes de alta velocidad, los hoteles y el transporte local."
+          },
+          {
+            "question": "¿Pueden organizar las comidas con antelación?",
+            "answer": "Sí. Podemos organizar comidas vegetarianas y halal antes del viaje para facilitar la logística del grupo."
+          },
+          {
+            "question": "¿Qué atención ofrecen durante el viaje?",
+            "answer": "Tendrá un único canal de atención por WhatsApp durante todo el viaje, disponible las 24 horas mientras esté en China."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Planifiquemos juntos su ruta a China.",
+        "text": "Cuéntenos desde dónde parte. Un asesor le responderá en un día hábil.",
+        "plan": {
+          "label": "Crear mi plan",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=Hola%2C%20equipo%20de%20viajes%20de%20Route%20to%20Abroad.%20Quisiera%20organizar%20un%20viaje%20a%20China."
+        }
+      },
+      "overview": {
+        "title": "¿Qué tipo de viaje a China quiere organizar?",
+        "text": "Viajes privados, grupos educativos y delegaciones empresariales, con guías bilingües y atención las 24 horas.",
+        "items": [
+          {
+            "title": "Viajes educativos",
+            "text": "Viajes para grupos escolares y universitarios, visitas a campus y actividades culturales."
+          },
+          {
+            "title": "Delegaciones empresariales",
+            "text": "Visitas a fábricas, reuniones con proveedores y programas para la Feria de Cantón, con intérpretes."
+          },
+          {
+            "title": "Viajes privados y en grupo",
+            "text": "Viajes a medida por China para familias, empresas y otros grupos."
+          }
+        ],
+        "plan": {
+          "label": "Planificar este viaje",
+          "href": "#plan"
+        }
+      },
+      "travel": {
+        "itinerary": {
+          "title": "¿Cómo es un itinerario de viaje a China?",
+          "text": "Compare estos ejemplos para elegir el tipo de viaje. Ajustamos el programa a sus fechas, al grupo y a los plazos del visado.",
+          "items": [
+            {
+              "question": "Viaje educativo",
+              "steps": [
+                "Día 1: llegada, registro en el hotel y orientación con el guía bilingüe.",
+                "Día 2: visitas a campus y actividades académicas con instituciones asociadas.",
+                "Día 3: actividades culturales y visitas educativas en la ciudad.",
+                "Día 4: preparación del regreso con atención al grupo por WhatsApp."
+              ],
+              "open": true
+            },
+            {
+              "question": "Delegación empresarial",
+              "steps": [
+                "Día 1: llegada y repaso de la agenda de visitas y reuniones.",
+                "Día 2: visitas a fábricas con intérprete y registro de lo observado.",
+                "Día 3: reuniones con proveedores y, si corresponde, coordinación de la visita a la Feria de Cantón.",
+                "Día 4: balance de las reuniones, acuerdos de seguimiento y ayuda con los desplazamientos siguientes."
+              ],
+              "open": false
+            },
+            {
+              "question": "Viaje privado o en grupo",
+              "steps": [
+                "Día 1: llegada, traslado y registro en el hotel con asistencia local.",
+                "Día 2: visitas por la ciudad según los intereses del grupo.",
+                "Día 3: itinerario flexible con transporte y comidas reservados.",
+                "Día 4: asistencia para la salida y atención por WhatsApp hasta el regreso."
+              ],
+              "open": false
+            }
+          ]
+        },
+        "included": {
+          "title": "¿Qué incluye cada viaje a China?",
+          "text": "Un único canal de atención por WhatsApp durante todo el viaje.",
+          "stat": "24/7",
+          "statLabel": "Atención por WhatsApp durante las fechas del viaje.",
+          "items": [
+            {
+              "title": "Visado y logística",
+              "text": "Solicitudes de visado, vuelos, trenes de alta velocidad, hoteles y transporte local."
+            },
+            {
+              "title": "Comidas según sus necesidades",
+              "text": "Organizamos con antelación comidas vegetarianas y halal."
+            },
+            {
+              "title": "Atención las 24 horas",
+              "text": "Un único canal de atención por WhatsApp durante todo el viaje."
+            }
+          ],
+          "cityLabel": "Dónde estudian nuestros alumnos",
+          "cities": [
+            "Pekín",
+            "Shanghái",
+            "Hangzhou",
+            "y otras ciudades"
+          ]
+        }
+      }
+    },
+    "china-sourcing": {
+      "meta": {
+        "title": "Importar de China: proveedores, inspección y envío",
+        "description": "Encuentre proveedores auditados en China. Coordinamos el control de calidad AQL, los trámites de importación y el envío, con honorarios por éxito."
+      },
+      "hero": {
+        "home": "Inicio",
+        "title": "Importar de China",
+        "crumb": "Importar de China",
+        "strong": "",
+        "rest": "Le ayudamos a importar de China: seleccionamos proveedores, auditamos fábricas en persona, verificamos la calidad y coordinamos el envío hasta su país. Trabajamos con honorarios por éxito: cobramos cuando se envía la mercancía.",
+        "lede": "Buscamos, auditamos y gestionamos proveedores en China. Un solo equipo de comercio coordina el envío de la mercancía hasta su almacén."
+      },
+      "faq": {
+        "title": "Lo primero que suelen preguntarnos",
+        "items": [
+          {
+            "question": "¿Cómo encuentran proveedores?",
+            "answer": "Seleccionamos proveedores de una red de más de 200 fábricas verificadas según el producto y la cantidad que necesite."
+          },
+          {
+            "question": "¿En qué momento cobran sus honorarios?",
+            "answer": "Trabajamos con honorarios por éxito: cobramos cuando se envía la mercancía."
+          },
+          {
+            "question": "¿Inspeccionan la mercancía antes de enviarla?",
+            "answer": "Sí. Realizamos inspecciones AQL durante la producción y, si hace falta, repetimos la inspección antes del envío."
+          },
+          {
+            "question": "¿Ayudan con la aduana y el envío?",
+            "answer": "Sí. Le ayudamos con la clasificación arancelaria (HS), los certificados de origen y el transporte por aire o mar, incluidas las modalidades LCL y FCL."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Planifiquemos juntos su ruta a China.",
+        "text": "Cuéntenos desde dónde parte. Un asesor le responderá en un día hábil.",
+        "plan": {
+          "label": "Crear mi plan",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=Hola%2C%20equipo%20de%20comercio%20de%20Route%20to%20Abroad.%20Quisiera%20importar%20productos%20de%20China."
+        }
+      },
+      "overview": {
+        "title": "¿Cómo le ayudamos a importar de China?",
+        "text": "El equipo de comercio busca, audita y gestiona proveedores en China y coordina el envío de la mercancía hasta su almacén, esté donde esté.",
+        "items": [
+          {
+            "title": "Búsqueda de proveedores",
+            "text": "Selección de proveedores de una red de más de 200 fábricas verificadas."
+          },
+          {
+            "title": "Auditorías de fábrica",
+            "text": "Auditorías en persona antes de asumir cualquier compromiso."
+          },
+          {
+            "title": "Control de calidad",
+            "text": "Inspecciones AQL durante la producción y antes del envío."
+          },
+          {
+            "title": "Aduanas y cumplimiento",
+            "text": "Clasificación arancelaria (HS), certificados de origen y registros de importación."
+          },
+          {
+            "title": "Logística",
+            "text": "Transporte marítimo y aéreo, modalidades LCL y FCL y envíos asegurados de puerta a puerta."
+          },
+          {
+            "title": "Asesoría comercial",
+            "text": "Entrada a nuevos mercados, condiciones de pago y contratos con proveedores."
+          }
+        ]
+      },
+      "trade": {
+        "fee": "Cómo funcionan los honorarios por éxito: Honorarios por éxito: cobramos cuando se envía su mercancía.",
+        "options": {
+          "title": "¿Cómo calcular el costo total de importación y pedir una cotización?",
+          "text": "Use la calculadora para obtener un rango orientativo. Pida una cotización cuando necesite una selección de proveedores, auditorías y un plan de envío.",
+          "items": [
+            {
+              "title": "Estimar el costo total de importación",
+              "text": "Obtenga un rango inicial que considere el producto, el flete y los gastos de importación. La calculadora no genera pedidos.",
+              "link": {
+                "label": "Calcular el costo de importación",
+                "href": "/es/tools/trade-cost-calculator"
+              }
+            },
+            {
+              "title": "Solicitar una cotización",
+              "text": "Indique el producto, la cantidad y el destino para saber cómo organizar la compra y el envío, y cómo solicitar una cotización.",
+              "link": {
+                "label": "Solicitar una cotización",
+                "href": "#plan"
+              }
+            }
+          ]
+        },
+        "network": {
+          "title": "¿Qué productos podemos buscar en China?",
+          "text": "Selección de proveedores de una red de más de 200 fábricas verificadas.",
+          "stat": "200+",
+          "statTitle": "Nuestra red de fábricas",
+          "statLabel": "fábricas verificadas en nuestra red de proveedores",
+          "categories": [
+            "Productos electrónicos",
+            "Maquinaria y repuestos",
+            "Textiles y ropa",
+            "Muebles y artículos para el hogar",
+            "Materiales de construcción",
+            "Otros productos"
+          ],
+          "steps": [
+            "Búsqueda de proveedores",
+            "Auditorías de fábrica",
+            "Control de calidad",
+            "Aduanas y cumplimiento",
+            "Logística"
+          ]
+        }
+      }
+    }
+  },
+  "fr": {
+    "study-in-china": {
+      "meta": {
+        "title": "Étudier en Chine : cursus en anglais, bourses et visa",
+        "description": "Étudiez en Chine avec Route to Abroad dans plus de 40 universités, avec un accompagnement pour les admissions, les bourses CSC, les démarches de visa."
+      },
+      "hero": {
+        "home": "Accueil",
+        "title": "Étudier en Chine",
+        "crumb": "Étudier en Chine",
+        "strong": "",
+        "rest": "Vous pouvez étudier en anglais dans des universités chinoises reconnues, en médecine (MBBS), en ingénierie, en gestion, en master ou en doctorat. Nous sélectionnons des cursus selon vos notes, votre budget et vos objectifs, puis vous accompagnons pour la candidature, les bourses, le visa étudiant et l’arrivée.",
+        "lede": "Des cursus en anglais dans plus de 40 universités chinoises reconnues. Choisissez un cursus et une rentrée pour connaître les étapes."
+      },
+      "faq": {
+        "title": "Les premières questions que vous nous posez",
+        "items": [
+          {
+            "question": "Les cours sont-ils dispensés en anglais ?",
+            "answer": "Oui, nous accompagnons les étudiants internationaux vers des cursus enseignés en anglais. Les cursus de chinois préparent au HSK du niveau 1 au niveau 6, et nous prenons en charge l’inscription à l’examen."
+          },
+          {
+            "question": "Le diplôme de médecine MBBS est-il reconnu ?",
+            "answer": "Nous orientons les étudiants en médecine uniquement vers des établissements reconnus par le ministère chinois de l’Éducation et inscrits au World Directory of Medical Schools. Votre conseiller vous explique ce que cela implique pour exercer dans votre pays."
+          },
+          {
+            "question": "Puis-je obtenir une bourse d’études ?",
+            "answer": "Nous préparons les demandes de bourse du gouvernement chinois (CSC) et des universités. Votre sélection précise les possibilités pour chaque cursus. Nous ne promettons jamais l’attribution d’une bourse."
+          },
+          {
+            "question": "Comment se passe mon arrivée en Chine ?",
+            "answer": "Accueil à l’aéroport, installation en résidence, demande de titre de séjour, carte SIM et compte bancaire : nous vous accompagnons sur place. Ensuite, vous et vos parents gardez un contact attitré."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Construisons la route ensemble.",
+        "text": "Indiquez votre pays de départ. Un conseiller vous répond sous un jour ouvré.",
+        "plan": {
+          "label": "Préparer mon projet",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=Bonjour%20Route%20to%20Abroad%2C%20j%E2%80%99aimerais%20%C3%A9changer%20avec%20le%20p%C3%B4le%20%C3%A9ducation%20sur%20mon%20projet%20d%E2%80%99%C3%A9tudes%20en%20Chine."
+        }
+      },
+      "overview": {
+        "title": "Six façons d’étudier en Chine",
+        "text": "Notre pôle principal place des étudiants internationaux dans des cursus en anglais d’universités chinoises reconnues, bourses, visa et arrivée pris en charge de bout en bout.",
+        "items": [
+          {
+            "title": "MBBS (médecine)",
+            "text": "Médecine en anglais, dans des universités reconnues par le ministère chinois de l’Éducation et inscrites au World Directory of Medical Schools."
+          },
+          {
+            "title": "Ingénierie et technologie",
+            "text": "Informatique, IA, robotique, génie civil, mécanique et électrique."
+          },
+          {
+            "title": "Commerce et gestion",
+            "text": "BBA, MBA et finance en anglais, avec accès à des stages."
+          },
+          {
+            "title": "Licences",
+            "text": "Économie, commerce international, design et plus encore."
+          },
+          {
+            "title": "Master et doctorat",
+            "text": "Placements en recherche, choix du directeur et études sous bourse."
+          },
+          {
+            "title": "Langue chinoise",
+            "text": "Cursus préparatoires HSK 1–6, inscription à l’examen incluse."
+          }
+        ],
+        "plan": {
+          "label": "Préparer ma candidature",
+          "href": "#plan"
+        }
+      },
+      "study": {
+        "handle": {
+          "title": "Nos prestations",
+          "text": "Du premier message au portail du campus.",
+          "items": [
+            "Choix des universités et candidatures",
+            "Bourses du gouvernement chinois (CSC) et des universités",
+            "Préparation, traduction et légalisation des documents",
+            "Lettre d’admission, JW202 et visa étudiant",
+            "Accueil à l’aéroport, logement et titre de séjour",
+            "Suivi après l’arrivée sur le campus"
+          ]
+        },
+        "universities": {
+          "title": "universités partenaires en Chine.",
+          "text": "Nous travaillons directement avec les bureaux internationaux de plus de quarante universités chinoises. Toutes figurent sur la liste du ministère chinois de l’Éducation.",
+          "stat": "40+",
+          "imageAlt": "Dessin d’un campus universitaire chinois avec une tour horloge",
+          "cityLabel": "Où étudient nos étudiants:",
+          "cities": [
+            "Pékin",
+            "Shanghai",
+            "Hangzhou",
+            "et d’autres"
+          ],
+          "items": [
+            {
+              "title": "Reconnues uniquement",
+              "text": "Nous ne plaçons que dans des universités reconnues par le ministère chinois de l’Éducation. Les cursus de médecine doivent aussi figurer au World Directory of Medical Schools."
+            },
+            {
+              "title": "Visitées, pas juste listées",
+              "text": "Notre équipe connaît les campus, les services d’admission et les villes où vivent nos étudiants."
+            },
+            {
+              "title": "Choisies, pas imposées",
+              "text": "Présélections selon les notes, le budget et les objectifs de chacun, avec grilles de frais claires par cursus."
+            }
+          ]
+        },
+        "journey": {
+          "title": "Cinq étapes, une équipe jusqu’au bout.",
+          "items": [
+            {
+              "title": "Consultation",
+              "text": "Appel gratuit sur notes, budget et objectifs, avec une réponse honnête, même quand une voie ne convient pas."
+            },
+            {
+              "title": "Choix des universités",
+              "text": "Une présélection d’universités reconnues, avec frais et bourses pour chaque cursus."
+            },
+            {
+              "title": "Candidature",
+              "text": "Dossiers de candidature et de bourse préparés, traduits, légalisés et déposés dans les délais."
+            },
+            {
+              "title": "Admission et visa",
+              "text": "Suivi de la lettre d’admission et du JW202 ; visite médicale, rendez-vous à l’ambassade, entretien."
+            },
+            {
+              "title": "Arrivée",
+              "text": "Accueil à l’aéroport, inscription en résidence, titre de séjour, carte SIM et compte bancaire."
+            }
+          ],
+          "note": "Après l’arrivée : un interlocuteur identifié qui répond quand un étudiant ou un parent appelle."
+        },
+        "partners": {
+          "title": "Un partenaire fiable aux deux bouts de la route.",
+          "text": "Nous travaillons avec des universités et agents qui partagent nos exigences. Chaque dossier qui part de chez nous est complet, vérifié, honnête.",
+          "items": [
+            {
+              "title": "Universités",
+              "points": [
+                "Candidats présélectionnés, conformes à vos critères d’admission",
+                "Dossiers vérifiés, complets et traduits",
+                "Demandes de bourse préparées selon vos consignes",
+                "Visa et arrivée accompagnés, pour que les admis s’inscrivent",
+                "Un interlocuteur unique et responsable"
+              ]
+            },
+            {
+              "title": "Agents",
+              "points": [
+                "Accès à notre réseau de 40+ universités partenaires",
+                "Informations claires sur cursus, frais et bourses",
+                "Candidature, visa et arrivée gérés par notre équipe",
+                "Conditions transparentes, suivi régulier",
+                "Services voyage et commerce pour toute votre clientèle"
+              ]
+            }
+          ],
+          "note": "Pour discuter d’un partenariat, écrivez à",
+          "email": {
+            "label": "info@routetoabroad.com",
+            "href": "mailto:info@routetoabroad.com?subject=Partnership"
+          }
+        }
+      }
+    },
+    "china-travel": {
+      "meta": {
+        "title": "Voyage en Chine sur mesure : circuits et visa",
+        "description": "Organisez un voyage privé, un séjour éducatif ou une délégation en Chine. Visa, réservations, guides bilingues et assistance WhatsApp 24 h/24."
+      },
+      "hero": {
+        "home": "Accueil",
+        "title": "Voyager en Chine",
+        "crumb": "Voyager en Chine",
+        "strong": "",
+        "rest": "Nous organisons des séjours éducatifs, des délégations d’affaires et des voyages privés en Chine. Du dossier de visa aux transports sur place, nous préparons le séjour selon les besoins du groupe, avec un seul contact WhatsApp joignable 24 h/24.",
+        "lede": "Séjours éducatifs, délégations d’affaires et voyages privés : nous organisons les formalités et les réservations, et restons joignables sur WhatsApp jusqu’au retour."
+      },
+      "faq": {
+        "title": "Les premières questions que vous nous posez",
+        "items": [
+          {
+            "question": "Quels voyages en Chine organisez-vous ?",
+            "answer": "Des séjours éducatifs, des délégations d’affaires et des voyages privés ou en groupe. L’itinéraire tient compte de vos dates, des participants et du but du séjour."
+          },
+          {
+            "question": "Prenez-vous en charge le visa et les réservations ?",
+            "answer": "Oui. Nous préparons les dossiers de visa et organisons les vols, les trajets en train à grande vitesse, les hôtels et les transports locaux."
+          },
+          {
+            "question": "Peut-on prévoir des repas végétariens ou halal ?",
+            "answer": "Oui. Nous pouvons les réserver avant le départ pour votre groupe."
+          },
+          {
+            "question": "Qui contacter pendant le voyage ?",
+            "answer": "Vous avez un seul contact WhatsApp pour tout le séjour, joignable 24 h/24 pendant votre présence en Chine."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Construisons la route ensemble.",
+        "text": "Indiquez votre pays de départ. Un conseiller vous répond sous un jour ouvré.",
+        "plan": {
+          "label": "Préparer mon projet",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=Bonjour%20Route%20to%20Abroad%2C%20j%E2%80%99aimerais%20organiser%20un%20voyage%20en%20Chine%20avec%20le%20p%C3%B4le%20voyage."
+        }
+      },
+      "overview": {
+        "title": "Quel type de voyage en Chine souhaitez-vous organiser ?",
+        "text": "Voyages privés, séjours éducatifs et délégations d’affaires, avec guides bilingues et assistance 24 h/24.",
+        "items": [
+          {
+            "title": "Séjours éducatifs",
+            "text": "Voyages de groupe scolaires et universitaires, visites de campus, programmes culturels."
+          },
+          {
+            "title": "Délégations d’affaires",
+            "text": "Visites d’usines, rendez-vous fournisseurs et circuits Foire de Canton, avec interprètes."
+          },
+          {
+            "title": "Voyages privés, groupes",
+            "text": "Familles, groupes d’entreprise et voyages sur mesure partout en Chine."
+          }
+        ],
+        "plan": {
+          "label": "Préparer ce voyage",
+          "href": "#plan"
+        }
+      },
+      "travel": {
+        "itinerary": {
+          "title": "Quel itinéraire prévoir pour un voyage en Chine ?",
+          "text": "Inspirez-vous de ces exemples selon le motif du séjour. Nous adaptons l’itinéraire aux dates, au groupe et aux délais de visa.",
+          "items": [
+            {
+              "question": "Séjour éducatif",
+              "steps": [
+                "Jour 1 : arrivée, installation à l’hôtel et présentation du séjour par votre guide bilingue.",
+                "Jour 2 : visites de campus et rencontres avec les établissements partenaires.",
+                "Jour 3 : activités culturelles et découverte de la ville.",
+                "Jour 4 : organisation du retour, avec assistance au groupe sur WhatsApp."
+              ],
+              "open": true
+            },
+            {
+              "question": "Délégation d’affaires",
+              "steps": [
+                "Jour 1 : arrivée et point sur les visites d’usines et les rendez-vous fournisseurs.",
+                "Jour 2 : visites d’usines avec interprète et relevé des points à vérifier.",
+                "Jour 3 : rendez-vous fournisseurs et, selon le projet, accompagnement à la Foire de Canton.",
+                "Jour 4 : bilan, prochaines démarches et aide pour la suite du déplacement."
+              ],
+              "open": false
+            },
+            {
+              "question": "Voyage privé ou en groupe",
+              "steps": [
+                "Jour 1 : arrivée, transfert et installation avec notre équipe locale.",
+                "Jour 2 : visites adaptées aux centres d’intérêt de votre groupe.",
+                "Jour 3 : programme modulable, transports et repas réservés à l’avance.",
+                "Jour 4 : aide au départ et assistance WhatsApp jusqu’au retour."
+              ],
+              "open": false
+            }
+          ]
+        },
+        "included": {
+          "title": "Qu’est-ce qui est inclus dans chaque voyage ?",
+          "text": "Un seul contact WhatsApp pour tout le voyage.",
+          "stat": "24/7",
+          "statLabel": "Un contact WhatsApp pendant toute la durée de votre séjour.",
+          "items": [
+            {
+              "title": "Visa et logistique",
+              "text": "Dossiers de visa, vols, trains à grande vitesse, hôtels, transports locaux."
+            },
+            {
+              "title": "Repas gérés",
+              "text": "Repas végétariens et halal réservés à l’avance."
+            },
+            {
+              "title": "Assistance 24 h/24",
+              "text": "Un seul contact WhatsApp, tout le voyage."
+            }
+          ],
+          "cityLabel": "Où étudient nos étudiants",
+          "cities": [
+            "Pékin",
+            "Shanghai",
+            "Hangzhou",
+            "et d’autres"
+          ]
+        }
+      }
+    },
+    "china-sourcing": {
+      "meta": {
+        "title": "Agent de sourcing en Chine : audits, qualité et fret",
+        "description": "Trouvez des fournisseurs en Chine, faites auditer les usines et suivez le contrôle qualité jusqu’à la livraison. Honoraires dus à l’expédition."
+      },
+      "hero": {
+        "home": "Accueil",
+        "title": "Sourcing en Chine",
+        "crumb": "Sourcing en Chine",
+        "strong": "",
+        "rest": "Nous recherchons des fournisseurs en Chine, auditons les usines sur place et contrôlons la qualité avant l’expédition vers votre pays. Les honoraires au succès du pôle commerce sont dus à l’expédition de la marchandise.",
+        "lede": "Recherche de fournisseurs, audits d’usine, livraison à votre entrepôt : le pôle commerce suit votre commande de bout en bout."
+      },
+      "faq": {
+        "title": "Les premières questions que vous nous posez",
+        "items": [
+          {
+            "question": "Comment trouvez-vous les fournisseurs ?",
+            "answer": "Nous sélectionnons des fournisseurs dans un réseau de plus de 200 usines vérifiées, selon le produit et les quantités recherchés."
+          },
+          {
+            "question": "À quel moment facture-t-on les honoraires ?",
+            "answer": "Nos honoraires au succès sont dus à l’expédition de vos marchandises."
+          },
+          {
+            "question": "Vérifiez-vous la qualité avant l’expédition ?",
+            "answer": "Oui. Nous effectuons des inspections AQL en cours de production et, si nécessaire, avant l’expédition."
+          },
+          {
+            "question": "Pouvez-vous aider pour la douane et le transport ?",
+            "answer": "Oui. Nous vous aidons pour le classement SH (HS), les certificats d’origine et le fret maritime ou aérien, en conteneur partagé (LCL) ou complet (FCL)."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Construisons la route ensemble.",
+        "text": "Indiquez votre pays de départ. Un conseiller vous répond sous un jour ouvré.",
+        "plan": {
+          "label": "Préparer mon projet",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=Bonjour%20Route%20to%20Abroad%2C%20j%E2%80%99aimerais%20%C3%A9changer%20avec%20le%20p%C3%B4le%20commerce%20sur%20un%20projet%20de%20sourcing%20en%20Chine."
+        }
+      },
+      "overview": {
+        "title": "Comment se déroule le sourcing en Chine, de l’usine à la livraison ?",
+        "text": "Notre pôle commerce trouve, audite et suit les fournisseurs en Chine, puis livre les marchandises à votre entrepôt, où qu’il se trouve.",
+        "items": [
+          {
+            "title": "Sourcing produits",
+            "text": "Présélections de fournisseurs parmi plus de 200 usines contrôlées."
+          },
+          {
+            "title": "Audits d’usine",
+            "text": "Audits sur site avant tout engagement."
+          },
+          {
+            "title": "Contrôle qualité",
+            "text": "Inspections AQL en cours de production et avant expédition."
+          },
+          {
+            "title": "Douane et conformité",
+            "text": "Classement SH, certificats d’origine et enregistrements d’importation."
+          },
+          {
+            "title": "Logistique",
+            "text": "Fret maritime et aérien, LCL et FCL, assuré de porte à porte."
+          },
+          {
+            "title": "Conseil commercial",
+            "text": "Entrée de marché, paiement, contrats fournisseurs."
+          }
+        ]
+      },
+      "trade": {
+        "fee": "Quand les honoraires sont-ils dus ?: Honoraires au succès : nous sommes rémunérés à l’expédition de vos marchandises.",
+        "options": {
+          "title": "Comment estimer le coût rendu et demander un devis ?",
+          "text": "Obtenez une première fourchette de coût rendu avec le calculateur. Demandez ensuite un devis pour la recherche de fournisseurs, les audits et l’expédition.",
+          "items": [
+            {
+              "title": "Estimer le coût rendu",
+              "text": "Estimez le prix des produits, le fret et les frais d’importation. Le calculateur ne passe aucune commande.",
+              "link": {
+                "label": "Estimer le coût rendu",
+                "href": "/fr/tools/trade-cost-calculator"
+              }
+            },
+            {
+              "title": "Demander un devis",
+              "text": "Indiquez le produit, la quantité et le pays de livraison. Nous vous expliquerons comment lancer la recherche et obtenir un devis.",
+              "link": {
+                "label": "Demander un devis",
+                "href": "#plan"
+              }
+            }
+          ]
+        },
+        "network": {
+          "title": "Quels produits pouvez-vous acheter avec le pôle commerce ?",
+          "text": "Présélections de fournisseurs parmi plus de 200 usines contrôlées.",
+          "stat": "200+",
+          "statTitle": "Notre réseau en Chine",
+          "statLabel": "usines vérifiées dans notre réseau d’approvisionnement",
+          "categories": [
+            "Électronique",
+            "Machines et pièces détachées",
+            "Textile et habillement",
+            "Mobilier et articles pour la maison",
+            "Matériaux de construction",
+            "Autres produits"
+          ],
+          "steps": [
+            "Sourcing produits",
+            "Audits d’usine",
+            "Contrôle qualité",
+            "Douane et conformité",
+            "Logistique"
+          ]
+        }
+      }
+    }
+  },
+  "hi": {
+    "study-in-china": {
+      "meta": {
+        "title": "चीन में पढ़ाई: MBBS, छात्रवृत्ति, वीज़ा",
+        "description": "Route to Abroad के साथ 40+ विश्वविद्यालयों में चीन में पढ़ाई: एडमिशन, CSC छात्रवृत्ति, JW202/X1 वीज़ा के कदम और पहुँच की योजना।"
+      },
+      "hero": {
+        "home": "होम",
+        "title": "चीन में पढ़ाई",
+        "crumb": "चीन में पढ़ाई",
+        "strong": "",
+        "rest": "मान्य विश्वविद्यालयों में मेडिसिन, इंजीनियरिंग, बिज़नेस और पोस्टग्रेजुएट रास्तों पर चीन में पढ़ाई अंग्रेज़ी में हो सकती है। Route to Abroad अंक, बजट और लक्ष्य मिलाकर आवेदन, छात्रवृत्ति, वीज़ा और पहुँच तक की मदद एंड-टू-एंड संभालता है।",
+        "lede": "40+ मान्यता-प्राप्त चीनी विश्वविद्यालयों में अंग्रेज़ी माध्यम डिग्री। प्रोग्राम और इंटेक चुनें, रास्ता देखें।"
+      },
+      "faq": {
+        "title": "जो सवाल पहले आते हैं",
+        "items": [
+          {
+            "question": "क्या प्रोग्राम अंग्रेज़ी में पढ़ाए जाते हैं?",
+            "answer": "हाँ। हम अंतरराष्ट्रीय छात्रों को अंग्रेज़ी माध्यम प्रोग्राम में रखते हैं। चीनी भाषा के प्रोग्राम HSK 1-6 के रास्ते पर चलते हैं, परीक्षा रजिस्ट्रेशन हम संभालते हैं।"
+          },
+          {
+            "question": "क्या MBBS डिग्री मान्य है?",
+            "answer": "हम मेडिकल छात्रों को सिर्फ़ उन्हीं विश्वविद्यालयों में रखते हैं जो चीन के शिक्षा मंत्रालय और World Directory of Medical Schools में सूचीबद्ध हैं। आपके देश में लाइसेंसिंग का मतलब सलाहकार समझाता है।"
+          },
+          {
+            "question": "क्या छात्रवृत्ति मिल सकती है?",
+            "answer": "हम चीनी सरकार (CSC) और विश्वविद्यालय छात्रवृत्ति के आवेदन तैयार करते हैं। शॉर्टलिस्ट में हर प्रोग्राम की छात्रवृत्ति दिखती है। कोई वादा नहीं कर सकता, और हम नहीं करेंगे।"
+          },
+          {
+            "question": "पहुँचने पर क्या होता है?",
+            "answer": "एयरपोर्ट पिकअप, डॉर्मिटरी रजिस्ट्रेशन, रेज़िडेंस परमिट, SIM और बैंक अकाउंट। उसके बाद एक नाम वाला संपर्क, जब आप या आपके माता-पिता कॉल करें।"
+          }
+        ]
+      },
+      "cta": {
+        "title": "आइए रास्ता साथ बनाएँ।",
+        "text": "बताएँ कहाँ से शुरू कर रहे हैं। सलाहकार एक कार्य दिवस में जवाब देता है।",
+        "plan": {
+          "label": "मेरा रास्ता प्लान करें",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20RouteToAbroad%2C%20%E0%A4%8F%E0%A4%9C%E0%A5%81%E0%A4%95%E0%A5%87%E0%A4%B6%E0%A4%A8%20%E0%A4%A1%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%A4%20%E0%A4%9A%E0%A5%80%E0%A4%A8%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AA%E0%A4%A2%E0%A4%BC%E0%A4%BE%E0%A4%88%20%E0%A4%AA%E0%A4%B0%20%E0%A4%AC%E0%A4%BE%E0%A4%A4%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4"
+        }
+      },
+      "overview": {
+        "title": "छह रास्ते।",
+        "text": "हमारा मुख्य डेस्क अंतरराष्ट्रीय छात्रों को मान्यता-प्राप्त चीनी विश्वविद्यालयों के अंग्रेज़ी माध्यम प्रोग्राम में रखता है — छात्रवृत्ति, वीज़ा और आगमन शुरू से अंत तक।",
+        "items": [
+          {
+            "title": "मेडिसिन (MBBS)",
+            "text": "अंग्रेज़ी माध्यम मेडिकल डिग्री, उन विश्वविद्यालयों में जो चीन के शिक्षा मंत्रालय और World Directory of Medical Schools में सूचीबद्ध हैं।"
+          },
+          {
+            "title": "इंजीनियरिंग और टेक्नोलॉजी",
+            "text": "कंप्यूटर साइंस, AI, रोबोटिक्स, सिविल, मैकेनिकल और इलेक्ट्रिकल इंजीनियरिंग।"
+          },
+          {
+            "title": "बिज़नेस और मैनेजमेंट",
+            "text": "अंग्रेज़ी माध्यम BBA, MBA और फ़ाइनेंस प्रोग्राम, इंटर्नशिप की पहुँच के साथ।"
+          },
+          {
+            "title": "बैचलर डिग्री",
+            "text": "इकोनॉमिक्स, इंटरनेशनल बिज़नेस, डिज़ाइन और अन्य।"
+          },
+          {
+            "title": "मास्टर और PhD",
+            "text": "रिसर्च प्लेसमेंट, सुपरवाइज़र मैचिंग और छात्रवृत्ति से पढ़ाई।"
+          },
+          {
+            "title": "चीनी भाषा",
+            "text": "HSK 1–6 के रास्ते के प्रोग्राम, परीक्षा रजिस्ट्रेशन हम संभालते हैं।"
+          }
+        ],
+        "plan": {
+          "label": "यह प्रोग्राम प्लान करें",
+          "href": "#plan"
+        }
+      },
+      "study": {
+        "handle": {
+          "title": "हम क्या संभालते हैं",
+          "text": "पहले मैसेज से कैंपस गेट तक।",
+          "items": [
+            "विश्वविद्यालय मैचिंग और आवेदन",
+            "चीनी सरकार (CSC) और विश्वविद्यालय छात्रवृत्ति",
+            "दस्तावेज़ तैयारी, अनुवाद और अटेस्टेशन",
+            "एडमिशन लेटर, JW202 और स्टूडेंट वीज़ा",
+            "एयरपोर्ट पिकअप, आवास और रेज़िडेंस परमिट",
+            "कैंपस पहुँचने के बाद सपोर्ट"
+          ]
+        },
+        "universities": {
+          "title": "चीन भर में पार्टनर विश्वविद्यालय।",
+          "text": "हम चालीस से अधिक चीनी विश्वविद्यालयों के इंटरनेशनल ऑफ़िस से सीधे काम करते हैं। जिस भी विश्वविद्यालय में छात्र रखते हैं, वह चीन के शिक्षा मंत्रालय की सूची में है।",
+          "stat": "40+",
+          "imageAlt": "घड़ी की मीनार वाले चीनी विश्वविद्यालय कैंपस की रेखाचित्र",
+          "cityLabel": "हमारे छात्र कहाँ पढ़ते हैं:",
+          "cities": [
+            "बीजिंग",
+            "शंघाई",
+            "हांगझोउ",
+            "और अन्य"
+          ],
+          "items": [
+            {
+              "title": "सिर्फ़ मान्यता-प्राप्त",
+              "text": "हम छात्रों को सिर्फ़ उन विश्वविद्यालयों में रखते हैं जो चीन के शिक्षा मंत्रालय में सूचीबद्ध हैं। मेडिकल प्रोग्राम World Directory of Medical Schools में भी होने चाहिए।"
+            },
+            {
+              "title": "सूची नहीं, देखा हुआ",
+              "text": "हमारी टीम कैंपस, एडमिशन स्टाफ़ और उन शहरों को जानती है जहाँ हमारे छात्र रहते हैं।"
+            },
+            {
+              "title": "ठेलना नहीं, मिलाना",
+              "text": "शॉर्टलिस्ट हर छात्र के अंक, बजट और लक्ष्य पर बनती है, हर प्रोग्राम की साफ़ फीस तालिका के साथ।"
+            }
+          ]
+        },
+        "journey": {
+          "title": "पाँच पड़ाव, पूरी राह एक टीम।",
+          "items": [
+            {
+              "title": "परामर्श",
+              "text": "अंक, बजट और लक्ष्य पर मुफ़्त कॉल, ईमानदार जवाब के साथ — यह भी कि रास्ता सही नहीं है।"
+            },
+            {
+              "title": "विश्वविद्यालय मैचिंग",
+              "text": "मान्यता-प्राप्त विश्वविद्यालयों की शॉर्टलिस्ट, हर प्रोग्राम की फीस तालिका और छात्रवृत्ति विकल्पों के साथ।"
+            },
+            {
+              "title": "आवेदन",
+              "text": "आवेदन और छात्रवृत्ति फ़ाइलें तैयार, अनुवादित, अटेस्टेड और समय पर जमा।"
+            },
+            {
+              "title": "एडमिशन और वीज़ा",
+              "text": "एडमिशन लेटर और JW202 ट्रैक; मेडिकल, एम्बेसी अपॉइंटमेंट और इंटरव्यू की तैयारी।"
+            },
+            {
+              "title": "आगमन",
+              "text": "एयरपोर्ट पिकअप, डॉर्मिटरी रजिस्ट्रेशन, रेज़िडेंस परमिट, SIM और बैंक अकाउंट।"
+            }
+          ],
+          "note": "और आगमन के बाद: एक नाम वाला संपर्क, जब छात्र या माता-पिता कॉल करें।"
+        },
+        "partners": {
+          "title": "रास्ते के दोनों सिरों पर भरोसेमंद पार्टनर।",
+          "text": "हम उन विश्वविद्यालयों और रिक्रूटमेंट एजेंटों के साथ काम करते हैं जो हमारे मानक साझा करते हैं। हमारी डेस्क से निकलने वाली हर फ़ाइल पूरी, जाँची हुई और ईमानदार होती है।",
+          "items": [
+            {
+              "title": "विश्वविद्यालयों के लिए",
+              "points": [
+                "आपकी प्रवेश शर्तें पूरी करने वाले पहले से जाँचे आवेदक",
+                "जाँची हुई, पूरी और अनूदित दस्तावेज़ फ़ाइलें",
+                "आपके दिशा-निर्देशों के अनुसार तैयार छात्रवृत्ति आवेदन",
+                "वीज़ा और आगमन सपोर्ट, ताकि एडमिशन पाए छात्र एनरोल करें",
+                "एक जवाबदेह संपर्क"
+              ]
+            },
+            {
+              "title": "एजेंटों के लिए",
+              "points": [
+                "40+ पार्टनर विश्वविद्यालयों के नेटवर्क तक पहुँच",
+                "प्रोग्राम, फीस और छात्रवृत्ति की साफ़ जानकारी",
+                "आवेदन, वीज़ा और आगमन हमारी टीम संभालती है",
+                "पारदर्शी शर्तें और नियमित स्टेटस अपडेट",
+                "आपके व्यापक क्लाइंट बेस के लिए यात्रा और व्यापार सेवाएँ"
+              ]
+            }
+          ],
+          "note": "साझेदारी पर बात के लिए लिखें:",
+          "email": {
+            "label": "info@routetoabroad.com",
+            "href": "mailto:info@routetoabroad.com?subject=Partnership"
+          }
+        }
+      }
+    },
+    "china-travel": {
+      "meta": {
+        "title": "चीन यात्रा प्लान: टूर, डेलिगेशन, वीज़ा",
+        "description": "शैक्षिक टूर, बिज़नेस डेलिगेशन और निजी यात्रा — वीज़ा फ़ाइल, लॉजिस्टिक्स और एक 24/7 WhatsApp डेस्क।"
+      },
+      "hero": {
+        "home": "होम",
+        "title": "चीन यात्रा",
+        "crumb": "चीन यात्रा",
+        "strong": "",
+        "rest": "हाँ। हम चीन यात्रा शुरू से अंत तक प्लान करते हैं — शैक्षिक टूर, बिज़नेस डेलिगेशन और निजी ग्रुप। Route to Abroad वीज़ा फ़ाइल, यात्रा लॉजिस्टिक्स, खाने की पसंद और 24/7 सपोर्ट एक WhatsApp डेस्क से संभालता है।",
+        "lede": "शैक्षिक टूर, बिज़नेस डेलिगेशन और निजी यात्रा — वीज़ा, लॉजिस्टिक्स और एक WhatsApp डेस्क, जाने से लौटने तक।"
+      },
+      "faq": {
+        "title": "जो सवाल पहले आते हैं",
+        "items": [
+          {
+            "question": "आप किस तरह की चीन यात्रा संभालते हैं?",
+            "answer": "शैक्षिक टूर, बिज़नेस डेलिगेशन, और निजी या ग्रुप यात्रा। रास्ता आपकी तारीखों, ग्रुप और लक्ष्य के हिसाब से बनता है।"
+          },
+          {
+            "question": "वीज़ा और लॉजिस्टिक्स आप संभालते हैं?",
+            "answer": "हाँ। वीज़ा फ़ाइल तैयार करते हैं, और फ़्लाइट, हाई-स्पीड रेल, होटल व लोकल ट्रांसपोर्ट संभालते हैं।"
+          },
+          {
+            "question": "खाने की पसंद पहले से प्लान हो सकती है?",
+            "answer": "हाँ। शाकाहारी और हलाल भोजन यात्रा से पहले तय हो सकता है, ताकि ग्रुप का दिन सुचारु रहे।"
+          },
+          {
+            "question": "यात्रा के दौरान सपोर्ट कैसे मिलता है?",
+            "answer": "पूरी यात्रा के लिए एक WhatsApp डेस्क, चीन में रहते हुए 24/7 सपोर्ट।"
+          }
+        ]
+      },
+      "cta": {
+        "title": "आइए रास्ता साथ बनाएँ।",
+        "text": "बताएँ कहाँ से शुरू कर रहे हैं। सलाहकार एक कार्य दिवस में जवाब देता है।",
+        "plan": {
+          "label": "मेरा रास्ता प्लान करें",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20RouteToAbroad%2C%20%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%88%E0%A4%B5%E0%A4%B2%20%E0%A4%A1%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%A4%20%E0%A4%9A%E0%A5%80%E0%A4%A8%20%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%20%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%A8%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4"
+        }
+      },
+      "overview": {
+        "title": "कौन सी चीन यात्रा की योजना है?",
+        "text": "निजी यात्रा, शैक्षिक ग्रुप टूर और बिज़नेस डेलिगेशन — द्विभाषी गाइड और 24/7 डेस्क के साथ।",
+        "items": [
+          {
+            "title": "शैक्षिक टूर",
+            "text": "स्कूल और विश्वविद्यालय ग्रुप टूर, कैंपस विज़िट और सांस्कृतिक प्रोग्राम।"
+          },
+          {
+            "title": "बिज़नेस डेलिगेशन",
+            "text": "फ़ैक्टरी विज़िट, सप्लायर मीटिंग और कैंटन फेयर के कार्यक्रम, इंटरप्रेटर के साथ।"
+          },
+          {
+            "title": "निजी और ग्रुप यात्रा",
+            "text": "परिवार, कॉर्पोरेट ग्रुप और चीन भर की कस्टम यात्राएँ।"
+          }
+        ],
+        "plan": {
+          "label": "यह यात्रा प्लान करें",
+          "href": "#plan"
+        }
+      },
+      "travel": {
+        "itinerary": {
+          "title": "चीन यात्रा का दिन-वार प्लान कैसा दिखता है?",
+          "text": "यात्रा का प्रकार चुनने के लिए ये नमूना प्लान देखें। अंतिम शेड्यूल आपकी तारीखों, ग्रुप और वीज़ा टाइमलाइन के हिसाब से बनता है।",
+          "items": [
+            {
+              "question": "शैक्षिक टूर",
+              "steps": [
+                "दिन 1: आगमन, होटल चेक-इन, और द्विभाषी गाइड के साथ ओरिएंटेशन।",
+                "दिन 2: कैंपस विज़िट और पार्टनर संस्थानों के साथ अकादमिक सेशन।",
+                "दिन 3: सांस्कृतिक प्रोग्राम और शहर में सीखने की गतिविधियाँ।",
+                "दिन 4: वापसी की तैयारी, ग्रुप सपोर्ट के लिए एक WhatsApp डेस्क सक्रिय।"
+              ],
+              "open": true
+            },
+            {
+              "question": "बिज़नेस डेलिगेशन",
+              "steps": [
+                "दिन 1: आगमन और सप्लायर, फ़ैक्टरी व मीटिंग का एजेंडा ब्रीफ़िंग।",
+                "दिन 2: इंटरप्रेटर के साथ फ़ैक्टरी विज़िट और व्यवस्थित नोट्स।",
+                "दिन 3: सप्लायर मीटिंग और जहाँ ज़रूरी हो कैंटन फेयर समन्वय।",
+                "दिन 4: डीब्रीफ़, फ़ॉलो-अप और आगे की यात्रा का सपोर्ट।"
+              ],
+              "open": false
+            },
+            {
+              "question": "निजी या ग्रुप यात्रा",
+              "steps": [
+                "दिन 1: आगमन, ट्रांसफ़र और लोकल सपोर्ट के साथ चेक-इन।",
+                "दिन 2: ग्रुप की रुचि के हिसाब से शहर के प्लान किए दौरे।",
+                "दिन 3: पहले से तय ट्रांसपोर्ट और भोजन के साथ लचीला दिन।",
+                "दिन 4: प्रस्थान सपोर्ट और लौटने तक सक्रिय WhatsApp सहायता।"
+              ],
+              "open": false
+            }
+          ]
+        },
+        "included": {
+          "title": "हर यात्रा में क्या शामिल है?",
+          "text": "पूरी यात्रा के लिए एक WhatsApp डेस्क।",
+          "stat": "24/7",
+          "statLabel": "यात्रा की अवधि में सपोर्ट डेस्क की कवरेज।",
+          "items": [
+            {
+              "title": "वीज़ा और लॉजिस्टिक्स",
+              "text": "वीज़ा फ़ाइल, फ़्लाइट, हाई-स्पीड रेल, होटल और लोकल ट्रांसपोर्ट।"
+            },
+            {
+              "title": "खाना संभला हुआ",
+              "text": "शाकाहारी और हलाल भोजन पहले से तय।"
+            },
+            {
+              "title": "24/7 सपोर्ट",
+              "text": "पूरी यात्रा के लिए एक WhatsApp डेस्क।"
+            }
+          ],
+          "cityLabel": "हमारे छात्र कहाँ पढ़ते हैं",
+          "cities": [
+            "बीजिंग",
+            "शंघाई",
+            "हांगझोउ",
+            "और अन्य"
+          ]
+        }
+      }
+    },
+    "china-sourcing": {
+      "meta": {
+        "title": "चीन सोर्सिंग: ऑडिट, QC और शिपिंग",
+        "description": "ऑडिटेड फ़ैक्टरी, AQL जाँच, अनुपालन और डोर-टू-डोर लॉजिस्टिक्स। सक्सेस फीस: माल शिप होने पर भुगतान।"
+      },
+      "hero": {
+        "home": "होम",
+        "title": "चीन सोर्सिंग",
+        "crumb": "चीन सोर्सिंग",
+        "strong": "",
+        "rest": "हाँ। हम चीन से सामान सोर्स कर सकते हैं — सप्लायर शॉर्टलिस्ट, ऑन-साइट फ़ैक्टरी ऑडिट, क्वालिटी कंट्रोल और आपके देश तक शिपिंग। ट्रेड डेस्क सक्सेस फीस पर काम करता है, फीस शिप हुए माल से जुड़ी है।",
+        "lede": "चीन में सप्लायर खोजें, ऑडिट करें और संभालें, फिर माल आपके वेयरहाउस तक। एक ज़िम्मेदार ट्रेड डेस्क।"
+      },
+      "faq": {
+        "title": "जो सवाल पहले आते हैं",
+        "items": [
+          {
+            "question": "सप्लायर कैसे खोजते हैं?",
+            "answer": "200+ जाँची हुई फ़ैक्टरियों के नेटवर्क से शॉर्टलिस्ट बनती है, आपके प्रोडक्ट और मात्रा के हिसाब से।"
+          },
+          {
+            "question": "फीस कब लेते हैं?",
+            "answer": "सक्सेस फीस मॉडल: माल शिप होने पर भुगतान।"
+          },
+          {
+            "question": "शिपमेंट से पहले क्वालिटी जाँच होती है?",
+            "answer": "हाँ। प्रोडक्शन के दौरान और ज़रूरत हो तो शिपमेंट से पहले AQL जाँच।"
+          },
+          {
+            "question": "कस्टम्स और शिपिंग में सपोर्ट मिलता है?",
+            "answer": "हाँ। HS क्लासिफ़िकेशन, ऑरिजिन सर्टिफ़िकेट, और LCL व FCL सहित सी या एयर लॉजिस्टिक्स।"
+          }
+        ]
+      },
+      "cta": {
+        "title": "आइए रास्ता साथ बनाएँ।",
+        "text": "बताएँ कहाँ से शुरू कर रहे हैं। सलाहकार एक कार्य दिवस में जवाब देता है।",
+        "plan": {
+          "label": "मेरा रास्ता प्लान करें",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20RouteToAbroad%2C%20%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A1%20%E0%A4%A1%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%A4%20%E0%A4%9A%E0%A5%80%E0%A4%A8%20%E0%A4%B8%E0%A5%87%20%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%20%E0%A4%B8%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%B8%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A4%BE%20%E0%A4%B9%E0%A5%88%E0%A5%A4"
+        }
+      },
+      "overview": {
+        "title": "एक टीम के साथ चीन से सोर्सिंग कैसे होती है?",
+        "text": "हमारा ट्रेड डेस्क चीन में सप्लायर खोजता, ऑडिट करता और संभालता है, फिर माल आपके वेयरहाउस तक पहुँचाता है, वह जहाँ भी हो।",
+        "items": [
+          {
+            "title": "प्रोडक्ट सोर्सिंग",
+            "text": "200+ जाँची हुई फ़ैक्टरियों के नेटवर्क से सप्लायर शॉर्टलिस्ट।"
+          },
+          {
+            "title": "फ़ैक्टरी ऑडिट",
+            "text": "किसी भी कमिटमेंट से पहले ऑन-साइट ऑडिट।"
+          },
+          {
+            "title": "क्वालिटी कंट्रोल",
+            "text": "प्रोडक्शन के दौरान और शिपमेंट से पहले AQL जाँच।"
+          },
+          {
+            "title": "कस्टम्स और अनुपालन",
+            "text": "HS क्लासिफ़िकेशन, ऑरिजिन सर्टिफ़िकेट और इंपोर्ट रजिस्ट्रेशन।"
+          },
+          {
+            "title": "लॉजिस्टिक्स",
+            "text": "सी और एयर फ्रेट, LCL और FCL, बीमित डोर-टू-डोर।"
+          },
+          {
+            "title": "ट्रेड कंसल्टिंग",
+            "text": "मार्केट एंट्री, पेमेंट टर्म्स और सप्लायर कॉन्ट्रैक्ट।"
+          }
+        ]
+      },
+      "trade": {
+        "fee": "फीस मॉडल कैसे काम करता है: सक्सेस फीस मॉडल: माल शिप होने पर भुगतान।",
+        "options": {
+          "title": "लैंडेड कॉस्ट का अनुमान और कोट कैसे माँगें?",
+          "text": "पहले कैलकुलेटर से लैंडेड कॉस्ट की रेंज देखें। सप्लायर शॉर्टलिस्ट, ऑडिट और शिपमेंट प्लान चाहिए तो कोट माँगें।",
+          "items": [
+            {
+              "title": "लैंडेड कॉस्ट का अनुमान",
+              "text": "प्रोडक्ट कॉस्ट, फ्रेट और इंपोर्ट इनपुट की पहली रेंज। यह टूल ऑर्डर नहीं लगाता।",
+              "link": {
+                "label": "लैंडेड कॉस्ट अनुमान लगाएँ",
+                "href": "/hi/tools/trade-cost-calculator"
+              }
+            },
+            {
+              "title": "कोट माँगें",
+              "text": "प्लानर में प्रोडक्ट, मात्रा और डेस्टिनेशन भेजें। सोर्सिंग रास्ता और अगले कदम की कोट प्रक्रिया मिलेगी।",
+              "link": {
+                "label": "कोट माँगें",
+                "href": "#plan"
+              }
+            }
+          ]
+        },
+        "network": {
+          "title": "डेस्क कौन सी प्रोडक्ट श्रेणियाँ संभालता है?",
+          "text": "200+ जाँची हुई फ़ैक्टरियों के नेटवर्क से सप्लायर शॉर्टलिस्ट।",
+          "stat": "200+",
+          "statTitle": "नेटवर्क की मज़बूती",
+          "statLabel": "सोर्सिंग नेटवर्क में जाँची हुई फ़ैक्टरियाँ",
+          "categories": [
+            "इलेक्ट्रॉनिक्स",
+            "मशीनरी और पार्ट्स",
+            "टेक्सटाइल और कपड़े",
+            "फ़र्नीचर और होम गुड्स",
+            "बिल्डिंग मटीरियल",
+            "कुछ और"
+          ],
+          "steps": [
+            "प्रोडक्ट सोर्सिंग",
+            "फ़ैक्टरी ऑडिट",
+            "क्वालिटी कंट्रोल",
+            "कस्टम्स और अनुपालन",
+            "लॉजिस्टिक्स"
+          ]
+        }
+      }
+    }
+  },
+  "ja": {
+    "study-in-china": {
+      "meta": {
+        "title": "中国留学｜英語課程・奨学金・学生ビザ",
+        "description": "提携40以上の大学で中国留学。Route to Abroadが出願、中国政府奨学金（CSC）、JW202／X1の学生ビザ、到着の手配まで担当します。"
+      },
+      "hero": {
+        "home": "ホーム",
+        "title": "中国留学",
+        "crumb": "中国留学",
+        "strong": "",
+        "rest": "医学、工学、ビジネス、大学院まで、認められた中国の大学で英語のプログラムに留学できます。Route to Abroadは成績、予算、目標に合わせて大学を選び、出願、奨学金、ビザ、到着まで一つのチームで担当します。",
+        "lede": "英語で学べる学位を、認められた中国の大学40以上から選べます。プログラムと入学期を選ぶと、ルートが表示されます。"
+      },
+      "faq": {
+        "title": "最初に聞かれる質問",
+        "items": [
+          {
+            "question": "授業は英語ですか？",
+            "answer": "はい。留学生は英語で学ぶプログラムに案内します。中国語の課程はHSK 1〜6の道筋で、試験の申し込みも担当します。"
+          },
+          {
+            "question": "MBBSの学位は認められますか？",
+            "answer": "医学の留学先は、中国教育部のリストと世界医学大学名鑑の両方に載る大学だけです。自国の免許に何を意味するかは、アドバイザーが説明します。"
+          },
+          {
+            "question": "奨学金は取れますか？",
+            "answer": "中国政府奨学金（CSC）と大学奨学金の申請を準備します。候補リストには、プログラムごとの奨学金の選択肢を出します。奨学金を約束する人はいません。当社もしません。"
+          },
+          {
+            "question": "到着したら何をしてもらえますか？",
+            "answer": "空港出迎え、寮の登録、居留許可、SIM、銀行口座まで対応します。その後は、学生本人やご両親が電話したときに出る、名前の分かる担当がつきます。"
+          }
+        ]
+      },
+      "cta": {
+        "title": "一緒にルートを作りましょう。",
+        "text": "出発地を教えてください。アドバイザーが1営業日以内に返信します。",
+        "plan": {
+          "label": "ルートを計画する",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81RouteToAbroad%E3%81%AE%E7%95%99%E5%AD%A6%E3%83%87%E3%82%B9%E3%82%AF%E3%81%A7%E3%81%99%E3%80%82%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82"
+        }
+      },
+      "overview": {
+        "title": "6つの入り方。",
+        "text": "主担当デスクは、認められた中国の大学の英語プログラムへ留学生を案内します。奨学金、ビザ、到着まで一気通貫です。",
+        "items": [
+          {
+            "title": "医学（MBBS）",
+            "text": "中国教育部のリストと世界医学大学名鑑に掲載された大学の、英語による医学学位。"
+          },
+          {
+            "title": "工学と技術",
+            "text": "コンピュータ科学、AI、ロボット、土木、機械、電気工学。"
+          },
+          {
+            "title": "ビジネスと経営",
+            "text": "英語で学ぶBBA、MBA、金融。インターンの紹介もあります。"
+          },
+          {
+            "title": "学士",
+            "text": "経済、国際ビジネス、デザインなど。"
+          },
+          {
+            "title": "修士と博士",
+            "text": "研究配属、指導教員のマッチング、奨学金による研究。"
+          },
+          {
+            "title": "中国語",
+            "text": "HSK 1〜6の課程。試験の申し込みも担当します。"
+          }
+        ],
+        "plan": {
+          "label": "このプログラムを計画",
+          "href": "#plan"
+        }
+      },
+      "study": {
+        "handle": {
+          "title": "担当範囲",
+          "text": "最初のメッセージから、キャンパスの門まで。",
+          "items": [
+            "大学の選定と出願",
+            "中国政府奨学金（CSC）と大学奨学金",
+            "書類の準備、翻訳、認証",
+            "入学許可書、JW202、学生ビザ",
+            "空港出迎え、住居、居留許可",
+            "キャンパス到着後のサポート"
+          ]
+        },
+        "universities": {
+          "title": "中国各地の提携大学。",
+          "text": "40以上の中国の大学の国際事務所と、直接仕事をしています。学生を送る大学は、すべて中国教育部のリストに載っています。",
+          "stat": "40+",
+          "imageAlt": "時計塔のある中国の大学キャンパスの線画",
+          "cityLabel": "学生が学ぶ都市:",
+          "cities": [
+            "北京",
+            "上海",
+            "杭州",
+            "ほか"
+          ],
+          "items": [
+            {
+              "title": "認められた大学だけ",
+              "text": "中国教育部のリストに載る大学だけに送ります。医学課程は、世界医学大学名鑑にも掲載されている必要があります。"
+            },
+            {
+              "title": "リストだけでなく、訪れている",
+              "text": "キャンパス、入学担当、学生が暮らす街を、チームが知っています。"
+            },
+            {
+              "title": "押すのではなく、合わせる",
+              "text": "候補は成績、予算、目標から作ります。プログラムごとに、費用の表を明確に出します。"
+            }
+          ]
+        },
+        "journey": {
+          "title": "5つのステップを、最後まで一つのチームで。",
+          "items": [
+            {
+              "title": "相談",
+              "text": "成績、予算、目標についての無料通話。合わないルートも、そのまま伝えます。"
+            },
+            {
+              "title": "大学の選定",
+              "text": "認められた大学の候補。プログラムごとの費用表と奨学金の選択肢付きです。"
+            },
+            {
+              "title": "出願",
+              "text": "出願と奨学金の書類を整え、翻訳し、認証し、期限内に提出します。"
+            },
+            {
+              "title": "合格とビザ",
+              "text": "入学許可書とJW202を追跡。健康診断、大使館の予約、面接の準備。"
+            },
+            {
+              "title": "到着",
+              "text": "空港出迎え、寮の登録、居留許可、SIM、銀行口座。"
+            }
+          ],
+          "note": "到着後も、学生や保護者が電話したときに出る、名前の分かる担当がつきます。"
+        },
+        "partners": {
+          "title": "ルートの両端で、頼れる相手。",
+          "text": "基準を共有できる大学、留学エージェントと仕事をします。デスクを出る書類は、すべて揃っていて、確認済みで、正直です。",
+          "items": [
+            {
+              "title": "大学向け",
+              "points": [
+                "入学要件を満たすよう、事前に篩った志願者",
+                "確認済みで、揃っていて、翻訳された書類",
+                "各大学の指針に合わせた奨学金申請",
+                "合格者が入学できるよう、ビザと到着を支援",
+                "責任の所在が一つの連絡窓口"
+              ]
+            },
+            {
+              "title": "代理店向け",
+              "points": [
+                "提携大学40以上のネットワーク",
+                "プログラム、費用、奨学金の明確な情報",
+                "出願、ビザ、到着を当社チームが担当",
+                "条件は明示し、進捗は定期的に共有",
+                "顧客の幅に合わせた旅行・貿易のデスク"
+              ]
+            }
+          ],
+          "note": "提携のご相談は  まで",
+          "email": {
+            "label": "info@routetoabroad.com",
+            "href": "mailto:info@routetoabroad.com?subject=Partnership"
+          }
+        }
+      }
+    },
+    "china-travel": {
+      "meta": {
+        "title": "中国旅行｜教育ツアー・視察団・ビザ",
+        "description": "教育ツアー、ビジネス視察団、プライベート旅行を計画します。ビザ書類、移動と宿泊、24時間対応のWhatsAppデスクを一つの窓口にまとめています。"
+      },
+      "hero": {
+        "home": "ホーム",
+        "title": "中国旅行",
+        "crumb": "中国旅行",
+        "strong": "",
+        "rest": "はい。教育ツアー、ビジネス視察団、プライベートグループの中国旅行を、最初から最後まで計画します。Route to Abroadがビザ書類、移動、食事の希望、24時間対応を、一つのWhatsAppデスクで担当します。",
+        "lede": "教育ツアー、ビジネス視察団、プライベート旅行。ビザと移動を整え、出発から帰国まで一つのWhatsAppデスクが対応します。"
+      },
+      "faq": {
+        "title": "最初に聞かれる質問",
+        "items": [
+          {
+            "question": "どんな中国旅行を扱いますか？",
+            "answer": "教育ツアー、ビジネス視察団、個人またはグループ旅行です。日程、人数、目的に合わせてルートを組みます。"
+          },
+          {
+            "question": "ビザと移動も担当しますか？",
+            "answer": "はい。ビザ書類を整え、航空便、高速鉄道、ホテル、現地交通を手配します。"
+          },
+          {
+            "question": "食事の希望は事前に組めますか？",
+            "answer": "はい。ベジタリアンとハラールは出発前に手配でき、団体の日程が滞りにくくなります。"
+          },
+          {
+            "question": "旅行中のサポートはどうなりますか？",
+            "answer": "旅程全体で一つのWhatsAppデスクが対応し、中国滞在中は24時間支援します。"
+          }
+        ]
+      },
+      "cta": {
+        "title": "一緒にルートを作りましょう。",
+        "text": "出発地を教えてください。アドバイザーが1営業日以内に返信します。",
+        "plan": {
+          "label": "ルートを計画する",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81RouteToAbroad%E3%81%AE%E6%97%85%E8%A1%8C%E3%83%87%E3%82%B9%E3%82%AF%E3%81%A7%E3%81%99%E3%80%82%E4%B8%AD%E5%9B%BD%E6%97%85%E8%A1%8C%E3%82%92%E8%A8%88%E7%94%BB%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82"
+        }
+      },
+      "overview": {
+        "title": "どの中国旅行を計画していますか？",
+        "text": "個人旅行、教育団体ツアー、ビジネス視察団。バイリンガルガイドと、24時間対応のデスクがつきます。",
+        "items": [
+          {
+            "title": "教育ツアー",
+            "text": "学校・大学の団体、キャンパス訪問、文化プログラム。"
+          },
+          {
+            "title": "ビジネス視察団",
+            "text": "工場訪問、サプライヤーとの面会、広州交易会の日程。通訳付き。"
+          },
+          {
+            "title": "個人とグループ",
+            "text": "家族、企業グループ、中国各地のオーダーメイド。"
+          }
+        ],
+        "plan": {
+          "label": "この旅行を計画",
+          "href": "#plan"
+        }
+      },
+      "travel": {
+        "itinerary": {
+          "title": "中国旅行の日程は、どんな形になりますか？",
+          "text": "旅行の種類を選ぶための見本です。最終日程は、日付、団体の構成、ビザの時期に合わせて調整します。",
+          "items": [
+            {
+              "question": "教育ツアー",
+              "steps": [
+                "1日目：到着、ホテルのチェックイン、バイリンガルガイドとのオリエンテーション。",
+                "2日目：提携校のキャンパス訪問と学術セッション。",
+                "3日目：文化プログラムと、街で学ぶ時間。",
+                "4日目：帰路の確認。団体のサポートは一つのWhatsAppデスクが継続します。"
+              ],
+              "open": true
+            },
+            {
+              "question": "ビジネス視察団",
+              "steps": [
+                "1日目：到着。サプライヤー、工場、会議のアジェンダ説明。",
+                "2日目：通訳付きの工場訪問と、記録の取り方を揃えた見学。",
+                "3日目：サプライヤーとの面会。必要な場合は広州交易会（Canton Fair）の調整。",
+                "4日目：振り返り、次の行動、その後の移動サポート。"
+              ],
+              "open": false
+            },
+            {
+              "question": "個人またはグループ旅行",
+              "steps": [
+                "1日目：到着、送迎、現地サポート付きのチェックイン。",
+                "2日目：グループの関心に合わせた市内訪問。",
+                "3日目：移動と食事を事前に組んだ、余裕のある一日。",
+                "4日目：出発サポート。帰国までWhatsAppで支援します。"
+              ],
+              "open": false
+            }
+          ]
+        },
+        "included": {
+          "title": "どの旅行にも、何が含まれますか？",
+          "text": "旅行全体で、一つのWhatsAppデスク。",
+          "stat": "24/7",
+          "statLabel": "旅行期間中のサポートデスク対応。",
+          "items": [
+            {
+              "title": "ビザと移動",
+              "text": "ビザ書類、航空便、高速鉄道、ホテル、現地交通。"
+            },
+            {
+              "title": "食事",
+              "text": "ベジタリアンとハラールを、事前に手配します。"
+            },
+            {
+              "title": "24時間対応",
+              "text": "旅行全体で、一つのWhatsAppデスク。"
+            }
+          ],
+          "cityLabel": "学生が学ぶ都市",
+          "cities": [
+            "北京",
+            "上海",
+            "杭州",
+            "ほか"
+          ]
+        }
+      }
+    },
+    "china-sourcing": {
+      "meta": {
+        "title": "中国調達｜工場監査・品質検査・輸送",
+        "description": "監査済みの工場、AQL検査、コンプライアンス、ドア・ツー・ドア輸送で中国から製品を調達します。報酬は出荷した貨物に連動する成功報酬で、発注前に監査します。"
+      },
+      "hero": {
+        "home": "ホーム",
+        "title": "中国調達",
+        "crumb": "中国調達",
+        "strong": "",
+        "rest": "はい。サプライヤーの候補、現地の工場監査、品質検査、仕向国までの輸送で、中国から製品を調達できます。貿易デスクは成功報酬で、費用は出荷された貨物に連動します。",
+        "lede": "中国のサプライヤーを探し、監査し、管理します。倉庫までの輸送も、責任を持つ貿易デスクが担います。"
+      },
+      "faq": {
+        "title": "最初に聞かれる質問",
+        "items": [
+          {
+            "question": "サプライヤーはどう見つけますか？",
+            "answer": "審査済み工場200以上のネットワークから候補を作り、製品と数量に合うものを合わせます。"
+          },
+          {
+            "question": "報酬はいつ発生しますか？",
+            "answer": "成功報酬です。商品が出荷されたときに報酬をいただきます。"
+          },
+          {
+            "question": "出荷前に品質を見ますか？",
+            "answer": "はい。生産中と、必要な場合は出荷前に、AQL検査を行います。"
+          },
+          {
+            "question": "通関と輸送も支援しますか？",
+            "answer": "はい。HS分類、原産地証明書、海上・航空（LCLとFCL）を支援します。"
+          }
+        ]
+      },
+      "cta": {
+        "title": "一緒にルートを作りましょう。",
+        "text": "出発地を教えてください。アドバイザーが1営業日以内に返信します。",
+        "plan": {
+          "label": "ルートを計画する",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81RouteToAbroad%E3%81%AE%E8%B2%BF%E6%98%93%E3%83%87%E3%82%B9%E3%82%AF%E3%81%A7%E3%81%99%E3%80%82%E4%B8%AD%E5%9B%BD%E3%81%8B%E3%82%89%E8%A3%BD%E5%93%81%E3%82%92%E8%AA%BF%E9%81%94%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82"
+        }
+      },
+      "overview": {
+        "title": "中国からの調達は、一つのチームでどう進みますか？",
+        "text": "貿易デスクが中国のサプライヤーを探し、監査し、管理します。倉庫がどこでも、貨物を届けます。",
+        "items": [
+          {
+            "title": "製品の調達",
+            "text": "審査済み工場200以上から、サプライヤー候補を作ります。"
+          },
+          {
+            "title": "工場監査",
+            "text": "約束の前に、現地で監査します。"
+          },
+          {
+            "title": "品質検査",
+            "text": "生産中と出荷前に、AQL検査を行います。"
+          },
+          {
+            "title": "通関とコンプライアンス",
+            "text": "HS分類、原産地証明書、輸入登録。"
+          },
+          {
+            "title": "物流",
+            "text": "海上と航空、LCLとFCL、保険付きのドア・ツー・ドア。"
+          },
+          {
+            "title": "貿易コンサルティング",
+            "text": "市場参入、支払条件、サプライヤー契約。"
+          }
+        ]
+      },
+      "trade": {
+        "fee": "報酬の仕組み: 成功報酬：商品が出荷されたときに報酬をいただきます。",
+        "options": {
+          "title": "着地コストの見積もりと、見積依頼はどうしますか？",
+          "text": "まず計算機で着地コストの幅を出し、候補リスト、監査、出荷計画が必要になったら見積を依頼してください。",
+          "items": [
+            {
+              "title": "着地コストを試算",
+              "text": "製品代、運賃、輸入に関わる入力の、最初の幅を出します。このツールは発注しません。",
+              "link": {
+                "label": "着地コストを試算",
+                "href": "/ja/tools/trade-cost-calculator"
+              }
+            },
+            {
+              "title": "見積を依頼",
+              "text": "プランナーに製品、数量、仕向地を入れると、調達ルートと次の見積手順が返ってきます。",
+              "link": {
+                "label": "見積を依頼",
+                "href": "#plan"
+              }
+            }
+          ]
+        },
+        "network": {
+          "title": "デスクが対応できる製品分野はどれですか？",
+          "text": "審査済み工場200以上から、サプライヤー候補を作ります。",
+          "stat": "200+",
+          "statTitle": "ネットワークの規模",
+          "statLabel": "調達ネットワークの審査済み工場",
+          "categories": [
+            "電子機器",
+            "機械と部品",
+            "繊維とアパレル",
+            "家具と家庭用品",
+            "建材",
+            "その他"
+          ],
+          "steps": [
+            "製品の調達",
+            "工場監査",
+            "品質検査",
+            "通関とコンプライアンス",
+            "物流"
+          ]
+        }
+      }
+    }
+  },
+  "pt": {
+    "study-in-china": {
+      "meta": {
+        "title": "Estudar na China: MBBS, bolsas e visto",
+        "description": "Estude na China com a Route to Abroad em mais de 40 universidades, com apoio em admissão, bolsa CSC, etapas do visto JW202/X1 e planejamento da chegada."
+      },
+      "hero": {
+        "home": "Início",
+        "title": "Estudar na China",
+        "crumb": "Estudar na China",
+        "strong": "",
+        "rest": "Dá para estudar na China em inglês, em universidades reconhecidas, em medicina, engenharia, negócios e pós-graduação. A Route to Abroad cruza suas notas, seu orçamento e seu objetivo, e conduz a candidatura, a bolsa, o visto e a chegada.",
+        "lede": "Graduação em inglês em mais de 40 universidades chinesas reconhecidas. Escolha o programa e o ingresso para ver a rota."
+      },
+      "faq": {
+        "title": "O que as pessoas perguntam primeiro",
+        "items": [
+          {
+            "question": "Os programas são em inglês?",
+            "answer": "Sim. Colocamos estudantes internacionais em programas em inglês. O percurso de língua chinesa segue o HSK 1–6, e a inscrição na prova fica conosco."
+          },
+          {
+            "question": "O diploma de MBBS é reconhecido?",
+            "answer": "Só colocamos estudante de medicina em universidade listada pelo Ministério da Educação da China e no World Directory of Medical Schools. O consultor explica o que isso significa para a habilitação no seu país."
+          },
+          {
+            "question": "Consigo bolsa?",
+            "answer": "Preparamos a candidatura à bolsa do governo chinês (CSC) e à bolsa da universidade. A lista curta mostra as opções de bolsa de cada programa. Ninguém pode prometer bolsa, e nós não prometemos."
+          },
+          {
+            "question": "O que acontece quando eu chego?",
+            "answer": "Recepção no aeroporto, registro no dormitório, permissão de residência, chip e conta bancária. Depois disso, há um contato nomeado que atende quando você ou os seus pais ligam."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Vamos construir a rota juntos.",
+        "text": "Diga de onde você parte. Um consultor responde em até um dia útil.",
+        "plan": {
+          "label": "Planejar minha rota",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=Ol%C3%A1%2C%20RouteToAbroad%2C%20mesa%20de%20estudos.%20Quero%20falar%20sobre%20estudar%20na%20China."
+        }
+      },
+      "overview": {
+        "title": "Seis caminhos de entrada.",
+        "text": "A mesa principal coloca estudantes internacionais em programas em inglês, em universidades chinesas reconhecidas, com bolsa, visto e chegada conduzidos de ponta a ponta.",
+        "items": [
+          {
+            "title": "Medicina (MBBS)",
+            "text": "Graduação médica em inglês, em universidades listadas pelo Ministério da Educação da China e no World Directory of Medical Schools."
+          },
+          {
+            "title": "Engenharia e tecnologia",
+            "text": "Ciência da computação, IA, robótica, engenharia civil, mecânica e elétrica."
+          },
+          {
+            "title": "Negócios e gestão",
+            "text": "BBA, MBA e finanças em inglês, com acesso a estágio."
+          },
+          {
+            "title": "Graduação",
+            "text": "Economia, negócios internacionais, design e mais."
+          },
+          {
+            "title": "Mestrado e doutorado",
+            "text": "Colocação em pesquisa, encontro com orientador e estudo com bolsa."
+          },
+          {
+            "title": "Língua chinesa",
+            "text": "Percurso HSK 1–6, com a inscrição na prova conduzida por nós."
+          }
+        ],
+        "plan": {
+          "label": "Planejar este programa",
+          "href": "#plan"
+        }
+      },
+      "study": {
+        "handle": {
+          "title": "O que conduzimos",
+          "text": "Da primeira mensagem ao portão do campus.",
+          "items": [
+            "Escolha de universidade e candidatura",
+            "Bolsa do governo chinês (CSC) e bolsa da universidade",
+            "Preparação, tradução e autenticação de documentos",
+            "Carta de admissão, JW202 e visto de estudante",
+            "Recepção no aeroporto, moradia e permissão de residência",
+            "Apoio depois da chegada ao campus"
+          ]
+        },
+        "universities": {
+          "title": "universidades parceiras na China.",
+          "text": "Trabalhamos direto com o escritório internacional de mais de quarenta universidades chinesas. Toda universidade em que colocamos estudante está listada pelo Ministério da Educação da China.",
+          "stat": "40+",
+          "imageAlt": "Desenho de um campus universitário chinês com torre do relógio",
+          "cityLabel": "Onde os nossos estudantes estudam:",
+          "cities": [
+            "Pequim",
+            "Xangai",
+            "Hangzhou",
+            "e outras"
+          ],
+          "items": [
+            {
+              "title": "Só reconhecidas",
+              "text": "Só colocamos estudante em universidade listada pelo Ministério da Educação da China. Programa de medicina também precisa constar no World Directory of Medical Schools."
+            },
+            {
+              "title": "Visitadas, não só listadas",
+              "text": "A equipe conhece os campi, a equipe de admissão e as cidades em que os estudantes moram."
+            },
+            {
+              "title": "Encaixadas, não empurradas",
+              "text": "A lista curta nasce das notas, do orçamento e do objetivo de cada estudante, com tabela clara de taxas para cada programa."
+            }
+          ]
+        },
+        "journey": {
+          "title": "Cinco paradas, uma equipe o caminho inteiro.",
+          "items": [
+            {
+              "title": "Consulta",
+              "text": "Uma conversa gratuita sobre notas, orçamento e objetivo, com resposta honesta, inclusive quando a rota não serve."
+            },
+            {
+              "title": "Escolha da universidade",
+              "text": "Uma lista curta de universidades reconhecidas, com tabela de taxas e opções de bolsa de cada programa."
+            },
+            {
+              "title": "Candidatura",
+              "text": "Candidatura e dossiê de bolsa preparados, traduzidos, autenticados e protocolados no prazo."
+            },
+            {
+              "title": "Admissão e visto",
+              "text": "Carta de admissão e JW202 acompanhados; exame médico, agendamento na embaixada e preparo da entrevista."
+            },
+            {
+              "title": "Chegada",
+              "text": "Recepção no aeroporto, registro no dormitório, permissão de residência, chip e conta bancária."
+            }
+          ],
+          "note": "E depois da chegada: um contato nomeado, que atende quando o estudante ou os pais ligam."
+        },
+        "partners": {
+          "title": "Um parceiro confiável nos dois lados da rota.",
+          "text": "Trabalhamos com universidades e agentes de recrutamento que compartilham o nosso padrão. Todo dossiê que sai da mesa está completo, conferido e honesto.",
+          "items": [
+            {
+              "title": "Para universidades",
+              "points": [
+                "Candidatos pré-selecionados, que atendem às exigências de entrada",
+                "Dossiês verificados, completos e traduzidos",
+                "Candidatura a bolsa preparada segundo as suas regras",
+                "Apoio de visto e de chegada, para o admitido se matricular",
+                "Um único ponto de contato responsável"
+              ]
+            },
+            {
+              "title": "Para agentes",
+              "points": [
+                "Acesso à nossa rede de mais de 40 universidades parceiras",
+                "Informação clara de programa, taxa e bolsa",
+                "Candidatura, visto e chegada conduzidos pela nossa equipe",
+                "Condições transparentes e atualização regular de status",
+                "Serviços de viagem e de comércio para a sua base mais ampla de clientes"
+              ]
+            }
+          ],
+          "note": "Para falar de parceria, escreva para",
+          "email": {
+            "label": "info@routetoabroad.com",
+            "href": "mailto:info@routetoabroad.com?subject=Partnership"
+          }
+        }
+      }
+    },
+    "china-travel": {
+      "meta": {
+        "title": "Viagem à China: tours, grupos e visto",
+        "description": "Planeje tour educacional, delegação e viagem particular na China, com visto, logística e uma mesa no WhatsApp 24 horas."
+      },
+      "hero": {
+        "home": "Início",
+        "title": "Viagens à China",
+        "crumb": "Viagens à China",
+        "strong": "",
+        "rest": "Sim, planejamos a viagem à China de ponta a ponta: tour educacional, delegação de negócios e grupo particular. A Route to Abroad cuida do dossiê do visto, da logística, das preferências de comida e do apoio 24 horas, numa mesa só no WhatsApp.",
+        "lede": "Tour educacional, delegação de negócios e viagem particular, com visto, logística e uma mesa no WhatsApp da saída ao retorno."
+      },
+      "faq": {
+        "title": "O que as pessoas perguntam primeiro",
+        "items": [
+          {
+            "question": "Que tipos de viagem à China vocês conduzem?",
+            "answer": "Tour educacional, delegação de negócios e viagem particular ou em grupo. Ajustamos a rota às datas, ao perfil do grupo e ao objetivo."
+          },
+          {
+            "question": "Vocês cuidam do visto e da logística?",
+            "answer": "Sim. Preparamos o dossiê do visto e conduzimos voo, trem de alta velocidade, hotel e transporte local."
+          },
+          {
+            "question": "Dá para planejar a comida antes?",
+            "answer": "Sim. Refeição vegetariana e halal pode ser combinada antes da viagem, para o roteiro do grupo correr sem atrito."
+          },
+          {
+            "question": "Como funciona o apoio durante a viagem?",
+            "answer": "Você tem uma mesa no WhatsApp para a viagem inteira, com apoio 24 horas enquanto estiver na China."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Vamos construir a rota juntos.",
+        "text": "Diga de onde você parte. Um consultor responde em até um dia útil.",
+        "plan": {
+          "label": "Planejar minha rota",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=Ol%C3%A1%2C%20RouteToAbroad%2C%20mesa%20de%20viagens.%20Quero%20planejar%20uma%20viagem%20%C3%A0%20China."
+        }
+      },
+      "overview": {
+        "title": "Que viagem à China você está planejando?",
+        "text": "Viagens particulares, tours educacionais em grupo e delegações de negócios, com guia bilíngue e uma mesa 24 horas.",
+        "items": [
+          {
+            "title": "Tours educacionais",
+            "text": "Tours de escola e de universidade, visita a campus e programa cultural."
+          },
+          {
+            "title": "Delegações de negócios",
+            "text": "Visita a fábrica, reunião com fornecedor e roteiro da Feira de Cantão, com intérprete."
+          },
+          {
+            "title": "Viagem particular e em grupo",
+            "text": "Famílias, grupos corporativos e viagens sob medida pela China."
+          }
+        ],
+        "plan": {
+          "label": "Planejar esta viagem",
+          "href": "#plan"
+        }
+      },
+      "travel": {
+        "itinerary": {
+          "title": "Como é um roteiro de viagem à China?",
+          "text": "Use estes fluxos de exemplo para escolher o tipo de viagem. A agenda final se ajusta às suas datas, ao perfil do grupo e ao prazo do visto.",
+          "items": [
+            {
+              "question": "Tour educacional",
+              "steps": [
+                "Dia 1: chegada, check-in no hotel e orientação com o guia bilíngue.",
+                "Dia 2: visita a campus e sessões acadêmicas com instituições parceiras.",
+                "Dia 3: programa cultural e atividades de cidade.",
+                "Dia 4: planejamento do retorno, com a mesa no WhatsApp ativa para o grupo."
+              ],
+              "open": true
+            },
+            {
+              "question": "Delegação de negócios",
+              "steps": [
+                "Dia 1: chegada e briefing da agenda de fornecedores, fábricas e reuniões.",
+                "Dia 2: visita a fábricas, com intérprete e registro estruturado.",
+                "Dia 3: reuniões com fornecedores e coordenação da Feira de Cantão, quando couber.",
+                "Dia 4: fechamento, próximos passos e apoio à continuação da viagem."
+              ],
+              "open": false
+            },
+            {
+              "question": "Viagem particular ou em grupo",
+              "steps": [
+                "Dia 1: chegada, traslado e check-in com apoio local.",
+                "Dia 2: visitas à cidade no interesse do grupo.",
+                "Dia 3: dia flexível, com transporte e refeições já combinados.",
+                "Dia 4: apoio à partida e WhatsApp ativo até o retorno."
+              ],
+              "open": false
+            }
+          ]
+        },
+        "included": {
+          "title": "O que entra em toda viagem?",
+          "text": "Uma mesa no WhatsApp para a viagem inteira.",
+          "stat": "24/7",
+          "statLabel": "A mesa fica disponível durante toda a sua estadia.",
+          "items": [
+            {
+              "title": "Visto e logística",
+              "text": "Dossiê de visto, voo, trem de alta velocidade, hotel e transporte local."
+            },
+            {
+              "title": "Comida resolvida",
+              "text": "Refeição vegetariana e halal combinada antes."
+            },
+            {
+              "title": "Apoio 24 horas",
+              "text": "Uma mesa no WhatsApp para a viagem inteira."
+            }
+          ],
+          "cityLabel": "Onde os nossos estudantes estudam",
+          "cities": [
+            "Pequim",
+            "Xangai",
+            "Hangzhou",
+            "e outras"
+          ]
+        }
+      }
+    },
+    "china-sourcing": {
+      "meta": {
+        "title": "Sourcing na China: auditoria, QC e frete",
+        "description": "Faça sourcing na China com fábrica auditada, inspeção AQL, conformidade e logística porta a porta, no modelo de taxa de sucesso."
+      },
+      "hero": {
+        "home": "Início",
+        "title": "Sourcing na China",
+        "crumb": "Sourcing na China",
+        "strong": "",
+        "rest": "Sim, fazemos sourcing de produtos na China, com lista de fornecedores, auditoria de fábrica no local, controle de qualidade e apoio de frete até o seu país. A mesa de comércio trabalha com taxa de sucesso: o honorário está ligado à mercadoria embarcada.",
+        "lede": "Encontre, audite e gerencie fornecedores na China, e leve a mercadoria ao seu armazém com uma mesa de comércio responsável."
+      },
+      "faq": {
+        "title": "O que as pessoas perguntam primeiro",
+        "items": [
+          {
+            "question": "Como vocês encontram fornecedores?",
+            "answer": "Montamos a lista a partir de uma rede de mais de 200 fábricas verificadas e cruzamos as opções com o seu produto e a quantidade."
+          },
+          {
+            "question": "Quando vocês cobram a taxa?",
+            "answer": "Trabalhamos com taxa de sucesso: recebemos quando a mercadoria embarca."
+          },
+          {
+            "question": "Vocês inspecionam a qualidade antes do embarque?",
+            "answer": "Sim. Fazemos inspeção AQL durante a produção e de novo antes do embarque, quando necessário."
+          },
+          {
+            "question": "Vocês apoiam alfândega e frete?",
+            "answer": "Sim. Apoiamos classificação HS, certificado de origem e logística marítima ou aérea, inclusive LCL e FCL."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Vamos construir a rota juntos.",
+        "text": "Diga de onde você parte. Um consultor responde em até um dia útil.",
+        "plan": {
+          "label": "Planejar minha rota",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=Ol%C3%A1%2C%20RouteToAbroad%2C%20mesa%20de%20com%C3%A9rcio.%20Quero%20fazer%20sourcing%20na%20China."
+        }
+      },
+      "overview": {
+        "title": "Como funciona o sourcing na China com uma só equipe?",
+        "text": "A mesa de comércio encontra, audita e gerencia fornecedores na China, e leva a mercadoria ao seu armazém, onde ele estiver.",
+        "items": [
+          {
+            "title": "Sourcing de produto",
+            "text": "Lista de fornecedores a partir de uma rede de mais de 200 fábricas verificadas."
+          },
+          {
+            "title": "Auditoria de fábrica",
+            "text": "Auditoria no local antes de qualquer compromisso."
+          },
+          {
+            "title": "Controle de qualidade",
+            "text": "Inspeção AQL durante a produção e antes do embarque."
+          },
+          {
+            "title": "Alfândega e conformidade",
+            "text": "Classificação HS, certificado de origem e registro de importação."
+          },
+          {
+            "title": "Logística",
+            "text": "Frete marítimo e aéreo, LCL e FCL, porta a porta com seguro."
+          },
+          {
+            "title": "Consultoria de comércio",
+            "text": "Entrada no mercado, condição de pagamento e contrato com fornecedor."
+          }
+        ]
+      },
+      "trade": {
+        "fee": "Como funciona a taxa: Taxa de sucesso: recebemos quando a mercadoria embarca.",
+        "options": {
+          "title": "Como estimar o custo landed e pedir uma cotação?",
+          "text": "Use a calculadora para uma primeira faixa de custo landed e peça a cotação quando quiser lista de fornecedores, auditoria e o plano de embarque.",
+          "items": [
+            {
+              "title": "Estimar o custo landed",
+              "text": "Uma primeira faixa de custo do produto, do frete e dos insumos de importação. A ferramenta não faz pedido.",
+              "link": {
+                "label": "Estimar o custo landed",
+                "href": "/pt/tools/trade-cost-calculator"
+              }
+            },
+            {
+              "title": "Pedir uma cotação",
+              "text": "Informe produto, quantidade e destino no planejador para receber a rota de sourcing e o caminho da cotação.",
+              "link": {
+                "label": "Pedir uma cotação",
+                "href": "#plan"
+              }
+            }
+          ]
+        },
+        "network": {
+          "title": "Quais categorias de produto a mesa atende?",
+          "text": "Lista de fornecedores a partir de uma rede de mais de 200 fábricas verificadas.",
+          "stat": "200+",
+          "statTitle": "Força da rede",
+          "statLabel": "fábricas verificadas na nossa rede de sourcing",
+          "categories": [
+            "Eletrônicos",
+            "Máquinas e peças",
+            "Têxteis e vestuário",
+            "Móveis e casa",
+            "Materiais de construção",
+            "Outra coisa"
+          ],
+          "steps": [
+            "Sourcing de produto",
+            "Auditoria de fábrica",
+            "Controle de qualidade",
+            "Alfândega e conformidade",
+            "Logística"
+          ]
+        }
+      }
+    }
+  },
+  "zh": {
+    "study-in-china": {
+      "meta": {
+        "title": "来华留学申请：英语授课、奖学金与学生签证",
+        "description": "在 Route to Abroad 申请来华留学，可对接 40+ 所中国合作院校，并获得入学申请、中国政府奖学金（CSC）、JW202／X1 学生签证和抵校安排方面的支持。"
+      },
+      "hero": {
+        "home": "首页",
+        "title": "来华留学",
+        "crumb": "来华留学",
+        "strong": "",
+        "rest": "国际学生可在中国获认可的高校申请英语授课的临床医学（MBBS）、工科、商科及硕博项目。我们按您的成绩、预算和目标筛选院校，协助提交入学和奖学金申请、准备学生签证材料，并办理抵校手续。",
+        "lede": "40+ 所获认可的中国高校提供英语授课项目。选好专业和入学批次，即可查看申请步骤。"
+      },
+      "faq": {
+        "title": "咨询前常见的问题",
+        "items": [
+          {
+            "question": "来华留学有英语授课项目吗？",
+            "answer": "有。我们协助国际学生申请英语授课项目。汉语项目按 HSK 1–6 级规划学习，并可协助报名考试。"
+          },
+          {
+            "question": "在中国取得的 MBBS 学位在国外受认可吗？",
+            "answer": "我们只推荐列于中国教育部相关名录及《世界医学院校名录》的医学类院校。能否在您所在国家执业，由当地监管部门决定；顾问可以协助您核对要求。"
+          },
+          {
+            "question": "来华留学生可以申请哪些奖学金？",
+            "answer": "我们协助准备中国政府奖学金（CSC）及高校奖学金申请。择校清单会列出各项目可申请的奖学金；我们不会承诺获奖。"
+          },
+          {
+            "question": "抵达中国后，你们提供哪些帮助？",
+            "answer": "我们协助接机、宿舍登记、办理居留许可、开通手机卡和银行开户。此后仍有一位明确的对接人，您或家长有事可以直接联系。"
+          }
+        ]
+      },
+      "cta": {
+        "title": "携手共建通往中国的路。",
+        "text": "告诉我们您的出发地，顾问将在一个工作日内回复。",
+        "plan": {
+          "label": "开始规划",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E7%95%99%E5%AD%A6%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E6%9D%A5%E5%8D%8E%E7%95%99%E5%AD%A6%E3%80%82"
+        }
+      },
+      "overview": {
+        "title": "来华留学有哪些专业可选？",
+        "text": "我们的核心部门为国际学生安排中国认可院校的英语授课项目，并全程办理奖学金、签证和抵达事宜。",
+        "items": [
+          {
+            "title": "临床医学（MBBS）",
+            "text": "在中国教育部认可、并列入世界医学院校名录的院校就读英语授课医学学位。"
+          },
+          {
+            "title": "工程与技术",
+            "text": "计算机科学、人工智能、机器人，以及土木、机械和电气工程。"
+          },
+          {
+            "title": "商科与管理",
+            "text": "英语授课的 BBA、MBA 及金融项目，可获实习机会。"
+          },
+          {
+            "title": "本科学位",
+            "text": "经济学、国际商务、设计等专业。"
+          },
+          {
+            "title": "硕士与博士",
+            "text": "科研岗位、导师匹配及奖学金资助的学习。"
+          },
+          {
+            "title": "汉语学习",
+            "text": "HSK 1–6 级预备课程，并代办考试报名。"
+          }
+        ],
+        "plan": {
+          "label": "规划项目申请",
+          "href": "#plan"
+        }
+      },
+      "study": {
+        "handle": {
+          "title": "我们负责的事项",
+          "text": "从第一条咨询，到校门口。",
+          "items": [
+            "院校匹配与申请",
+            "中国政府奖学金（CSC）及高校奖学金",
+            "文件准备、翻译与认证",
+            "录取通知书、JW202 及学生签证",
+            "接机、住宿与居留许可办理",
+            "抵达后的校园支持"
+          ]
+        },
+        "universities": {
+          "title": "所中国合作院校。",
+          "text": "我们与四十多所中国高校的国际交流处直接合作。我们安排学生入读的每一所院校，均为中国教育部认可。",
+          "stat": "40+",
+          "imageAlt": "线描插图：中国高校校园与钟楼",
+          "cityLabel": "学生就读地区:",
+          "cities": [
+            "北京",
+            "上海",
+            "杭州",
+            "等地"
+          ],
+          "items": [
+            {
+              "title": "只选认可院校",
+              "text": "我们只安排学生入读中国教育部认可的院校；医学项目还须列入世界医学院校名录。"
+            },
+            {
+              "title": "实地走访，而非仅列名单",
+              "text": "我们的团队熟悉校园、招生老师以及学生生活的城市。"
+            },
+            {
+              "title": "精准匹配，不强行推荐",
+              "text": "根据学生的成绩、预算和目标制定择校清单，并为每个项目提供清晰的费用表。"
+            }
+          ]
+        },
+        "journey": {
+          "title": "五个环节，同一支团队全程陪伴。",
+          "items": [
+            {
+              "title": "咨询",
+              "text": "免费沟通成绩、预算和目标，坦诚作答，包括某条路径并不适合的情形。"
+            },
+            {
+              "title": "院校匹配",
+              "text": "提供认可院校的择校清单，并附各项目的费用表和奖学金方案。"
+            },
+            {
+              "title": "申请",
+              "text": "申请及奖学金材料的准备、翻译、认证，并按时提交。"
+            },
+            {
+              "title": "录取与签证",
+              "text": "跟进录取通知书和 JW202；体检、使馆预约及面签辅导。"
+            },
+            {
+              "title": "抵达",
+              "text": "接机、宿舍登记、居留许可、手机卡及银行开户。"
+            }
+          ],
+          "note": "抵达之后，仍有专人联系：学生或家长来电，必有回应。"
+        },
+        "partners": {
+          "title": "路线两端，都有可靠的伙伴。",
+          "text": "我们与理念一致的高校和招生中介合作。每一份从我们手中送出的材料，都完整、经过核查且真实可信。",
+          "items": [
+            {
+              "title": "面向高校",
+              "points": [
+                "预先筛选、符合贵校入学要求的申请人",
+                "经核实、完整且已翻译的申请材料",
+                "按贵校要求准备的奖学金申请",
+                "签证与抵达支持，确保录取学生顺利入学",
+                "唯一明确的责任对接人"
+              ]
+            },
+            {
+              "title": "面向中介机构",
+              "points": [
+                "对接我们 40+ 所合作院校的网络",
+                "清晰的项目、费用和奖学金信息",
+                "申请、签证与抵达由我们团队办理",
+                "条款透明，定期同步进度",
+                "为您更广泛的客户提供旅行与贸易服务"
+              ]
+            }
+          ],
+          "note": "洽谈合作，请致信",
+          "email": {
+            "label": "info@routetoabroad.com",
+            "href": "mailto:info@routetoabroad.com?subject=Partnership"
+          }
+        }
+      }
+    },
+    "china-travel": {
+      "meta": {
+        "title": "中国定制旅行：研学、商务考察与私人行程",
+        "description": "安排来华研学、商务代表团或家庭旅行。我们按出行日期和团组需求定制行程，协助准备签证材料、预订交通与酒店，并提供双语导游和全天候 WhatsApp 服务台。"
+      },
+      "hero": {
+        "home": "首页",
+        "title": "中国旅行",
+        "crumb": "中国旅行",
+        "strong": "",
+        "rest": "我们为来华研学团、商务代表团和私人团组定制行程。从签证材料、交通住宿到素食或清真餐饮，均可提前安排；在华期间由同一个 WhatsApp 服务台提供全天候支持。",
+        "lede": "研学、商务考察、私人定制游：我们协助处理签证与行程，全程由同一个 WhatsApp 服务台对接。"
+      },
+      "faq": {
+        "title": "咨询前常见的问题",
+        "items": [
+          {
+            "question": "可以安排哪些来华旅行？",
+            "answer": "我们可安排研学考察、商务代表团、私人或团体旅行，并根据出行日期、团组构成和旅行目的定制路线。"
+          },
+          {
+            "question": "你们协助办理签证和预订交通住宿吗？",
+            "answer": "是的。我们协助准备签证材料，并安排机票、高铁、酒店和当地交通。"
+          },
+          {
+            "question": "能提前安排素食或清真餐饮吗？",
+            "answer": "可以。出发前告诉我们团组的餐饮需求，我们会提前安排素食或清真餐饮。"
+          },
+          {
+            "question": "在中国旅行期间怎样联系你们？",
+            "answer": "全程由同一个 WhatsApp 服务台对接；在华期间可全天候联系。"
+          }
+        ]
+      },
+      "cta": {
+        "title": "携手共建通往中国的路。",
+        "text": "告诉我们您的出发地，顾问将在一个工作日内回复。",
+        "plan": {
+          "label": "开始规划",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E6%97%85%E8%A1%8C%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E6%83%B3%E8%A7%84%E5%88%92%E4%B8%80%E6%AC%A1%E4%B8%AD%E5%9B%BD%E6%97%85%E8%A1%8C%E3%80%82"
+        }
+      },
+      "overview": {
+        "title": "来华旅行有哪些行程可选？",
+        "text": "私人行程、研学团组和商务代表团，配备双语导游和全天候服务台。",
+        "items": [
+          {
+            "title": "研学考察",
+            "text": "中小学及高校团组考察、校园参观和文化项目。"
+          },
+          {
+            "title": "商务代表团",
+            "text": "工厂参观、供应商会谈及广交会行程，配备翻译。"
+          },
+          {
+            "title": "私人或团体旅行",
+            "text": "家庭、企业团组及中国各地定制行程。"
+          }
+        ],
+        "plan": {
+          "label": "规划此行程",
+          "href": "#plan"
+        }
+      },
+      "travel": {
+        "itinerary": {
+          "title": "四天的中国旅行怎么安排？",
+          "text": "下面是三种四天行程示例，供您选择。实际安排会根据出行日期、团组构成和签证办理进度调整。",
+          "items": [
+            {
+              "question": "研学考察",
+              "steps": [
+                "第 1 天：抵达、入住酒店，与双语导游沟通行程。",
+                "第 2 天：参观校园，参加合作院校安排的学术活动。",
+                "第 3 天：体验文化项目，开展城市研学活动。",
+                "第 4 天：安排返程，团组仍可通过 WhatsApp 服务台获得协助。"
+              ],
+              "open": true
+            },
+            {
+              "question": "商务代表团",
+              "steps": [
+                "第 1 天：抵达，确认供应商、参观工厂和会谈安排。",
+                "第 2 天：在翻译陪同下参观工厂，记录各项考察结果。",
+                "第 3 天：与供应商会谈，有需要可协调广交会行程。",
+                "第 4 天：复盘考察结果，确定跟进事项，并协助安排后续交通。"
+              ],
+              "open": false
+            },
+            {
+              "question": "私人或团体旅行",
+              "steps": [
+                "第 1 天：抵达、接站或接机，在当地团队协助下入住。",
+                "第 2 天：按团组兴趣安排城市游览。",
+                "第 3 天：当天行程可以灵活调整，交通和餐饮提前安排。",
+                "第 4 天：协助离境，返程前均可通过 WhatsApp 获得支持。"
+              ],
+              "open": false
+            }
+          ]
+        },
+        "included": {
+          "title": "中国定制旅行包含哪些服务？",
+          "text": "一个 WhatsApp 服务台，覆盖全程。",
+          "stat": "24/7",
+          "statLabel": "出行期间，旅行服务台全程提供协助。",
+          "items": [
+            {
+              "title": "签证与后勤",
+              "text": "签证材料、机票、高铁、酒店及当地交通。"
+            },
+            {
+              "title": "餐饮安排",
+              "text": "提前安排素食和清真餐饮。"
+            },
+            {
+              "title": "全天候支持",
+              "text": "一个 WhatsApp 服务台，覆盖全程。"
+            }
+          ],
+          "cityLabel": "学生就读地区",
+          "cities": [
+            "北京",
+            "上海",
+            "杭州",
+            "等地"
+          ]
+        }
+      }
+    },
+    "china-sourcing": {
+      "meta": {
+        "title": "中国采购服务：供应商筛选、验厂、质检与运输",
+        "description": "从中国采购商品，可先估算到岸总成本，再按规格和数量索取报价。我们协助筛选供应商、实地验厂、安排 AQL 抽检和门到门物流，货物发运后才收取服务费。"
+      },
+      "hero": {
+        "home": "首页",
+        "title": "中国采购",
+        "crumb": "中国采购",
+        "strong": "",
+        "rest": "我们可协助您从中国采购：按需求筛选供应商、实地验厂、安排质检，并把货运到目的国。贸易服务台采用发运后收费模式，货物发运后才收取服务费。",
+        "lede": "从筛选、审核和管理中国供应商，到把货送至您的仓库，全程由贸易服务台负责。"
+      },
+      "faq": {
+        "title": "咨询前常见的问题",
+        "items": [
+          {
+            "question": "你们如何筛选中国供应商？",
+            "answer": "我们从 200+ 家经过审核的工厂中，按产品规格和采购量筛选供应商。"
+          },
+          {
+            "question": "采购服务什么时候收费？",
+            "answer": "我们采用发运后收费模式：货物发运后才收取服务费。"
+          },
+          {
+            "question": "发运前会做质检吗？",
+            "answer": "会。我们在生产过程中安排 AQL 抽检，必要时在发运前再检一次。"
+          },
+          {
+            "question": "可以协助报关和国际运输吗？",
+            "answer": "可以。我们协助办理 HS 编码归类、原产地证书，以及海运或空运，海运可选拼箱或整箱。"
+          }
+        ]
+      },
+      "cta": {
+        "title": "携手共建通往中国的路。",
+        "text": "告诉我们您的出发地，顾问将在一个工作日内回复。",
+        "plan": {
+          "label": "开始规划",
+          "href": "#plan"
+        },
+        "whatsapp": {
+          "label": "WhatsApp",
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E8%B4%B8%E6%98%93%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E6%83%B3%E4%BB%8E%E4%B8%AD%E5%9B%BD%E9%87%87%E8%B4%AD%E5%95%86%E5%93%81%E3%80%82"
+        }
+      },
+      "overview": {
+        "title": "从中国采购，如何从找工厂走到发货？",
+        "text": "我们的贸易部门负责寻找、审核和管理中国供应商，并将货物运至您的仓库，无论位于何处。",
+        "items": [
+          {
+            "title": "产品采购",
+            "text": "从 200+ 家审核合格的工厂网络中筛选供应商名单。"
+          },
+          {
+            "title": "工厂审核",
+            "text": "在作出任何承诺之前进行现场审核。"
+          },
+          {
+            "title": "质量控制",
+            "text": "生产过程中及出货前按 AQL 标准检验。"
+          },
+          {
+            "title": "报关与合规",
+            "text": "HS 编码归类、原产地证书及进口备案。"
+          },
+          {
+            "title": "物流",
+            "text": "海运和空运，拼箱与整箱，全程保险、门到门。"
+          },
+          {
+            "title": "贸易咨询",
+            "text": "市场进入、付款条款及供应商合同。"
+          }
+        ]
+      },
+      "trade": {
+        "fee": "采购服务费什么时候收？: 发运后收费模式：货物发运后才收取服务费。",
+        "options": {
+          "title": "如何估算到岸总成本并索取报价？",
+          "text": "先用计算器估算到岸总成本区间；需要筛选供应商、验厂和规划运输时，再提交报价需求。",
+          "items": [
+            {
+              "title": "估算到岸总成本",
+              "text": "根据货值、运费和进口相关费用估算成本区间。使用计算器不会下单。",
+              "link": {
+                "label": "估算到岸总成本",
+                "href": "/zh/tools/trade-cost-calculator"
+              }
+            },
+            {
+              "title": "索取报价",
+              "text": "在规划工具中填写产品、数量和目的地，了解采购方案和后续报价流程。",
+              "link": {
+                "label": "索取报价",
+                "href": "#plan"
+              }
+            }
+          ]
+        },
+        "network": {
+          "title": "可以从中国采购哪些品类？",
+          "text": "从 200+ 家审核合格的工厂网络中筛选供应商名单。",
+          "stat": "200+",
+          "statTitle": "工厂网络规模",
+          "statLabel": "家审核合格的采购网络工厂",
+          "categories": [
+            "电子产品",
+            "机械设备及零部件",
+            "纺织品及服装",
+            "家具及家居用品",
+            "建筑材料",
+            "其他产品"
+          ],
+          "steps": [
+            "产品采购",
+            "工厂审核",
+            "质量控制",
+            "报关与合规",
+            "物流"
+          ]
+        }
+      }
+    }
+  }
+}

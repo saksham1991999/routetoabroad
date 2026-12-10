@@ -1,0 +1,64 @@
+---
+import { DEFAULT_LOCALE, type Locale } from '../lib/i18n';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = DEFAULT_LOCALE } = Astro.props;
+
+/* ---- route map projection -----------------------------------------------
+ * Two-point linear fit against the reference map: United States
+ * (lon -98 / lat 39) → (148.4, 107.1) and China (lon 106.5 / lat 29.6) →
+ * (639, 137.6). Both the SSR default and the client script use it. */
+const CHINA_PT: [number, number] = [639, 137.6];
+const project = (lat: number, lon: number): [number, number] => [
+  Math.max(110, Math.min(870, 2.399 * lon + 383.5)),
+  Math.max(40, Math.min(400, -3.245 * lat + 233.7)),
+];
+const INDIA_PT = project(22, 78);
+const countryNames = new Intl.DisplayNames([locale], { type: 'region' });
+const chinaName = countryNames.of('CN') ?? 'China';
+const indiaName = countryNames.of('IN') ?? 'India';
+const [ix, iy] = INDIA_PT;
+const [cx, cy] = CHINA_PT;
+const ixDelta = cx - ix;
+const initialRoute = `M${ix},${iy} C${ix + ixDelta / 4},${iy - 50} ${cx - ixDelta / 4},${cy - 50} ${cx},${cy}`;
+
+---
+
+<div class="hero-map" aria-hidden="true">
+  <img class="hero-map-bg" src="/img/world-map.svg" alt="" width="830" height="410" loading="eager" />
+  <svg class="hero-map-route" viewBox="80 10 830 410" focusable="false">
+    <path data-map-dash d={initialRoute} fill="none" stroke="#B9B6AD" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5.88 8.82" />
+    <path data-map-solid d={initialRoute} fill="none" stroke="#2142E6" stroke-width="5.15" stroke-linecap="round" />
+    <circle data-map-china-halo cx={CHINA_PT[0]} cy={CHINA_PT[1]} r="11.76" fill="#F4F2EC" />
+    <circle data-map-china-dot cx={CHINA_PT[0]} cy={CHINA_PT[1]} r="8.09" fill="#2142E6" />
+    <text data-map-china-label x={CHINA_PT[0]} y={CHINA_PT[1] - 23.5} text-anchor="middle" font-size="19.12" font-weight="600" fill="#0B1533" paint-order="stroke" stroke="#F4F2EC" stroke-width="4" stroke-linejoin="round">{chinaName}</text>
+    <circle data-map-origin-halo cx={INDIA_PT[0]} cy={INDIA_PT[1]} r="11.03" fill="#F4F2EC" />
+    <circle data-map-origin-dot cx={INDIA_PT[0]} cy={INDIA_PT[1]} r="7.35" fill="#0B1533" />
+    <text data-map-origin-label x={INDIA_PT[0]} y={INDIA_PT[1] + 35.3} text-anchor="middle" font-size="19.12" font-weight="600" fill="#0B1533" paint-order="stroke" stroke="#F4F2EC" stroke-width="4" stroke-linejoin="round">{indiaName}</text>
+    <g data-map-plane transform={`translate(${(ix + cx) / 2} ${(iy + cy) / 2 - 37.5})`}>
+      <g transform="scale(0.32) rotate(24) translate(-410 -337)">
+        <polygon fill="#2142E6" points="375.54,312.137 390.54,331.512 444.915,310.262" />
+        <polygon fill="#2142E6" points="411.165,362.762 444.29,313.387 395.54,340.262" />
+      </g>
+    </g>
+    <g data-map-cities></g>
+  </svg>
+</div>
+
+<style>
+  .hero-map {
+    position: relative;
+    aspect-ratio: 1000 / 391;
+    -webkit-mask-image: radial-gradient(ellipse 75% 70% at 50% 50%, #000 60%, transparent 100%);
+    mask-image: radial-gradient(ellipse 75% 70% at 50% 50%, #000 60%, transparent 100%);
+    display: block;
+    margin-top: 14px;
+  }
+  @media (min-width: 768px) { .hero-map { margin-top: 32px; } }
+  @media (min-width: 1024px) { .hero-map { margin-top: 40px; } }
+  .hero-map-bg, .hero-map-route { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .hero-map-bg { object-fit: contain; }
+</style>

@@ -1416,3 +1416,6 @@ body.rta-menu-open .chat-root {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* After a confirmed enquiry, author display rules must not unhide the inputs. */
+form[data-formspree][data-state='success'] > [hidden] { display: none; }
