@@ -671,7 +671,7 @@ const plannerData = {
       let list: { code: string; name: string }[] = [];
       let active = -1;
       const draw = () => {
-        if (!input.value.trim()) { list = []; active = -1; results.hidden = true; results.innerHTML = ''; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); return; }
+        if (!input.value.trim()) { list = []; active = -1; results.hidden = true; results.replaceChildren(); input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); return; }
         const q = input.value.trim().toLowerCase();
         list = cfg.countries
           .map(([code]) => ({ code, name: countryName(code) }))
