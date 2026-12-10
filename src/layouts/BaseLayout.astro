@@ -1,4 +1,5 @@
 ---
+import { allowsLiveEnquiries } from '../lib/enquiry-deployment';
 import '../styles/tokens.css';
 import '../styles/global.css';
 // RTL rules are NOT imported as a bundled stylesheet: with
@@ -84,7 +85,7 @@ const isContactPage =
   dir={isRtl ? 'rtl' : 'ltr'}
   class="no-js"
   style={localeFont ? `--font-locale: '${localeFont}'` : undefined}
-  data-enquiry-preview={process.env.CONTEXT && process.env.CONTEXT !== 'production' ? 'true' : undefined}
+  data-enquiry-preview={allowsLiveEnquiries(process.env.CONTEXT) ? undefined : 'true'}
   data-form-preview={previewNoSendMessage(pageLocale)}
   data-form-success={ui.form.success}
   data-form-fail={ui.form.fail}

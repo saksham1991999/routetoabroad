@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { LOCALES } from '../src/lib/i18n.ts';
 import { contactDraft, isContactReachValid } from '../src/lib/contact-draft.ts';
+import { allowsLiveEnquiries } from '../src/lib/enquiry-deployment.ts';
 import { CONTACT } from '../src/i18n/pages/contact.ts';
 import { FOOTER } from '../src/i18n/pages/footer.ts';
 
@@ -24,6 +25,15 @@ test('draft preserves the selected desk and user-entered reply route', () => {
 
 const mode = process.env.CONTACT_BUILD_MODE;
 const directory = process.env.CONTACT_BUILD_DIR;
+if (directory && mode !== 'preview' && mode !== 'production') {
+  throw new Error('CONTACT_BUILD_MODE must be preview or production when testing rendered HTML.');
+}
+test('allows outbound enquiries only in an explicit production build', () => {
+  for (const context of [undefined, '', 'dev', 'deploy-preview', 'branch-deploy', 'Production']) {
+    assert.equal(allowsLiveEnquiries(context), false);
+  }
+  assert.equal(allowsLiveEnquiries('production'), true);
+});
 for (const locale of LOCALES) test(`built ${locale} contact and footer share correct destinations`, { skip: !directory }, async () => {
   const html = await readFile(join(directory, locale === 'en' ? '' : locale, 'contact', 'index.html'), 'utf8');
   const footer = html.split('<footer id="contact"')[1]?.split('</footer>')[0] ?? '';

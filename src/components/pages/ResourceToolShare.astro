@@ -1,11 +1,12 @@
 ---
+import { allowsLiveEnquiries } from '../../lib/enquiry-deployment';
 import { SITE } from '../../lib/site';
 import { uiFor } from '../../i18n/ui';
 import type { Locale } from '../../lib/i18n';
 interface Props { label: string; locale: Locale }
 const { label, locale } = Astro.props;
 const ui = uiFor(locale);
-const preview = !!process.env.CONTEXT && process.env.CONTEXT !== 'production';
+const preview = !allowsLiveEnquiries(process.env.CONTEXT);
 ---
 <a class="btn btn-primary resource-share" data-resource-share data-tool-label={label}
   data-intro={ui.chat.whatsappPrefill} data-whatsapp-base={preview ? undefined : SITE.whatsappChina} hidden>{ui.cta.whatsapp}</a>

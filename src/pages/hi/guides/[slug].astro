@@ -1,9 +1,9 @@
 ---
 import ResourceDetailPage from '../../../components/pages/ResourceDetailPage.astro';
-import { resourceDetails } from '../../../data/preview-resources/details';
+import { resourceDetailPaths } from '../../../lib/static-paths';
 
 export function getStaticPaths() {
-  return Object.keys(resourceDetails('guides', 'hi')).map((slug) => ({ params: { slug } }));
+  return resourceDetailPaths('guides', 'hi');
 }
 const { slug } = Astro.params;
 if (!slug) throw new Error('Resource detail requires a slug');

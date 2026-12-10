@@ -97,11 +97,11 @@ const keys_mode = ["fcl20", "fcl40hq", "lcl", "air"];
           <div class="calc-row">
             <div class="field">
               <label for="tcalc-fob">{fields[4]?.label}</label>
-              <input id="tcalc-fob" type="number" min="500" max="5000000" step="100" placeholder="15000" />
+              <input id="tcalc-fob" type="number" min="500" max="5000000" step="any" placeholder="15000" />
             </div>
             <div class="field">
               <label for="tcalc-cbm">{fields[5]?.label}</label>
-              <input id="tcalc-cbm" type="number" min="1" max="100" step="0.1" placeholder="10" />
+              <input id="tcalc-cbm" type="number" min="1" max="100" step="any" placeholder="10" />
             </div>
           </div>
 
@@ -666,7 +666,19 @@ const keys_mode = ["fcl20", "fcl40hq", "lcl", "air"];
 
   restoreInputs();
 
-  if (['origin', 'dest', 'mode', 'cat'].every((k) => new URLSearchParams(location.search).has(k))) {
-    go?.click();
+  const sharedQuery = new URLSearchParams(location.search);
+  const sharedSelectors = FIELD_IDS.slice(0, 4);
+  if (sharedSelectors.every((id) => {
+    const select = document.getElementById(id) as HTMLSelectElement | null;
+    return Boolean(select?.value && select.value === sharedQuery.get(PARAM_KEYS[id]));
+  })) {
+    // Older links carried only the four selects; reproduce their published defaults.
+    const fob = document.getElementById('tcalc-fob') as HTMLInputElement | null;
+    const cbm = document.getElementById('tcalc-cbm') as HTMLInputElement | null;
+    if (fob && cbm) {
+      fob.value = sharedQuery.get('fob') ?? '15000';
+      cbm.value = sharedQuery.get('cbm') ?? '10';
+      if (fob.value && cbm.value && fob.checkValidity() && cbm.checkValidity()) go?.click();
+    }
   }
 </script>

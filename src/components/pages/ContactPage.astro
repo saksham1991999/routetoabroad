@@ -1,4 +1,5 @@
 ---
+import { allowsLiveEnquiries } from '../../lib/enquiry-deployment';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { SITE, previewNoSendMessage } from '../../lib/site';
 import { contactChannels } from '../../lib/contact-links';
@@ -14,7 +15,7 @@ const t = CONTACT[locale];
 const footer = FOOTER[locale];
 const china = SITE.offices[0];
 const channels = contactChannels(locale);
-const isStaging = !!process.env.CONTEXT && process.env.CONTEXT !== 'production';
+const isStaging = !allowsLiveEnquiries(process.env.CONTEXT);
 const icons = {
   chat: 'M21 11.5a8.5 8.5 0 0 1-8.5 8.5H5l1.5-4.5A8.5 8.5 0 1 1 21 11.5z M9 11.5h.01 M13 11.5h.01 M17 11.5h.01',
   phone: 'M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72l.55 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45l2.81.55A2 2 0 0 1 22 16.92Z',

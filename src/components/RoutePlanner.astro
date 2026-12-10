@@ -1,4 +1,5 @@
 ---
+import { allowsLiveEnquiries } from '../lib/enquiry-deployment';
 /**
  * Shared route planner (home + the three desk heroes).
  *
@@ -82,7 +83,7 @@ const plannerData = {
   indiaPhone: SITE.phoneIndiaHref,
   whatsapp: SITE.whatsappChina,
   // In a hosted preview no enquiries are sent.
-  endpoint: process.env.CONTEXT && process.env.CONTEXT !== 'production' ? null : FORMSPREE_ENDPOINT,
+  endpoint: allowsLiveEnquiries(process.env.CONTEXT) ? FORMSPREE_ENDPOINT : null,
   formFeedback: { success: ui.forms.contact.success, name: ui.forms.contact.errors.name, reach: details.invalidReach },
   details,
   journeyTitles: HOME[locale].journey.steps.map(({ title }) => title),
