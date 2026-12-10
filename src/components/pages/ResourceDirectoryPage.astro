@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { uiFor } from '../../i18n/ui';
+import { resourceWhatsAppHref } from '../../lib/site';
 import { translatePath, type Locale } from '../../lib/i18n';
 
 interface Props {
@@ -16,8 +17,7 @@ interface Props {
 }
 const { locale, path, crumb, page } = Astro.props;
 const ui = uiFor(locale);
-const link = page.cta.href && /^https:\/\/wa\.me\/\d+\?text=/.test(page.cta.href)
-  ? page.cta.href : translatePath('/contact', locale);
+const link = resourceWhatsAppHref(page.cta.href) ?? translatePath('/contact', locale);
 ---
 
 <BaseLayout exactMetadata title={page.title} description={page.description} path={path} locale={locale}
