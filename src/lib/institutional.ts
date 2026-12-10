@@ -73,3 +73,43 @@ export function renderInstitutional(sections: ContentNode[], vocab: Attributes[]
   }
   return sections.map(element).join('\n');
 }
+
+/** Derive schema from the same localized nodes that are rendered on the page. */
+export function institutionalFacts(sections: ContentNode[], vocab: Attributes[], textBank: string[]) {
+  const children = (node: ContentNode) => node.slice(2).filter(Array.isArray) as ContentNode[];
+  const attributes = (node: ContentNode) => typeof node[1] === 'number' ? vocab[node[1]] : node[1] ?? {};
+  function* descendants(nodes: ContentNode[]): Generator<ContentNode> {
+    for (const node of nodes) {
+      yield node;
+      yield* descendants(children(node));
+    }
+  }
+  function text(node: ContentNode | undefined): string {
+    if (!node || svgTags.has(node[0]) || attributes(node)['aria-hidden'] === 'true') return '';
+    return node.slice(2).map(value => Array.isArray(value) ? text(value) : typeof value === 'number' ? textBank[value] ?? '' : value).join('').trim();
+  }
+  const all = [...descendants(sections)];
+  const nav = all.find(node => node[0] === 'nav');
+  const trail = nav ? [...descendants(children(nav))].filter(node => node[0] === 'a') : [];
+  const faqSections = all.filter(node => node[0] === 'section' && /^faq-h(?:-|$)/.test(attributes(node)['aria-labelledby'] ?? ''));
+  const faqs = new Map<string, string>();
+  for (const section of faqSections) {
+    for (const node of descendants(children(section))) {
+      if (node[0] !== 'details') continue;
+      const summary = children(node).find(child => child[0] === 'summary');
+      const question = text(summary);
+      const answer = children(node).filter(child => child !== summary).map(text).filter(Boolean).join(' ');
+      if (question && answer && !faqs.has(question)) faqs.set(question, answer);
+    }
+  }
+  return {
+    dateModified: [...descendants(sections.slice(0, 1))]
+      .filter(node => node[0] === 'p')
+      .map(node => text(node).match(/(?:[:：]\s*)?(\d{4}-\d{2}-\d{2})$/)?.[1])
+      .find(Boolean),
+    name: text(all.find(node => node[0] === 'h1')),
+    homeName: text(trail[0]),
+    parentName: text(trail[1]),
+    faqs: [...faqs].map(([question, answer]) => ({ question, answer })),
+  };
+}

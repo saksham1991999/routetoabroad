@@ -456,7 +456,11 @@ for (const rel of htmlRels) {
       if (type === 'BreadcrumbList' && !s.itemListElement?.length) {
         errors.push(`${rel}: empty BreadcrumbList`);
       }
-      if (type === 'Article' && (!s.headline || !s.datePublished || !s.author)) {
+      // Institutional profiles only disclose a last-updated date, not first publication.
+      const isInstitutionalProfile = /^(?:[a-z]{2}\/)?(?:cities|universities)\/[^/]+\/index\.html$/.test(rel)
+        && typeof s.about?.['@id'] === 'string' && s.about['@id'].endsWith('#subject');
+      const hasArticleDate = s.datePublished || (isInstitutionalProfile && /^\d{4}-\d{2}-\d{2}$/.test(s.dateModified || ''));
+      if (type === 'Article' && (!s.headline || !hasArticleDate || !s.author)) {
         errors.push(`${rel}: Article schema missing headline/datePublished/author`);
       }
       if (type === 'HowTo' && !s.step?.length) errors.push(`${rel}: HowTo without steps`);

@@ -1,8 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
+import { DEFAULT_LOCALE, translatePath, type Locale } from '../../lib/i18n';
 import '../../styles/institutional.css';
-import { isInstitutionalHref, renderInstitutional, type ContentNode } from '../../lib/institutional';
+import { institutionalFacts, isInstitutionalHref, renderInstitutional, type ContentNode } from '../../lib/institutional';
+import { breadcrumbSchema, faqSchema } from '../../lib/schema';
+import { SITE } from '../../lib/site';
 import vocabulary from '../../data/institutional/vocabulary.json';
 
 interface Props {
@@ -23,10 +25,43 @@ const source = import.meta.glob<Record<string, PageData>>('../../data/institutio
 });
 const page = source[`../../data/institutional/${locale}--${path.split("/")[1]}.json`]?.[path];
 if (!page) throw new Error(`Missing institutional page: ${locale} ${path}`);
-const body = renderInstitutional(page.sections, vocabulary as unknown as Record<string, string>[], page.text);
+const vocab = vocabulary as unknown as Record<string, string>[];
+const body = renderInstitutional(page.sections, vocab, page.text);
+const facts = institutionalFacts(page.sections, vocab, page.text);
+const [directory, slug] = path.split('/').filter(Boolean);
+const profile = !!slug && ['cities', 'universities'].includes(directory);
+const canonical = new URL(translatePath(path, locale), SITE.url).href;
+const name = facts.name || page.title;
+const entityId = `${canonical}#subject`;
+const crumbs = [
+  ...(profile && facts.parentName ? [{ name: facts.parentName, url: translatePath(`/${directory}`, locale) }] : []),
+  { name, url: translatePath(path, locale) },
+];
+const context = 'https://schema.org';
+const breadcrumb = breadcrumbSchema(crumbs, locale);
+if (facts.homeName) breadcrumb.itemListElement[0].name = facts.homeName;
+const jsonLd: object[] = [breadcrumb];
+if (profile) {
+  jsonLd.push(
+    { '@context': context, '@type': directory === 'cities' ? 'Place' : 'CollegeOrUniversity', '@id': entityId, name },
+    {
+      '@context': context, '@type': 'Article', '@id': `${canonical}#article`,
+      headline: name, description: page.description, inLanguage: locale,
+      mainEntityOfPage: canonical, about: { '@id': entityId },
+      ...(facts.dateModified ? { dateModified: facts.dateModified } : {}),
+      author: { '@id': `${SITE.url}/#org` },
+      publisher: { '@id': `${SITE.url}/#org` },
+    },
+  );
+  if (facts.faqs.length) jsonLd.push(faqSchema(facts.faqs));
+} else {
+  const type = directory === 'about' ? 'AboutPage'
+    : ['cities', 'universities'].includes(directory) ? 'CollectionPage' : 'WebPage';
+  jsonLd.push({ '@context': context, '@type': type, name, description: page.description, url: canonical, inLanguage: locale });
+}
 const mobileWhatsAppHref = page.bar && isInstitutionalHref(page.bar) ? page.bar : undefined;
 ---
-<BaseLayout exactMetadata locale={locale} title={page.title} description={page.description} path={path} mobileWhatsAppHref={mobileWhatsAppHref}>
+<BaseLayout exactMetadata locale={locale} title={page.title} description={page.description} path={path} {jsonLd} type={profile ? "article" : undefined} mobileWhatsAppHref={mobileWhatsAppHref}>
   <div class="institutional-content" set:html={body} />
 </BaseLayout>
 
