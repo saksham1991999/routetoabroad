@@ -1,0 +1,104 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { uiFor } from '../../i18n/ui';
+import { resourceWhatsAppHref } from '../../lib/site';
+import { translatePath, type Locale } from '../../lib/i18n';
+
+interface Props {
+  locale: Locale;
+  path: '/guides' | '/compare';
+  crumb: string;
+  page: {
+    title: string; description: string; heading: string; paragraphs: string[];
+    bodyHeading: string; chips: string[];
+    cards: { path: string; copy: string[] }[];
+    cta: { heading: string; body: string; label: string; href?: string };
+  };
+}
+const { locale, path, crumb, page } = Astro.props;
+const ui = uiFor(locale);
+const link = resourceWhatsAppHref(page.cta.href) ?? translatePath('/contact', locale);
+---
+
+<BaseLayout exactMetadata title={page.title} description={page.description} path={path} locale={locale}
+  crumbs={[{ name: crumb, url: translatePath(path, locale) }]}
+>
+  <section class="section hero">
+    <div class="wrap">
+      <nav aria-label={ui.breadcrumbsAria} class="breadcrumb">
+        <a href={translatePath('/', locale)}>{ui.breadcrumbsHome}</a>
+        <span aria-hidden="true">/</span><span aria-current="page">{crumb}</span>
+      </nav>
+      <h1 class="h-display">{page.heading}</h1>
+      <p class="lead">{page.paragraphs[0]}</p>
+      <p class="explainer">{page.paragraphs[1]}</p>
+      <p class="updated">{page.paragraphs[2]}</p>
+    </div>
+  </section>
+  <section class="section listing">
+    <div class="wrap">
+      <h2>{page.bodyHeading}</h2>
+      <ul class="chips">
+        {page.chips.map((chip) => <li>{chip}</li>)}
+      </ul>
+      <ul class="cards">
+        {page.cards.map(({ path: href, copy: [lane, title, description, question, action] }) => (
+          <li>
+            <a class="card resource-card" href={translatePath(href, locale)}>
+              <p class="category">{lane}</p>
+              <h3>{title}</h3>
+              <p class="description">{description}</p>
+              <p class="question">{question}</p>
+              <p class="action">{action}</p>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <div class="card next">
+        <h2>{page.cta.heading}</h2>
+        <p>{page.cta.body}</p>
+        <a class="btn btn-primary" href={link}>{page.cta.label}</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero { padding-block-start: clamp(2.5rem, 4vw, 3.5rem); }
+  .hero h1 { max-inline-size: 12ch; }
+  .lead { margin-block-start: 1.25rem; max-inline-size: 58ch; }
+  .explainer {
+    margin-block-start: 1rem; max-inline-size: 70ch; border-radius: 1rem;
+    background: color-mix(in srgb, var(--color-sky) 55%, transparent);
+    padding: .75rem 1rem; color: var(--color-ink-2); line-height: 1.625;
+  }
+  .updated { margin-block-start: 1rem; font-size: .875rem; color: var(--color-ink-3); }
+  .listing { border-block-start: 1px solid var(--color-line); }
+  .listing h2 { max-inline-size: 18ch; font-size: clamp(1.9rem, 3vw, 2.4rem); line-height: 1.12; letter-spacing: -.03em; }
+  .chips, .cards { padding: 0; margin: 0; list-style: none; }
+  .chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-block-start: 1.5rem; }
+  .chips li { border: 1px solid var(--color-line); padding: .55rem 1rem; border-radius: 999px; font-size: .875rem; }
+  .cards {
+    display: flex; gap: .75rem; overflow-x: auto; padding-block: .2rem .5rem;
+    scroll-snap-type: x mandatory; scrollbar-width: none; margin-block-start: 1.75rem;
+  }
+  .cards li { flex: 0 0 min(82%, 22rem); scroll-snap-align: start; }
+  .resource-card {
+    display: flex; min-block-size: 100%; flex-direction: column; gap: .55rem;
+    padding: 1.25rem; text-decoration: none; color: inherit;
+  }
+  .resource-card:focus-visible { outline-offset: -3px; }
+  .resource-card:hover { background: var(--color-paper-2); }
+  .category { text-transform: uppercase; font-size: .72rem; letter-spacing: .1em; color: var(--color-ink-3); }
+  .description, .question { color: var(--color-ink-2); }
+  .question { display: none; font-size: .875rem; }
+  .action { margin-block-start: auto; padding-block-start: .3rem; color: var(--color-blue); font-weight: 600; }
+  .next { margin-block-start: 2.5rem; padding: clamp(1.5rem, 4vw, 1.75rem); background: color-mix(in srgb, var(--color-sky) 35%, transparent); }
+  .next h2 { max-inline-size: none; font-size: clamp(1.4rem, 3vw, 1.75rem); }
+  .next p { margin-block: .75rem 1rem; }
+  @media (min-width: 48rem) {
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; overflow: visible; margin-block-start: 2rem; }
+    .question { display: block; }
+  }
+  @media (min-width: 80rem) { .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+</style>

@@ -1,0 +1,101 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { DEFAULT_LOCALE, translatePath, type Locale } from '../../lib/i18n';
+import '../../styles/institutional.css';
+import { institutionalFacts, isInstitutionalHref, renderInstitutional, type ContentNode } from '../../lib/institutional';
+import { breadcrumbSchema, faqSchema } from '../../lib/schema';
+import { SITE } from '../../lib/site';
+import vocabulary from '../../data/institutional/vocabulary.json';
+
+interface Props {
+  locale?: Locale;
+  path: string;
+}
+interface PageData {
+  title: string;
+  description: string;
+  bar?: string;
+  sections: ContentNode[];
+  text: string[];
+}
+const { locale = DEFAULT_LOCALE, path } = Astro.props;
+const source = import.meta.glob<Record<string, PageData>>('../../data/institutional/*.json', {
+  eager: true,
+  import: 'default',
+});
+const page = source[`../../data/institutional/${locale}--${path.split("/")[1]}.json`]?.[path];
+if (!page) throw new Error(`Missing institutional page: ${locale} ${path}`);
+const vocab = (vocabulary as unknown as Record<string, string>[]).map((attrs) => {
+  const contact = /^site-whatsapp:(china|india)(\?.*)?$/.exec(attrs.href ?? '');
+  if (!contact) return attrs;
+  const base = contact[1] === 'china' ? SITE.whatsappChina : SITE.whatsappIndia;
+  return { ...attrs, href: base + (contact[2] ?? '') };
+});
+const body = renderInstitutional(page.sections, vocab, page.text);
+const facts = institutionalFacts(page.sections, vocab, page.text);
+const [directory, slug] = path.split('/').filter(Boolean);
+const profile = !!slug && ['cities', 'universities'].includes(directory);
+const canonical = new URL(translatePath(path, locale), SITE.url).href;
+const name = facts.name || page.title;
+const entityId = `${canonical}#subject`;
+const crumbs = [
+  ...(profile && facts.parentName ? [{ name: facts.parentName, url: translatePath(`/${directory}`, locale) }] : []),
+  { name, url: translatePath(path, locale) },
+];
+const context = 'https://schema.org';
+const breadcrumb = breadcrumbSchema(crumbs, locale);
+if (facts.homeName) breadcrumb.itemListElement[0].name = facts.homeName;
+const jsonLd: object[] = [breadcrumb];
+if (profile) {
+  jsonLd.push(
+    { '@context': context, '@type': directory === 'cities' ? 'Place' : 'CollegeOrUniversity', '@id': entityId, name },
+    {
+      '@context': context, '@type': 'Article', '@id': `${canonical}#article`,
+      headline: name, description: page.description, inLanguage: locale,
+      mainEntityOfPage: canonical, about: { '@id': entityId },
+      ...(facts.dateModified ? { dateModified: facts.dateModified } : {}),
+      author: { '@id': `${SITE.url}/#org` },
+      publisher: { '@id': `${SITE.url}/#org` },
+    },
+  );
+  if (facts.faqs.length) jsonLd.push(faqSchema(facts.faqs));
+} else {
+  const type = directory === 'about' ? 'AboutPage'
+    : ['cities', 'universities'].includes(directory) ? 'CollectionPage' : 'WebPage';
+  jsonLd.push({ '@context': context, '@type': type, name, description: page.description, url: canonical, inLanguage: locale });
+}
+const mobileWhatsAppHref = page.bar && isInstitutionalHref(page.bar) ? page.bar : undefined;
+---
+<BaseLayout exactMetadata locale={locale} title={page.title} description={page.description} path={path} {jsonLd} type={profile ? "article" : undefined} mobileWhatsAppHref={mobileWhatsAppHref}>
+  <div class="institutional-content" set:html={body} />
+</BaseLayout>
+
+<script>
+  function openInstitutionalHash(scroll: boolean) {
+    let id: string;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+    if (!id) return;
+    // Keep previously published legal deep links working on both layouts.
+    const legacyId = id.replace(/-mobile$/, '');
+    const mobileSuffix = id.endsWith('-mobile') ? '-mobile' : '';
+    if (legacyId === 'contact-office') id = 'contact' + mobileSuffix;
+    if (legacyId === 'forms') id = 'processors' + mobileSuffix;
+    const candidates = [id, id.endsWith('-mobile') ? id.slice(0, -7) : `${id}-mobile`];
+    for (const candidate of candidates) {
+      const target = document.getElementById(candidate);
+      if (!target?.closest('.institutional-content') || !target.getClientRects().length) continue;
+      for (let node: HTMLElement | null = target; node; node = node.parentElement) {
+        if (node instanceof HTMLDetailsElement) node.open = true;
+        if (node.classList.contains('institutional-content')) break;
+      }
+      if (scroll) target.scrollIntoView({ block: 'start' });
+      return;
+    }
+  }
+  openInstitutionalHash(true);
+  window.addEventListener('hashchange', () => openInstitutionalHash(true));
+  document.querySelector('.institutional-content')?.addEventListener('click', (event) => {
+    const clicked = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>('a[href^="#"]') : null;
+    if (clicked?.hash === location.hash) openInstitutionalHash(true);
+  });
+</script>

@@ -1,0 +1,749 @@
+{
+  "en": {
+    "title": "China Compare: MBBS, CSC, Freight, Universities",
+    "description": "Side-by-side comparisons for scholarship routes, MBBS choices, freight modes, and university decisions tied to practical outcomes.",
+    "heading": "China Route Comparisons",
+    "paragraphs": [
+      "Side-by-side comparisons for scholarship routes, MBBS choices, freight modes, and university decisions tied to practical outcomes.",
+      "These compare pages are built for decision moments where two routes both seem plausible. Each page gives a direct answer first, then a factor-by-factor table so you can decide on fit, cost rhythm, and risk trade-offs without guesswork.",
+      "Last updated: 2026-12-07"
+    ],
+    "bodyHeading": "Which comparison page matches your decision right now?",
+    "cards": [
+      {
+        "path": "/compare/csc-type-a-vs-type-b-scholarship",
+        "copy": [
+          "Study",
+          "CSC Type A vs Type B",
+          "Direct comparison of CSC channels by control, timing, and fit.",
+          "CSC Type A vs Type B: which route should you choose?",
+          "Open comparison"
+        ]
+      },
+      {
+        "path": "/compare/lcl-vs-fcl-china-shipping",
+        "copy": [
+          "Trade",
+          "LCL vs FCL Shipping",
+          "When shared container shipping stops being the cheaper option.",
+          "LCL vs FCL from China: where is the practical break point?",
+          "Open comparison"
+        ]
+      },
+      {
+        "path": "/compare/mbbs-china-vs-india",
+        "copy": [
+          "Study",
+          "MBBS China vs India",
+          "A practical MBBS decision table for cost and licensing planning.",
+          "MBBS in China or India: how should families decide?",
+          "Open comparison"
+        ]
+      },
+      {
+        "path": "/compare/mbbs-china-vs-kyrgyzstan",
+        "copy": [
+          "Study",
+          "MBBS China vs Kyrgyzstan",
+          "Budget, hospitals, language, and scholarships compared for two MBBS routes.",
+          "MBBS in China or Kyrgyzstan: which route fits the budget you have?",
+          "Open comparison"
+        ]
+      },
+      {
+        "path": "/compare/sea-vs-air-freight",
+        "copy": [
+          "Trade",
+          "Sea vs Air Freight",
+          "When sea freight is the default and when air freight earns its cost.",
+          "Sea or air freight from China: which mode fits this order?",
+          "Open comparison"
+        ]
+      },
+      {
+        "path": "/compare/tsinghua-vs-peking",
+        "copy": [
+          "Study",
+          "Tsinghua vs Peking",
+          "Subject fit, scholarships, and who should apply where.",
+          "Tsinghua or Peking University: which one matches your subject?",
+          "Open comparison"
+        ]
+      }
+    ],
+    "chips": [
+      "Study",
+      "Trade"
+    ],
+    "cta": {
+      "heading": "Want a route recommendation instead of more tabs?",
+      "body": "Share your decision and timeline. Route to Abroad will suggest the next step that fits your context.",
+      "label": "WhatsApp Route to Abroad",
+      "href": "https://wa.me/8618802329491?text=Hello%20RouteToAbroad%2C%20I%20am%20comparing%20options%20and%20want%20a%20recommendation%20for%20my%20next%20step."
+    }
+  },
+  "ar": {
+    "title": "مقارنات الصين: MBBS وCSC والشحن والجامعات",
+    "description": "قارن مسارات المنح الدراسية ودراسة الطب (MBBS) واختيار الجامعات، وقارن خيارات الشحن من الصين بحسب التكلفة والمخاطر ومدى ملاءمة كل خيار.",
+    "heading": "مقارنات الدراسة في الصين والشحن منها",
+    "paragraphs": [
+      "قارن مسارات المنح الدراسية ودراسة الطب (MBBS) واختيار الجامعات، وقارن خيارات الشحن من الصين بحسب التكلفة والمخاطر ومدى ملاءمة كل خيار.",
+      "إذا بدا لك أن مسارين قد يناسبانك، ابدأ بالخلاصة المباشرة، ثم راجع جدول المقارنة لمعرفة مدى ملاءمة كل مسار لك، ومتى تتحمل تكاليفه، وما مخاطره.",
+      "آخر تحديث: 2026-12-07"
+    ],
+    "bodyHeading": "أي مقارنة تساعدك في اتخاذ قرارك الآن؟",
+    "cards": [
+      {
+        "path": "/compare/csc-type-a-vs-type-b-scholarship",
+        "copy": [
+          "الدراسة",
+          "منح الحكومة الصينية (CSC): مقارنة Type A وType B",
+          "مقارنة مباشرة بين مسارَي CSC من حيث حرية الاختيار ومواعيد التقديم ومدى ملاءمة كل مسار لك.",
+          "منحة CSC: هل تختار Type A أم Type B؟",
+          "عرض المقارنة"
+        ]
+      },
+      {
+        "path": "/compare/lcl-vs-fcl-china-shipping",
+        "copy": [
+          "التجارة",
+          "الشحن من الصين: شحن مشترك (LCL) أم حاوية كاملة (FCL)؟",
+          "متى يفقد الشحن في حاوية مشتركة ميزته من حيث التكلفة؟",
+          "متى يكون FCL أجدى من LCL للشحن من الصين؟",
+          "عرض المقارنة"
+        ]
+      },
+      {
+        "path": "/compare/mbbs-china-vs-india",
+        "copy": [
+          "الدراسة",
+          "دراسة الطب (MBBS) في الصين أم الهند؟",
+          "جدول يساعد الأسر على مقارنة تكاليف دراسة الطب (MBBS) والتخطيط للترخيص.",
+          "كيف تختار الأسرة بين دراسة الطب (MBBS) في الصين والهند؟",
+          "عرض المقارنة"
+        ]
+      },
+      {
+        "path": "/compare/mbbs-china-vs-kyrgyzstan",
+        "copy": [
+          "الدراسة",
+          "دراسة الطب (MBBS) في الصين أم قيرغيزستان؟",
+          "ما الذي ترجّحه الميزانية وجودة البنية التحتية عند اختيار وجهة دراسة الطب (MBBS)؟",
+          "الطب (MBBS) في الصين أم قيرغيزستان: أيهما أكثر استقرارًا؟",
+          "عرض المقارنة"
+        ]
+      },
+      {
+        "path": "/compare/sea-vs-air-freight",
+        "copy": [
+          "التجارة",
+          "الشحن البحري أم الجوي من الصين؟",
+          "مقارنة بين السرعة والتكلفة تساعدك على اختيار وسيلة الشحن.",
+          "متى تستخدم الشحن البحري أو الجوي من الصين؟",
+          "عرض المقارنة"
+        ]
+      },
+      {
+        "path": "/compare/tsinghua-vs-peking",
+        "copy": [
+          "الدراسة",
+          "مقارنة جامعة تسينغهوا وجامعة بكين",
+          "قارن بين جامعتين من أبرز جامعات الصين بحسب التخصص الذي تريد دراسته.",
+          "تسينغهوا أم جامعة بكين: أيهما أنسب لتخصصك؟",
+          "عرض المقارنة"
+        ]
+      }
+    ],
+    "chips": [
+      "الدراسة",
+      "التجارة"
+    ],
+    "cta": {
+      "heading": "هل تحتاج إلى ترجيح أحد الخيارات؟",
+      "body": "أخبر Route to Abroad بالخيارات التي تدرسها وموعد اتخاذ القرار، لنقترح خطوة تناسب حالتك.",
+      "label": "راسل Route to Abroad عبر واتساب",
+      "href": "https://wa.me/8618802329491?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%81%D8%B1%D9%8A%D9%82%20RouteToAbroad%D8%8C%20%D8%A3%D9%82%D8%A7%D8%B1%D9%86%20%D8%A8%D9%8A%D9%86%20%D8%B9%D8%AF%D8%A9%20%D8%AE%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA%20%D9%88%D8%A3%D9%88%D8%AF%20%D9%85%D8%B4%D9%88%D8%B1%D8%AA%D9%83%D9%85%20%D8%A8%D8%B4%D8%A3%D9%86%20%D8%A7%D9%84%D8%AE%D8%B7%D9%88%D8%A9%20%D8%A7%D9%84%D8%AA%D8%A7%D9%84%D9%8A%D8%A9."
+    }
+  },
+  "de": {
+    "title": "China-Vergleich: MBBS, CSC, Fracht, Hochschulen",
+    "description": "CSC Typ A oder B, MBBS, Seefracht gegen Luftfracht, LCL gegen FCL und Tsinghua gegen Peking. Direkt vergleichen.",
+    "heading": "Vergleiche: Studium und Handel in China",
+    "paragraphs": [
+      "CSC Typ A oder B, MBBS, Seefracht gegen Luftfracht, LCL gegen FCL und Tsinghua gegen Peking. Direkt vergleichen.",
+      "Diese Vergleiche sind für den Moment gedacht, in dem zwei Wege beide plausibel wirken. Jede Seite gibt zuerst eine direkte Antwort und danach eine Tabelle nach Kriterien, damit Passung, Kostenrhythmus und Risiko ohne Raten sichtbar werden.",
+      "Zuletzt aktualisiert: 2026-12-07"
+    ],
+    "bodyHeading": "Welcher Vergleich passt zu Ihrer Entscheidung?",
+    "cards": [
+      {
+        "path": "/compare/csc-type-a-vs-type-b-scholarship",
+        "copy": [
+          "Studium",
+          "CSC-Stipendium: Typ A oder Typ B",
+          "CSC-Kanäle im Vergleich: Steuerung, Zeitplan und Passung.",
+          "CSC Typ A oder Typ B: welchen Weg sollten Sie wählen?",
+          "Vergleich ansehen"
+        ]
+      },
+      {
+        "path": "/compare/lcl-vs-fcl-china-shipping",
+        "copy": [
+          "Handel",
+          "LCL oder FCL: Seefracht aus China",
+          "Ab welchem Volumen die Teilladung aufhört, die günstigere Wahl zu sein.",
+          "LCL oder FCL aus China: wo liegt die praktische Schwelle?",
+          "Vergleich ansehen"
+        ]
+      },
+      {
+        "path": "/compare/mbbs-china-vs-india",
+        "copy": [
+          "Studium",
+          "MBBS in China oder in Indien",
+          "Entscheidungstabelle für Kosten und Berufszulassung beim MBBS.",
+          "MBBS in China oder Indien: wie sollten Familien entscheiden?",
+          "Vergleich ansehen"
+        ]
+      },
+      {
+        "path": "/compare/mbbs-china-vs-kyrgyzstan",
+        "copy": [
+          "Studium",
+          "MBBS in China oder in Kirgisistan",
+          "Budget gegen Infrastruktur bei der Wahl des MBBS-Landes.",
+          "MBBS in China oder Kirgisistan: welcher Weg ist stabiler?",
+          "Vergleich ansehen"
+        ]
+      },
+      {
+        "path": "/compare/sea-vs-air-freight",
+        "copy": [
+          "Handel",
+          "Seefracht oder Luftfracht aus China",
+          "Tempo gegen Kosten bei der Wahl der Frachtart.",
+          "Seefracht oder Luftfracht aus China: wann welche?",
+          "Vergleich ansehen"
+        ]
+      },
+      {
+        "path": "/compare/tsinghua-vs-peking",
+        "copy": [
+          "Studium",
+          "Tsinghua oder Peking-Universität",
+          "Fachvergleich der beiden führenden Hochschulen Chinas.",
+          "Tsinghua oder Peking: welche Hochschule passt zu Ihrem Fach?",
+          "Vergleich ansehen"
+        ]
+      }
+    ],
+    "chips": [
+      "Studium",
+      "Handel"
+    ],
+    "cta": {
+      "heading": "Welche Option passt zu Ihrem Vorhaben?",
+      "body": "Sagen Sie uns, zwischen welchen Optionen Sie abwägen und bis wann Sie sich entscheiden möchten. Wir empfehlen Ihnen einen passenden nächsten Schritt.",
+      "label": "Route to Abroad per WhatsApp kontaktieren",
+      "href": "https://wa.me/8618802329491?text=Guten%20Tag%2C%20ich%20vergleiche%20gerade%20mehrere%20Optionen.%20K%C3%B6nnen%20Sie%20mir%20eine%20Empfehlung%20f%C3%BCr%20die%20n%C3%A4chsten%20Schritte%20geben%3F"
+    }
+  },
+  "es": {
+    "title": "Comparativas de China: MBBS, CSC, flete y universidades",
+    "description": "Compare las becas CSC, los programas MBBS, las universidades chinas y las opciones de transporte para importar de China.",
+    "heading": "Comparativas sobre China: estudios y comercio",
+    "paragraphs": [
+      "Compare las becas CSC, los programas MBBS, las universidades chinas y las opciones de transporte para importar de China.",
+      "Si va a estudiar en China, compare las vías de solicitud de becas, los programas de medicina y las universidades. Si va a importar de China, compare las opciones de transporte según el costo, el plazo y el riesgo. Cada guía empieza con una recomendación y desglosa las diferencias en una tabla.",
+      "Última actualización: 2026-12-07"
+    ],
+    "bodyHeading": "¿Qué opciones conviene comparar para estudiar o importar de China?",
+    "cards": [
+      {
+        "path": "/compare/csc-type-a-vs-type-b-scholarship",
+        "copy": [
+          "Estudios",
+          "Beca CSC tipo A o tipo B: diferencias",
+          "Diferencias entre las vías CSC en plazos, trámite y elección de universidad.",
+          "Beca CSC tipo A o tipo B: ¿cuál conviene solicitar?",
+          "Ver la comparativa"
+        ]
+      },
+      {
+        "path": "/compare/lcl-vs-fcl-china-shipping",
+        "copy": [
+          "Comercio",
+          "LCL o FCL para importar de China",
+          "Cuándo deja de ser más barato compartir un contenedor.",
+          "¿A partir de qué volumen conviene pasar de LCL a FCL al importar de China?",
+          "Ver la comparativa"
+        ]
+      },
+      {
+        "path": "/compare/mbbs-china-vs-india",
+        "copy": [
+          "Estudios",
+          "Medicina (MBBS) en China o India",
+          "Costos, reconocimiento y requisitos para ejercer tras un programa MBBS.",
+          "¿Conviene estudiar medicina (MBBS) en China o en India?",
+          "Ver la comparativa"
+        ]
+      },
+      {
+        "path": "/compare/mbbs-china-vs-kyrgyzstan",
+        "copy": [
+          "Estudios",
+          "Medicina (MBBS) en China o Kirguistán",
+          "Cómo comparar el presupuesto y las instalaciones para estudiar medicina (MBBS).",
+          "¿Dónde estudiar medicina (MBBS): China o Kirguistán?",
+          "Ver la comparativa"
+        ]
+      },
+      {
+        "path": "/compare/sea-vs-air-freight",
+        "copy": [
+          "Comercio",
+          "Transporte marítimo o aéreo desde China",
+          "Cuándo ahorrar con el envío por mar y cuándo pagar por la rapidez del avión.",
+          "¿Cuándo conviene importar de China por mar o por avión?",
+          "Ver la comparativa"
+        ]
+      },
+      {
+        "path": "/compare/tsinghua-vs-peking",
+        "copy": [
+          "Estudios",
+          "Tsinghua o Universidad de Pekín",
+          "Áreas destacadas y perfiles de admisión en dos universidades de referencia en China.",
+          "¿Qué universidad conviene según la carrera: Tsinghua o Pekín?",
+          "Ver la comparativa"
+        ]
+      }
+    ],
+    "chips": [
+      "Estudios",
+      "Comercio"
+    ],
+    "cta": {
+      "heading": "¿Qué opción le conviene?",
+      "body": "Cuéntenos qué opciones considera y en qué plazo. Route to Abroad le sugerirá un siguiente paso para su caso.",
+      "label": "Escribir a Route to Abroad por WhatsApp",
+      "href": "https://wa.me/8618802329491?text=Hola%2C%20Route%20to%20Abroad.%20Estoy%20comparando%20opciones%20y%20quisiera%20una%20recomendaci%C3%B3n%20para%20decidir%20c%C3%B3mo%20seguir."
+    }
+  },
+  "fr": {
+    "title": "Comparatifs Chine : MBBS, CSC, fret, universités",
+    "description": "Comparez les bourses CSC, les cursus MBBS, les universités chinoises et les modes de fret depuis la Chine selon vos priorités de budget, de délai et de risque.",
+    "heading": "Études et fret en Chine : les comparatifs",
+    "paragraphs": [
+      "Comparez les bourses CSC, les cursus MBBS, les universités chinoises et les modes de fret depuis la Chine selon vos priorités de budget, de délai et de risque.",
+      "Vous hésitez entre deux universités, deux options pour votre bourse ou deux modes de fret depuis la Chine ? Chaque comparatif vous donne d’abord une réponse claire, puis un tableau pour examiner les coûts, les délais et les risques selon votre situation.",
+      "Dernière mise à jour: 2026-12-07"
+    ],
+    "bodyHeading": "Quel comparatif vous aidera à prendre votre décision ?",
+    "cards": [
+      {
+        "path": "/compare/csc-type-a-vs-type-b-scholarship",
+        "copy": [
+          "Études",
+          "Bourse CSC : type A ou type B",
+          "Deux façons de demander une bourse CSC, comparées selon les délais, le choix du cursus et votre profil.",
+          "Quelle voie choisir pour votre bourse CSC : type A ou type B ?",
+          "Voir le comparatif"
+        ]
+      },
+      {
+        "path": "/compare/lcl-vs-fcl-china-shipping",
+        "copy": [
+          "Commerce",
+          "Fret depuis la Chine : LCL ou FCL",
+          "Repérez quand le groupage cesse d’être le choix le plus économique.",
+          "Quand passer du groupage (LCL) au conteneur complet (FCL) ?",
+          "Voir le comparatif"
+        ]
+      },
+      {
+        "path": "/compare/mbbs-china-vs-india",
+        "copy": [
+          "Études",
+          "MBBS en Chine ou en Inde : que choisir ?",
+          "Comparez les coûts du MBBS et préparez les démarches pour exercer la médecine.",
+          "Comment choisir entre un MBBS en Chine et un MBBS en Inde ?",
+          "Voir le comparatif"
+        ]
+      },
+      {
+        "path": "/compare/mbbs-china-vs-kyrgyzstan",
+        "copy": [
+          "Études",
+          "MBBS en Chine ou au Kirghizistan",
+          "Comparez le budget et la qualité des infrastructures pour choisir où préparer votre MBBS.",
+          "Où le cursus MBBS offre-t-il le cadre le plus stable : en Chine ou au Kirghizistan ?",
+          "Voir le comparatif"
+        ]
+      },
+      {
+        "path": "/compare/sea-vs-air-freight",
+        "copy": [
+          "Commerce",
+          "Fret maritime ou aérien depuis la Chine",
+          "Comparez la rapidité et le coût des deux modes de fret.",
+          "Quand choisir le fret maritime ou aérien depuis la Chine ?",
+          "Voir le comparatif"
+        ]
+      },
+      {
+        "path": "/compare/tsinghua-vs-peking",
+        "copy": [
+          "Études",
+          "Tsinghua ou université de Pékin : quel choix ?",
+          "Comparez les disciplines fortes de deux universités chinoises de premier plan.",
+          "Quelle université correspond à votre projet d’études : Tsinghua ou Pékin ?",
+          "Voir le comparatif"
+        ]
+      }
+    ],
+    "chips": [
+      "Études",
+      "Commerce"
+    ],
+    "cta": {
+      "heading": "Vous hésitez encore entre deux options ?",
+      "body": "Dites-nous ce que vous comparez et quand vous devez décider. Nous vous aiderons à choisir la suite.",
+      "label": "Écrire à Route to Abroad sur WhatsApp",
+      "href": "https://wa.me/8618802329491?text=Bonjour%20Route%20to%20Abroad%2C%20je%20compare%20plusieurs%20options%20et%20j%E2%80%99aimerais%20votre%20avis%20sur%20la%20prochaine%20%C3%A9tape."
+    }
+  },
+  "hi": {
+    "title": "चीन तुलना: MBBS, CSC, फ्रेट, विश्वविद्यालय",
+    "description": "चीन में पढ़ाई की छात्रवृत्ति, MBBS के विकल्प, फ्रेट मोड और विश्वविद्यालय चुनने के फ़ैसले—आमने-सामने तुलना, ताकि फिट, खर्च का रिदम और जोखिम एक साथ दिखें।",
+    "heading": "चीन रूट तुलना: छात्रवृत्ति, MBBS, शिपिंग",
+    "paragraphs": [
+      "चीन में पढ़ाई की छात्रवृत्ति, MBBS के विकल्प, फ्रेट मोड और विश्वविद्यालय चुनने के फ़ैसले—आमने-सामने तुलना, ताकि फिट, खर्च का रिदम और जोखिम एक साथ दिखें।",
+      "ये तुलना पेज उन फ़ैसलों के लिए हैं जहाँ दो रास्ते दोनों सही लगते हैं। हर पेज पहले सीधा जवाब देता है, फिर बिंदु-दर-बिंदु टेबल से फिट, खर्च का रिदम और जोखिम का संतुलन दिखाता है। अनुमान हटाकर इन्हीं तीन बातों पर रूट चुनें।",
+      "आखिरी अपडेट: 2026-12-07"
+    ],
+    "bodyHeading": "अभी आपके फ़ैसले से कौन-सा तुलना पेज मेल खाता है?",
+    "cards": [
+      {
+        "path": "/compare/csc-type-a-vs-type-b-scholarship",
+        "copy": [
+          "पढ़ाई",
+          "CSC टाइप A बनाम टाइप B",
+          "CSC चैनल की सीधी तुलना: कंट्रोल, टाइमिंग और फिट।",
+          "CSC टाइप A बनाम टाइप B: आपको कौन-सा रास्ता चुनना चाहिए?",
+          "तुलना खोलें"
+        ]
+      },
+      {
+        "path": "/compare/lcl-vs-fcl-china-shipping",
+        "copy": [
+          "व्यापार",
+          "LCL बनाम FCL शिपिंग",
+          "शेयर कंटेनर शिपिंग कब सस्ती रहना बंद करती है।",
+          "चीन से LCL बनाम FCL: व्यावहारिक ब्रेक पॉइंट कहाँ है?",
+          "तुलना खोलें"
+        ]
+      },
+      {
+        "path": "/compare/mbbs-china-vs-india",
+        "copy": [
+          "पढ़ाई",
+          "MBBS: चीन बनाम भारत",
+          "खर्च और लाइसेंस प्लानिंग के लिए व्यावहारिक MBBS टेबल।",
+          "MBBS चीन बनाम भारत: परिवार फ़ैसला कैसे करें?",
+          "तुलना खोलें"
+        ]
+      },
+      {
+        "path": "/compare/mbbs-china-vs-kyrgyzstan",
+        "copy": [
+          "पढ़ाई",
+          "MBBS: चीन बनाम किर्गिज़स्तान",
+          "MBBS देश चुनते समय बजट और इंफ्रास्ट्रक्चर के बीच चुनाव।",
+          "MBBS चीन बनाम किर्गिज़स्तान: कौन-सा रूट ज़्यादा स्थिर है?",
+          "तुलना खोलें"
+        ]
+      },
+      {
+        "path": "/compare/sea-vs-air-freight",
+        "copy": [
+          "व्यापार",
+          "सी फ्रेट बनाम एयर फ्रेट",
+          "फ्रेट मोड पर स्पीड और खर्च के बीच चुनाव।",
+          "चीन से सी बनाम एयर फ्रेट: कब कौन-सा इस्तेमाल करें?",
+          "तुलना खोलें"
+        ]
+      },
+      {
+        "path": "/compare/tsinghua-vs-peking",
+        "copy": [
+          "पढ़ाई",
+          "त्सिंगहुआ बनाम पेकिंग विश्वविद्यालय",
+          "चीन के दो प्रमुख विश्वविद्यालयों की विषय-फिट तुलना।",
+          "त्सिंगहुआ बनाम पेकिंग: आपके प्रोग्राम लक्ष्य पर कौन फिट है?",
+          "तुलना खोलें"
+        ]
+      }
+    ],
+    "chips": [
+      "पढ़ाई",
+      "व्यापार"
+    ],
+    "cta": {
+      "heading": "और टैब नहीं, रास्ते की सिफ़ारिश चाहिए?",
+      "body": "फ़ैसला और टाइमलाइन भेजें। Route to Abroad आपके संदर्भ के हिसाब से अगला कदम सुझाएगा।",
+      "label": "Route to Abroad को WhatsApp करें",
+      "href": "https://wa.me/8618802329491?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20RouteToAbroad%2C%20%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AA%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%80%20%E0%A4%A4%E0%A5%81%E0%A4%B2%E0%A4%A8%E0%A4%BE%20%E0%A4%9A%E0%A4%B2%20%E0%A4%B0%E0%A4%B9%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4%20%E0%A4%85%E0%A4%97%E0%A4%B2%E0%A5%87%20%E0%A4%95%E0%A4%A6%E0%A4%AE%20%E0%A4%95%E0%A5%80%20%E0%A4%B8%E0%A4%BF%E0%A4%AB%E0%A4%BC%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%B6%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4"
+    }
+  },
+  "ja": {
+    "title": "比較｜MBBS・CSC奨学金・輸送・大学",
+    "description": "奨学金の経路、MBBSの選び方、輸送形態、大学の判断を、結果に結びつく形で横に並べます。先に結論を置き、そのあと項目ごとの表で決められます。",
+    "heading": "中国ルートの比較",
+    "paragraphs": [
+      "奨学金の経路、MBBSの選び方、輸送形態、大学の判断を、結果に結びつく形で横に並べます。先に結論を置き、そのあと項目ごとの表で決められます。",
+      "これらの比較は、二つのルートがどちらも現実的に見える判断の瞬間のためです。各ページは先に結論を置き、そのあと項目ごとの表で、相性、費用のリズム、リスクのトレードオフを推測なしで決められるようにします。",
+      "最終更新: 2026-12-07"
+    ],
+    "bodyHeading": "いまの判断に合う比較ページはどれですか？",
+    "cards": [
+      {
+        "path": "/compare/csc-type-a-vs-type-b-scholarship",
+        "copy": [
+          "留学",
+          "CSC奨学金 タイプAとタイプB",
+          "CSCの経路を、主導権、時期、相性で直接比べます。",
+          "CSCのタイプAとタイプB、どちらを選ぶべきですか？",
+          "比較を開く"
+        ]
+      },
+      {
+        "path": "/compare/lcl-vs-fcl-china-shipping",
+        "copy": [
+          "貿易",
+          "中国発送のLCLとFCL",
+          "混載が、安い選択肢でなくなる地点です。",
+          "中国からのLCLとFCL、実務上の分かれ目はどこですか？",
+          "比較を開く"
+        ]
+      },
+      {
+        "path": "/compare/mbbs-china-vs-india",
+        "copy": [
+          "留学",
+          "MBBSは中国かインドか",
+          "費用と免許の計画のための、実務的なMBBS比較です。",
+          "中国とインドのMBBS、家庭はどう判断すべきですか？",
+          "比較を開く"
+        ]
+      },
+      {
+        "path": "/compare/mbbs-china-vs-kyrgyzstan",
+        "copy": [
+          "留学",
+          "MBBSは中国かキルギスか",
+          "MBBSの留学先を、予算と施設の厚みで比べます。",
+          "中国とキルギスのMBBS、より安定するのはどちらですか？",
+          "比較を開く"
+        ]
+      },
+      {
+        "path": "/compare/sea-vs-air-freight",
+        "copy": [
+          "貿易",
+          "中国からの海上輸送と航空",
+          "輸送形態を、速さと費用のトレードオフで決めます。",
+          "中国からの海上と航空は、いつ使い分けますか？",
+          "比較を開く"
+        ]
+      },
+      {
+        "path": "/compare/tsinghua-vs-peking",
+        "copy": [
+          "留学",
+          "清華大学と北京大学",
+          "中国の二大旗艦大学を、分野の相性で比べます。",
+          "清華大学と北京大学、目標のプログラムに合うのはどちらですか？",
+          "比較を開く"
+        ]
+      }
+    ],
+    "chips": [
+      "留学",
+      "貿易"
+    ],
+    "cta": {
+      "heading": "タブを増やすより、ルートの提案が要りますか？",
+      "body": "判断したいことと時期を共有してください。Route to Abroadが、状況に合う次の一歩を提案します。",
+      "label": "Route to AbroadにWhatsApp",
+      "href": "https://wa.me/8618802329491?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81RouteToAbroad%E3%81%A7%E3%81%99%E3%80%82%E9%81%B8%E6%8A%9E%E8%82%A2%E3%82%92%E6%AF%94%E3%81%B9%E3%81%A6%E3%81%84%E3%81%A6%E3%80%81%E6%AC%A1%E3%81%AE%E4%B8%80%E6%AD%A9%E3%81%AE%E6%8F%90%E6%A1%88%E3%81%8C%E3%81%BB%E3%81%97%E3%81%84%E3%81%A7%E3%81%99%E3%80%82"
+    }
+  },
+  "pt": {
+    "title": "Comparar a China: MBBS, CSC e frete",
+    "description": "Comparações lado a lado de bolsa CSC, MBBS, frete e universidades, com o que muda de fato no custo, no risco e no encaixe.",
+    "heading": "Comparar rotas para a China",
+    "paragraphs": [
+      "Comparações lado a lado de bolsa CSC, MBBS, frete e universidades, com o que muda de fato no custo, no risco e no encaixe.",
+      "Estas páginas servem para o momento em que duas rotas parecem possíveis. Cada uma abre com a resposta direta e segue com uma tabela, para você decidir por encaixe, ritmo de custo e risco, sem chute.",
+      "Atualizado em: 2026-12-07"
+    ],
+    "bodyHeading": "Qual comparação corresponde à decisão que você tem agora?",
+    "cards": [
+      {
+        "path": "/compare/csc-type-a-vs-type-b-scholarship",
+        "copy": [
+          "Estudos",
+          "Bolsa CSC: tipo A ou tipo B",
+          "Comparação direta dos canais CSC: controle, prazo e encaixe.",
+          "CSC tipo A ou tipo B: qual rota escolher?",
+          "Abrir comparação"
+        ]
+      },
+      {
+        "path": "/compare/lcl-vs-fcl-china-shipping",
+        "copy": [
+          "Comércio",
+          "Frete LCL ou FCL da China",
+          "Quando o contêiner compartilhado deixa de ser a opção mais barata.",
+          "LCL ou FCL da China: onde está o ponto de virada?",
+          "Abrir comparação"
+        ]
+      },
+      {
+        "path": "/compare/mbbs-china-vs-india",
+        "copy": [
+          "Estudos",
+          "MBBS na China ou na Índia",
+          "Tabela prática de MBBS para custo e planejamento da habilitação.",
+          "MBBS na China ou na Índia: como a família decide?",
+          "Abrir comparação"
+        ]
+      },
+      {
+        "path": "/compare/mbbs-china-vs-kyrgyzstan",
+        "copy": [
+          "Estudos",
+          "MBBS na China ou no Quirguistão",
+          "O trade-off entre orçamento e infraestrutura na escolha do MBBS.",
+          "MBBS na China ou no Quirguistão: qual rota é mais estável?",
+          "Abrir comparação"
+        ]
+      },
+      {
+        "path": "/compare/sea-vs-air-freight",
+        "copy": [
+          "Comércio",
+          "Frete marítimo ou aéreo da China",
+          "Prazo contra custo na escolha do modal de frete.",
+          "Frete marítimo ou aéreo da China: quando usar cada um?",
+          "Abrir comparação"
+        ]
+      },
+      {
+        "path": "/compare/tsinghua-vs-peking",
+        "copy": [
+          "Estudos",
+          "Tsinghua ou Universidade de Pequim",
+          "Comparação por área das duas universidades de referência da China.",
+          "Tsinghua ou Pequim: qual encaixa no seu programa?",
+          "Abrir comparação"
+        ]
+      }
+    ],
+    "chips": [
+      "Estudos",
+      "Comércio"
+    ],
+    "cta": {
+      "heading": "Quer uma recomendação de rota, em vez de mais abas?",
+      "body": "Conte a decisão e o prazo. A Route to Abroad indica o próximo passo que cabe no seu contexto.",
+      "label": "WhatsApp da Route to Abroad",
+      "href": "https://wa.me/8618802329491?text=Ol%C3%A1%2C%20RouteToAbroad%2C%20estou%20comparando%20op%C3%A7%C3%B5es%20e%20quero%20uma%20recomenda%C3%A7%C3%A3o%20do%20pr%C3%B3ximo%20passo."
+    }
+  },
+  "zh": {
+    "title": "方案对比：奖学金、临床医学、货运与院校",
+    "description": "中国政府奖学金（CSC）A 类和 B 类有什么不同？临床医学（MBBS）和中国高校怎么选？从中国发货该选拼箱、整箱还是空运？通过对照表比较申请条件、预算和风险，再决定下一步。",
+    "heading": "来华留学与中国采购方案对比",
+    "paragraphs": [
+      "中国政府奖学金（CSC）A 类和 B 类有什么不同？临床医学（MBBS）和中国高校怎么选？从中国发货该选拼箱、整箱还是空运？通过对照表比较申请条件、预算和风险，再决定下一步。",
+      "来华留学选奖学金渠道或院校，先看申请条件、专业和执业要求；从中国采购选运输方式，先算到岸总成本，再看交货时间。每篇对比先给出适用建议，再用对照表列清费用、时间和风险，方便您按自己的情况作决定。",
+      "最近更新: 2026-12-07"
+    ],
+    "bodyHeading": "来华留学和中国采购，有哪些方案可以对比？",
+    "cards": [
+      {
+        "path": "/compare/csc-type-a-vs-type-b-scholarship",
+        "copy": [
+          "留学",
+          "中国政府奖学金（CSC）：A 类与 B 类对比",
+          "对比两类奖学金的申请渠道、选校灵活度和截止时间。",
+          "CSC 奖学金 A 类和 B 类有什么区别，怎么选？",
+          "查看对比"
+        ]
+      },
+      {
+        "path": "/compare/lcl-vs-fcl-china-shipping",
+        "copy": [
+          "贸易",
+          "中国海运拼箱（LCL）与整箱（FCL）对比",
+          "小批量拼箱还是整箱发货？先算到岸总成本，再看货损风险。",
+          "从中国海运，货量多大时从拼箱改整箱更划算？",
+          "查看对比"
+        ]
+      },
+      {
+        "path": "/compare/mbbs-china-vs-india",
+        "copy": [
+          "留学",
+          "中国和印度读临床医学（MBBS）对比",
+          "给印度申请者和家长的临床医学选校对照表：看总费用，也看毕业后的执业要求。",
+          "临床医学（MBBS）在中国读还是在印度读？",
+          "查看对比"
+        ]
+      },
+      {
+        "path": "/compare/mbbs-china-vs-kyrgyzstan",
+        "copy": [
+          "留学",
+          "中国和吉尔吉斯斯坦临床医学（MBBS）对比",
+          "学费低还是临床资源更重要？对比两地院校条件，看看哪些项目符合预算。",
+          "在中国还是在吉尔吉斯斯坦读临床医学更合适？",
+          "查看对比"
+        ]
+      },
+      {
+        "path": "/compare/sea-vs-air-freight",
+        "copy": [
+          "贸易",
+          "从中国发货：海运与空运对比",
+          "按单件成本和到货时间，决定哪些货走海运、哪些货值得空运。",
+          "从中国发货，海运和空运分别适合什么情况？",
+          "查看对比"
+        ]
+      },
+      {
+        "path": "/compare/tsinghua-vs-peking",
+        "copy": [
+          "留学",
+          "清华大学与北京大学：来华留学怎么选",
+          "从学科优势、研究方向和录取竞争比较清华与北大。",
+          "国际学生选清华还是北大，哪些专业更适合自己？",
+          "查看对比"
+        ]
+      }
+    ],
+    "chips": [
+      "留学",
+      "贸易"
+    ],
+    "cta": {
+      "heading": "几个选项都看过了，还是拿不定主意？",
+      "body": "告诉我们您正在比较什么、打算何时决定。我们会根据实际情况给出下一步建议。",
+      "label": "通过 WhatsApp 联系 Route to Abroad",
+      "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E6%AD%A3%E5%9C%A8%E5%AF%B9%E6%AF%94%E5%87%A0%E4%B8%AA%E9%80%89%E9%A1%B9%EF%BC%8C%E6%83%B3%E5%90%AC%E5%90%AC%E9%A1%BE%E9%97%AE%E5%AF%B9%E4%B8%8B%E4%B8%80%E6%AD%A5%E7%9A%84%E5%BB%BA%E8%AE%AE%E3%80%82"
+    }
+  }
+}

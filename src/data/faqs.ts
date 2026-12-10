@@ -1,5 +1,7 @@
 /** FAQ datasets — power the FAQ pages AND the matching FAQPage JSON-LD. */
 import { type Locale } from '../lib/i18n';
+import faqHub from './preview-resources/faq.json';
+import landingFaqs from './preview-landing-faqs.json';
 
 export interface Faq {
   question: string;
@@ -25,7 +27,7 @@ const EDUCATION_FAQS_EN: Faq[] = [
   {
     question: 'How long does the student visa process take?',
     answer:
-      'Typically 4–8 weeks from receiving your admission documents (JW202/Admission Notice) to visa in hand, depending on embassy workload. We prepare the file, book the appointment and rehearse any interview questions with you.',
+      'Typically 4–8 weeks from receiving your admission documents to visa in hand, depending on embassy workload. We prepare the file, book the appointment and rehearse any interview questions with you.',
   },
   {
     question: 'What does it cost to study in China?',
@@ -202,7 +204,7 @@ const EDUCATION_FAQS_ZH: Faq[] = [
   {
     question: '学生签证办理需要多长时间？',
     answer:
-      '通常从收到录取材料（JW202/录取通知书）到拿到签证约需 4–8 周，视使领馆工作量而定。我们负责准备材料、预约递交，并与你演练可能的面谈问题。',
+      '通常从收到录取材料到拿到签证约需 4–8 周，视使领馆工作量而定。我们负责准备材料、预约递交，并与你演练可能的面谈问题。',
   },
   {
     question: '在中国留学要花多少钱？',
@@ -379,7 +381,7 @@ const EDUCATION_FAQS_FR: Faq[] = [
   {
     question: 'Combien de temps prend la demande de visa étudiant ?',
     answer:
-      'En général 4 à 8 semaines entre la réception de vos documents d’admission (JW202/Admission Notice) et le visa en main, selon la charge de l’ambassade. Nous préparons le dossier, prenons le rendez-vous et répétons avec vous les questions d’entretien éventuelles.',
+      'En général 4 à 8 semaines entre la réception de vos documents d’admission et le visa en main, selon la charge de l’ambassade. Nous préparons le dossier, prenons le rendez-vous et répétons avec vous les questions d’entretien éventuelles.',
   },
   {
     question: 'Combien coûte une étude en Chine ?',
@@ -556,7 +558,7 @@ const EDUCATION_FAQS_AR: Faq[] = [
   {
     question: 'كم تستغرق إجراءات تأشيرة الطالب؟',
     answer:
-      'عادةً من 4 إلى 8 أسابيع من استلام مستندات القبول (JW202/خطاب القبول) حتى التأشيرة بين يديك، حسب حجم عمل السفارة. نحن نعدّ الملف، نحجز الموعد، ونتدرب معك على أسئلة المقابلة المحتملة.',
+      'عادةً من 4 إلى 8 أسابيع من استلام مستندات القبول حتى التأشيرة بين يديك، حسب حجم عمل السفارة. نحن نعدّ الملف، نحجز الموعد، ونتدرب معك على أسئلة المقابلة المحتملة.',
   },
   {
     question: 'كم تكلّف الدراسة في الصين؟',
@@ -733,7 +735,7 @@ const EDUCATION_FAQS_ES: Faq[] = [
   {
     question: '¿Cuánto tarda el trámite del visado de estudiante?',
     answer:
-      'Normalmente entre 4 y 8 semanas desde recibir tus documentos de admisión (JW202/Admission Notice) hasta tener el visado, según la carga de la embajada. Preparamos el expediente, reservamos la cita y ensayamos contigo las posibles preguntas de entrevista.',
+      'Normalmente entre 4 y 8 semanas desde recibir tus documentos de admisión hasta tener el visado, según la carga de la embajada. Preparamos el expediente, reservamos la cita y ensayamos contigo las posibles preguntas de entrevista.',
   },
   {
     question: '¿Cuánto cuesta estudiar en China?',
@@ -911,7 +913,7 @@ const EDUCATION_FAQS_DE: Faq[] = [
   {
     question: 'Wie lange dauert der Prozess für das Studentenvisum?',
     answer:
-      'In der Regel 4–8 Wochen vom Erhalt Ihrer Zulassungsunterlagen (JW202/Admission Notice) bis zum Visum in der Hand, je nach Auslastung der Botschaft. Wir bereiten die Unterlagen vor, buchen den Termin und üben mit Ihnen mögliche Interviewfragen.',
+      'In der Regel 4–8 Wochen vom Erhalt Ihrer Zulassungsunterlagen bis zum Visum in der Hand, je nach Auslastung der Botschaft. Wir bereiten die Unterlagen vor, buchen den Termin und üben mit Ihnen mögliche Interviewfragen.',
   },
   {
     question: 'Was kostet das Studium in China?',
@@ -1089,7 +1091,7 @@ const EDUCATION_FAQS_JA: Faq[] = [
   {
     question: '学生ビザの手続きにはどれくらいかかりますか？',
     answer:
-      '通常、入学書類（JW202/Admission Notice）を受け取ってからビザが手元に届くまで4～8週間ほどで、大使館の業務量によります。当社が書類を準備し、予約を取り、面接で聞かれうる質問の練習まで行います。',
+      '通常、入学書類を受け取ってからビザが手元に届くまで4～8週間ほどで、大使館の業務量によります。当社が書類を準備し、予約を取り、面接で聞かれうる質問の練習まで行います。',
   },
   {
     question: '中国での勉強にはいくらかかりますか？',
@@ -1267,7 +1269,7 @@ const EDUCATION_FAQS_PT: Faq[] = [
   {
     question: 'Quanto tempo leva o processo do visto de estudante?',
     answer:
-      'Normalmente de 4 a 8 semanas entre receber seus documentos de admissão (JW202/Admission Notice) e ter o visto em mãos, dependendo da carga da embaixada. Preparamos o dossiê, agendamos o atendimento e ensaiamos com você as possíveis perguntas da entrevista.',
+      'Normalmente de 4 a 8 semanas entre receber seus documentos de admissão e ter o visto em mãos, dependendo da carga da embaixada. Preparamos o dossiê, agendamos o atendimento e ensaiamos com você as possíveis perguntas da entrevista.',
   },
   {
     question: 'Quanto custa estudar na China?',
@@ -1445,7 +1447,7 @@ const EDUCATION_FAQS_HI: Faq[] = [
   {
     question: 'छात्र वीज़ा प्रक्रिया में कितना समय लगता है?',
     answer:
-      'आमतौर पर प्रवेश दस्तावेज़ (JW202/Admission Notice) मिलने से वीज़ा हाथ में आने तक 4–8 सप्ताह, दूतावास के कार्यभार पर निर्भर। हम फ़ाइल तैयार करते हैं, अपॉइंटमेंट बुक करते हैं और संभावित इंटरव्यू प्रश्नों का अभ्यास आपके साथ करते हैं।',
+      'आमतौर पर प्रवेश दस्तावेज़ मिलने से वीज़ा हाथ में आने तक 4–8 सप्ताह, दूतावास के कार्यभार पर निर्भर। हम फ़ाइल तैयार करते हैं, अपॉइंटमेंट बुक करते हैं और संभावित इंटरव्यू प्रश्नों का अभ्यास आपके साथ करते हैं।',
   },
   {
     question: 'चीन में पढ़ाई की लागत कितनी होती है?',
@@ -1652,3 +1654,29 @@ export const GENERAL_FAQS: Record<Locale, Faq[]> = {
   pt: GENERAL_FAQS_PT,
   hi: GENERAL_FAQS_HI,
 };
+
+/* Preview FAQ content is route-specific: the hub explains broader questions,
+   while desk and home landings contain shorter sets. Both markup and FAQPage
+   JSON-LD use the same rows via these accessors. */
+export type PreviewPillar = 'study-in-china' | 'china-travel' | 'china-sourcing';
+
+const legacyPillarFaqs: Record<PreviewPillar, Record<Locale, Faq[]>> = {
+  'study-in-china': EDUCATION_FAQS,
+  'china-travel': TOURISM_FAQS,
+  'china-sourcing': TRADE_FAQS,
+};
+
+export function previewHomeFaqs(locale: Locale): Faq[] {
+  return landingFaqs.home[locale];
+}
+
+export function previewPillarFaqs(locale: Locale, pillar: PreviewPillar, includeLegacy = false): Faq[] {
+  const rows = landingFaqs.pillars[locale][pillar];
+  if (!includeLegacy) return rows;
+  const seen = new Set(rows.map(({ question }) => question));
+  return [...rows, ...legacyPillarFaqs[pillar][locale].filter(({ question }) => !seen.has(question))];
+}
+
+export function previewFaqPage(locale: Locale) {
+  return faqHub[locale];
+}

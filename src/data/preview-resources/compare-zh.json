@@ -1,0 +1,860 @@
+{
+  "csc-type-a-vs-type-b-scholarship": {
+    "title": "中国政府奖学金（CSC）：A 类与 B 类对比",
+    "heading": "中国政府奖学金（CSC）：A 类与 B 类对比",
+    "description": "申请中国政府奖学金（CSC），A 类走本国的推荐渠道，B 类直接向中国高校申请。对比两类的申请资格、选校灵活度和截止时间，了解已有目标院校或导师的硕博申请人该怎么选。",
+    "summary": "申请中国政府奖学金（CSC），已有明确目标院校的硕博申请人通常更适合 B 类，因为可以直接向中国高校申请。A 类则通过本国渠道推荐，受推荐流程和名额限制。两类都有机会获得奖学金，选哪一类要看您的申请条件和目标院校，不能只看资助待遇。",
+    "lede": "申请中国政府奖学金（CSC），A 类走本国的推荐渠道，B 类直接向中国高校申请。对比两类的申请资格、选校灵活度和截止时间，了解已有目标院校或导师的硕博申请人该怎么选。",
+    "updated": "最近更新: 2026-12-07",
+    "tocHeading": "本页目录",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "对照表"
+      },
+      {
+        "id": "verdict",
+        "title": "目标院校明确的硕博申请人，可以优先考虑 B 类"
+      },
+      {
+        "id": "eligibility",
+        "title": "中国政府奖学金 A 类和 B 类的申请条件有何不同？"
+      },
+      {
+        "id": "timing",
+        "title": "CSC 奖学金申请材料什么时候开始准备？"
+      }
+    ],
+    "faqs": {
+      "heading": "咨询事项：中国政府奖学金（CSC）：A 类与 B 类对比",
+      "items": [
+        {
+          "question": "同一轮可以同时申请 A 类和 B 类吗？",
+          "answer": "可以，不少人会同时申请两类，但最终只能接受其中一项奖学金。"
+        },
+        {
+          "question": "申请 B 类获奖学金的概率一定更高吗？",
+          "answer": "不一定。B 类便于选择更匹配的项目，申请安排也更灵活，但仍要参与竞争，不保证获奖。"
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "接下来可以做什么",
+      "items": [
+        {
+          "href": "/guides/csc-scholarship",
+          "title": "查看中国政府奖学金申请指南",
+          "text": "了解各渠道的时间安排、材料要求和申请步骤。"
+        },
+        {
+          "href": "/tools/scholarship-eligibility",
+          "title": "初步评估奖学金申请渠道",
+          "text": "准备全套材料前，先看看哪类申请渠道更适合您。"
+        },
+        {
+          "href": "/study-in-china",
+          "title": "请留学服务台规划奖学金申请",
+          "text": "把择校、资助方式和签证时间放进同一份方案。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "想知道哪个方案更适合您？",
+      "body": "告诉我们您的目标和时间安排。我们会帮您选出可行的方案，并说明接下来该做什么。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E7%95%99%E5%AD%A6%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E4%BA%86%E3%80%8A%E4%B8%AD%E5%9B%BD%E6%94%BF%E5%BA%9C%E5%A5%96%E5%AD%A6%E9%87%91%EF%BC%88CSC%EF%BC%89%EF%BC%9AA%20%E7%B1%BB%E4%B8%8E%20B%20%E7%B1%BB%E5%AF%B9%E6%AF%94%E3%80%8B%E7%9A%84%E5%AF%B9%E6%AF%94%EF%BC%8C%E6%83%B3%E8%AF%B7%E9%A1%BE%E9%97%AE%E5%B8%AE%E6%88%91%E9%80%89%E5%90%88%E9%80%82%E7%9A%84%E7%95%99%E5%AD%A6%E6%96%B9%E6%A1%88%E3%80%82",
+          "label": "用 WhatsApp 咨询留学服务台"
+        }
+      ]
+    },
+    "table": {
+      "heading": "CSC 奖学金 A 类和 B 类有什么区别，怎么选？",
+      "headers": [
+        "对比维度",
+        "A 类（政府渠道）",
+        "B 类（高校渠道）"
+      ],
+      "rows": [
+        [
+          "Application channel",
+          "Home-country embassy or education ministry.",
+          "The Chinese university's own portal."
+        ],
+        [
+          "Degrees it usually funds",
+          "Bachelor's, master's, PhD, and some visiting scholars.",
+          "Mainly master's and PhD, plus selected bachelor's tracks."
+        ],
+        [
+          "Agency number",
+          "The embassy or dispatching authority code.",
+          "The university's own agency code."
+        ],
+        [
+          "University choices",
+          "Up to three preferences. None is guaranteed.",
+          "One primary university per Type B application."
+        ],
+        [
+          "Typical deadline",
+          "Often January to February, set by the home embassy.",
+          "Often December to March, set by each university."
+        ],
+        [
+          "Pre-admission letter",
+          "Helpful, and still subject to the national quota.",
+          "Often decisive. Supervisor backing carries the file."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "目标院校明确的硕博申请人，可以优先考虑 B 类",
+      "body": "对不少硕博申请人来说，B 类便于突出研究方向与院系的契合度，也便于提前和意向导师沟通。如果使领馆或有关主管部门的推荐渠道明确，且适合您的情况，A 类也值得考虑。"
+    },
+    "sections": [
+      {
+        "id": "eligibility",
+        "heading": "中国政府奖学金 A 类和 B 类的申请条件有何不同？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "两类都看重学业表现、明确的学习或研究目标，以及完整的申请材料。主要区别在于由谁先审核材料、再向上推荐。"
+          },
+          {
+            "kind": "p",
+            "text": "如果您的经历与某个实验室或导师的研究方向特别契合，直接向高校申请，通常更容易在材料中讲清这种匹配。"
+          }
+        ]
+      },
+      {
+        "id": "timing",
+        "heading": "CSC 奖学金申请材料什么时候开始准备？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "最好在开放申请前准备推荐信和个人陈述。卡着截止时间提交，往往更容易因材料不全而错失机会。"
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-16",
+    "dateModified": "2026-12-07"
+  },
+  "lcl-vs-fcl-china-shipping": {
+    "title": "中国海运拼箱（LCL）与整箱（FCL）对比",
+    "heading": "中国海运拼箱（LCL）与整箱（FCL）对比",
+    "description": "从中国海运发货，拼箱（LCL）和整箱（FCL）怎么选？比较货量、计费方式、装卸货损风险和目的港费用，算清同一批货的到岸总成本，判断小批量试单之后何时改用整箱更划算。",
+    "summary": "从中国发小批量试单，通常选拼箱（LCL）；货量稳定、能充分利用一个集装箱时，整箱（FCL）更值得考虑。哪种方式更划算，不只取决于海运费，还要把目的港操作费和货损风险算进到岸总成本，并考虑运输的稳定性。",
+    "lede": "从中国海运发货，拼箱（LCL）和整箱（FCL）怎么选？比较货量、计费方式、装卸货损风险和目的港费用，算清同一批货的到岸总成本，判断小批量试单之后何时改用整箱更划算。",
+    "updated": "最近更新: 2026-12-07",
+    "tocHeading": "本页目录",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "对照表"
+      },
+      {
+        "id": "verdict",
+        "title": "小批量试单用拼箱，货量稳定后考虑整箱"
+      },
+      {
+        "id": "cost-model",
+        "title": "拼箱和整箱的到岸总成本怎么算？"
+      },
+      {
+        "id": "risk-choice",
+        "title": "海运拼箱和整箱，货损和操作风险有什么不同？"
+      }
+    ],
+    "faqs": {
+      "heading": "咨询事项：中国海运拼箱（LCL）与整箱（FCL）对比",
+      "items": [
+        {
+          "question": "首批发货选拼箱一定更便宜吗？",
+          "answer": "不一定。拼箱的初始报价可能更低，但计入目的港操作费后，到岸总成本可能反而更高。请按完整费用明细比较。"
+        },
+        {
+          "question": "不同供应商的货能装进同一个整箱吗？",
+          "answer": "可以。提前安排集货，就能把多家供应商的货物合并装进同一个集装箱。"
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "接下来可以做什么",
+      "items": [
+        {
+          "href": "/compare/sea-vs-air-freight",
+          "title": "对比从中国发货的海运和空运",
+          "text": "按交货时效和成本判断哪种运输方式更合适。"
+        },
+        {
+          "href": "/tools/trade-cost-calculator",
+          "title": "估算到岸总成本区间",
+          "text": "在确定运输方式前，先按各项费用估一个合理的区间。"
+        },
+        {
+          "href": "/china-sourcing",
+          "title": "请贸易服务台制定运输方案",
+          "text": "提供货量和目的地，一起选定合适的拼箱或整箱组合。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "想知道哪个方案更适合您？",
+      "body": "告诉我们您的目标和时间安排。我们会帮您选出可行的方案，并说明接下来该做什么。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E8%B4%B8%E6%98%93%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E4%BA%86%E3%80%8A%E4%B8%AD%E5%9B%BD%E6%B5%B7%E8%BF%90%E6%8B%BC%E7%AE%B1%EF%BC%88LCL%EF%BC%89%E4%B8%8E%E6%95%B4%E7%AE%B1%EF%BC%88FCL%EF%BC%89%E5%AF%B9%E6%AF%94%E3%80%8B%E7%9A%84%E5%AF%B9%E6%AF%94%EF%BC%8C%E6%83%B3%E8%AF%B7%E9%A1%BE%E9%97%AE%E5%B8%AE%E6%88%91%E9%80%89%E5%90%88%E9%80%82%E7%9A%84%E9%87%87%E8%B4%AD%E6%96%B9%E6%A1%88%E3%80%82",
+          "label": "用 WhatsApp 咨询贸易服务台"
+        }
+      ]
+    },
+    "table": {
+      "heading": "从中国海运，货量多大时从拼箱改整箱更划算？",
+      "headers": [
+        "对比维度",
+        "拼箱（LCL）",
+        "整箱（FCL）"
+      ],
+      "rows": [
+        [
+          "Useful shipment size",
+          "About 1 to 13 cubic metres.",
+          "About 14 to 28 cubic metres in a 20-foot box. Larger volumes suit a 40-foot box."
+        ],
+        [
+          "How you are charged",
+          "Per cubic metre or tonne, plus destination warehouse fees.",
+          "A flatter rate per container."
+        ],
+        [
+          "Door-to-door time",
+          "Often a few extra days for consolidation and unpacking.",
+          "Faster port handling once the box is sealed."
+        ],
+        [
+          "Damage and loss",
+          "Higher. More hands at the shared warehouse.",
+          "Lower. Sealed at the factory or the consolidation point."
+        ],
+        [
+          "Destination charges",
+          "Easy to underquote. Per-cubic-metre fees surprise people.",
+          "More predictable terminal and clearance charges per box."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "小批量试单用拼箱，货量稳定后考虑整箱",
+      "body": "先用拼箱小批量试单，验证产品和市场需求。等复购需求和发货量稳定，再改用整箱，单件成本和运输安排也更容易预估。"
+    },
+    "sections": [
+      {
+        "id": "cost-model",
+        "heading": "拼箱和整箱的到岸总成本怎么算？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "把起运地费用、海运费、目的港操作费、清关和内陆配送放在同一张表上比较。只看海运报价，容易漏算拼箱在目的港产生的费用。"
+          },
+          {
+            "kind": "p",
+            "text": "如果需要定期补货，不要只算一票。按整个季度看发货安排，再把货损计入单件成本。"
+          }
+        ]
+      },
+      {
+        "id": "risk-choice",
+        "heading": "海运拼箱和整箱，货损和操作风险有什么不同？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "货量不大时，拼箱更灵活，但集货和拆箱时货物经手次数更多。发货频率和货量稳定后，整箱更便于掌控运输过程。"
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
+  },
+  "mbbs-china-vs-india": {
+    "title": "中国和印度读临床医学（MBBS）对比",
+    "heading": "中国和印度读临床医学（MBBS）对比",
+    "description": "在中国还是在印度读临床医学（MBBS）？从印度申请者的实际公立和私立录取选项出发，对比学费与生活费、院校认可情况、临床沟通语言，以及毕业后回印度执业需要做的准备。",
+    "summary": "对不少印度家庭来说，实际要比较的是来华读临床医学（MBBS）与印度私立医学院的可选名额，未必是印度顶尖公立院校。来华就读可能降低整个学位的费用，但要选对院校，认真学好临床沟通所需的中文，并及早准备回印度执业。先核实院校认可情况和执业要求，再比学费。",
+    "lede": "在中国还是在印度读临床医学（MBBS）？从印度申请者的实际公立和私立录取选项出发，对比学费与生活费、院校认可情况、临床沟通语言，以及毕业后回印度执业需要做的准备。",
+    "updated": "最近更新: 2026-12-07",
+    "tocHeading": "本页目录",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "对照表"
+      },
+      {
+        "id": "verdict",
+        "title": "先核实院校和执业条件，再比较学费"
+      },
+      {
+        "id": "fees",
+        "title": "中国和印度读临床医学（MBBS），费用应该怎么比？"
+      },
+      {
+        "id": "recognition",
+        "title": "在中国读临床医学，回印度执业前要确认什么？"
+      }
+    ],
+    "faqs": {
+      "heading": "咨询事项：中国和印度读临床医学（MBBS）对比",
+      "items": [
+        {
+          "question": "Is a Chinese MBBS better than a private MBBS in India?",
+          "answer": "On cost, an MOE-listed Chinese course is often much lower than a private Indian seat. On clinical familiarity, the Indian college wins. On recognition for India practice, China requires FMGE or NExT. Neither route is automatic."
+        },
+        {
+          "question": "Can I practise in India after MBBS from China?",
+          "answer": "Yes, if the university and your admission year meet NMC rules and you pass FMGE or NExT, then complete the required internship registration. Preparation during the degree matters."
+        },
+        {
+          "question": "Which route is cheaper overall?",
+          "answer": "A Chinese MBBS in a less expensive city can land near about US$35,000 to US$45,000 all-in on a planning estimate. Indian private seats are commonly quoted from about 60 lakh rupees in tuition alone. Government Indian seats are cheaper than both and scarce."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "接下来可以做什么",
+      "items": [
+        {
+          "href": "/guides/mbbs-in-china",
+          "title": "查看来华读临床医学（MBBS）指南",
+          "text": "了解院校认可、费用、语言要求和申请时间安排。"
+        },
+        {
+          "href": "/tools/cost-calculator",
+          "title": "估算来华读临床医学的预算",
+          "text": "确定备选院校前，先按费用项目算出预算区间。"
+        },
+        {
+          "href": "/study-in-china",
+          "title": "和留学服务台讨论临床医学（MBBS）方案",
+          "text": "按预算和执业规划，列出切合实际的院校清单。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "想知道哪个方案更适合您？",
+      "body": "告诉我们您的目标和时间安排。我们会帮您选出可行的方案，并说明接下来该做什么。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E7%95%99%E5%AD%A6%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E4%BA%86%E3%80%8A%E4%B8%AD%E5%9B%BD%E5%92%8C%E5%8D%B0%E5%BA%A6%E8%AF%BB%E4%B8%B4%E5%BA%8A%E5%8C%BB%E5%AD%A6%EF%BC%88MBBS%EF%BC%89%E5%AF%B9%E6%AF%94%E3%80%8B%E7%9A%84%E5%AF%B9%E6%AF%94%EF%BC%8C%E6%83%B3%E8%AF%B7%E9%A1%BE%E9%97%AE%E5%B8%AE%E6%88%91%E9%80%89%E5%90%88%E9%80%82%E7%9A%84%E7%95%99%E5%AD%A6%E6%96%B9%E6%A1%88%E3%80%82",
+          "label": "用 WhatsApp 咨询留学服务台"
+        }
+      ]
+    },
+    "table": {
+      "heading": "临床医学（MBBS）在中国读还是在印度读？",
+      "headers": [
+        "对比维度",
+        "中国临床医学（MBBS）",
+        "印度临床医学（MBBS）"
+      ],
+      "rows": [
+        [
+          "Tuition per year",
+          "Often US$3,500 to US$8,000 at MOE-listed schools. Planning estimate.",
+          "Government seats are far cheaper. Private seats are often several lakh rupees a year."
+        ],
+        [
+          "Full course cost",
+          "Often about US$38,500 to US$83,000 over roughly 5.5 years, before flights. Planning estimate.",
+          "Government seats stay comparatively low. Private seats are often quoted from about 60 lakh rupees upward."
+        ],
+        [
+          "Licence to practise in India",
+          "FMGE or NExT, plus NMC rules for your admission year, including NEET-UG.",
+          "NExT and university registration. FMGE does not apply to Indian graduates."
+        ],
+        [
+          "Language",
+          "English in class for many programmes. About HSK 4 before clinical work.",
+          "English or a regional language you already use in clinic."
+        ],
+        [
+          "Admission gate",
+          "NEET-UG qualification for the India licence path, plus Class 12 science.",
+          "NEET rank for government seats. NEET qualification for many private seats."
+        ],
+        [
+          "Living costs",
+          "Often about US$300 to US$850 a month by city. Planning estimate.",
+          "Varies widely by city. Price the city, not a national average."
+        ],
+        [
+          "Scholarships",
+          "CSC and university awards can cut tuition. They are competitive, not guaranteed.",
+          "Uncommon at private colleges. State quotas exist."
+        ],
+        [
+          "Main risk",
+          "An unlisted university, or ignoring Chinese until clinical year.",
+          "Seat scarcity, and the price of a private seat."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "先核实院校和执业条件，再比较学费",
+      "body": "如果能拿到印度合适的公立医学院名额，仍值得优先考虑。如果没有这样的选项，来华就读也可以是务实的选择，前提是从一开始就核实院校认可情况，并规划毕业后的执业准备。"
+    },
+    "sections": [
+      {
+        "id": "fees",
+        "heading": "中国和印度读临床医学（MBBS），费用应该怎么比？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "不要单看一年的学费。应把整个学位的费用、预计生活开支和执业考试准备一起纳入比较。"
+          },
+          {
+            "kind": "p",
+            "text": "以核实过的院校收费通知和当期入学批次资料为准，按低、中、高三档做预算，再决定。"
+          }
+        ]
+      },
+      {
+        "id": "recognition",
+        "heading": "在中国读临床医学，回印度执业前要确认什么？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "出国就读前，要确认院校是否获得认可，以及毕业后能否按计划在目标国家申请执业。在印度本国就读，也要稳住学业表现，认真准备相关考试。"
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  },
+  "mbbs-china-vs-kyrgyzstan": {
+    "title": "中国和吉尔吉斯斯坦临床医学（MBBS）对比",
+    "heading": "中国和吉尔吉斯斯坦临床医学（MBBS）对比",
+    "description": "在中国或吉尔吉斯斯坦读临床医学（MBBS），学费之外还要比较哪些条件？从院校教学设施、临床实践机会和语言要求入手，了解选校时该核实的认可情况，以及毕业后如何提前准备执业。",
+    "summary": "读临床医学（MBBS），吉尔吉斯斯坦不少项目的学费较低，中国一些办学成熟的高校则在教学设施和附属医院资源上更有优势。怎么选，要看预算上限，也要看各个院校的教学和临床条件。无论去哪里，入学前都应核实院校认可情况，并了解计划执业地的资格要求。",
+    "lede": "在中国或吉尔吉斯斯坦读临床医学（MBBS），学费之外还要比较哪些条件？从院校教学设施、临床实践机会和语言要求入手，了解选校时该核实的认可情况，以及毕业后如何提前准备执业。",
+    "updated": "最近更新: 2026-12-07",
+    "tocHeading": "本页目录",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "对照表"
+      },
+      {
+        "id": "verdict",
+        "title": "既要守住预算，也要看教学和临床条件"
+      },
+      {
+        "id": "selection",
+        "title": "两地临床医学院校怎么筛选？"
+      },
+      {
+        "id": "licensing",
+        "title": "读临床医学前，怎么提前规划毕业后执业？"
+      }
+    ],
+    "faqs": {
+      "heading": "咨询事项：中国和吉尔吉斯斯坦临床医学（MBBS）对比",
+      "items": [
+        {
+          "question": "读临床医学，选学费低的项目长期来看一定更划算吗？",
+          "answer": "不一定。如果院校支持不足，或日后需要投入更多时间和费用补足执业准备，省下的学费未必能抵消这些支出。"
+        },
+        {
+          "question": "只要提前规划好，两地都可以考虑吗？",
+          "answer": "可以。关键在于认真核实所选院校的情况，并持续做好毕业后的执业准备。"
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "接下来可以做什么",
+      "items": [
+        {
+          "href": "/guides/mbbs-in-china",
+          "title": "查看来华读临床医学的准备事项",
+          "text": "详细了解院校认可、费用、语言要求和申请时间安排。"
+        },
+        {
+          "href": "/tools/fit-check",
+          "title": "初步评估来华留学方案",
+          "text": "在确定留学目的地之前，先看看来华就读是否符合您的情况。"
+        },
+        {
+          "href": "/study-in-china",
+          "title": "确定留学目的地前，先咨询留学服务台",
+          "text": "由同一支团队帮您比较院校认可情况和入学批次。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "想知道哪个方案更适合您？",
+      "body": "告诉我们您的目标和时间安排。我们会帮您选出可行的方案，并说明接下来该做什么。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E7%95%99%E5%AD%A6%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E4%BA%86%E3%80%8A%E4%B8%AD%E5%9B%BD%E5%92%8C%E5%90%89%E5%B0%94%E5%90%89%E6%96%AF%E6%96%AF%E5%9D%A6%E4%B8%B4%E5%BA%8A%E5%8C%BB%E5%AD%A6%EF%BC%88MBBS%EF%BC%89%E5%AF%B9%E6%AF%94%E3%80%8B%E7%9A%84%E5%AF%B9%E6%AF%94%EF%BC%8C%E6%83%B3%E8%AF%B7%E9%A1%BE%E9%97%AE%E5%B8%AE%E6%88%91%E9%80%89%E5%90%88%E9%80%82%E7%9A%84%E7%95%99%E5%AD%A6%E6%96%B9%E6%A1%88%E3%80%82",
+          "label": "用 WhatsApp 咨询留学服务台"
+        }
+      ]
+    },
+    "table": {
+      "heading": "在中国还是在吉尔吉斯斯坦读临床医学更合适？",
+      "headers": [
+        "对比维度",
+        "中国临床医学（MBBS）",
+        "吉尔吉斯斯坦临床医学（MBBS）"
+      ],
+      "rows": [
+        [
+          "Full course cost",
+          "Often about US$38,500 to US$65,000 at MOE-listed public schools. Planning estimate.",
+          "Often about US$22,000 to US$32,000 at private academies. Planning estimate."
+        ],
+        [
+          "Licensing exam record",
+          "Stronger at established MOE-listed public schools. Still not guaranteed.",
+          "Uneven across newer private campuses. Check the campus, not the country."
+        ],
+        [
+          "Language in the ward",
+          "English in class for many programmes, plus about HSK 4 for patients.",
+          "English in class, plus Russian or Kyrgyz for many ward interactions."
+        ],
+        [
+          "Campus and hospitals",
+          "Large public universities and affiliated hospitals built for international intake.",
+          "Varies by city. Intake is concentrated in smaller private academies."
+        ],
+        [
+          "Scholarships",
+          "CSC and some provincial or university awards. Competitive.",
+          "Limited. Most students are self-funded."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "既要守住预算，也要看教学和临床条件",
+      "body": "如果预算上限不易提高，吉尔吉斯斯坦的项目仍值得比较。如果预算有余地，且希望有更丰富的院校选择和更成熟的教学条件，来华就读通常更容易找到符合要求的项目。"
+    },
+    "sections": [
+      {
+        "id": "selection",
+        "heading": "两地临床医学院校怎么筛选？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "先用明确的标准筛选：院校认可情况、书面课程安排、临床实践机会和学生支持服务。"
+          },
+          {
+            "kind": "p",
+            "text": "不要只听中介介绍，关键条件要能从院校材料中核实。"
+          }
+        ]
+      },
+      {
+        "id": "licensing",
+        "heading": "读临床医学前，怎么提前规划毕业后执业？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "选学位项目之前，先确认您计划执业地点的资格要求，把备考安排纳入整个学习计划。"
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
+  },
+  "sea-vs-air-freight": {
+    "title": "从中国发货：海运与空运对比",
+    "heading": "从中国发货：海运与空运对比",
+    "description": "从中国采购，海运和空运该怎么选？比较运输时效、单件运费、旺季风险和库存周转，把缺货损失和到岸总成本放在一起算，判断常规补货、新品首发和紧急订单分别适合哪种方式。",
+    "summary": "从中国发货，常规大批量补货通常选海运，单件运费更低；样品、赶上市日期的货和紧急补货更适合空运，能更快到货。可以用海运承担当期计划内的货量，同时预留空运应急，再按到岸总成本和交期决定哪些货值得加急。",
+    "lede": "从中国采购，海运和空运该怎么选？比较运输时效、单件运费、旺季风险和库存周转，把缺货损失和到岸总成本放在一起算，判断常规补货、新品首发和紧急订单分别适合哪种方式。",
+    "updated": "最近更新: 2026-12-07",
+    "tocHeading": "本页目录",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "对照表"
+      },
+      {
+        "id": "verdict",
+        "title": "常规补货走海运，紧急订单留空运"
+      },
+      {
+        "id": "landed-cost",
+        "title": "海运和空运的到岸总成本怎么算？"
+      },
+      {
+        "id": "planning",
+        "title": "如何规划海运和空运，减少发货变数？"
+      }
+    ],
+    "faqs": {
+      "heading": "咨询事项：从中国发货：海运与空运对比",
+      "items": [
+        {
+          "question": "When does air freight from China make sense?",
+          "answer": "When a launch date is fixed, when the goods are valuable enough that freight is a small share of the price, or when you are covering a stockout. Bulk replenishment is usually sea."
+        },
+        {
+          "question": "How much cheaper is sea freight?",
+          "answer": "On a China–India planning range, sea is often about 5 to 8 times cheaper per kilogram than air, before the cost of holding inventory. A full container is usually the only economical way to move bulk."
+        },
+        {
+          "question": "LCL or FCL for a first order?",
+          "answer": "LCL while the shipment is still a trial. Move to FCL when volume makes the all-in cost per unit win. See the LCL versus FCL comparison for the cube bands."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "接下来可以做什么",
+      "items": [
+        {
+          "href": "/compare/lcl-vs-fcl-china-shipping",
+          "title": "对比中国海运的拼箱和整箱",
+          "text": "确定走海运后，再根据货量和到岸总成本选择拼箱或整箱。"
+        },
+        {
+          "href": "/tools/trade-cost-calculator",
+          "title": "估算含运费的到岸总成本",
+          "text": "确认运输方式前，先估算不同方式下的总成本区间。"
+        },
+        {
+          "href": "/china-sourcing",
+          "title": "和贸易服务台一起确定运输方式",
+          "text": "按交货时间和预算，选出稳妥的海运或空运方案。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "想知道哪个方案更适合您？",
+      "body": "告诉我们您的目标和时间安排。我们会帮您选出可行的方案，并说明接下来该做什么。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E8%B4%B8%E6%98%93%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E4%BA%86%E3%80%8A%E4%BB%8E%E4%B8%AD%E5%9B%BD%E5%8F%91%E8%B4%A7%EF%BC%9A%E6%B5%B7%E8%BF%90%E4%B8%8E%E7%A9%BA%E8%BF%90%E5%AF%B9%E6%AF%94%E3%80%8B%E7%9A%84%E5%AF%B9%E6%AF%94%EF%BC%8C%E6%83%B3%E8%AF%B7%E9%A1%BE%E9%97%AE%E5%B8%AE%E6%88%91%E9%80%89%E5%90%88%E9%80%82%E7%9A%84%E9%87%87%E8%B4%AD%E6%96%B9%E6%A1%88%E3%80%82",
+          "label": "用 WhatsApp 咨询贸易服务台"
+        }
+      ]
+    },
+    "table": {
+      "heading": "从中国发货，海运和空运分别适合什么情况？",
+      "headers": [
+        "对比维度",
+        "海运",
+        "空运"
+      ],
+      "rows": [
+        [
+          "Transit",
+          "Often 18 to 25 days port to port on a China–India lane, plus customs. Other destinations differ.",
+          "Often 3 to 7 days door to door, including clearance."
+        ],
+        [
+          "Relative cost",
+          "The baseline for bulk.",
+          "Often about 5 to 8 times sea per kilogram. A planning range, not a tariff."
+        ],
+        [
+          "Best cargo",
+          "Bulk, replenishment, and low value density.",
+          "Launches, samples, spares, and some electronics."
+        ],
+        [
+          "How it is booked",
+          "LCL for trials, FCL when the cube justifies a box.",
+          "Consolidation or a direct flight, charged on chargeable weight."
+        ],
+        [
+          "Main risk",
+          "Port congestion and blank sailings around holiday weeks.",
+          "Capacity prices spike around trade-fair season."
+        ],
+        [
+          "Cash flow",
+          "Slower inventory, lower freight.",
+          "Faster inventory, freight-heavy cost."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "常规补货走海运，紧急订单留空运",
+      "body": "对多数从中国采购的业务，计划内的货量可以用海运，空运留给需要赶交期的订单。提前安排两种运输渠道，遇到缺货时就不用临时找舱位。"
+    },
+    "sections": [
+      {
+        "id": "landed-cost",
+        "heading": "海运和空运的到岸总成本怎么算？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "不要只比运费报价。把各自的单件成本和预计销售速度放在一起算；对毛利高或交期紧的商品，空运即使更贵，也可能更划算。"
+          }
+        ]
+      },
+      {
+        "id": "planning",
+        "heading": "如何规划海运和空运，减少发货变数？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "提前定好常用的海运路线和备用空运渠道，明确在什么情况下改走空运。库存告急时，就能按事先定好的条件判断空运差价值不值得付。"
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  },
+  "tsinghua-vs-peking": {
+    "title": "清华大学与北京大学：来华留学怎么选",
+    "heading": "清华大学与北京大学：来华留学怎么选",
+    "description": "国际学生申请清华大学还是北京大学？比较两校在工程技术、人文社科等领域的学科优势，了解专业和导师怎么选、中国政府奖学金（CSC）如何规划，以及如何按院系要求准备申请。",
+    "summary": "国际学生在清华大学和北京大学之间选校，可以先看专业：想学工程和技术，可优先了解清华；偏向人文、公共政策或社科，可优先了解北大。两校录取竞争都很激烈，关键是用具体经历说明您为什么适合所申请的专业，而不是只谈学校排名。",
+    "lede": "国际学生申请清华大学还是北京大学？比较两校在工程技术、人文社科等领域的学科优势，了解专业和导师怎么选、中国政府奖学金（CSC）如何规划，以及如何按院系要求准备申请。",
+    "updated": "最近更新: 2026-12-07",
+    "tocHeading": "本页目录",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "对照表"
+      },
+      {
+        "id": "verdict",
+        "title": "选清华还是北大，先看专业和导师"
+      },
+      {
+        "id": "scholarship",
+        "title": "申请清华或北大，可以申请中国政府奖学金吗？"
+      },
+      {
+        "id": "application",
+        "title": "国际学生申请清华和北大，材料怎么准备？"
+      }
+    ],
+    "faqs": {
+      "heading": "咨询事项：清华大学与北京大学：来华留学怎么选",
+      "items": [
+        {
+          "question": "清华和北大，哪所对国际学生来说更容易申请？",
+          "answer": "没有普遍答案。录取难度取决于具体项目和学位层次，两校的申请竞争都很激烈。"
+        },
+        {
+          "question": "清华和北大要同时申请，还是只选一所？",
+          "answer": "按专业是否合适来决定。如果两校分别有符合您目标的项目，可以同时申请，并为每个项目单独说明专业方向和申请理由。"
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "接下来可以做什么",
+      "items": [
+        {
+          "href": "/universities/tsinghua-university",
+          "title": "查看清华大学院校介绍",
+          "text": "了解清华的专业特点和选校建议。"
+        },
+        {
+          "href": "/universities/peking-university",
+          "title": "查看北京大学院校介绍",
+          "text": "了解北大各方向的适合人群和申请准备事项。"
+        },
+        {
+          "href": "/tools/scholarship-eligibility",
+          "title": "初步查看奖学金申请条件",
+          "text": "提交材料前，先看看哪些奖学金渠道符合您的情况。"
+        },
+        {
+          "href": "/study-in-china",
+          "title": "请留学服务台帮您筛选院校",
+          "text": "把这份对比落到具体的项目匹配和入学批次上。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "想知道哪个方案更适合您？",
+      "body": "告诉我们您的目标和时间安排。我们会帮您选出可行的方案，并说明接下来该做什么。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E7%95%99%E5%AD%A6%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E4%BA%86%E3%80%8A%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%E4%B8%8E%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%EF%BC%9A%E6%9D%A5%E5%8D%8E%E7%95%99%E5%AD%A6%E6%80%8E%E4%B9%88%E9%80%89%E3%80%8B%E7%9A%84%E5%AF%B9%E6%AF%94%EF%BC%8C%E6%83%B3%E8%AF%B7%E9%A1%BE%E9%97%AE%E5%B8%AE%E6%88%91%E9%80%89%E5%90%88%E9%80%82%E7%9A%84%E7%95%99%E5%AD%A6%E6%96%B9%E6%A1%88%E3%80%82",
+          "label": "用 WhatsApp 咨询留学服务台"
+        }
+      ]
+    },
+    "table": {
+      "heading": "国际学生选清华还是北大，哪些专业更适合自己？",
+      "headers": [
+        "对比维度",
+        "清华大学",
+        "北京大学"
+      ],
+      "rows": [
+        [
+          "Identity",
+          "Engineering and technology.",
+          "Humanities, sciences, and policy."
+        ],
+        [
+          "How rankings are usually read",
+          "Often placed among the global top 25, and higher in engineering. Rankings move.",
+          "Often placed among the global top 15 overall. Rankings move."
+        ],
+        [
+          "International flagships",
+          "Computer science, AI, engineering, and management programmes including Schwarzman.",
+          "Economics, international relations, Chinese studies, and Yenching."
+        ],
+        [
+          "Campus",
+          "Haidian. Labs and a collegiate engineering campus.",
+          "Haidian. Gardens and Weiming Lake, across the district."
+        ],
+        [
+          "Who thrives",
+          "Builders and researchers in STEM.",
+          "Analysts in policy, humanities, and many sciences."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "选清华还是北大，先看专业和导师",
+      "body": "两校都很优秀，更适合您的，是院系研究强项、导师指导方向与您的目标更接近的一所。写申请材料时，用具体项目和经历说明为何选择该专业，不要只强调学校名气。"
+    },
+    "sections": [
+      {
+        "id": "scholarship",
+        "heading": "申请清华或北大，可以申请中国政府奖学金吗？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "两校都可以纳入中国政府奖学金（CSC）申请规划，但竞争都很激烈。能否获得资助，主要看申请材料体现的个人实力和专业契合度，并不只看学校名称。"
+          }
+        ]
+      },
+      {
+        "id": "application",
+        "heading": "国际学生申请清华和北大，材料怎么准备？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "按目标专业撰写个人陈述，同时准备切实可行的备选方案。如果项目要求提前确认研究方向与导师是否匹配，就尽早联系。"
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  }
+}

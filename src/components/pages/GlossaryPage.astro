@@ -7,6 +7,7 @@
  * so anchors (#slug) stay stable.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import glossaryPages from '../../data/preview-resources/glossary.json';
 import { GLOSSARY } from '../../data/glossary';
 import { definedTermSchemas } from '../../lib/schema';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
@@ -19,33 +20,51 @@ interface Props {
 const { locale = DEFAULT_LOCALE } = Astro.props;
 const t = GLOSSARY_PAGE[locale];
 const ui = uiFor(locale);
-const terms = GLOSSARY[locale];
-
-const categoryLabel = (c: keyof typeof t.categories) => t.categories[c];
-
-const letterOf = (term: string) => {
-  const c = term.trim().charAt(0).toUpperCase();
-  return /[A-Z]/.test(c) ? c : '#';
+const p = glossaryPages[locale];
+// Preserve all canonical entries and legacy links, preferring approved preview copy.
+const stableId = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const previewIds: Record<string, string> = {
+  'bill-of-lading-b-l': 'bill-of-lading',
+  'intake-september-march': 'intake-windows',
+  'jw202-form': 'jw202-jw201',
+  'lc-letter-of-credit': 'letter-of-credit',
+  'physical-examination-form': 'physical-exam-form',
+  'tt-telegraphic-transfer': 'telegraphic-transfer',
+  '240-hour-visa-free-transit': 'visa-free-transit',
 };
-
-
-const groupMap = new Map<string, typeof terms>();
-for (const term of terms) {
-  const l = letterOf(term.term);
-  if (!groupMap.has(l)) groupMap.set(l, []);
-  groupMap.get(l)!.push(term);
+const groups = p.groups.map(group => ({ ...group, terms: group.terms.slice() }));
+const byId = new Map(groups.flatMap(group => group.terms.map(term => [term.id, term])));
+const aliases = new Map<string, string>();
+for (const [index, term] of GLOSSARY[locale].entries()) {
+  const stable = stableId(GLOSSARY.en[index]?.term ?? term.term) || `term-${index + 1}`;
+  const approved = previewIds[stable] ?? stable;
+  if (byId.has(approved)) {
+    if (stable !== approved) aliases.set(approved, stable);
+    continue;
+  }
+  const first = term.term.trim().charAt(0).toUpperCase();
+  const label = /[A-Z]/.test(first) ? first : '#';
+  let group = groups.find(item => item.label === label);
+  if (!group) {
+    group = { id: `letter-${label === '#' ? 'num' : label.toLowerCase()}`, label, terms: [] };
+    groups.push(group);
+  }
+  group.terms.push({ id: stable, copy: [t.categories[term.category], term.term, term.definition] });
 }
-const letters = ['#', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')];
-const groups = letters.filter((l) => groupMap.has(l)).map((l) => ({ letter: l, terms: groupMap.get(l)! }));
+groups.sort((a, b) => a.label.localeCompare(b.label));
+const groupMap = new Set(groups.map((g) => g.label));
+const letters = (groupMap.has('#') ? '#ABCDEFGHIJKLMNOPQRSTUVWXYZ' : 'ABCDEFGHIJKLMNOPQRSTUVWXYZ').split('');
+const terms = groups.flatMap((group) => group.terms);
+
 ---
 
 <BaseLayout
-  title={t.meta.title}
-  description={t.meta.description}
+  title={p.title}
+  description={p.description}
   path="/glossary"
   locale={locale}
   crumbs={[{ name: t.crumb, url: translatePath('/glossary', locale) }]}
-  jsonLd={[...definedTermSchemas(terms.map((term) => ({ term: term.term, definition: term.definition })))]}
+  jsonLd={[...definedTermSchemas(terms.map(({ copy }) => ({ term: copy[1]!, definition: copy[2]! })))]}
 >
   <section class="section hero">
     <div class="wrap">
@@ -54,16 +73,19 @@ const groups = letters.filter((l) => groupMap.has(l)).map((l) => ({ letter: l, t
         <span aria-hidden="true">/</span>
         <span aria-current="page">{t.crumb}</span>
       </nav>
-      <h1 class="h-display">{t.hero.title}</h1>
-      <p class="explainer">{t.hero.lede}</p>
+      <h1 class="h-display">{p.heading}</h1>
+      <p class="lead">{p.paragraphs[0]}</p>
+      <p class="explainer">{p.paragraphs[1]}</p>
+      <p class="updated">{p.paragraphs[2]}</p>
+      <ul class="glossary-categories">{p.chips.map((category) => <li>{category}</li>)}</ul>
     </div>
   </section>
 
   <section class="section body">
     <div class="wrap">
-      <h2 class="index-heading">{t.indexHeading}</h2>
+      <h2 class="index-heading">{p.bodyHeading}</h2>
 
-      <nav class="az az-mobile" aria-label={t.indexHeading}>
+      <nav class="az az-mobile" aria-label={p.bodyHeading}>
         <ol>
           {letters.map((l) => (
             <li>
@@ -75,7 +97,7 @@ const groups = letters.filter((l) => groupMap.has(l)).map((l) => ({ letter: l, t
         </ol>
       </nav>
 
-      <nav class="az az-desktop" aria-label={t.indexHeading}>
+      <nav class="az az-desktop" aria-label={p.bodyHeading}>
         <ol>
           {letters.map((l) => (
             <li>
@@ -89,25 +111,20 @@ const groups = letters.filter((l) => groupMap.has(l)).map((l) => ({ letter: l, t
 
       <div class="letters">
         {groups.map((g) => (
-          <section id={`letter-${g.letter === '#' ? 'num' : g.letter.toLowerCase()}`} class="letter">
+          <section id={`letter-${g.label === '#' ? 'num' : g.label.toLowerCase()}`} class="letter">
             <div class="letter-head">
-              <span class="letter-badge">{g.letter}</span>
-              <h3>{g.letter}</h3>
+              <span class="letter-badge">{g.label}</span>
+              <h3>{g.label}</h3>
             </div>
             <ol class="terms">
-              {g.terms.map((term) => {
-                const slug = term.term.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-                return (
-                  <li id={slug} class="card term-card">
-                    <p class="term-cat">{categoryLabel(term.category)}</p>
-                    <h4 class="term-name">
-                      {term.term}
-                      {term.zh && <span class="term-zh">{term.zh}</span>}
-                    </h4>
-                    <p class="term-def">{term.definition}</p>
-                  </li>
-                );
-              })}
+              {g.terms.map(({ id, copy: [category, term, definition] }) => (
+                <li id={id} class="card term-card">
+                  {aliases.has(id) && <span id={aliases.get(id)} aria-hidden="true" />}
+                  <p class="term-cat">{category}</p>
+                  <h4 class="term-name">{term}</h4>
+                  <p class="term-def">{definition}</p>
+                </li>
+              ))}
             </ol>
           </section>
         ))}
@@ -117,6 +134,11 @@ const groups = letters.filter((l) => groupMap.has(l)).map((l) => ({ letter: l, t
 </BaseLayout>
 
 <style>
+  .lead, .updated { margin-block-start: 1rem; }
+  .updated { color: var(--color-ink-3); font-size: .875rem; }
+  .glossary-categories { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin-block-start: 1.5rem; }
+  .glossary-categories li { padding: .55rem 1rem; border: 1px solid var(--color-line); border-radius: 999px; font-size: .875rem; }
+
   .hero {
     border-bottom: 1px solid var(--color-line);
   }

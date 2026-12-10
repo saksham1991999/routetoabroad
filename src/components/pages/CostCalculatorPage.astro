@@ -6,6 +6,11 @@
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CtaBand from '../CtaBand.astro';
+import ResourceToolFaq from './ResourceToolFaq.astro';
+import ResourceToolWizard from './ResourceToolWizard.astro';
+import ResourceToolShare from './ResourceToolShare.astro';
+import previewPages from '../../data/preview-resources/tools_cost-calculator.json';
+import { faqSchema } from '../../lib/schema';
 import '../../styles/tools.css';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { COST_STRINGS, COST_INCLUDED } from '../../i18n/tools/cost-calculator';
@@ -15,20 +20,27 @@ interface Props {
 }
 const { locale = DEFAULT_LOCALE } = Astro.props;
 const t = COST_STRINGS[locale];
+const preview = previewPages[locale];
+const panel = preview.panel;
+const fields = panel.content.slice(1);
+const keys_lifestyle = ["frugal", "moderate", "comfortable"];
+const keys_programme = ["bachelor_eng", "bachelor_bus", "mbbs", "master", "phd", "language"];
+const keys_city = ["beijing", "shanghai", "guangzhou", "hangzhou", "tier2"];
 const inc = COST_INCLUDED[locale];
 ---
 
 <BaseLayout
-  title={t.title}
-  description={t.description}
+  title={preview.title}
+  description={preview.description}
   path="/tools/cost-calculator"
   locale={locale}
+  jsonLd={preview.faq ? [faqSchema(preview.faq.items)] : []}
   crumbs={[
     { name: t.toolsCrumb, url: translatePath('/tools', locale) },
     { name: t.crumb, url: translatePath('/tools/cost-calculator', locale) },
   ]}
 >
-  <main id="main" class="tool-page">
+  <div class="tool-page">
     <section class="section tool-hero">
       <div class="wrap">
         <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -38,9 +50,10 @@ const inc = COST_INCLUDED[locale];
           <span aria-hidden="true">/</span>
           <span aria-current="page">{t.crumb}</span>
         </nav>
-        <p class="eyebrow">{t.hero.eyebrow}</p>
-        <h1 class="h-display">{t.hero.title}</h1>
-        <p class="lead">{t.hero.lede}</p>
+
+        <h1 class="h-display">{preview.heading}</h1>
+        <p class="lead">{preview.paragraphs[0]}</p>
+        <p class="tool-preview-note">{preview.paragraphs[1]}</p>
       </div>
     </section>
 
@@ -48,65 +61,62 @@ const inc = COST_INCLUDED[locale];
     <div class="wrap">
       <div class="tool-layout">
       <div class="card tool-form-card" id="cost-root" data-i18n={JSON.stringify(t.script)}>
-        <h2 class="h-card">{t.hero.title}</h2>
-        <p class="tool-form-sub">{t.hero.lede}</p>
+        <h2 class="h-card">{preview.bodyHeading}</h2>
+        <p class="tool-form-sub">{panel.sub}</p>
         <div class="calc-form" id="cost-form">
           <div class="calc-row">
             <div class="field">
-              <label for="cost-city">{t.labels.city}</label>
-              <select id="cost-city">
+              <label for="cost-city">{fields[0]?.label}</label>
+              <select id="cost-city" data-resource-chips>
                 <option value="">{t.select}</option>
-                <option value="beijing">{t.cities.beijing}</option>
-                <option value="shanghai">{t.cities.shanghai}</option>
-                <option value="guangzhou">{t.cities.guangzhou}</option>
-                <option value="hangzhou">{t.cities.hangzhou}</option>
-                <option value="tier2">{t.cities.tier2}</option>
+                {fields[0]?.values.map((option, index) => (
+                  <option value={keys_city[index]}>{option.label}</option>
+                ))}
               </select>
             </div>
             <div class="field">
-              <label for="cost-programme">{t.labels.programme}</label>
-              <select id="cost-programme">
+              <label for="cost-programme">{fields[1]?.label}</label>
+              <select id="cost-programme" data-resource-chips>
                 <option value="">{t.select}</option>
-                <option value="bachelor_eng">{t.programmes.bachelor_eng}</option>
-                <option value="bachelor_bus">{t.programmes.bachelor_bus}</option>
-                <option value="mbbs">{t.programmes.mbbs}</option>
-                <option value="master">{t.programmes.master}</option>
-                <option value="phd">{t.programmes.phd}</option>
-                <option value="language">{t.programmes.language}</option>
+                {fields[1]?.values.map((option, index) => (
+                  <option value={keys_programme[index]}>{option.label}</option>
+                ))}
               </select>
             </div>
           </div>
           <div class="calc-row">
             <div class="field">
-              <label for="cost-lifestyle">{t.labels.lifestyle}</label>
-              <select id="cost-lifestyle">
+              <label for="cost-lifestyle">{fields[2]?.label}</label>
+              <select id="cost-lifestyle" data-resource-chips>
                 <option value="">{t.select}</option>
-                <option value="frugal">{t.lifestyles.frugal}</option>
-                <option value="moderate">{t.lifestyles.moderate}</option>
-                <option value="comfortable">{t.lifestyles.comfortable}</option>
+                {fields[2]?.values.map((option, index) => (
+                  <option value={keys_lifestyle[index]}>{option.label}</option>
+                ))}
               </select>
             </div>
             <div class="field">
-              <label for="cost-years">{t.labels.years}</label>
+              <label for="cost-years">{fields[3]?.label}</label>
               <select id="cost-years">
-                <option value="">{t.select}</option>
-                <option value="1">{t.lengths.y1}</option>
-                <option value="3">{t.lengths.y3}</option>
-                <option value="4">{t.lengths.y4}</option>
-                <option value="5">{t.lengths.y5}</option>
+                {fields[3]?.values.map((option) => <option value={option.value ?? ''}>{option.label}</option>)}
               </select>
             </div>
           </div>
           <div class="calc-actions">
-            <button type="button" class="btn btn-primary" id="cost-go">{t.calculate}</button>
+            <button type="button" class="btn btn-primary" id="cost-go" data-resource-submit>{panel.navigation.submit}</button>
             <button type="button" class="btn btn-ghost" id="cost-reset">{t.reset}</button>
           </div>
+          <ResourceToolWizard {...panel.navigation} />
         </div>
 
       </div>
 
       <div class="card tool-result-card">
+        <div class="tool-empty-result">
+          <h2 class="h-card">{panel.ready.heading}</h2>
+          <p>{panel.ready.body}</p>
+        </div>
         <div class="calc-result" id="cost-result" hidden aria-live="polite"></div>
+        <ResourceToolShare label={preview.heading} locale={locale} />
       </div>
       </div>
 
@@ -118,8 +128,9 @@ const inc = COST_INCLUDED[locale];
       </div>
     </div>
     </section>
+    <ResourceToolFaq faq={preview.faq} />
     <CtaBand locale={locale} />
-  </main>
+  </div>
 </BaseLayout>
 
 

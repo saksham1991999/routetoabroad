@@ -6,6 +6,11 @@
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CtaBand from '../CtaBand.astro';
+import ResourceToolFaq from './ResourceToolFaq.astro';
+import ResourceToolWizard from './ResourceToolWizard.astro';
+import ResourceToolShare from './ResourceToolShare.astro';
+import previewPages from '../../data/preview-resources/tools_document-checklist.json';
+import { faqSchema } from '../../lib/schema';
 import '../../styles/tools.css';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { CHECKLIST_STRINGS } from '../../i18n/tools/document-checklist';
@@ -15,19 +20,27 @@ interface Props {
 }
 const { locale = DEFAULT_LOCALE } = Astro.props;
 const t = CHECKLIST_STRINGS[locale];
+const preview = previewPages[locale];
+const panel = preview.panel;
+const fields = panel.content.slice(1);
+const keys_country = ["india", "other"];
+const keys_scholarship = ["csc", "uni", "self"];
+const keys_programme = ["mbbs", "engineering", "business", "language"];
+const keys_level = ["bachelor", "master"];
 ---
 
 <BaseLayout
-  title={t.title}
-  description={t.description}
+  title={preview.title}
+  description={preview.description}
   path="/tools/document-checklist"
   locale={locale}
+  jsonLd={preview.faq ? [faqSchema(preview.faq.items)] : []}
   crumbs={[
     { name: t.toolsCrumb, url: translatePath('/tools', locale) },
     { name: t.crumb, url: translatePath('/tools/document-checklist', locale) },
   ]}
 >
-  <main id="main" class="tool-page">
+  <div class="tool-page">
     <section class="section tool-hero">
       <div class="wrap">
         <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -37,9 +50,10 @@ const t = CHECKLIST_STRINGS[locale];
           <span aria-hidden="true">/</span>
           <span aria-current="page">{t.crumb}</span>
         </nav>
-        <p class="eyebrow">{t.hero.eyebrow}</p>
-        <h1 class="h-display">{t.hero.title}</h1>
-        <p class="lead">{t.hero.lede}</p>
+
+        <h1 class="h-display">{preview.heading}</h1>
+        <p class="lead">{preview.paragraphs[0]}</p>
+        <p class="tool-preview-note">{preview.paragraphs[1]}</p>
       </div>
     </section>
 
@@ -47,57 +61,63 @@ const t = CHECKLIST_STRINGS[locale];
     <div class="wrap">
       <div class="tool-layout">
       <div class="card tool-form-card" id="cl-card" data-i18n={JSON.stringify(t.script)}>
-        <h2 class="h-card">{t.hero.title}</h2>
-        <p class="tool-form-sub">{t.hero.lede}</p>
+        <h2 class="h-card">{preview.bodyHeading}</h2>
+        <p class="tool-form-sub">{panel.sub}</p>
         <div class="calc-form" id="cl-form">
           <div class="cl-row">
             <div class="field">
-              <label for="cl-level">{t.labels.level}</label>
-              <select id="cl-level">
+              <label for="cl-level">{fields[0]?.label}</label>
+              <select id="cl-level" data-resource-chips>
                 <option value="">{t.select}</option>
-                <option value="school">{t.levels.school}</option>
-                <option value="bachelor">{t.levels.bachelor}</option>
-                <option value="master">{t.levels.master}</option>
+                {fields[0]?.values.map((option, index) => (
+                  <option value={keys_level[index]}>{option.label}</option>
+                ))}
               </select>
             </div>
             <div class="field">
-              <label for="cl-programme">{t.labels.programme}</label>
-              <select id="cl-programme">
+              <label for="cl-programme">{fields[1]?.label}</label>
+              <select id="cl-programme" data-resource-chips>
                 <option value="">{t.select}</option>
-                <option value="mbbs">{t.programmes.mbbs}</option>
-                <option value="degree">{t.programmes.degree}</option>
-                <option value="language">{t.programmes.language}</option>
+                {fields[1]?.values.map((option, index) => (
+                  <option value={keys_programme[index]}>{option.label}</option>
+                ))}
               </select>
             </div>
           </div>
           <div class="cl-row">
             <div class="field">
-              <label for="cl-scholarship">{t.labels.scholarship}</label>
-              <select id="cl-scholarship">
+              <label for="cl-scholarship">{fields[2]?.label}</label>
+              <select id="cl-scholarship" data-resource-chips>
                 <option value="">{t.select}</option>
-                <option value="csc">{t.scholarships.csc}</option>
-                <option value="uni">{t.scholarships.uni}</option>
-                <option value="self">{t.scholarships.self}</option>
+                {fields[2]?.values.map((option, index) => (
+                  <option value={keys_scholarship[index]}>{option.label}</option>
+                ))}
               </select>
             </div>
             <div class="field">
-              <label for="cl-country">{t.labels.country}</label>
-              <select id="cl-country">
+              <label for="cl-country">{fields[3]?.label}</label>
+              <select id="cl-country" data-resource-chips>
                 <option value="">{t.select}</option>
-                <option value="india">{t.countries.india}</option>
-                <option value="other">{t.countries.other}</option>
+                {fields[3]?.values.map((option, index) => (
+                  <option value={keys_country[index]}>{option.label}</option>
+                ))}
               </select>
             </div>
           </div>
           <p class="field-error" id="cl-error" role="alert" hidden>
             {t.error}
           </p>
-          <button type="button" class="btn btn-primary" id="cl-go">{t.generate}</button>
+          <button type="button" class="btn btn-primary" id="cl-go" data-resource-submit>{panel.navigation.submit}</button>
+          <ResourceToolWizard {...panel.navigation} />
         </div>
 
       </div>
 
       <div class="card tool-result-card">
+        <div class="tool-empty-result">
+          <h2 class="h-card">{panel.ready.heading}</h2>
+          <p>{panel.ready.body}</p>
+        </div>
         <div class="cl-result" id="cl-result" hidden aria-live="polite">
           <div class="cl-head">
             <div class="cl-progress-wrap">
@@ -114,12 +134,14 @@ const t = CHECKLIST_STRINGS[locale];
             {t.note.before} <strong>{t.note.bold}</strong> {t.note.after}
           </p>
         </div>
+        <ResourceToolShare label={preview.heading} locale={locale} />
       </div>
       </div>
     </div>
     </section>
+    <ResourceToolFaq faq={preview.faq} />
     <CtaBand locale={locale} />
-  </main>
+  </div>
 </BaseLayout>
 
 

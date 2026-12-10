@@ -12,6 +12,7 @@ import { getCollection } from 'astro:content';
 import { DEFAULT_LOCALE, type Locale } from './i18n';
 import { localizedEntries, entrySlug } from './content';
 import { COMPARISONS } from '../data/comparisons';
+import { resourceDetails, type DetailKind } from '../data/preview-resources/details';
 
 /**
  * Routes retired in the China-only IA (see specs/redirect-plan.md). The
@@ -70,4 +71,8 @@ export function comparePaths() {
   return COMPARISONS.en
     .filter((c) => !isRemoved('comparisons', c.slug))
     .map((c) => ({ params: { slug: c.slug }, props: { c } }));
+}
+
+export function resourceDetailPaths(kind: DetailKind, locale: Locale) {
+  return Object.keys(resourceDetails(kind, locale)).map((slug) => ({ params: { slug } }));
 }

@@ -1,0 +1,1586 @@
+{
+  "en": {
+    "title": "China Study Cost Calculator",
+    "description": "Estimate annual and full-programme self-funded study cost ranges in China using city, programme, lifestyle, and duration.",
+    "heading": "China study cost calculator",
+    "paragraphs": [
+      "Estimate annual and full-programme self-funded study cost ranges in China using city, programme, lifestyle, and duration.",
+      "A realistic China study budget starts with ranges, not single numbers. This calculator combines tuition and living baselines to show low-high annual and full-programme estimates you can plan around first."
+    ],
+    "bodyHeading": "China study cost calculator",
+    "faq": {
+      "heading": "Study cost calculator FAQs",
+      "items": [
+        {
+          "question": "Does this calculator give exact university fees?",
+          "answer": "No. It gives a planning range. Final fees depend on university, programme, scholarship outcome, and current intake notices."
+        },
+        {
+          "question": "Why do you show ranges instead of one number?",
+          "answer": "Ranges reflect real variation across city, intake, and spending style. Single-point pricing can be misleading at planning stage."
+        },
+        {
+          "question": "Are scholarship discounts included in this estimate?",
+          "answer": "No. This output is self-funded baseline planning. Scholarship or tuition-waiver outcomes should be layered on top after eligibility review."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Back",
+        "next": "Next",
+        "submit": "Show my result",
+        "step": "Step {step} of {total}"
+      },
+      "ready": {
+        "heading": "Answer the questions to get your result",
+        "body": "Your result appears here with a ready-to-send WhatsApp message."
+      },
+      "sub": "Estimate tuition and living ranges first, then share your budget snapshot for study route planning.",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "City band",
+          "values": [
+            {
+              "label": "Beijing",
+              "value": null
+            },
+            {
+              "label": "Shanghai",
+              "value": null
+            },
+            {
+              "label": "Guangzhou",
+              "value": null
+            },
+            {
+              "label": "Hangzhou",
+              "value": null
+            },
+            {
+              "label": "Tier-2 city cluster",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "City band",
+          "values": [
+            {
+              "label": "Beijing",
+              "value": null
+            },
+            {
+              "label": "Shanghai",
+              "value": null
+            },
+            {
+              "label": "Guangzhou",
+              "value": null
+            },
+            {
+              "label": "Hangzhou",
+              "value": null
+            },
+            {
+              "label": "Tier-2 city cluster",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Programme route",
+          "values": [
+            {
+              "label": "Bachelor - Engineering/Technology",
+              "value": null
+            },
+            {
+              "label": "Bachelor - Business/Management",
+              "value": null
+            },
+            {
+              "label": "MBBS",
+              "value": null
+            },
+            {
+              "label": "Master",
+              "value": null
+            },
+            {
+              "label": "PhD",
+              "value": null
+            },
+            {
+              "label": "Chinese language",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Lifestyle band",
+          "values": [
+            {
+              "label": "Frugal",
+              "value": null
+            },
+            {
+              "label": "Moderate",
+              "value": null
+            },
+            {
+              "label": "Comfortable",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Study duration",
+          "values": [
+            {
+              "label": "Select years",
+              "value": ""
+            },
+            {
+              "label": "1 year",
+              "value": "1"
+            },
+            {
+              "label": "2 years",
+              "value": "2"
+            },
+            {
+              "label": "3 years",
+              "value": "3"
+            },
+            {
+              "label": "4 years",
+              "value": "4"
+            },
+            {
+              "label": "5 years",
+              "value": "5"
+            },
+            {
+              "label": "6 years",
+              "value": "6"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "ar": {
+    "title": "حاسبة تكلفة الدراسة في الصين",
+    "description": "قدّر تكلفة الدراسة في الصين بتمويل ذاتي، سنويًا وعلى مدى البرنامج كاملًا، بحسب المدينة والبرنامج ونمط المعيشة ومدة الدراسة.",
+    "heading": "حاسبة تكلفة الدراسة في الصين",
+    "paragraphs": [
+      "قدّر تكلفة الدراسة في الصين بتمويل ذاتي، سنويًا وعلى مدى البرنامج كاملًا، بحسب المدينة والبرنامج ونمط المعيشة ومدة الدراسة.",
+      "تبدأ الميزانية الواقعية للدراسة في الصين بنطاق تقديري للتكلفة. تجمع هذه الحاسبة بين التقديرات الأساسية للرسوم الدراسية وتكاليف المعيشة لبيان الحدين الأدنى والأعلى للتكلفة سنويًا وعلى مدى البرنامج كاملًا، لتستند إليهما في التخطيط الأولي."
+    ],
+    "bodyHeading": "حاسبة تكلفة الدراسة في الصين",
+    "faq": {
+      "heading": "أسئلة حاسبة تكلفة الدراسة",
+      "items": [
+        {
+          "question": "هل تعرض الحاسبة الرسوم الجامعية الدقيقة؟",
+          "answer": "لا. تعرض نطاقًا تقديريًا للتخطيط. تعتمد الرسوم النهائية على الجامعة والبرنامج ونتيجة طلب المنحة الدراسية والإعلانات الحالية للدفعة المعنية."
+        },
+        {
+          "question": "لماذا تعرضون نطاقًا للتكلفة بدلًا من رقم واحد؟",
+          "answer": "يعكس النطاق تفاوت التكاليف الفعلي بحسب المدينة والدفعة ونمط الإنفاق. وقد يكون الاعتماد على رقم واحد مضللًا في مرحلة التخطيط."
+        },
+        {
+          "question": "هل يشمل التقدير تخفيضات الرسوم الناتجة عن المنح الدراسية؟",
+          "answer": "لا. هذا تقدير أساسي للدراسة بتمويل ذاتي. بعد مراجعة أهليتك، احسب أثر أي منحة دراسية أو إعفاء من الرسوم على هذا التقدير."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "رجوع",
+        "next": "التالي",
+        "submit": "اعرض نتيجتي",
+        "step": "الخطوة {step} من {total}"
+      },
+      "ready": {
+        "heading": "أجب عن الأسئلة لتحصل على نتيجتك",
+        "body": "تظهر نتيجتك هنا، مع رسالة جاهزة للإرسال عبر واتساب."
+      },
+      "sub": "قدّر أولًا نطاق الرسوم الدراسية وتكاليف المعيشة، ثم شارك ملخص ميزانيتك للتخطيط لمسار الدراسة.",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "المدينة أو فئتها",
+          "values": [
+            {
+              "label": "بكين",
+              "value": null
+            },
+            {
+              "label": "شنغهاي",
+              "value": null
+            },
+            {
+              "label": "قوانغتشو",
+              "value": null
+            },
+            {
+              "label": "هانغتشو",
+              "value": null
+            },
+            {
+              "label": "مدن الفئة 2",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "المدينة أو فئتها",
+          "values": [
+            {
+              "label": "بكين",
+              "value": null
+            },
+            {
+              "label": "شنغهاي",
+              "value": null
+            },
+            {
+              "label": "قوانغتشو",
+              "value": null
+            },
+            {
+              "label": "هانغتشو",
+              "value": null
+            },
+            {
+              "label": "مدن الفئة 2",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "المسار الدراسي",
+          "values": [
+            {
+              "label": "بكالوريوس في الهندسة أو التقنية",
+              "value": null
+            },
+            {
+              "label": "بكالوريوس في الأعمال أو الإدارة",
+              "value": null
+            },
+            {
+              "label": "الطب (MBBS)",
+              "value": null
+            },
+            {
+              "label": "ماجستير",
+              "value": null
+            },
+            {
+              "label": "دكتوراه (PhD)",
+              "value": null
+            },
+            {
+              "label": "اللغة الصينية",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "نمط المعيشة",
+          "values": [
+            {
+              "label": "اقتصادي",
+              "value": null
+            },
+            {
+              "label": "متوسط",
+              "value": null
+            },
+            {
+              "label": "مريح",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "مدة الدراسة",
+          "values": [
+            {
+              "label": "اختر عدد السنوات",
+              "value": ""
+            },
+            {
+              "label": "1 سنة",
+              "value": "1"
+            },
+            {
+              "label": "2 سنة",
+              "value": "2"
+            },
+            {
+              "label": "3 سنوات",
+              "value": "3"
+            },
+            {
+              "label": "4 سنوات",
+              "value": "4"
+            },
+            {
+              "label": "5 سنوات",
+              "value": "5"
+            },
+            {
+              "label": "6 سنوات",
+              "value": "6"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "de": {
+    "title": "Studienkosten in China berechnen",
+    "description": "Jährliche und gesamte Kostenspanne für ein selbst finanziertes Studium in China nach Stadt, Studiengang und Dauer.",
+    "heading": "Studienkostenrechner für China",
+    "paragraphs": [
+      "Jährliche und gesamte Kostenspanne für ein selbst finanziertes Studium in China nach Stadt, Studiengang und Dauer.",
+      "Ein realistisches Budget für das Studium in China beginnt mit Spannen, nicht mit einer einzelnen Zahl. Der Rechner verbindet Studiengebühren und Lebenshaltung und zeigt eine niedrige und eine hohe Schätzung pro Jahr und für die gesamte Dauer."
+    ],
+    "bodyHeading": "Studienkostenrechner für China",
+    "faq": {
+      "heading": "Fragen zum Studienkostenrechner",
+      "items": [
+        {
+          "question": "Nennt der Rechner die genauen Hochschulgebühren?",
+          "answer": "Nein. Er zeigt eine Planungsspanne. Die endgültigen Gebühren hängen von Hochschule, Studiengang, Stipendium und dem aktuellen Studienstart ab."
+        },
+        {
+          "question": "Warum eine Spanne statt einer Zahl?",
+          "answer": "Stadt, Studienstart und Ausgabestil unterscheiden sich. Eine einzelne Zahl täuscht in der Planungsphase eine Genauigkeit vor, die es nicht gibt."
+        },
+        {
+          "question": "Sind Stipendien in der Schätzung enthalten?",
+          "answer": "Nein. Das Ergebnis ist die Basis für Selbstzahler. Stipendium oder Gebührenerlass rechnen Sie nach der Eignungsprüfung zusätzlich ein."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Zurück",
+        "next": "Weiter",
+        "submit": "Mein Ergebnis anzeigen",
+        "step": "Schritt {step} von {total}"
+      },
+      "ready": {
+        "heading": "Beantworten Sie die Fragen, um Ihr Ergebnis zu sehen",
+        "body": "Hier erscheint Ihr Ergebnis mit einer fertigen WhatsApp-Nachricht."
+      },
+      "sub": "Schätzen Sie zuerst die Spannen für Studiengebühren und Lebenshaltung und senden Sie dann Ihre Budgetübersicht zur Studienplanung.",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "Städtegruppe",
+          "values": [
+            {
+              "label": "Peking",
+              "value": null
+            },
+            {
+              "label": "Shanghai",
+              "value": null
+            },
+            {
+              "label": "Guangzhou",
+              "value": null
+            },
+            {
+              "label": "Hangzhou",
+              "value": null
+            },
+            {
+              "label": "Städte der zweiten Größenklasse",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Städtegruppe",
+          "values": [
+            {
+              "label": "Peking",
+              "value": null
+            },
+            {
+              "label": "Shanghai",
+              "value": null
+            },
+            {
+              "label": "Guangzhou",
+              "value": null
+            },
+            {
+              "label": "Hangzhou",
+              "value": null
+            },
+            {
+              "label": "Städte der zweiten Größenklasse",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Studienweg",
+          "values": [
+            {
+              "label": "Bachelor Ingenieurwesen und Technik",
+              "value": null
+            },
+            {
+              "label": "Bachelor Wirtschaft und Management",
+              "value": null
+            },
+            {
+              "label": "MBBS",
+              "value": null
+            },
+            {
+              "label": "Master",
+              "value": null
+            },
+            {
+              "label": "Promotion",
+              "value": null
+            },
+            {
+              "label": "Chinesischkurs",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Lebensstil",
+          "values": [
+            {
+              "label": "Sparsam",
+              "value": null
+            },
+            {
+              "label": "Ausgewogen",
+              "value": null
+            },
+            {
+              "label": "Komfortabel",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Studiendauer",
+          "values": [
+            {
+              "label": "Jahre auswählen",
+              "value": ""
+            },
+            {
+              "label": "1 Jahr",
+              "value": "1"
+            },
+            {
+              "label": "2 Jahre",
+              "value": "2"
+            },
+            {
+              "label": "3 Jahre",
+              "value": "3"
+            },
+            {
+              "label": "4 Jahre",
+              "value": "4"
+            },
+            {
+              "label": "5 Jahre",
+              "value": "5"
+            },
+            {
+              "label": "6 Jahre",
+              "value": "6"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "es": {
+    "title": "Calculadora de costos de estudios en China",
+    "description": "Estime cuánto cuesta estudiar en China sin beca: calcule un rango anual y para todo el programa según la ciudad, sus gastos y la duración.",
+    "heading": "Calculadora de costos para estudiar en China",
+    "paragraphs": [
+      "Estime cuánto cuesta estudiar en China sin beca: calcule un rango anual y para todo el programa según la ciudad, sus gastos y la duración.",
+      "Para preparar un presupuesto realista de estudios en China, conviene partir de un rango. Esta calculadora suma los gastos de matrícula y manutención para estimar el costo por año y el de todo el programa."
+    ],
+    "bodyHeading": "Calculadora de costos para estudiar en China",
+    "faq": {
+      "heading": "Preguntas sobre la calculadora de costos de estudios",
+      "items": [
+        {
+          "question": "¿Esta calculadora da los costos exactos de cada universidad?",
+          "answer": "No. El rango es orientativo. El costo final depende de la universidad, el programa, la concesión de becas y las condiciones publicadas para la convocatoria vigente."
+        },
+        {
+          "question": "¿Por qué muestran rangos en lugar de una sola cifra?",
+          "answer": "Los costos varían según la ciudad, la convocatoria y el nivel de gasto. Una sola cifra puede dar una idea equivocada al preparar el presupuesto."
+        },
+        {
+          "question": "¿La estimación incluye descuentos por beca?",
+          "answer": "No. El cálculo parte de un presupuesto con fondos propios. Considere las becas o exenciones de matrícula después de comprobar si cumple los requisitos."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Atrás",
+        "next": "Siguiente",
+        "submit": "Ver mi resultado",
+        "step": "Paso {step} de {total}"
+      },
+      "ready": {
+        "heading": "Responda las preguntas para ver su resultado",
+        "body": "El resultado aparece aquí, con un mensaje de WhatsApp listo para enviar."
+      },
+      "sub": "Estime primero los rangos de matrícula y manutención y, después, comparta ese presupuesto para planificar los estudios.",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "Ciudad o categoría",
+          "values": [
+            {
+              "label": "Pekín",
+              "value": null
+            },
+            {
+              "label": "Shanghái",
+              "value": null
+            },
+            {
+              "label": "Cantón",
+              "value": null
+            },
+            {
+              "label": "Hangzhou",
+              "value": null
+            },
+            {
+              "label": "Ciudades de nivel 2",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Ciudad o categoría",
+          "values": [
+            {
+              "label": "Pekín",
+              "value": null
+            },
+            {
+              "label": "Shanghái",
+              "value": null
+            },
+            {
+              "label": "Cantón",
+              "value": null
+            },
+            {
+              "label": "Hangzhou",
+              "value": null
+            },
+            {
+              "label": "Ciudades de nivel 2",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Programa de estudios",
+          "values": [
+            {
+              "label": "Pregrado: ingeniería o tecnología",
+              "value": null
+            },
+            {
+              "label": "Pregrado: negocios o administración",
+              "value": null
+            },
+            {
+              "label": "MBBS",
+              "value": null
+            },
+            {
+              "label": "Maestría",
+              "value": null
+            },
+            {
+              "label": "Doctorado",
+              "value": null
+            },
+            {
+              "label": "Idioma chino",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Nivel de gasto",
+          "values": [
+            {
+              "label": "Económico",
+              "value": null
+            },
+            {
+              "label": "Moderado",
+              "value": null
+            },
+            {
+              "label": "Holgado",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Duración de los estudios",
+          "values": [
+            {
+              "label": "Seleccione los años",
+              "value": ""
+            },
+            {
+              "label": "1 año",
+              "value": "1"
+            },
+            {
+              "label": "2 años",
+              "value": "2"
+            },
+            {
+              "label": "3 años",
+              "value": "3"
+            },
+            {
+              "label": "4 años",
+              "value": "4"
+            },
+            {
+              "label": "5 años",
+              "value": "5"
+            },
+            {
+              "label": "6 años",
+              "value": "6"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "fr": {
+    "title": "Calculateur du coût des études en Chine",
+    "description": "Estimez votre budget sans bourse pour étudier en Chine, par an et au total, selon la ville, le cursus, sa durée et votre mode de vie.",
+    "heading": "Calculateur du coût des études en Chine",
+    "paragraphs": [
+      "Estimez votre budget sans bourse pour étudier en Chine, par an et au total, selon la ville, le cursus, sa durée et votre mode de vie.",
+      "Pour préparer votre budget d’études en Chine, partez d’une fourchette plutôt que d’un montant unique. Le calculateur additionne les estimations de frais de scolarité et de coût de la vie pour vous donner un budget par an et sur toute la durée du cursus."
+    ],
+    "bodyHeading": "Calculateur du coût des études en Chine",
+    "faq": {
+      "heading": "Questions sur le calculateur du coût des études",
+      "items": [
+        {
+          "question": "Ce calculateur indique-t-il les frais exacts des universités ?",
+          "answer": "Non. Il donne une fourchette indicative. Les frais réels dépendent de l’université, du cursus, de la bourse éventuellement obtenue et des tarifs annoncés pour la rentrée concernée."
+        },
+        {
+          "question": "Pourquoi donner des fourchettes plutôt qu’un seul montant ?",
+          "answer": "Les coûts varient selon la ville, la rentrée et vos habitudes de dépense. Un seul montant risquerait de donner une fausse impression de précision au moment de préparer votre budget."
+        },
+        {
+          "question": "L’estimation tient-elle compte des bourses d’études ?",
+          "answer": "Non. Elle part d’un budget sans bourse. Ajustez-le en fonction d’une éventuelle bourse ou exonération de frais de scolarité, une fois votre éligibilité examinée."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Retour",
+        "next": "Suivant",
+        "submit": "Afficher mon résultat",
+        "step": "Étape {step} sur {total}"
+      },
+      "ready": {
+        "heading": "Répondez aux questions pour obtenir votre résultat",
+        "body": "Votre résultat s’affiche ici, avec un message WhatsApp prêt à envoyer."
+      },
+      "sub": "Estimez d’abord les fourchettes de scolarité et de vie, puis partagez votre budget pour préparer le parcours d’études.",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "Ville ou catégorie de villes",
+          "values": [
+            {
+              "label": "Pékin",
+              "value": null
+            },
+            {
+              "label": "Shanghai",
+              "value": null
+            },
+            {
+              "label": "Canton (Guangzhou)",
+              "value": null
+            },
+            {
+              "label": "Hangzhou",
+              "value": null
+            },
+            {
+              "label": "Villes de 2e rang",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Ville ou catégorie de villes",
+          "values": [
+            {
+              "label": "Pékin",
+              "value": null
+            },
+            {
+              "label": "Shanghai",
+              "value": null
+            },
+            {
+              "label": "Canton (Guangzhou)",
+              "value": null
+            },
+            {
+              "label": "Hangzhou",
+              "value": null
+            },
+            {
+              "label": "Villes de 2e rang",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Cursus",
+          "values": [
+            {
+              "label": "Licence — ingénierie et technologie",
+              "value": null
+            },
+            {
+              "label": "Licence — commerce et gestion",
+              "value": null
+            },
+            {
+              "label": "MBBS (médecine)",
+              "value": null
+            },
+            {
+              "label": "Master",
+              "value": null
+            },
+            {
+              "label": "Doctorat",
+              "value": null
+            },
+            {
+              "label": "Langue chinoise",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Mode de vie",
+          "values": [
+            {
+              "label": "Économe",
+              "value": null
+            },
+            {
+              "label": "Modéré",
+              "value": null
+            },
+            {
+              "label": "Confortable",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Durée des études",
+          "values": [
+            {
+              "label": "Choisir la durée",
+              "value": ""
+            },
+            {
+              "label": "1 an",
+              "value": "1"
+            },
+            {
+              "label": "2 ans",
+              "value": "2"
+            },
+            {
+              "label": "3 ans",
+              "value": "3"
+            },
+            {
+              "label": "4 ans",
+              "value": "4"
+            },
+            {
+              "label": "5 ans",
+              "value": "5"
+            },
+            {
+              "label": "6 ans",
+              "value": "6"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "hi": {
+    "title": "चीन पढ़ाई लागत कैलकुलेटर",
+    "description": "शहर, प्रोग्राम, लाइफ़स्टाइल और अवधि से चीन में स्व-वित्त पढ़ाई की सालाना और पूरे प्रोग्राम लागत रेंज का अनुमान।",
+    "heading": "चीन पढ़ाई लागत कैलकुलेटर",
+    "paragraphs": [
+      "शहर, प्रोग्राम, लाइफ़स्टाइल और अवधि से चीन में स्व-वित्त पढ़ाई की सालाना और पूरे प्रोग्राम लागत रेंज का अनुमान।",
+      "चीन में पढ़ाई का यथार्थ बजट एक संख्या से नहीं, रेंज से शुरू होता है। यह कैलकुलेटर ट्यूशन और रहने की बेसलाइन मिलाकर सालाना और पूरे प्रोग्राम के कम-ज़्यादा अनुमान दिखाता है, जिनके आसपास पहले योजना बन सके।"
+    ],
+    "bodyHeading": "चीन पढ़ाई लागत कैलकुलेटर",
+    "faq": {
+      "heading": "पढ़ाई लागत कैलकुलेटर के सामान्य प्रश्न",
+      "items": [
+        {
+          "question": "क्या यह कैलकुलेटर विश्वविद्यालय की ठीक फीस देता है?",
+          "answer": "नहीं। यह योजना की रेंज है। प्रोग्राम के हिसाब से फीस बदलती है; मौजूदा शीट के लिए डेस्क से पूछें।"
+        },
+        {
+          "question": "रेंज क्यों दिखती है, एक संख्या क्यों नहीं?",
+          "answer": "रेंज शहर, इंटेक और खर्च के अंदाज़ का असली फ़र्क दिखाती है। योजना के चरण में एक ही कीमत गुमराह कर सकती है।"
+        },
+        {
+          "question": "क्या इस अनुमान में छात्रवृत्ति की छूट शामिल है?",
+          "answer": "नहीं। यह स्व-वित्त बेसलाइन योजना है। छात्रवृत्ति या ट्यूशन-वेवर का नतीजा योग्यता समीक्षा के बाद ऊपर जोड़ा जाए।"
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "पीछे",
+        "next": "आगे",
+        "submit": "मेरा नतीजा दिखाएँ",
+        "step": "चरण {step} / {total}"
+      },
+      "ready": {
+        "heading": "नतीजा पाने के लिए सवालों के जवाब दें",
+        "body": "नतीजा यहाँ दिखेगा, साथ में भेजने के लिए तैयार WhatsApp संदेश।"
+      },
+      "sub": "पहले ट्यूशन और रहने की रेंज का अनुमान लगाएँ, फिर पढ़ाई के रास्ते की योजना के लिए बजट स्नैपशॉट भेजें।",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "शहर बैंड",
+          "values": [
+            {
+              "label": "बीजिंग",
+              "value": null
+            },
+            {
+              "label": "शंघाई",
+              "value": null
+            },
+            {
+              "label": "गुआंगझोउ",
+              "value": null
+            },
+            {
+              "label": "हांगझोउ",
+              "value": null
+            },
+            {
+              "label": "टियर-2 शहर समूह",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "शहर बैंड",
+          "values": [
+            {
+              "label": "बीजिंग",
+              "value": null
+            },
+            {
+              "label": "शंघाई",
+              "value": null
+            },
+            {
+              "label": "गुआंगझोउ",
+              "value": null
+            },
+            {
+              "label": "हांगझोउ",
+              "value": null
+            },
+            {
+              "label": "टियर-2 शहर समूह",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "प्रोग्राम रास्ता",
+          "values": [
+            {
+              "label": "बैचलर — इंजीनियरिंग/टेक्नोलॉजी",
+              "value": null
+            },
+            {
+              "label": "बैचलर — बिज़नेस/मैनेजमेंट",
+              "value": null
+            },
+            {
+              "label": "MBBS",
+              "value": null
+            },
+            {
+              "label": "मास्टर",
+              "value": null
+            },
+            {
+              "label": "PhD",
+              "value": null
+            },
+            {
+              "label": "चीनी भाषा",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "रहने का स्तर",
+          "values": [
+            {
+              "label": "किफ़ायती",
+              "value": null
+            },
+            {
+              "label": "मध्यम",
+              "value": null
+            },
+            {
+              "label": "आरामदायक",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "पढ़ाई की अवधि",
+          "values": [
+            {
+              "label": "वर्ष चुनें",
+              "value": ""
+            },
+            {
+              "label": "1 साल",
+              "value": "1"
+            },
+            {
+              "label": "2 साल",
+              "value": "2"
+            },
+            {
+              "label": "3 साल",
+              "value": "3"
+            },
+            {
+              "label": "4 साल",
+              "value": "4"
+            },
+            {
+              "label": "5 साल",
+              "value": "5"
+            },
+            {
+              "label": "6 साल",
+              "value": "6"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "ja": {
+    "title": "中国留学の費用計算機｜学費と生活費",
+    "description": "都市、プログラム、暮らし方、年数から、中国での自己資金留学の年額と全期間の費用幅を試算します。単一の学費ではなく計画に使える範囲で、奨学金は含みません。",
+    "heading": "中国留学の費用計算機",
+    "paragraphs": [
+      "都市、プログラム、暮らし方、年数から、中国での自己資金留学の年額と全期間の費用幅を試算します。単一の学費ではなく計画に使える範囲で、奨学金は含みません。",
+      "現実的な中国留学の予算は、一つの数字ではなく幅から始まります。この計算機は学費と生活費の基準を重ね、年額と全期間の低〜高を先に出します。"
+    ],
+    "bodyHeading": "中国留学の費用計算機",
+    "faq": {
+      "heading": "留学費用計算機のよくある質問",
+      "items": [
+        {
+          "question": "この計算機は、大学の正確な学費ですか？",
+          "answer": "いいえ。計画の幅です。最終の費用は、大学、プログラム、奨学金の結果、その入学期の通知によります。"
+        },
+        {
+          "question": "なぜ一つの数字ではなく、幅なのですか？",
+          "answer": "都市、入学期、支出の仕方で実際に差が出るからです。計画の段階で一点の価格を出すと、誤解を招きます。"
+        },
+        {
+          "question": "奨学金の減額は、この試算に入っていますか？",
+          "answer": "入っていません。これは自己資金の基準です。奨学金や学費免除は、適格性を見たうえで上に重ねてください。"
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "戻る",
+        "next": "次へ",
+        "submit": "結果を見る",
+        "step": "ステップ {step} / {total}"
+      },
+      "ready": {
+        "heading": "質問に答えると結果が出ます",
+        "body": "結果はここに表示され、そのまま送れるWhatsApp文面も用意されます。"
+      },
+      "sub": "学費と生活費の幅を先に試算し、予算のスナップショットを留学ルート計画に共有できます。",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "都市の区分",
+          "values": [
+            {
+              "label": "北京",
+              "value": null
+            },
+            {
+              "label": "上海",
+              "value": null
+            },
+            {
+              "label": "広州",
+              "value": null
+            },
+            {
+              "label": "杭州",
+              "value": null
+            },
+            {
+              "label": "二線都市",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "都市の区分",
+          "values": [
+            {
+              "label": "北京",
+              "value": null
+            },
+            {
+              "label": "上海",
+              "value": null
+            },
+            {
+              "label": "広州",
+              "value": null
+            },
+            {
+              "label": "杭州",
+              "value": null
+            },
+            {
+              "label": "二線都市",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "プログラム",
+          "values": [
+            {
+              "label": "学士：工学・技術",
+              "value": null
+            },
+            {
+              "label": "学士：ビジネス・経営",
+              "value": null
+            },
+            {
+              "label": "MBBS",
+              "value": null
+            },
+            {
+              "label": "修士",
+              "value": null
+            },
+            {
+              "label": "博士",
+              "value": null
+            },
+            {
+              "label": "中国語",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "暮らしの幅",
+          "values": [
+            {
+              "label": "節約",
+              "value": null
+            },
+            {
+              "label": "標準",
+              "value": null
+            },
+            {
+              "label": "ゆとり",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "在学期間",
+          "values": [
+            {
+              "label": "年数を選択",
+              "value": ""
+            },
+            {
+              "label": "1年",
+              "value": "1"
+            },
+            {
+              "label": "2年",
+              "value": "2"
+            },
+            {
+              "label": "3年",
+              "value": "3"
+            },
+            {
+              "label": "4年",
+              "value": "4"
+            },
+            {
+              "label": "5年",
+              "value": "5"
+            },
+            {
+              "label": "6年",
+              "value": "6"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "pt": {
+    "title": "Calculadora de custo para estudar na China",
+    "description": "Estime a faixa anual e do programa inteiro para estudar na China por conta própria, por cidade, curso, estilo de vida e duração.",
+    "heading": "Calculadora de custo para estudar na China",
+    "paragraphs": [
+      "Estime a faixa anual e do programa inteiro para estudar na China por conta própria, por cidade, curso, estilo de vida e duração.",
+      "Um orçamento realista para estudar na China começa em faixas, não em um número só. A calculadora junta mensalidade e custo de vida e mostra a estimativa baixa e alta, no ano e no programa."
+    ],
+    "bodyHeading": "Calculadora de custo para estudar na China",
+    "faq": {
+      "heading": "Dúvidas da calculadora de custo de estudos",
+      "items": [
+        {
+          "question": "A calculadora mostra a taxa exata da universidade?",
+          "answer": "Não. Mostra uma faixa de planejamento. A taxa final depende da universidade, do programa, do resultado da bolsa e do edital do ingresso."
+        },
+        {
+          "question": "Por que aparecem faixas, e não um número só?",
+          "answer": "A faixa reflete a variação real de cidade, ingresso e jeito de gastar. Um preço único engana na hora de planejar."
+        },
+        {
+          "question": "Desconto de bolsa entra nesta estimativa?",
+          "answer": "Não. O resultado é a base por conta própria. Bolsa ou isenção de mensalidade entra depois da análise de elegibilidade."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Voltar",
+        "next": "Próximo",
+        "submit": "Ver meu resultado",
+        "step": "Passo {step} de {total}"
+      },
+      "ready": {
+        "heading": "Responda às perguntas para ver o resultado",
+        "body": "O resultado aparece aqui, com a mensagem pronta para o WhatsApp."
+      },
+      "sub": "Estime primeiro as faixas de mensalidade e de custo de vida, e envie o retrato do orçamento para planejar a rota de estudos.",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "Faixa da cidade",
+          "values": [
+            {
+              "label": "Pequim",
+              "value": null
+            },
+            {
+              "label": "Xangai",
+              "value": null
+            },
+            {
+              "label": "Guangzhou",
+              "value": null
+            },
+            {
+              "label": "Hangzhou",
+              "value": null
+            },
+            {
+              "label": "Grupo de cidades de segundo nível",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Faixa da cidade",
+          "values": [
+            {
+              "label": "Pequim",
+              "value": null
+            },
+            {
+              "label": "Xangai",
+              "value": null
+            },
+            {
+              "label": "Guangzhou",
+              "value": null
+            },
+            {
+              "label": "Hangzhou",
+              "value": null
+            },
+            {
+              "label": "Grupo de cidades de segundo nível",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Rota do programa",
+          "values": [
+            {
+              "label": "Graduação — engenharia e tecnologia",
+              "value": null
+            },
+            {
+              "label": "Graduação — negócios e gestão",
+              "value": null
+            },
+            {
+              "label": "MBBS",
+              "value": null
+            },
+            {
+              "label": "Mestrado",
+              "value": null
+            },
+            {
+              "label": "Doutorado",
+              "value": null
+            },
+            {
+              "label": "Língua chinesa",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Faixa de estilo de vida",
+          "values": [
+            {
+              "label": "Enxuto",
+              "value": null
+            },
+            {
+              "label": "Moderado",
+              "value": null
+            },
+            {
+              "label": "Confortável",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Duração dos estudos",
+          "values": [
+            {
+              "label": "Escolha os anos",
+              "value": ""
+            },
+            {
+              "label": "1 ano",
+              "value": "1"
+            },
+            {
+              "label": "2 anos",
+              "value": "2"
+            },
+            {
+              "label": "3 anos",
+              "value": "3"
+            },
+            {
+              "label": "4 anos",
+              "value": "4"
+            },
+            {
+              "label": "5 anos",
+              "value": "5"
+            },
+            {
+              "label": "6 anos",
+              "value": "6"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "zh": {
+    "title": "来华留学费用计算器：学费与生活费",
+    "description": "来华留学一年的学费和生活费要多少？选择城市、专业方向、生活开支水平和就读年限，估算自费留学的每年费用与整个学习期间的总费用区间，便于比较不同方案。不含申请费、学生签证费等一次性支出。",
+    "heading": "来华留学费用计算器",
+    "paragraphs": [
+      "来华留学一年的学费和生活费要多少？选择城市、专业方向、生活开支水平和就读年限，估算自费留学的每年费用与整个学习期间的总费用区间，便于比较不同方案。不含申请费、学生签证费等一次性支出。",
+      "做来华留学预算时，先看费用区间更实用。这款计算器把学费和当地生活费的参考区间相加，给出自费留学每年和整个学习期间的费用上下限。"
+    ],
+    "bodyHeading": "来华留学费用计算器",
+    "faq": {
+      "heading": "留学费用估算常见问题",
+      "items": [
+        {
+          "question": "计算器能查到各校的确切学费吗？",
+          "answer": "不能。结果是做预算用的参考区间，实际费用取决于院校、就读项目、奖学金结果和当期入学通知。"
+        },
+        {
+          "question": "为什么给出费用区间，而不是一个固定金额？",
+          "answer": "城市、入学批次和消费习惯都会影响实际开支。规划初期只看一个金额，容易低估或高估预算。"
+        },
+        {
+          "question": "估算结果里扣除了奖学金吗？",
+          "answer": "没有。这是自费预算的基准。评估申请资格后，再根据实际获得的奖学金或学费减免调整预算。"
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "上一步",
+        "next": "下一步",
+        "submit": "查看我的结果",
+        "step": "第 {step} 步，共 {total} 步"
+      },
+      "ready": {
+        "heading": "回答问题后即可看到结果",
+        "body": "结果会显示在这里，并附上可直接发送的 WhatsApp 消息。"
+      },
+      "sub": "先估算学费和生活费区间，再把预算摘要发给留学服务台，方便规划留学路线。",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "就读城市",
+          "values": [
+            {
+              "label": "北京",
+              "value": null
+            },
+            {
+              "label": "上海",
+              "value": null
+            },
+            {
+              "label": "广州",
+              "value": null
+            },
+            {
+              "label": "杭州",
+              "value": null
+            },
+            {
+              "label": "二线城市",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "就读城市",
+          "values": [
+            {
+              "label": "北京",
+              "value": null
+            },
+            {
+              "label": "上海",
+              "value": null
+            },
+            {
+              "label": "广州",
+              "value": null
+            },
+            {
+              "label": "杭州",
+              "value": null
+            },
+            {
+              "label": "二线城市",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "学习项目",
+          "values": [
+            {
+              "label": "本科（工程与技术类）",
+              "value": null
+            },
+            {
+              "label": "本科（商科与管理类）",
+              "value": null
+            },
+            {
+              "label": "临床医学（MBBS）",
+              "value": null
+            },
+            {
+              "label": "硕士",
+              "value": null
+            },
+            {
+              "label": "博士",
+              "value": null
+            },
+            {
+              "label": "汉语课程",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "生活开支水平",
+          "values": [
+            {
+              "label": "节俭",
+              "value": null
+            },
+            {
+              "label": "适中",
+              "value": null
+            },
+            {
+              "label": "宽裕",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "就读年限",
+          "values": [
+            {
+              "label": "选择就读年限",
+              "value": ""
+            },
+            {
+              "label": "1 年",
+              "value": "1"
+            },
+            {
+              "label": "2 年",
+              "value": "2"
+            },
+            {
+              "label": "3 年",
+              "value": "3"
+            },
+            {
+              "label": "4 年",
+              "value": "4"
+            },
+            {
+              "label": "5 年",
+              "value": "5"
+            },
+            {
+              "label": "6 年",
+              "value": "6"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

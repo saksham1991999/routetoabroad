@@ -6,6 +6,11 @@
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CtaBand from '../CtaBand.astro';
+import ResourceToolFaq from './ResourceToolFaq.astro';
+import ResourceToolWizard from './ResourceToolWizard.astro';
+import ResourceToolShare from './ResourceToolShare.astro';
+import previewPages from '../../data/preview-resources/tools_timeline-planner.json';
+import { faqSchema } from '../../lib/schema';
 import '../../styles/tools.css';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { howToSchema } from '../../lib/schema';
@@ -16,11 +21,14 @@ interface Props {
 }
 const { locale = DEFAULT_LOCALE } = Astro.props;
 const t = TIMELINE_STRINGS[locale];
+const preview = previewPages[locale];
+const panel = preview.panel;
+const fields = panel.content.slice(1);
 ---
 
 <BaseLayout
-  title={t.title}
-  description={t.description}
+  title={preview.title}
+  description={preview.description}
   path="/tools/timeline-planner"
   locale={locale}
   crumbs={[
@@ -28,6 +36,7 @@ const t = TIMELINE_STRINGS[locale];
     { name: t.crumb, url: translatePath('/tools/timeline-planner', locale) },
   ]}
   jsonLd={[
+    ...(preview.faq ? [faqSchema(preview.faq.items)] : []),
     howToSchema({
       name: t.howTo.name,
       description: t.howTo.description,
@@ -35,7 +44,7 @@ const t = TIMELINE_STRINGS[locale];
     }),
   ]}
 >
-  <main id="main" class="tool-page">
+  <div class="tool-page">
     <section class="section tool-hero">
       <div class="wrap">
         <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -45,9 +54,10 @@ const t = TIMELINE_STRINGS[locale];
           <span aria-hidden="true">/</span>
           <span aria-current="page">{t.crumb}</span>
         </nav>
-        <p class="eyebrow">{t.hero.eyebrow}</p>
-        <h1 class="h-display">{t.hero.title}</h1>
-        <p class="lead">{t.hero.lede}</p>
+
+        <h1 class="h-display">{preview.heading}</h1>
+        <p class="lead">{preview.paragraphs[0]}</p>
+        <p class="tool-preview-note">{preview.paragraphs[1]}</p>
       </div>
     </section>
 
@@ -55,28 +65,32 @@ const t = TIMELINE_STRINGS[locale];
     <div class="wrap">
       <div class="tool-layout">
       <div class="card tool-form-card" id="tl-root" data-i18n={JSON.stringify(t.script)}>
-        <h2 class="h-card">{t.hero.title}</h2>
-        <p class="tool-form-sub">{t.hero.lede}</p>
+        <h2 class="h-card">{preview.bodyHeading}</h2>
+        <p class="tool-form-sub">{panel.sub}</p>
         <div class="calc-form">
           <div class="field">
-            <label for="tl-intake">{t.intakeLabel}</label>
+            <label for="tl-intake">{fields[0]?.label}</label>
             <select id="tl-intake">
-              <option value="2027-03" selected>{t.intakes.m2027_03}</option>
-              <option value="2027-09">{t.intakes.m2027_09}</option>
-              <option value="2028-03">{t.intakes.m2028_03}</option>
-            </select>
+                {fields[0]?.values.map((option) => <option value={option.value ?? ''}>{option.label}</option>)}
+              </select>
           </div>
           <div class="calc-actions">
-            <button type="button" class="btn btn-primary" id="tl-go">{t.build}</button>
+            <button type="button" class="btn btn-primary" id="tl-go" data-resource-submit>{panel.navigation.submit}</button>
             <button type="button" class="btn btn-ghost" id="tl-reset" hidden>{t.reset}</button>
           </div>
+          <ResourceToolWizard {...panel.navigation} />
         </div>
 
       </div>
 
       <div class="card tool-result-card">
+        <div class="tool-empty-result">
+          <h2 class="h-card">{panel.ready.heading}</h2>
+          <p>{panel.ready.body}</p>
+        </div>
         <p class="tl-summary" id="tl-summary" hidden aria-live="polite"></p>
         <ol class="tl-list" id="tl-list" hidden></ol>
+        <ResourceToolShare label={preview.heading} locale={locale} />
       </div>
       </div>
 
@@ -90,8 +104,9 @@ const t = TIMELINE_STRINGS[locale];
       </div>
     </div>
     </section>
+    <ResourceToolFaq faq={preview.faq} />
     <CtaBand locale={locale} />
-  </main>
+  </div>
 </BaseLayout>
 
 
@@ -310,6 +325,7 @@ const t = TIMELINE_STRINGS[locale];
   }
 
   go?.addEventListener('click', () => {
+    if (!intakeEl.value) return;
     build(intakeEl.value);
     try {
       localStorage.setItem(STORE_KEY, intakeEl.value);
@@ -324,17 +340,18 @@ const t = TIMELINE_STRINGS[locale];
     summary.hidden = true;
     summary.innerHTML = '';
     resetBtn.hidden = true;
-    intakeEl.value = '2027-03';
+    intakeEl.value = '';
     try {
       localStorage.removeItem(STORE_KEY);
     } catch {}
+    intakeEl.dispatchEvent(new Event('change', { bubbles: true }));
     intakeEl.focus();
   });
 
   // Changing the intake after a build should rebuild AND persist, so a
   // reload restores the timeline that was last on screen — not an older one.
   intakeEl?.addEventListener('change', () => {
-    if (!list.hidden) {
+    if (!list.hidden && intakeEl.value) {
       build(intakeEl.value);
       try {
         localStorage.setItem(STORE_KEY, intakeEl.value);

@@ -1,0 +1,864 @@
+{
+  "csc-type-a-vs-type-b-scholarship": {
+    "title": "CSC Type A vs Type B | Compare",
+    "heading": "CSC Type A vs Type B",
+    "description": "Type B suits most master's and PhD applicants who can target a university. Type A depends on a home-country nomination and quota.",
+    "summary": "Type B is usually the practical route for master's and PhD applicants who can name a university and a supervisor. Type A is the government channel, and it is often the path undergraduates need outside a special bilateral programme. The scholarship benefits can match. The gatekeeper does not.",
+    "lede": "Type B suits most master's and PhD applicants who can target a university. Type A depends on a home-country nomination and quota.",
+    "updated": "Last updated: 2026-12-07",
+    "tocHeading": "On this page",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "Comparison table"
+      },
+      {
+        "id": "verdict",
+        "title": "Type B for postgraduate control, Type A when the embassy channel is your real option"
+      },
+      {
+        "id": "same-award",
+        "title": "Do Type A and Type B pay different scholarship benefits?"
+      },
+      {
+        "id": "how-to-file",
+        "title": "How should you prepare if you might use both channels?"
+      }
+    ],
+    "faqs": {
+      "heading": "Asked about CSC Type A vs Type B",
+      "items": [
+        {
+          "question": "Can I apply to both CSC Type A and Type B in the same year?",
+          "answer": "Yes. You can file Type A via the embassy and Type B to a university. You may hold only one final CSC award."
+        },
+        {
+          "question": "Do I need a pre-admission letter for Type B?",
+          "answer": "At competitive universities, yes. A supervisor acceptance and a university pre-admission notice are what move a Type B file. They do not guarantee the award."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "Related next steps",
+      "items": [
+        {
+          "href": "/guides/csc-scholarship",
+          "title": "Read the full CSC application guide",
+          "text": "Get timelines, document standards, and route planning detail."
+        },
+        {
+          "href": "/tools/scholarship-eligibility",
+          "title": "Check scholarship route fit",
+          "text": "Run a quick route check before preparing full files."
+        },
+        {
+          "href": "/study-in-china",
+          "title": "Plan your scholarship route with the study desk",
+          "text": "Connect shortlist, funding strategy, and visa timing in one plan."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Need a route recommendation for your case?",
+      "body": "Share your timeline and target. Route to Abroad will help you pick the practical route and next action.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Hello%20RouteToAbroad%2C%20Study%20desk.%20I%20read%20the%20%22CSC%20Type%20A%20vs%20Type%20B%22%20comparison%20and%20want%20help%20choosing%20my%20route.",
+          "label": "WhatsApp the Study Desk"
+        }
+      ]
+    },
+    "table": {
+      "heading": "CSC Type A vs Type B: which route should you choose?",
+      "headers": [
+        "Factor",
+        "Type A (embassy channel)",
+        "Type B (university channel)"
+      ],
+      "rows": [
+        [
+          "Application channel",
+          "Home-country embassy or education ministry.",
+          "The Chinese university's own portal."
+        ],
+        [
+          "Degrees it usually funds",
+          "Bachelor's, master's, PhD, and some visiting scholars.",
+          "Mainly master's and PhD, plus selected bachelor's tracks."
+        ],
+        [
+          "Agency number",
+          "The embassy or dispatching authority code.",
+          "The university's own agency code."
+        ],
+        [
+          "University choices",
+          "Up to three preferences. None is guaranteed.",
+          "One primary university per Type B application."
+        ],
+        [
+          "Typical deadline",
+          "Often January to February, set by the home embassy.",
+          "Often December to March, set by each university."
+        ],
+        [
+          "Pre-admission letter",
+          "Helpful, and still subject to the national quota.",
+          "Often decisive. Supervisor backing carries the file."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "Type B for postgraduate control, Type A when the embassy channel is your real option",
+      "body": "Undergraduates outside special bilateral programmes usually need Type A or a provincial or university award, because Type B mostly funds master's and PhD candidates. For research degrees, Type B is faster when a supervisor has already read your proposal. Both channels can pay the same Chinese Government Scholarship package: tuition, a campus dorm or housing support, medical insurance, and a monthly stipend often about 2,500 to 3,500 yuan by degree level. That stipend is an indicative range. Confirm the current table before you budget."
+    },
+    "sections": [
+      {
+        "id": "same-award",
+        "heading": "Do Type A and Type B pay different scholarship benefits?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "The award itself is the Chinese Government Scholarship either way. What changes is who nominates you. Type A passes through a national body in your home country before it reaches the CSC. Type B lets the Chinese university nominate you after its admissions committee accepts the file."
+          },
+          {
+            "kind": "p",
+            "text": "A full award and a partial award are different outcomes inside either channel. Partial tuition waivers are common. Do not plan living costs on a stipend until the award letter names it."
+          }
+        ]
+      },
+      {
+        "id": "how-to-file",
+        "heading": "How should you prepare if you might use both channels?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "You may submit Type A through the embassy and Type B to a university in the same year. CSC rules allow only one final award. Keep two calendars. Embassy deadlines are often earlier and less flexible."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-16",
+    "dateModified": "2026-12-07"
+  },
+  "lcl-vs-fcl-china-shipping": {
+    "title": "LCL vs FCL Shipping | Compare",
+    "heading": "LCL vs FCL Shipping",
+    "description": "LCL usually fits under about 13 cubic metres. From about 14 cubic metres, a 20-foot container often wins once destination fees are included.",
+    "summary": "Use LCL under about 13 cubic metres, and look hard at a 20-foot FCL from about 14 to 15 cubic metres upward. Do not book a full container for a 5-cubic-metre sample, and do not ship 16 cubic metres on LCL if destination warehouse fees erase the saving. Compare origin, freight, and destination charges together.",
+    "lede": "LCL usually fits under about 13 cubic metres. From about 14 cubic metres, a 20-foot container often wins once destination fees are included.",
+    "updated": "Last updated: 2026-12-07",
+    "tocHeading": "On this page",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "Comparison table"
+      },
+      {
+        "id": "verdict",
+        "title": "LCL to test, FCL once the cube is real"
+      },
+      {
+        "id": "cost-model",
+        "title": "How should landed cost be compared for LCL and FCL?"
+      },
+      {
+        "id": "consolidation",
+        "title": "Can several suppliers share one full container?"
+      }
+    ],
+    "faqs": {
+      "heading": "Asked about LCL vs FCL Shipping",
+      "items": [
+        {
+          "question": "At what volume does FCL become cheaper than LCL?",
+          "answer": "Often between about 13 and 15 cubic metres for a 20-foot container, once destination warehouse and handling fees are in the comparison. Weight-based cargo can cross earlier. Get both quotes."
+        },
+        {
+          "question": "Can I mix multiple suppliers in one FCL container?",
+          "answer": "Yes. Buyer consolidation in a sourcing city lets you combine cartons from several factories into one sealed container."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "Related next steps",
+      "items": [
+        {
+          "href": "/compare/sea-vs-air-freight",
+          "title": "Compare sea vs air mode choice",
+          "text": "Choose transport mode by speed and cost trade-offs."
+        },
+        {
+          "href": "/tools/trade-cost-calculator",
+          "title": "Model your landed-cost range",
+          "text": "Run a structured cost estimate before finalizing shipping mode."
+        },
+        {
+          "href": "/china-sourcing",
+          "title": "Get a shipping plan from the trade desk",
+          "text": "Share product volume and destination to choose the right lane mix."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Need a route recommendation for your case?",
+      "body": "Share your timeline and target. Route to Abroad will help you pick the practical route and next action.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Hello%20RouteToAbroad%2C%20Trade%20desk.%20I%20read%20the%20%22LCL%20vs%20FCL%20Shipping%22%20comparison%20and%20want%20help%20choosing%20my%20sourcing%20route.",
+          "label": "WhatsApp the Trade Desk"
+        }
+      ]
+    },
+    "table": {
+      "heading": "LCL vs FCL from China: where is the practical break point?",
+      "headers": [
+        "Factor",
+        "LCL",
+        "FCL"
+      ],
+      "rows": [
+        [
+          "Useful shipment size",
+          "About 1 to 13 cubic metres.",
+          "About 14 to 28 cubic metres in a 20-foot box. Larger volumes suit a 40-foot box."
+        ],
+        [
+          "How you are charged",
+          "Per cubic metre or tonne, plus destination warehouse fees.",
+          "A flatter rate per container."
+        ],
+        [
+          "Door-to-door time",
+          "Often a few extra days for consolidation and unpacking.",
+          "Faster port handling once the box is sealed."
+        ],
+        [
+          "Damage and loss",
+          "Higher. More hands at the shared warehouse.",
+          "Lower. Sealed at the factory or the consolidation point."
+        ],
+        [
+          "Destination charges",
+          "Easy to underquote. Per-cubic-metre fees surprise people.",
+          "More predictable terminal and clearance charges per box."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "LCL to test, FCL once the cube is real",
+      "body": "New importers stare at the ocean-freight line and miss destination warehouse charges on LCL. Around 13 to 15 cubic metres, a 20-foot container often becomes cheaper all-in and avoids co-loading delays. These cube bands are planning ranges. A dense product charged by weight can cross over earlier. Model your actual quote."
+    },
+    "sections": [
+      {
+        "id": "cost-model",
+        "heading": "How should landed cost be compared for LCL and FCL?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Add origin charges, ocean freight, destination handling, clearance, and inland delivery. Headline freight alone makes LCL look cheaper than it is."
+          },
+          {
+            "kind": "p",
+            "text": "For repeat orders, compare a quarter of shipments, not one invoice. Damage and delay belong in the unit cost."
+          }
+        ]
+      },
+      {
+        "id": "consolidation",
+        "heading": "Can several suppliers share one full container?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Yes. Goods from two or three factories can be consolidated in a warehouse in a sourcing city such as Guangzhou, Shenzhen, or Yiwu, then dispatched as one sealed container. Those cities are consolidation points, not Route to Abroad offices. The China office is in Chongqing."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
+  },
+  "mbbs-china-vs-india": {
+    "title": "MBBS China vs India | Compare",
+    "heading": "MBBS China vs India",
+    "description": "A government MBBS seat in India is the stronger default. Without one, an MOE-listed Chinese university can cost less than a private Indian seat.",
+    "summary": "If you hold a government MBBS seat in India, take it. The real comparison for most families is China versus a private Indian seat, not China versus every Indian college. An MOE-listed Chinese university can cost less, and both routes still need a licensing exam plan. Do not choose an unlisted Chinese university, and do not ignore HSK.",
+    "lede": "A government MBBS seat in India is the stronger default. Without one, an MOE-listed Chinese university can cost less than a private Indian seat.",
+    "updated": "Last updated: 2026-12-07",
+    "tocHeading": "On this page",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "Comparison table"
+      },
+      {
+        "id": "verdict",
+        "title": "The decision follows the NEET outcome you actually have"
+      },
+      {
+        "id": "fees",
+        "title": "How should families read MBBS fees in this comparison?"
+      },
+      {
+        "id": "recognition",
+        "title": "Is recognition automatic on either side?"
+      }
+    ],
+    "faqs": {
+      "heading": "Asked about MBBS China vs India",
+      "items": [
+        {
+          "question": "Is a Chinese MBBS better than a private MBBS in India?",
+          "answer": "On cost, an MOE-listed Chinese course is often much lower than a private Indian seat. On clinical familiarity, the Indian college wins. On recognition for India practice, China requires FMGE or NExT. Neither route is automatic."
+        },
+        {
+          "question": "Can I practise in India after MBBS from China?",
+          "answer": "Yes, if the university and your admission year meet NMC rules and you pass FMGE or NExT, then complete the required internship registration. Preparation during the degree matters."
+        },
+        {
+          "question": "Which route is cheaper overall?",
+          "answer": "A Chinese MBBS in a less expensive city can land near about US$35,000 to US$45,000 all-in on a planning estimate. Indian private seats are commonly quoted from about 60 lakh rupees in tuition alone. Government Indian seats are cheaper than both and scarce."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "Related next steps",
+      "items": [
+        {
+          "href": "/guides/mbbs-in-china",
+          "title": "Read the full MBBS in China guide",
+          "text": "Review recognition, fees, language, and timeline planning."
+        },
+        {
+          "href": "/tools/cost-calculator",
+          "title": "Estimate your MBBS budget range",
+          "text": "Build a structured cost model before final shortlist decisions."
+        },
+        {
+          "href": "/study-in-china",
+          "title": "Discuss MBBS routes with the study desk",
+          "text": "Get a realistic shortlist aligned to budget and licensing planning."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Need a route recommendation for your case?",
+      "body": "Share your timeline and target. Route to Abroad will help you pick the practical route and next action.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Hello%20RouteToAbroad%2C%20Study%20desk.%20I%20read%20the%20%22MBBS%20China%20vs%20India%22%20comparison%20and%20want%20help%20choosing%20my%20route.",
+          "label": "WhatsApp the Study Desk"
+        }
+      ]
+    },
+    "table": {
+      "heading": "MBBS in China or India: how should families decide?",
+      "headers": [
+        "Factor",
+        "MBBS in China",
+        "MBBS in India"
+      ],
+      "rows": [
+        [
+          "Tuition per year",
+          "Often US$3,500 to US$8,000 at MOE-listed schools. Planning estimate.",
+          "Government seats are far cheaper. Private seats are often several lakh rupees a year."
+        ],
+        [
+          "Full course cost",
+          "Often about US$38,500 to US$83,000 over roughly 5.5 years, before flights. Planning estimate.",
+          "Government seats stay comparatively low. Private seats are often quoted from about 60 lakh rupees upward."
+        ],
+        [
+          "Licence to practise in India",
+          "FMGE or NExT, plus NMC rules for your admission year, including NEET-UG.",
+          "NExT and university registration. FMGE does not apply to Indian graduates."
+        ],
+        [
+          "Language",
+          "English in class for many programmes. About HSK 4 before clinical work.",
+          "English or a regional language you already use in clinic."
+        ],
+        [
+          "Admission gate",
+          "NEET-UG qualification for the India licence path, plus Class 12 science.",
+          "NEET rank for government seats. NEET qualification for many private seats."
+        ],
+        [
+          "Living costs",
+          "Often about US$300 to US$850 a month by city. Planning estimate.",
+          "Varies widely by city. Price the city, not a national average."
+        ],
+        [
+          "Scholarships",
+          "CSC and university awards can cut tuition. They are competitive, not guaranteed.",
+          "Uncommon at private colleges. State quotas exist."
+        ],
+        [
+          "Main risk",
+          "An unlisted university, or ignoring Chinese until clinical year.",
+          "Seat scarcity, and the price of a private seat."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "The decision follows the NEET outcome you actually have",
+      "body": "A government seat in India is the default to accept. No government seat and a tight budget: an MOE-listed Chinese university usually beats a private Indian seat on cost, with licensing effort that is real. If the family can fund a private Indian seat and does not want the adjustment of studying abroad, staying in India is rational. China's English-medium tracks, published fee patterns, and dorms are built for international intake. India's advantage is clinical work in the system you will practise in."
+    },
+    "sections": [
+      {
+        "id": "fees",
+        "heading": "How should families read MBBS fees in this comparison?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Compare the full course, living costs, and exam preparation, not one tuition number. A second-tier Chinese city can land near the low end of the planning range. A private Indian seat is often quoted far higher in tuition alone."
+          },
+          {
+            "kind": "p",
+            "text": "Pay a Chinese university only into the university account, and only after the MOE list and your NMC-year rules are checked."
+          }
+        ]
+      },
+      {
+        "id": "recognition",
+        "heading": "Is recognition automatic on either side?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "No. An MBBS from China leads to practice in India only after FMGE or NExT and the NMC rules for that admission year. An Indian graduate registers through the domestic path. Preparation during the degree matters more than the slogan on the brochure."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  },
+  "mbbs-china-vs-kyrgyzstan": {
+    "title": "MBBS China vs Kyrgyzstan | Compare",
+    "heading": "MBBS China vs Kyrgyzstan",
+    "description": "Choose MOE-listed public universities in China when the budget allows. Kyrgyzstan is a lower sticker price with uneven clinical depth.",
+    "summary": "If the family budget can reach the China planning range, an MOE-listed public university usually offers stronger hospitals, labs, and campus systems than a lower-priced private academy in Kyrgyzstan. Kyrgyzstan only makes sense when the budget is strictly capped and you have checked that specific university's clinical plan and your home regulator's rules.",
+    "lede": "Choose MOE-listed public universities in China when the budget allows. Kyrgyzstan is a lower sticker price with uneven clinical depth.",
+    "updated": "Last updated: 2026-12-07",
+    "tocHeading": "On this page",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "Comparison table"
+      },
+      {
+        "id": "verdict",
+        "title": "China when you can fund the public-university range"
+      },
+      {
+        "id": "budget-line",
+        "title": "Is the Kyrgyzstan sticker price the full cost?"
+      },
+      {
+        "id": "clinical",
+        "title": "Which route has stronger hospital exposure?"
+      }
+    ],
+    "faqs": {
+      "heading": "Asked about MBBS China vs Kyrgyzstan",
+      "items": [
+        {
+          "question": "Is MBBS in Kyrgyzstan cheaper than in China?",
+          "answer": "On sticker price, often yes: about US$22,000 to US$32,000 total versus about US$38,500 to US$65,000 at many MOE-listed Chinese public universities. Those are planning estimates. Add clinical quality and exam preparation before you decide."
+        },
+        {
+          "question": "Which route has better hospital exposure?",
+          "answer": "Large affiliated hospitals at established Chinese public universities usually see more patients, provided you reach basic conversational Mandarin. Kyrgyzstan varies sharply by campus."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "Related next steps",
+      "items": [
+        {
+          "href": "/guides/mbbs-in-china",
+          "title": "Read the full MBBS in China guide",
+          "text": "Review recognition, fees, language, and timeline planning."
+        },
+        {
+          "href": "/tools/fit-check",
+          "title": "Check whether this route fits",
+          "text": "Get a first-pass read before you compare fee sheets."
+        },
+        {
+          "href": "/study-in-china",
+          "title": "Talk to the study desk about MBBS options",
+          "text": "Match budget and licensing plans to recognised universities."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Need a route recommendation for your case?",
+      "body": "Share your timeline and target. Route to Abroad will help you pick the practical route and next action.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Hello%20RouteToAbroad%2C%20Study%20desk.%20I%20read%20the%20%22MBBS%20China%20vs%20Kyrgyzstan%22%20comparison%20and%20want%20help%20choosing%20my%20route.",
+          "label": "WhatsApp the Study Desk"
+        }
+      ]
+    },
+    "table": {
+      "heading": "MBBS in China or Kyrgyzstan: which route fits the budget you have?",
+      "headers": [
+        "Factor",
+        "MBBS in China",
+        "MBBS in Kyrgyzstan"
+      ],
+      "rows": [
+        [
+          "Full course cost",
+          "Often about US$38,500 to US$65,000 at MOE-listed public schools. Planning estimate.",
+          "Often about US$22,000 to US$32,000 at private academies. Planning estimate."
+        ],
+        [
+          "Licensing exam record",
+          "Stronger at established MOE-listed public schools. Still not guaranteed.",
+          "Uneven across newer private campuses. Check the campus, not the country."
+        ],
+        [
+          "Language in the ward",
+          "English in class for many programmes, plus about HSK 4 for patients.",
+          "English in class, plus Russian or Kyrgyz for many ward interactions."
+        ],
+        [
+          "Campus and hospitals",
+          "Large public universities and affiliated hospitals built for international intake.",
+          "Varies by city. Intake is concentrated in smaller private academies."
+        ],
+        [
+          "Scholarships",
+          "CSC and some provincial or university awards. Competitive.",
+          "Limited. Most students are self-funded."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "China when you can fund the public-university range",
+      "body": "Both countries attract applicants who want an English-taught degree without a private-college capitation fee in India. The systems are not the same. MOE-listed Chinese public universities are large state institutions with big affiliated hospitals. Kyrgyzstan's international MBBS intake is concentrated in smaller private academies, where clinical rotations can be crowded. If the budget stretches to about US$40,000 and up, China is the stronger clinical environment. Under a hard cap near US$30,000, Kyrgyzstan is a cost conversation only after you verify that university."
+    },
+    "sections": [
+      {
+        "id": "budget-line",
+        "heading": "Is the Kyrgyzstan sticker price the full cost?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "The tuition total is often lower. Add winter living costs, travel, and any licensing-exam coaching you will buy later. A cheap seat with weak hospital time is expensive if you spend years preparing for a licence you could have trained for in clinic."
+          }
+        ]
+      },
+      {
+        "id": "clinical",
+        "heading": "Which route has stronger hospital exposure?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Established Chinese public medical universities run large affiliated hospitals with high patient volume, if you can speak enough Mandarin to be useful on the ward. That is the HSK 4 point. In Kyrgyzstan, ask for the rotation schedule of the specific campus before you compare countries."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
+  },
+  "sea-vs-air-freight": {
+    "title": "Sea vs Air Freight | Compare",
+    "heading": "Sea vs Air Freight",
+    "description": "Sea is the default for bulk from China. Air is for launches, spares, and stockouts. Compare landed cost per unit, not freight per kilo alone.",
+    "summary": "Ship the default volume by sea, and keep air for launches, samples, and stockouts. On a China-to-India planning range, sea is often about 18 to 25 days port to port and air is often about 3 to 7 days door to door, at several times the cost per kilogram. The number that matters is landed cost per unit against how fast you sell.",
+    "lede": "Sea is the default for bulk from China. Air is for launches, spares, and stockouts. Compare landed cost per unit, not freight per kilo alone.",
+    "updated": "Last updated: 2026-12-07",
+    "tocHeading": "On this page",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "Comparison table"
+      },
+      {
+        "id": "verdict",
+        "title": "Sea for volume, air for speed you can sell"
+      },
+      {
+        "id": "when-air",
+        "title": "When does air freight from China actually make sense?"
+      },
+      {
+        "id": "first-order",
+        "title": "Should a first order move LCL, FCL, or air?"
+      }
+    ],
+    "faqs": {
+      "heading": "Asked about Sea vs Air Freight",
+      "items": [
+        {
+          "question": "When does air freight from China make sense?",
+          "answer": "When a launch date is fixed, when the goods are valuable enough that freight is a small share of the price, or when you are covering a stockout. Bulk replenishment is usually sea."
+        },
+        {
+          "question": "How much cheaper is sea freight?",
+          "answer": "On a China–India planning range, sea is often about 5 to 8 times cheaper per kilogram than air, before the cost of holding inventory. A full container is usually the only economical way to move bulk."
+        },
+        {
+          "question": "LCL or FCL for a first order?",
+          "answer": "LCL while the shipment is still a trial. Move to FCL when volume makes the all-in cost per unit win. See the LCL versus FCL comparison for the cube bands."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "Related next steps",
+      "items": [
+        {
+          "href": "/compare/lcl-vs-fcl-china-shipping",
+          "title": "Compare LCL and FCL break points",
+          "text": "See when a shared container stops being cheaper."
+        },
+        {
+          "href": "/tools/trade-cost-calculator",
+          "title": "Model sea and air on one sheet",
+          "text": "Estimate a landed-cost range before you book a mode."
+        },
+        {
+          "href": "/china-sourcing",
+          "title": "Ask the trade desk to price both lanes",
+          "text": "Share the product, cube, and destination for a practical mode choice."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Need a route recommendation for your case?",
+      "body": "Share your timeline and target. Route to Abroad will help you pick the practical route and next action.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Hello%20RouteToAbroad%2C%20Trade%20desk.%20I%20read%20the%20%22Sea%20vs%20Air%20Freight%22%20comparison%20and%20want%20help%20choosing%20my%20sourcing%20route.",
+          "label": "WhatsApp the Trade Desk"
+        }
+      ]
+    },
+    "table": {
+      "heading": "Sea or air freight from China: which mode fits this order?",
+      "headers": [
+        "Factor",
+        "Sea freight",
+        "Air freight"
+      ],
+      "rows": [
+        [
+          "Transit",
+          "Often 18 to 25 days port to port on a China–India lane, plus customs. Other destinations differ.",
+          "Often 3 to 7 days door to door, including clearance."
+        ],
+        [
+          "Relative cost",
+          "The baseline for bulk.",
+          "Often about 5 to 8 times sea per kilogram. A planning range, not a tariff."
+        ],
+        [
+          "Best cargo",
+          "Bulk, replenishment, and low value density.",
+          "Launches, samples, spares, and some electronics."
+        ],
+        [
+          "How it is booked",
+          "LCL for trials, FCL when the cube justifies a box.",
+          "Consolidation or a direct flight, charged on chargeable weight."
+        ],
+        [
+          "Main risk",
+          "Port congestion and blank sailings around holiday weeks.",
+          "Capacity prices spike around trade-fair season."
+        ],
+        [
+          "Cash flow",
+          "Slower inventory, lower freight.",
+          "Faster inventory, freight-heavy cost."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "Sea for volume, air for speed you can sell",
+      "body": "Run trials as LCL while the cube is small, then FCL as volume repeats, and keep a defined air lane for launches and stockouts. Port pairs matter. South China ports toward Mundra or JNPT are a common India workhorse. Shanghai and Ningbo often add a little time. Air often moves through major Chinese gateways to Delhi or Mumbai. Other destinations need their own transit quotes. Golden Week blank sailings and the pre-lunar-new-year rush are when you want buffer stock, not a spot-rate surprise."
+    },
+    "sections": [
+      {
+        "id": "when-air",
+        "heading": "When does air freight from China actually make sense?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Three cases: stock that must hit a launch date, goods where freight is a small share of the unit price, and an emergency stockout. Everything else is usually sea."
+          },
+          {
+            "kind": "p",
+            "text": "The trade desk models both lanes before you book. The office in China is in Chongqing. Ports are not offices."
+          }
+        ]
+      },
+      {
+        "id": "first-order",
+        "heading": "Should a first order move LCL, FCL, or air?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "LCL for a trial that does not fill a container. Move to FCL when the per-unit math wins, often after the first repeat orders. Air is for the units that cannot wait, not for the whole replenishment."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  },
+  "tsinghua-vs-peking": {
+    "title": "Tsinghua vs Peking | Compare",
+    "heading": "Tsinghua vs Peking",
+    "description": "Choose Tsinghua for engineering and computer science. Choose Peking for economics, international relations, law, and many pure sciences.",
+    "summary": "Subject decides this choice, not a one-place gap in a ranking. Tsinghua is the stronger default for engineering and computer science. Peking is the stronger default for economics, international relations, law, and much of the humanities and pure sciences. Both are highly selective. A supervisor who has read your proposal matters more than the brand on the envelope.",
+    "lede": "Choose Tsinghua for engineering and computer science. Choose Peking for economics, international relations, law, and many pure sciences.",
+    "updated": "Last updated: 2026-12-07",
+    "tocHeading": "On this page",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "Comparison table"
+      },
+      {
+        "id": "verdict",
+        "title": "Pick the department, then the university"
+      },
+      {
+        "id": "scholarships",
+        "title": "Do both universities offer CSC scholarships?"
+      },
+      {
+        "id": "difficulty",
+        "title": "Which university is harder for international students?"
+      }
+    ],
+    "faqs": {
+      "heading": "Asked about Tsinghua vs Peking",
+      "items": [
+        {
+          "question": "Which is harder for international students to enter?",
+          "answer": "They are comparable, and the department decides the edge. Tsinghua engineering and computer science are extremely tight. Peking economics and Yenching are similarly selective. Supervisor support helps research applications. It does not guarantee a seat."
+        },
+        {
+          "question": "Do both offer CSC scholarships?",
+          "answer": "Both are widely used for Type B, the university channel. Type A is the home-country channel. Full awards are competitive at either university. Keep a more realistic third option on the list."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "Related next steps",
+      "items": [
+        {
+          "href": "/universities/tsinghua-university",
+          "title": "Read the Tsinghua University profile",
+          "text": "Check programmes, intake, and scholarship notes before you apply."
+        },
+        {
+          "href": "/universities/peking-university",
+          "title": "Read the Peking University profile",
+          "text": "Compare department fit and the September intake window."
+        },
+        {
+          "href": "/tools/scholarship-eligibility",
+          "title": "Check a scholarship route first",
+          "text": "See whether Type A or Type B is even the right first step."
+        },
+        {
+          "href": "/study-in-china",
+          "title": "Plan the application with the study desk",
+          "text": "Align supervisor outreach, documents, and visa timing."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Need a route recommendation for your case?",
+      "body": "Share your timeline and target. Route to Abroad will help you pick the practical route and next action.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Hello%20RouteToAbroad%2C%20Study%20desk.%20I%20read%20the%20%22Tsinghua%20vs%20Peking%22%20comparison%20and%20want%20help%20choosing%20my%20route.",
+          "label": "WhatsApp the Study Desk"
+        }
+      ]
+    },
+    "table": {
+      "heading": "Tsinghua or Peking University: which one matches your subject?",
+      "headers": [
+        "Factor",
+        "Tsinghua University",
+        "Peking University"
+      ],
+      "rows": [
+        [
+          "Identity",
+          "Engineering and technology.",
+          "Humanities, sciences, and policy."
+        ],
+        [
+          "How rankings are usually read",
+          "Often placed among the global top 25, and higher in engineering. Rankings move.",
+          "Often placed among the global top 15 overall. Rankings move."
+        ],
+        [
+          "International flagships",
+          "Computer science, AI, engineering, and management programmes including Schwarzman.",
+          "Economics, international relations, Chinese studies, and Yenching."
+        ],
+        [
+          "Campus",
+          "Haidian. Labs and a collegiate engineering campus.",
+          "Haidian. Gardens and Weiming Lake, across the district."
+        ],
+        [
+          "Who thrives",
+          "Builders and researchers in STEM.",
+          "Analysts in policy, humanities, and many sciences."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "Pick the department, then the university",
+      "body": "For engineering and computer science, Tsinghua's pull is the practical reason to apply. For economics, international relations, law, or many pure sciences, Peking's depth is the reason. International admission is difficult at both. Research-degree odds improve when you contact a supervisor before the portal opens. Neither campus is a safety school. The study desk helps with that supervisor step and the file. It does not guarantee admission."
+    },
+    "sections": [
+      {
+        "id": "scholarships",
+        "heading": "Do both universities offer CSC scholarships?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Both are commonly used for CSC Type B, which means you apply through the university. Type A still runs through your home ministry or embassy, not through the campus. Both also list their own awards. Tsinghua's presidential awards and Peking's Yenching and school-level funding are university programmes, not Route to Abroad partnerships."
+          },
+          {
+            "kind": "p",
+            "text": "Full awards at either university are competitive regardless of marks. Apply to both only if the departments truly fit, and keep one more realistic university on the shortlist."
+          }
+        ]
+      },
+      {
+        "id": "difficulty",
+        "heading": "Which university is harder for international students?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Overall selectivity is comparable, and the edge is the department. Tsinghua's engineering and computer science intake is small. Peking's economics and Yenching cohorts are similarly tight. A strong file plus supervisor support is how research applicants get a real reading. It is not a promise of a place."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  }
+}

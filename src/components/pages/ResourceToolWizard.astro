@@ -1,0 +1,141 @@
+---
+interface Props {
+  back: string;
+  next: string;
+  submit: string;
+  step: string;
+}
+const { back, next, submit, step } = Astro.props;
+---
+<div class="resource-tool-navigation" data-resource-nav data-submit-label={submit} data-step-label={step} hidden>
+  <p class="resource-tool-counter" data-resource-counter aria-live="polite"></p>
+  <div class="resource-tool-buttons">
+    <button type="button" class="btn btn-ghost" data-resource-back>{back}</button>
+    <button type="button" class="btn btn-primary" data-resource-next>{next}</button>
+  </div>
+</div>
+<script>
+  function enhance() {
+    document.querySelectorAll<HTMLElement>('[data-resource-nav]:not([data-ready])').forEach((nav) => {
+      const form = nav.closest<HTMLElement>('.calc-form');
+      const submit = form?.querySelector<HTMLButtonElement>('[data-resource-submit]');
+      const fields = Array.from(form?.querySelectorAll<HTMLElement>('.field:has(select,input)') ?? []);
+      const prev = nav.querySelector<HTMLButtonElement>('[data-resource-back]');
+      const next = nav.querySelector<HTMLButtonElement>('[data-resource-next]');
+      const counter = nav.querySelector<HTMLElement>('[data-resource-counter]');
+      if (!form || !submit || !fields.length || !prev || !next || !counter) return;
+      const small = window.matchMedia('(max-width: 767px)');
+      const nextLabel = next.textContent ?? '';
+      let active = 0;
+      const initialLabels = fields.map((field) => field.querySelector('label')?.textContent ?? '');
+      const chips = new Map<HTMLElement, HTMLButtonElement[]>();
+
+      fields.forEach((field) => {
+        const select = field.querySelector<HTMLSelectElement>('select[data-resource-chips]');
+        const label = field.querySelector('label');
+        if (!select || !label) return;
+        const choices = document.createElement('div');
+        choices.className = 'resource-tool-choices';
+        choices.setAttribute('role', 'group');
+        choices.setAttribute('aria-label', label.textContent ?? '');
+        const options = Array.from(select.options).filter((option) => option.value !== '');
+        const buttons = options.map((option) => {
+          const b = document.createElement('button');
+          b.type = 'button'; b.className = 'resource-tool-chip';
+          b.dataset.value = option.value;
+          b.textContent = option.textContent;
+          b.addEventListener('click', () => {
+            select.value = option.value;
+            select.dispatchEvent(new Event('change', { bubbles: true }));
+          });
+          choices.appendChild(b);
+          return b;
+        });
+        select.hidden = true;
+        label.removeAttribute('for');
+        label.setAttribute('aria-hidden', 'true');
+        field.append(choices);
+        chips.set(field, buttons);
+      });
+
+      const control = (field: HTMLElement) => field.querySelector<HTMLInputElement | HTMLSelectElement>('select,input');
+      const complete = (index: number) => {
+        const el = control(fields[index]!);
+        return Boolean(el?.value && el.checkValidity());
+      };
+      const update = () => {
+        const compact = small.matches;
+        fields.forEach((field, i) => {
+          field.hidden = compact && i !== active;
+          const value = control(field)?.value;
+          chips.get(field)?.forEach((option) => option.setAttribute('aria-pressed', String(option.dataset.value === value)));
+        });
+        nav.hidden = !compact;
+        submit.hidden = compact;
+        submit.disabled = !fields.every((_, index) => complete(index));
+        prev.disabled = active === 0;
+        next.disabled = !complete(active) || (active === fields.length - 1 && submit.disabled);
+        next.textContent = active === fields.length - 1 ? nav.dataset.submitLabel ?? nextLabel : nextLabel;
+        counter.textContent = (nav.dataset.stepLabel ?? '{step}/{total}')
+          .replace('{step}', String(active + 1)).replace('{total}', String(fields.length));
+      };
+      const focus = () => {
+        const field = fields[active]!;
+        const label = field.querySelector('label');
+        if (label && initialLabels[active]) {
+          label.tabIndex = -1;
+          if (!chips.has(field)) label.removeAttribute('aria-hidden');
+        }
+        (chips.get(field)?.find((b) => b.getAttribute('aria-pressed') === 'true')
+          ?? chips.get(field)?.[0] ?? control(field))?.focus({ preventScroll: true });
+      };
+      prev.addEventListener('click', () => { if (active > 0) { active--; update(); focus(); } });
+      next.addEventListener('click', () => {
+        if (!complete(active)) return;
+        if (active < fields.length - 1) { active++; update(); focus(); }
+        else if (!submit.disabled) submit.click();
+      });
+      form.addEventListener('input', update);
+      form.addEventListener('change', update);
+      const layout = form.closest('.tool-layout');
+      submit.addEventListener('click', () => queueMicrotask(() => {
+        if (!small.matches && !form.hidden) return;
+        const result = layout?.querySelector<HTMLElement>('.tool-result-card > :is(.calc-result,.cl-result,.tl-summary):not([hidden])');
+        if (result) { result.tabIndex = -1; result.focus(); }
+      }));
+      layout?.addEventListener('click', (event) => {
+        const button = event.target instanceof Element ? event.target.closest('button') : null;
+        if (button?.id.endsWith('-reset')) queueMicrotask(() => {
+          active = 0;
+          update();
+          if (small.matches && !form.hidden) focus();
+        });
+      });
+      small.addEventListener('change', update);
+      nav.dataset.ready = 'true';
+      queueMicrotask(update);
+    });
+  }
+  enhance();
+  document.addEventListener('astro:page-load', enhance);
+</script>
+<style is:global>
+  .tool-page .field[hidden], .tool-page .field [hidden],
+  .resource-tool-navigation[hidden], .tool-page [data-resource-submit][hidden] { display: none !important; }
+  .resource-tool-navigation { margin-block-start: .75rem; }
+  .resource-tool-buttons { display: flex; justify-content: space-between; gap: .7rem; }
+  .resource-tool-counter { color: var(--color-ink-3); font-size: .8rem; margin-block: .4rem .8rem; }
+  .resource-tool-choices { display: grid; gap: .6rem; }
+  .resource-tool-chip {
+    inline-size: 100%; min-block-size: 52px; border-radius: 14px;
+    border: 1px solid var(--color-line); padding-inline: 1rem;
+    background: var(--color-paper); color: var(--color-ink); text-align: start;
+  }
+  .resource-tool-chip:hover { border-color: var(--color-blue); }
+  .resource-tool-chip[aria-pressed="true"] { box-shadow: inset 0 0 0 1px var(--color-blue); background: var(--color-sky); }
+  @media (max-width: 767px) {
+    .tool-page .calc-form:has([data-resource-nav][data-ready]) .calc-row { display: contents; }
+    /* Don't hide the row if the tool still exposes Reset or another action. */
+    .tool-page .calc-actions:has(> [data-resource-submit][hidden]):not(:has(> button:not([hidden]))) { display: none; }
+  }
+</style>

@@ -1,0 +1,248 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getEntry } from 'astro:content';
+import FaqAccordion from '../FaqAccordion.astro';
+import ResourceArticleSection from './ResourceArticleSection.astro';
+import { resourceDetails, type DetailKind } from '../../data/preview-resources/details';
+import { beijingFaq } from '../../data/preview-resources/beijing-faq';
+import { articleSchema, faqSchema } from '../../lib/schema';
+import { SITE, resourceWhatsAppHref } from '../../lib/site';
+import { localizeHtmlLinks, translatePath, type Locale } from '../../lib/i18n';
+import { uiFor } from '../../i18n/ui';
+import { GUIDES_INDEX } from '../../i18n/pages/guides-index';
+import { COMPARE_INDEX } from '../../i18n/pages/compare-index';
+import { COMPARE_DETAIL } from '../../i18n/pages/compare-detail';
+import { COMPARISONS } from '../../data/comparisons';
+
+interface Props { locale: Locale; kind: DetailKind; slug: string }
+const { locale, kind, slug } = Astro.props;
+const p = resourceDetails(kind, locale)[slug];
+if (!p) throw new Error(`Unknown ${kind}/${locale}/${slug}`);
+const ui = uiFor(locale);
+const directory = `/${kind}`;
+const path = `${directory}/${slug}`;
+const crumb = (kind === 'guides' ? GUIDES_INDEX : COMPARE_INDEX)[locale].crumb;
+const crumbs = [{ name: crumb, url: translatePath(directory, locale) }, { name: p.heading, url: translatePath(path, locale) }];
+const article = articleSchema({
+  headline: p.heading, description: p.description, url: translatePath(path, locale),
+  image: `${SITE.url}/og/default.jpg`, datePublished: p.datePublished, dateModified: p.dateModified,
+  authorName: SITE.name, authorType: 'Organization',
+});
+/**
+ * Reference guide chrome is localized, but all 96 non-English article bodies
+ * are the English body verbatim. Keep the existing, translated editorials;
+ * use the new shell, TOC component and FAQ/related/CTA content around them.
+ */
+const marketingPosts = new Set([
+  'food-guide-indian-students-china', 'managing-supply-chain-risks-china', 'top-5-historical-sites-beijing',
+]);
+const localId = `${locale}/${slug}`;
+const translated = kind === 'guides' && locale !== 'en'
+  ? (marketingPosts.has(slug) ? await getEntry('blog', localId) : await getEntry('guides', localId))
+  : undefined;
+const body = translated?.rendered?.html;
+if (kind === 'guides' && locale !== 'en' && !body) {
+  throw new Error(`Localized guide content missing: ${localId}`);
+}
+const localizedHeadings = body
+  ? [...body.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2>/gi)]
+  : [];
+// Map only semantically corresponding sections; the translated editorial can
+// cover a different number of topics than the preview. Never silently pair
+// unrelated text to a localized question just to make their counts match.
+const guideAnchors: Record<string, (string | null)[]> = {
+  'china-sourcing-guide': ['candidate-list', 'supplier-check', 'specs-and-samples', 'quality-gates', 'payment-and-shipping', 'destination-compliance', 'logistics-choice', 'trade-desk'],
+  'china-student-visa': ['document-chain', 'offer-to-visa', 'x1-vs-x2', 'pitfalls'],
+  'china-travel-guide': ['route-plan', 'payments', 'transport', 'budget-and-visa', null, null, 'travel-desk'],
+  'china-visa-types': ['tourist-visa', 'business-visa', null, 'student-link', 'transit-and-mistakes'],
+  'csc-scholarship': ['type-choice', 'funding', 'odds', 'documents', 'timeline', 'honesty'],
+  'hsk-exam-preparation': ['level-targets', 'timeline', 'exam-mechanics', 'study-support'],
+  'india-china-trade-corridor': ['corridor-flows', 'compliance', 'ports-and-logistics', 'payment-rails', 'risk-stack', 'outlook'],
+  'mbbs-in-china': [null, 'recognition', 'fees', 'timeline', 'traps', null],
+  'study-in-china-from-india': ['route-fit', 'costs', 'timeline', 'five-decisions', 'what-we-handle'],
+  'food-guide-indian-students-china': ['canteen-start', 'grocery', 'restaurant-language', 'dishes'],
+  'managing-supply-chain-risks-china': ['quality-risk', 'supplier-stability', 'classification-risk', 'logistics-risk', 'communication-risk'],
+  'top-5-historical-sites-beijing': ['forbidden-city', 'great-wall', 'temple-of-heaven', 'summer-palace', 'district-798'],
+};
+if (body && !localizedHeadings.length) throw new Error(`No sections in localized guide ${localId}`);
+const localizedParts = localizedHeadings.map((match, index) => {
+  const id = guideAnchors[slug]?.[index] ?? `guide-section-${index + 1}`;
+  const start = match.index! + match[0].length;
+  return {
+    id, headingHtml: match[1]!,
+    html: localizeHtmlLinks(body!.slice(start, localizedHeadings[index + 1]?.index), locale),
+  };
+});
+const localizedLead = body && localizedHeadings[0] ? localizeHtmlLinks(body.slice(0, localizedHeadings[0].index), locale) : '';
+const toc = body
+  ? localizedParts.map((part) => ({ id: part.id, title: part.headingHtml, rich: true }))
+  : p.toc.map((part) => ({ ...part, rich: false }));
+
+// Every translated reference comparison table is the English list of cells.
+// The existing translated table keeps this decision step usable in each locale.
+const localCompare = kind === 'compare' && locale !== 'en'
+  ? COMPARISONS[locale].find((entry) => entry.slug === slug)
+  : undefined;
+if (kind === 'compare' && locale !== 'en' && !localCompare) {
+  throw new Error(`Localized comparison table missing: ${localId}`);
+}
+const table = p.table && localCompare
+  ? { heading: p.table.heading, headers: [COMPARE_DETAIL[locale].table.factorHeader, localCompare.entityA, localCompare.entityB],
+      rows: localCompare.rows.map(({ label, a, b }) => [label, a, b]) }
+  : p.table;
+// As with the body, keep the preview's FAQs only when the reference actually
+// provides them in this locale. Reuse existing site-localized answers otherwise.
+const enQuestions = resourceDetails(kind, 'en')[slug]?.faqs.items ?? [];
+const enFallback = locale !== 'en' && p.faqs.items.some((item) =>
+  enQuestions.some((en) => item.question === en.question && item.answer === en.answer)
+);
+const faqs = enFallback
+  ? (localCompare?.faqs ?? (translated && 'faqs' in translated.data ? translated.data.faqs : undefined)
+      ?? (slug === 'top-5-historical-sites-beijing' ? beijingFaq(locale) : []))
+  : p.faqs.items;
+if (!faqs.length) throw new Error(`Localized resource FAQ missing: ${localId}`);
+const schema = [article, faqSchema(faqs)];
+const action = (href: string) => resourceWhatsAppHref(href) ?? translatePath('/contact', locale);
+---
+<BaseLayout exactMetadata locale={locale} title={p.title} description={p.description} path={path}
+  type="article" crumbs={crumbs} jsonLd={schema}
+  publishedTime={new Date(p.datePublished + 'T00:00:00Z')} modifiedTime={new Date(p.dateModified + 'T00:00:00Z')}
+  progress={kind === 'guides'}
+>
+  <section class="section detail-hero">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label={ui.breadcrumbsAria}>
+        <a href={translatePath('/', locale)}>{ui.breadcrumbsHome}</a>
+        <span aria-hidden="true">/</span>
+        <a href={translatePath(directory, locale)}>{crumb}</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{p.heading}</span>
+      </nav>
+      <h1 class="h-display">{p.heading}</h1>
+      <p class="summary">{p.summary}</p>
+      <p class="lead">{p.lede}</p>
+      <p class="updated">{p.updated}</p>
+      <details class="card toc mobile-toc">
+        <summary>{p.tocHeading}</summary>
+        <ol>{toc.map((item) => <li><a href={`#${item.id}`}>{item.rich ? <Fragment set:html={item.title} /> : item.title}</a></li>)}</ol>
+      </details>
+    </div>
+  </section>
+  <section class="section body">
+    <div class="wrap detail-grid">
+      <article>
+        {table && (
+          <section id="comparison-table" class="table-section">
+            <h2>{table.heading}</h2>
+            <div class="table-wrap">
+              <table>
+                <thead><tr>{table.headers.map((value) => <th scope="col">{value}</th>)}</tr></thead>
+                <tbody>{table.rows.map(([factor, ...cells]) => (
+                  <tr><th scope="row">{factor}</th>{cells.map((value) => <td>{value}</td>)}</tr>
+                ))}</tbody>
+              </table>
+            </div>
+            <ul class="table-cards">
+              {table.rows.map(([factor, ...cells]) => (
+                <li class="card">
+                  <h3>{factor}</h3>
+                  <dl>{cells.map((value, i) => <Fragment><dt>{table?.headers[i + 1]}</dt><dd>{value}</dd></Fragment>)}</dl>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {p.verdict && <section id="verdict" class="summary verdict"><h2>{p.verdict.heading}</h2><p>{p.verdict.body}</p></section>}
+        {localizedLead && <div class="localized-lead" set:html={localizedLead} />}
+        {body ? localizedParts.map((part) => <ResourceArticleSection
+          section={{ id: part.id, heading: part.headingHtml, blocks: [] }} trustedBody={part.html} trustedHeading={part.headingHtml}
+        />) : p.sections.map((section) => <ResourceArticleSection section={section} />)}
+        <section class="related">
+          <h2>{p.related.heading}</h2>
+          <ul>
+            {p.related.items.map(({ href, title, text }) => (
+              <li><a class="card" href={translatePath(href, locale)}><h3>{title}</h3><p>{text}</p></a></li>
+            ))}
+          </ul>
+        </section>
+        <section class="card detail-cta">
+          <h2>{p.cta.heading}</h2><p>{p.cta.body}</p>
+          {p.cta.links.map(({ href, label }, i) => <a class={i === 0 ? 'btn btn-primary' : 'link'} href={action(href)}>{label}</a>)}
+        </section>
+      </article>
+      <aside class="desktop-toc">
+        <nav class="card toc" aria-label={p.tocHeading}>
+          <h2>{p.tocHeading}</h2>
+          <ol>{toc.map((item) => <li><a href={`#${item.id}`}>{item.rich ? <Fragment set:html={item.title} /> : item.title}</a></li>)}</ol>
+        </nav>
+      </aside>
+    </div>
+  </section>
+  <section class="section questions" id={p.faqs.id}>
+    <div class="wrap">
+      <h2 class="h-section">{p.faqs.heading}</h2>
+      <FaqAccordion faqs={faqs} />
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  // When a mobile TOC link targets a collapsed answer, open it before navigating.
+  function openTarget() {
+    const hash = location.hash.slice(1);
+    if (!hash) return;
+    try {
+      const target = document.getElementById(decodeURIComponent(hash));
+      const details = target?.querySelector<HTMLDetailsElement>('details');
+      if (details && getComputedStyle(details).display !== 'none') details.open = true;
+    } catch { /* Malformed URL fragment; leave the page usable. */ }
+  }
+  window.addEventListener('hashchange', openTarget);
+  openTarget();
+</script>
+
+<style>
+  .detail-hero { padding-block-start: clamp(2.5rem, 4vw, 3.5rem); }
+  h1 { max-inline-size: 12ch; }
+  h2 { line-height: 1.2; }
+  .summary { margin-block-start: 1.25rem; border-radius: 1rem; padding: 1rem 1.25rem; max-inline-size: 70ch; background: color-mix(in srgb, var(--color-sky) 55%, transparent); line-height: 1.6; }
+  .lead { margin-block-start: 1rem; max-inline-size: 56ch; }
+  .updated, .mobile-toc { margin-block-start: 1.5rem; }
+  .updated { color: var(--color-ink-3); font-size: .875rem; }
+  .toc { padding: 1rem; }
+  .toc h2 { font-size: 1.05rem; }
+  .toc summary { cursor: pointer; min-block-size: 2.5rem; }
+  .toc ol { margin: .5rem 0 0; padding-inline-start: 1.25rem; }
+  .toc a { min-block-size: 2.75rem; display: flex; align-items: center; color: var(--color-ink-2); }
+  .desktop-toc, .table-wrap { display: none; }
+  .body, .questions { border-block-start: 1px solid var(--color-line); }
+  .body { padding-block-start: 0; }
+  .table-section, .verdict { margin-block-start: 1.75rem; scroll-margin-block-start: 7rem; }
+  .table-cards, .related ul { display: grid; gap: .75rem; padding: 0; margin-block-start: 1.25rem; list-style: none; }
+  .table-cards li, .related a { padding: 1rem; }
+  .table-cards dt { margin-block-start: .75rem; font-weight: 600; }
+  .table-cards dd { margin: .25rem 0 0; }
+  .verdict p, .related p, .detail-cta p { margin-block-start: .6rem; color: var(--color-ink-2); }
+  .localized-lead { margin-block-start: 1.5rem; line-height: 1.65; }
+  .related { padding-block: 1.75rem; }
+  .related a { display: block; text-decoration: none; color: inherit; block-size: 100%; }
+  .related a:hover { background: var(--color-paper-2); }
+  .detail-cta { padding: 1.5rem; background: color-mix(in srgb, var(--color-sky) 35%, transparent); }
+  .detail-cta a { margin-block-start: 1.25rem; margin-inline-end: .75rem; }
+  .questions .wrap { display: grid; gap: 1.5rem; }
+  @media (min-width: 40rem) { .related ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 48rem) {
+    .table-cards { display: none; }
+    .table-wrap { display: block; overflow-x: auto; margin-block-start: 1.25rem; border-radius: 1rem; border: 1px solid var(--color-line); }
+    table { border-collapse: collapse; inline-size: 100%; }
+    td, th { padding: .85rem 1rem; text-align: start; border-block-end: 1px solid var(--color-line); }
+    thead { background: var(--color-sky); }
+  }
+  @media (min-width: 64rem) {
+    .mobile-toc { display: none; }
+    .desktop-toc { display: block; }
+    .desktop-toc .toc { position: sticky; inset-block-start: 6rem; margin-block-start: 2rem; max-block-size: calc(100dvh - 7rem); overflow-y: auto; }
+    .detail-grid { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 2rem; }
+    .questions .wrap { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); }
+  }
+</style>

@@ -1,0 +1,641 @@
+{
+  "en": {
+    "title": "China Tools: Fit, Scholarship, Checklist, Timeline",
+    "description": "Use Route to Abroad tools for fit checks, scholarship planning, document readiness, intake timelines, and cost ranges for China routes.",
+    "heading": "China route tools",
+    "paragraphs": [
+      "Use Route to Abroad tools for fit checks, scholarship planning, document readiness, intake timelines, and cost ranges for China routes.",
+      "These tools give practical first-pass answers for study, travel, and sourcing routes to China. They are planning aids, not guarantees, and every output is designed to be shared directly with an advisor on WhatsApp for human review."
+    ],
+    "bodyHeading": "Pick a tool and get an answer first",
+    "cards": [
+      {
+        "path": "/tools/fit-check",
+        "copy": [
+          "Fit check planner",
+          "Answer a few questions and get your route for Study, Travel, or Sourcing."
+        ]
+      },
+      {
+        "path": "/tools/scholarship-eligibility",
+        "copy": [
+          "Scholarship eligibility",
+          "See your likely scholarship band by level, marks range, and English readiness."
+        ]
+      },
+      {
+        "path": "/tools/cost-calculator",
+        "copy": [
+          "Study cost calculator",
+          "Estimate tuition and living ranges across common China study pathways."
+        ]
+      },
+      {
+        "path": "/tools/document-checklist",
+        "copy": [
+          "Document checklist",
+          "Build a tailored checklist for university and scholarship applications."
+        ]
+      },
+      {
+        "path": "/tools/timeline-planner",
+        "copy": [
+          "Timeline planner",
+          "Map month-by-month milestones from your target intake date backward."
+        ]
+      },
+      {
+        "path": "/tools/trade-cost-calculator",
+        "copy": [
+          "Trade cost calculator",
+          "Estimate landed-cost ranges for sourcing from China to your destination."
+        ]
+      }
+    ],
+    "faq": {
+      "heading": "Tool questions people ask first",
+      "items": [
+        {
+          "question": "Are these tools final admissions or visa decisions?",
+          "answer": "No. These tools provide planning ranges and readiness checks. Final decisions come from universities, scholarship bodies, and visa authorities."
+        },
+        {
+          "question": "Can I share tool results with Route to Abroad quickly?",
+          "answer": "Yes. Every tool output can be sent as a prefilled WhatsApp message, then reviewed by an advisor within one working day."
+        },
+        {
+          "question": "Do these tools work for applicants and buyers worldwide?",
+          "answer": "Yes. The tools are designed for global applicants and buyers. India-specific checks appear only where a rule is uniquely India-specific, such as NEET for MBBS licensing pathways."
+        }
+      ]
+    }
+  },
+  "ar": {
+    "title": "أدوات الصين: الملاءمة والمنح والمستندات",
+    "description": "استخدم أدوات Route to Abroad لاختيار مسارك إلى الصين، وتقدير فرص المنح الدراسية والتكاليف، وتجهيز المستندات، والتخطيط لمواعيد الالتحاق.",
+    "heading": "أدوات التخطيط لمسارك إلى الصين",
+    "paragraphs": [
+      "استخدم أدوات Route to Abroad لاختيار مسارك إلى الصين، وتقدير فرص المنح الدراسية والتكاليف، وتجهيز المستندات، والتخطيط لمواعيد الالتحاق.",
+      "تمنحك هذه الأدوات إجابات أولية تساعدك على التخطيط للدراسة في الصين أو السفر إليها أو التوريد منها. نتائجها تقديرية وليست ضمانًا، ويمكنك مشاركة نتيجة أي أداة مباشرةً مع مستشار على واتساب لمراجعتها."
+    ],
+    "bodyHeading": "اختر أداة لتحصل على الإجابة أولًا",
+    "cards": [
+      {
+        "path": "/tools/fit-check",
+        "copy": [
+          "فحص ملاءمة المسار",
+          "أجب عن بضعة أسئلة لتحديد المسار المناسب لك: الدراسة في الصين، أو السفر إليها، أو التوريد منها."
+        ]
+      },
+      {
+        "path": "/tools/scholarship-eligibility",
+        "copy": [
+          "فحص أهلية المنح الدراسية",
+          "قدّر فرصك في الحصول على منحة دراسية بحسب مستواك الدراسي ونطاق درجاتك وقدرتك على إثبات إتقان الإنجليزية."
+        ]
+      },
+      {
+        "path": "/tools/cost-calculator",
+        "copy": [
+          "حاسبة تكلفة الدراسة",
+          "قدّر نطاق الرسوم الدراسية وتكاليف المعيشة لأبرز مسارات الدراسة في الصين."
+        ]
+      },
+      {
+        "path": "/tools/document-checklist",
+        "copy": [
+          "قائمة المستندات",
+          "أنشئ قائمة مستندات تناسب طلبات التقديم للجامعات والمنح الدراسية."
+        ]
+      },
+      {
+        "path": "/tools/timeline-planner",
+        "copy": [
+          "مخطط الجدول الزمني للتقديم",
+          "حدّد خطواتك شهرًا بشهر، بدءًا من موعد الالتحاق المستهدف وبالرجوع منه إلى المواعيد السابقة."
+        ]
+      },
+      {
+        "path": "/tools/trade-cost-calculator",
+        "copy": [
+          "حاسبة التكلفة الإجمالية عند الوصول",
+          "خطّط للتوريد من الصين بتقدير نطاق التكلفة الإجمالية عند وصول البضائع إلى وجهتك."
+        ]
+      }
+    ],
+    "faq": {
+      "heading": "أسئلة الأدوات التي تُطرح أولًا",
+      "items": [
+        {
+          "question": "هل تُعدّ نتائج هذه الأدوات قرارات نهائية بشأن القبول أو التأشيرة؟",
+          "answer": "لا. تقدّم الأدوات نطاقات تقديرية وتساعدك على تقييم جاهزيتك. وتصدر القرارات النهائية عن الجامعات والجهات المانحة والسلطات المختصة بالتأشيرات."
+        },
+        {
+          "question": "هل يمكنني مشاركة نتائج الأدوات بسرعة مع Route to Abroad؟",
+          "answer": "نعم. يمكنك إرسال نتيجة أي أداة في رسالة جاهزة على واتساب، ويراجعها مستشار خلال يوم عمل واحد."
+        },
+        {
+          "question": "هل تناسب هذه الأدوات المتقدمين والمشترين من جميع أنحاء العالم؟",
+          "answer": "نعم، فهي مصممة للمتقدمين والمشترين من مختلف البلدان. ولا تظهر متطلبات الهند إلا عند انطباق قاعدة خاصة بها، مثل اختبار NEET في مسارات الترخيص المهني لخريجي برامج الطب (MBBS)."
+        }
+      ]
+    }
+  },
+  "de": {
+    "title": "Planungshilfen: Passung, Stipendium, Zeitplan",
+    "description": "Passungscheck, Stipendium, Unterlagen, Studienstart und Kostenspannen für Studium, Reise und Beschaffung in China.",
+    "heading": "Planungshilfen für Ihren Weg nach China",
+    "paragraphs": [
+      "Passungscheck, Stipendium, Unterlagen, Studienstart und Kostenspannen für Studium, Reise und Beschaffung in China.",
+      "Diese Planungshilfen geben eine erste, brauchbare Orientierung für Studium, Reise und Beschaffung in China. Sie ersetzen keine Zusage. Jedes Ergebnis können Sie direkt per WhatsApp an unser Beratungsteam senden."
+    ],
+    "bodyHeading": "Wählen Sie eine Planungshilfe und bekommen Sie zuerst eine Antwort",
+    "cards": [
+      {
+        "path": "/tools/fit-check",
+        "copy": [
+          "Passungscheck",
+          "Wenige Angaben genügen für einen ersten Plan zu Studium, Reise oder Beschaffung."
+        ]
+      },
+      {
+        "path": "/tools/scholarship-eligibility",
+        "copy": [
+          "Stipendienprüfung",
+          "Sehen Sie Ihre voraussichtliche Stipendienstufe nach Abschluss, Noten und Englischnachweis."
+        ]
+      },
+      {
+        "path": "/tools/cost-calculator",
+        "copy": [
+          "Studienkostenrechner",
+          "Schätzen Sie Studiengebühren und Lebenshaltung für gängige Studienwege in China."
+        ]
+      },
+      {
+        "path": "/tools/document-checklist",
+        "copy": [
+          "Unterlagenliste",
+          "Stellen Sie eine Liste für Hochschul- und Stipendienbewerbungen zusammen."
+        ]
+      },
+      {
+        "path": "/tools/timeline-planner",
+        "copy": [
+          "Zeitplan zum Studienstart",
+          "Rechnen Sie Monat für Monat vom gewünschten Studienstart zurück."
+        ]
+      },
+      {
+        "path": "/tools/trade-cost-calculator",
+        "copy": [
+          "Rechner für Gesamtimportkosten",
+          "Schätzen Sie die Gesamtimportkosten für die Beschaffung aus China in Ihr Zielland."
+        ]
+      }
+    ],
+    "faq": {
+      "heading": "Fragen zu den Planungshilfen, die zuerst kommen",
+      "items": [
+        {
+          "question": "Sind das endgültige Zulassungs- oder Visumentscheidungen?",
+          "answer": "Nein. Die Planungshilfen zeigen Spannen und den Vorbereitungsstand. Zulassung, Stipendium und Visum entscheiden Hochschule, Stipendiengeber und Visumbehörden."
+        },
+        {
+          "question": "Kann ich die Ergebnisse schnell an Route to Abroad senden?",
+          "answer": "Ja. Jedes Ergebnis lässt sich als vorbereitete WhatsApp-Nachricht senden. Ein Berater prüft sie innerhalb eines Werktags."
+        },
+        {
+          "question": "Funktionieren die Planungshilfen für Bewerber und Einkäufer weltweit?",
+          "answer": "Ja. Sie sind für Bewerber und Einkäufer weltweit angelegt. Hinweise zu Indien erscheinen nur, wo eine Regel wirklich Indien betrifft, etwa NEET für den MBBS-Berufsweg."
+        }
+      ]
+    }
+  },
+  "es": {
+    "title": "Herramientas de China: plan, becas, documentos y plazos",
+    "description": "Planifique sus estudios o viajes a China, explore becas, prepare sus documentos y estime el costo de estudiar o importar de China.",
+    "heading": "Herramientas para planificar su ruta a China",
+    "paragraphs": [
+      "Planifique sus estudios o viajes a China, explore becas, prepare sus documentos y estime el costo de estudiar o importar de China.",
+      "Estas herramientas le ayudan a planificar sus estudios en China, un viaje o la búsqueda de proveedores. Los resultados son orientativos y no ofrecen garantías. Puede enviar cualquiera de ellos por WhatsApp para que lo revise un asesor."
+    ],
+    "bodyHeading": "Elija una herramienta y vea primero el resultado",
+    "cards": [
+      {
+        "path": "/tools/fit-check",
+        "copy": [
+          "Planificador para China",
+          "Responda unas preguntas y obtenga un plan para estudiar, viajar o buscar proveedores en China."
+        ]
+      },
+      {
+        "path": "/tools/scholarship-eligibility",
+        "copy": [
+          "Requisitos para becas",
+          "Explore sus opciones de beca según el nivel de estudios, sus calificaciones y su preparación en inglés."
+        ]
+      },
+      {
+        "path": "/tools/cost-calculator",
+        "copy": [
+          "Calculadora de costos de estudios",
+          "Estime los costos de matrícula y manutención de los programas más comunes en China."
+        ]
+      },
+      {
+        "path": "/tools/document-checklist",
+        "copy": [
+          "Lista de documentos",
+          "Genere una lista personalizada de documentos para solicitar admisión y becas."
+        ]
+      },
+      {
+        "path": "/tools/timeline-planner",
+        "copy": [
+          "Calendario de solicitudes",
+          "Organice los trámites mes a mes a partir de la fecha en que quiere empezar."
+        ]
+      },
+      {
+        "path": "/tools/trade-cost-calculator",
+        "copy": [
+          "Calculadora de costos de importación",
+          "Estime el costo total de importar de China a su destino."
+        ]
+      }
+    ],
+    "faq": {
+      "heading": "Lo primero que se pregunta sobre las herramientas",
+      "items": [
+        {
+          "question": "¿Estas herramientas determinan si me admitirán o me darán un visado?",
+          "answer": "No. Sirven para orientarle y ayudarle a prepararse. Las decisiones finales corresponden a las universidades, las entidades que conceden las becas y las autoridades de visados."
+        },
+        {
+          "question": "¿Cómo comparto mis resultados con Route to Abroad?",
+          "answer": "Puede enviar el resultado de cualquier herramienta con un mensaje ya preparado en WhatsApp. Un asesor lo revisará en un día hábil."
+        },
+        {
+          "question": "¿Pueden usar estas herramientas estudiantes y compradores de cualquier país?",
+          "answer": "Sí. Están diseñadas para solicitantes y compradores de todo el mundo. Los requisitos de India aparecen solo cuando son exclusivos de ese país, como el NEET para ejercer con un título MBBS."
+        }
+      ]
+    }
+  },
+  "fr": {
+    "title": "Outils Chine : test, bourse, documents, calendrier",
+    "description": "Préparez vos études, votre voyage ou votre sourcing en Chine avec Route to Abroad : test, bourses d’études, liste de documents, calendrier et coûts estimés.",
+    "heading": "Outils pour préparer votre projet en Chine",
+    "paragraphs": [
+      "Préparez vos études, votre voyage ou votre sourcing en Chine avec Route to Abroad : test, bourses d’études, liste de documents, calendrier et coûts estimés.",
+      "Ces outils vous donnent de premiers repères pour étudier, voyager ou trouver des fournisseurs en Chine. Ils vous aident à préparer votre projet sans vous garantir de résultat. Vous pouvez envoyer chaque résultat directement à un conseiller sur WhatsApp pour qu’il l’examine."
+    ],
+    "bodyHeading": "Choisissez un outil et commencez par une réponse directe",
+    "cards": [
+      {
+        "path": "/tools/fit-check",
+        "copy": [
+          "Test de compatibilité",
+          "Répondez à quelques questions pour savoir par où commencer votre projet d’études, de voyage ou de sourcing."
+        ]
+      },
+      {
+        "path": "/tools/scholarship-eligibility",
+        "copy": [
+          "Éligibilité aux bourses d’études",
+          "Estimez vos chances d’obtenir une bourse selon le niveau d’études visé, vos notes et votre justificatif d’anglais."
+        ]
+      },
+      {
+        "path": "/tools/cost-calculator",
+        "copy": [
+          "Calculateur du coût des études",
+          "Estimez les frais de scolarité et le coût de la vie pour les cursus les plus courants en Chine."
+        ]
+      },
+      {
+        "path": "/tools/document-checklist",
+        "copy": [
+          "Liste de documents",
+          "Obtenez une liste personnalisée des pièces à préparer pour vos candidatures aux universités et aux bourses."
+        ]
+      },
+      {
+        "path": "/tools/timeline-planner",
+        "copy": [
+          "Calendrier de candidature",
+          "Repérez les étapes à prévoir chaque mois, en remontant à partir de la rentrée visée."
+        ]
+      },
+      {
+        "path": "/tools/trade-cost-calculator",
+        "copy": [
+          "Estimateur de coût rendu",
+          "Obtenez une fourchette de coût rendu pour vos achats en Chine jusqu’à leur destination."
+        ]
+      }
+    ],
+    "faq": {
+      "heading": "Les premières questions sur les outils",
+      "items": [
+        {
+          "question": "Ces outils décident-ils de mon admission ou de mon visa ?",
+          "answer": "Non. Ils donnent des fourchettes indicatives et vous aident à voir ce qu’il reste à préparer. Les décisions finales reviennent aux universités, aux organismes qui attribuent les bourses et aux autorités chargées des visas."
+        },
+        {
+          "question": "Puis-je transmettre rapidement mon résultat à Route to Abroad ?",
+          "answer": "Oui. Chaque résultat peut être envoyé dans un message WhatsApp prérempli. Un conseiller l’examinera dans un délai d’un jour ouvré."
+        },
+        {
+          "question": "Ces outils s’adressent-ils aux candidats et aux acheteurs du monde entier ?",
+          "answer": "Oui. Ils s’adressent aux candidats et aux acheteurs du monde entier. Les vérifications propres à l’Inde ne s’affichent que lorsqu’une règle s’applique uniquement à ce pays, comme le NEET pour l’autorisation d’exercer la médecine en Inde après un MBBS."
+        }
+      ]
+    }
+  },
+  "hi": {
+    "title": "चीन टूल्स: फ़िट, छात्रवृत्ति, चेकलिस्ट, टाइमलाइन",
+    "description": "चीन के रास्तों के लिए Route to Abroad टूल: फ़िट चेक, छात्रवृत्ति योजना, दस्तावेज़ चेकलिस्ट, इंटेक टाइमलाइन और लागत रेंज।",
+    "heading": "चीन रूट टूल",
+    "paragraphs": [
+      "चीन के रास्तों के लिए Route to Abroad टूल: फ़िट चेक, छात्रवृत्ति योजना, दस्तावेज़ चेकलिस्ट, इंटेक टाइमलाइन और लागत रेंज।",
+      "ये टूल चीन में पढ़ाई, यात्रा और सोर्सिंग के लिए पहला व्यावहारिक जवाब देते हैं। ये योजना की मदद हैं, गारंटी नहीं। हर नतीजा WhatsApp पर सलाहकार के पास सीधे भेजा जा सकता है, ताकि इंसान उसे देखे।"
+    ],
+    "bodyHeading": "एक टूल चुनें और पहले जवाब पाएँ",
+    "cards": [
+      {
+        "path": "/tools/fit-check",
+        "copy": [
+          "फ़िट चेक प्लानर",
+          "कुछ सवालों के जवाब दें और पढ़ाई, यात्रा या सोर्सिंग का रास्ता पाएँ।"
+        ]
+      },
+      {
+        "path": "/tools/scholarship-eligibility",
+        "copy": [
+          "छात्रवृत्ति योग्यता",
+          "लेवल, अंक की रेंज और अंग्रेज़ी तैयारी से संभावित छात्रवृत्ति बैंड देखें।"
+        ]
+      },
+      {
+        "path": "/tools/cost-calculator",
+        "copy": [
+          "पढ़ाई लागत कैलकुलेटर",
+          "चीन में पढ़ाई के आम रास्तों पर ट्यूशन और रहने की रेंज का अनुमान।"
+        ]
+      },
+      {
+        "path": "/tools/document-checklist",
+        "copy": [
+          "दस्तावेज़ चेकलिस्ट",
+          "विश्वविद्यालय और छात्रवृत्ति आवेदन के लिए अपनी चेकलिस्ट बनाएँ।"
+        ]
+      },
+      {
+        "path": "/tools/timeline-planner",
+        "copy": [
+          "टाइमलाइन प्लानर",
+          "लक्ष्य इंटेक की तारीख से पीछे की ओर, महीने-दर-महीने मीलस्टोन देखें।"
+        ]
+      },
+      {
+        "path": "/tools/trade-cost-calculator",
+        "copy": [
+          "ट्रेड लागत कैलकुलेटर",
+          "चीन से आपके गंतव्य तक सोर्सिंग की लैंडेड कॉस्ट रेंज का अनुमान।"
+        ]
+      }
+    ],
+    "faq": {
+      "heading": "टूल के बारे में जो सवाल पहले आते हैं",
+      "items": [
+        {
+          "question": "क्या ये टूल अंतिम एडमिशन या वीज़ा फ़ैसले हैं?",
+          "answer": "नहीं। ये टूल योजना की रेंज और तैयारी की जाँच देते हैं। अंतिम फ़ैसला विश्वविद्यालय, छात्रवृत्ति संस्थाएँ और वीज़ा प्राधिकरण करते हैं।"
+        },
+        {
+          "question": "क्या टूल का नतीजा Route to Abroad के साथ जल्दी शेयर हो सकता है?",
+          "answer": "हाँ। हर टूल का नतीजा पहले से भरा WhatsApp मैसेज बन सकता है। सलाहकार उसे एक कार्य दिवस में देखता है।"
+        },
+        {
+          "question": "क्या ये टूल दुनिया भर के आवेदकों और खरीदारों के लिए हैं?",
+          "answer": "हाँ। टूल वैश्विक आवेदकों और खरीदारों के लिए बने हैं। भारत-विशेष जाँच सिर्फ़ वहीं आती है जहाँ नियम सच में भारत का हो, जैसे MBBS लाइसेंस रास्ते के लिए NEET।"
+        }
+      ]
+    }
+  },
+  "ja": {
+    "title": "中国のツール｜適合・奨学金・書類・日程",
+    "description": "適合チェック、奨学金の見込み、書類の準備、入学期の日程、費用の幅。中国への留学・旅行・調達を、Route to Abroadのツールで先に見積もれます。",
+    "heading": "中国ルートのツール",
+    "paragraphs": [
+      "適合チェック、奨学金の見込み、書類の準備、入学期の日程、費用の幅。中国への留学・旅行・調達を、Route to Abroadのツールで先に見積もれます。",
+      "これらのツールは、中国への留学、旅行、調達について、実務で使える最初の答えを出します。保証ではなく計画の補助です。結果はそのままWhatsAppでアドバイザーに送り、人が確認します。"
+    ],
+    "bodyHeading": "ツールを選び、先に答えを得る",
+    "cards": [
+      {
+        "path": "/tools/fit-check",
+        "copy": [
+          "適合チェック",
+          "いくつかの質問に答えると、留学、旅行、調達のルートが出ます。"
+        ]
+      },
+      {
+        "path": "/tools/scholarship-eligibility",
+        "copy": [
+          "奨学金の適合",
+          "課程、成績の幅、英語の準備から、奨学金の見込み帯を見ます。"
+        ]
+      },
+      {
+        "path": "/tools/cost-calculator",
+        "copy": [
+          "留学費用の計算機",
+          "中国留学でよくある道筋について、学費と生活費の幅を試算します。"
+        ]
+      },
+      {
+        "path": "/tools/document-checklist",
+        "copy": [
+          "書類チェックリスト",
+          "大学と奨学金の出願に合わせた、自分用のリストを作ります。"
+        ]
+      },
+      {
+        "path": "/tools/timeline-planner",
+        "copy": [
+          "日程プランナー",
+          "目標の入学期から逆算し、月ごとの節目を並べます。"
+        ]
+      },
+      {
+        "path": "/tools/trade-cost-calculator",
+        "copy": [
+          "貿易費用の計算機",
+          "中国から仕向地までの、着地コストの幅を試算します。"
+        ]
+      }
+    ],
+    "faq": {
+      "heading": "ツールについて最初に聞かれること",
+      "items": [
+        {
+          "question": "このツールは、入学やビザの最終判断ですか？",
+          "answer": "いいえ。計画の幅と準備の確認です。最終判断は大学、奨学金の機関、ビザ当局が行います。"
+        },
+        {
+          "question": "結果をすぐRoute to Abroadに共有できますか？",
+          "answer": "はい。どのツールの結果も、文面を入れたWhatsAppで送れます。アドバイザーが1営業日以内に確認します。"
+        },
+        {
+          "question": "世界各地の出願者と買い手に使えますか？",
+          "answer": "はい。世界各地の出願者と買い手向けです。インド固有の確認は、MBBSの免許経路におけるNEETのように、その国だけの規則がある場合に限って出ます。"
+        }
+      ]
+    }
+  },
+  "pt": {
+    "title": "Ferramentas da China: encaixe, bolsa e prazos",
+    "description": "Ferramentas da Route to Abroad para compatibilidade, bolsa, documentos, cronograma de ingresso e faixas de custo na China.",
+    "heading": "Ferramentas para a rota à China",
+    "paragraphs": [
+      "Ferramentas da Route to Abroad para compatibilidade, bolsa, documentos, cronograma de ingresso e faixas de custo na China.",
+      "Estas ferramentas dão uma primeira resposta prática para estudos, viagens e sourcing na China. São apoio de planejamento, não garantia. Cada resultado pode ir direto a um consultor no WhatsApp."
+    ],
+    "bodyHeading": "Escolha uma ferramenta e veja a resposta primeiro",
+    "cards": [
+      {
+        "path": "/tools/fit-check",
+        "copy": [
+          "Teste de compatibilidade",
+          "Responda algumas perguntas e veja a rota de estudos, viagem ou sourcing."
+        ]
+      },
+      {
+        "path": "/tools/scholarship-eligibility",
+        "copy": [
+          "Elegibilidade para bolsa",
+          "Veja a faixa provável de bolsa pelo nível, pelas notas e pelo inglês."
+        ]
+      },
+      {
+        "path": "/tools/cost-calculator",
+        "copy": [
+          "Calculadora de custo de estudos",
+          "Estime faixas de mensalidade e custo de vida nos percursos mais comuns na China."
+        ]
+      },
+      {
+        "path": "/tools/document-checklist",
+        "copy": [
+          "Lista de documentos",
+          "Monte a lista sob medida para candidatura à universidade e à bolsa."
+        ]
+      },
+      {
+        "path": "/tools/timeline-planner",
+        "copy": [
+          "Planejador de cronograma",
+          "Marque mês a mês o que falta, a partir da data de ingresso."
+        ]
+      },
+      {
+        "path": "/tools/trade-cost-calculator",
+        "copy": [
+          "Calculadora de custo landed",
+          "Estime a faixa de custo landed do sourcing na China até o seu destino."
+        ]
+      }
+    ],
+    "faq": {
+      "heading": "Perguntas que as pessoas fazem primeiro",
+      "items": [
+        {
+          "question": "Estas ferramentas decidem admissão ou visto?",
+          "answer": "Não. Elas mostram faixas de planejamento e o que falta preparar. A decisão final é da universidade, do órgão da bolsa e da autoridade de vistos."
+        },
+        {
+          "question": "Dá para enviar o resultado à Route to Abroad na hora?",
+          "answer": "Sim. Cada resultado sai como mensagem pronta no WhatsApp, e um consultor revê em até um dia útil."
+        },
+        {
+          "question": "As ferramentas servem a candidatos e compradores de qualquer país?",
+          "answer": "Sim. Foram feitas para candidatos e compradores no mundo todo. A checagem específica da Índia só aparece quando a regra é só da Índia, como o NEET no percurso de habilitação do MBBS."
+        }
+      ]
+    }
+  },
+  "zh": {
+    "title": "来华规划工具：奖学金、材料、费用与时间表",
+    "description": "用 Route to Abroad 的在线工具规划来华留学、旅行或从中国采购。几道题帮您理清下一步，还可初步评估奖学金资格、生成申请材料清单、倒排入学批次时间表，并估算留学费用和采购到岸总成本的范围。",
+    "heading": "来华留学、旅行与中国采购工具",
+    "paragraphs": [
+      "用 Route to Abroad 的在线工具规划来华留学、旅行或从中国采购。几道题帮您理清下一步，还可初步评估奖学金资格、生成申请材料清单、倒排入学批次时间表，并估算留学费用和采购到岸总成本的范围。",
+      "无论是来华留学、旅行，还是从中国采购，这些工具都能帮您了解初步可行的方案。结果仅供规划参考，不作任何保证。您可以直接通过 WhatsApp 将结果发给顾问，请对方帮您核对。"
+    ],
+    "bodyHeading": "选一个工具，先看结果",
+    "cards": [
+      {
+        "path": "/tools/fit-check",
+        "copy": [
+          "方案初步评估",
+          "回答几个问题，看看来华留学、旅行或从中国采购可以怎么安排。"
+        ]
+      },
+      {
+        "path": "/tools/scholarship-eligibility",
+        "copy": [
+          "奖学金资格评估",
+          "根据申请层次、成绩区间和英语准备情况，了解您可能符合哪一档奖学金条件。"
+        ]
+      },
+      {
+        "path": "/tools/cost-calculator",
+        "copy": [
+          "留学费用估算",
+          "估算常见来华留学方案的学费和生活费区间。"
+        ]
+      },
+      {
+        "path": "/tools/document-checklist",
+        "copy": [
+          "申请材料清单",
+          "按您的申请情况生成院校和奖学金申请材料清单。"
+        ]
+      },
+      {
+        "path": "/tools/timeline-planner",
+        "copy": [
+          "申请时间规划",
+          "从目标入学批次的开学日期往前倒推，列出每个月要完成的事项。"
+        ]
+      },
+      {
+        "path": "/tools/trade-cost-calculator",
+        "copy": [
+          "采购到岸总成本估算",
+          "估算货物从中国采购并运抵目的地的到岸总成本区间。"
+        ]
+      }
+    ],
+    "faq": {
+      "heading": "大家最先问到的工具问题",
+      "items": [
+        {
+          "question": "工具结果就是最终的录取或签证决定吗？",
+          "answer": "不是。工具只提供规划区间，并帮您初步判断准备情况。最终决定由院校、奖学金评审机构和签证主管部门作出。"
+        },
+        {
+          "question": "怎么快速把工具结果发给 Route to Abroad？",
+          "answer": "每个工具都会自动生成一条 WhatsApp 消息，您可以直接发送。顾问会在一个工作日内查看您的结果。"
+        },
+        {
+          "question": "各国的申请人和采购商都能用这些工具吗？",
+          "answer": "可以。工具面向全球申请人和采购商，只有在规则仅适用于印度时才会提示相关要求，例如印度临床医学（MBBS）执业路径涉及的 NEET 考试。"
+        }
+      ]
+    }
+  }
+}

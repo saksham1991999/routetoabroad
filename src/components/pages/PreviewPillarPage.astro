@@ -1,0 +1,203 @@
+---
+import { Picture } from 'astro:assets';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import DeskHero from './DeskHero.astro';
+import { DEFAULT_LOCALE, translatePath, type Locale } from '../../lib/i18n';
+import { faqSchema, serviceSchema } from '../../lib/schema';
+import { whatsappHref } from '../../lib/site';
+import { previewPillarFaqs, type PreviewPillar } from '../../data/faqs';
+import { TRADE_CATEGORIES, TRADE_SKUS } from '../../data/trade-catalog';
+import { TRADE } from '../../i18n/pages/china-sourcing';
+import campus from '../../assets/images/campus-ink.jpg';
+import previews from '../../i18n/pages/preview-pillars.json';
+import '../../styles/preview-pillars.css';
+
+type Link = { label: string; href: string };
+type Copy = { title: string; text: string };
+type Study = {
+  handle: Copy & { items: string[] };
+  universities: Copy & { stat: string; imageAlt: string; cityLabel: string; cities: string[]; items: Copy[] };
+  journey: { title: string; items: Copy[]; note: string };
+  partners: Copy & { items: { title: string; points: string[] }[]; note: string; email: Link };
+};
+type Travel = {
+  itinerary: Copy & { items: { question: string; steps: string[]; open: boolean }[] };
+  included: Copy & { stat: string; statLabel: string; items: Copy[]; cityLabel: string; cities: string[] };
+};
+type Trade = {
+  fee: string;
+  options: Copy & { items: (Copy & { link: Link })[] };
+  network: Copy & { stat: string; statTitle: string; statLabel: string; categories: string[]; steps: string[] };
+};
+type PageKey = PreviewPillar;
+type Pillar = {
+  meta: { title: string; description: string };
+  hero: { title: string; crumb: string; strong: string; rest: string; lede: string };
+  overview: Copy & { items: Copy[]; plan?: Link };
+  faq: { title: string };
+  cta: Copy & { plan: Link; whatsapp: { label: string; message: string } };
+  study?: Study;
+  travel?: Travel;
+  trade?: Trade;
+};
+interface Props { locale?: Locale; page: PageKey }
+const { locale = DEFAULT_LOCALE, page } = Astro.props;
+const t: Pillar = previews[locale][page];
+const { study, travel, trade } = t;
+const desk = {
+  'study-in-china': { purpose: 'study', image: 'education', id: 'prog', areaServed: ['IN', 'CN', 'SA', 'AE', 'NG', 'KE'] },
+  'china-travel': { purpose: 'travel', image: 'tourism', id: 'trip-types', areaServed: ['IN', 'CN'] },
+  'china-sourcing': { purpose: 'trade', image: 'trade', id: 'trade-services', areaServed: ['US', 'IN', 'CN', 'AE', 'SA', 'NG', 'KE', 'GB', 'DE'] },
+} as const;
+const d = desk[page];
+const route = '/' + page;
+const wa = whatsappHref('china', t.cta.whatsapp.message);
+const pageFaqs = previewPillarFaqs(locale, page);
+const travelCityPaths = ['/cities/beijing', '/cities/shanghai', '/cities/hangzhou', '/cities'];
+const catalog = TRADE[locale].catalog;
+const catalogGroups = TRADE_CATEGORIES.map(({ id, name }) => ({
+  name,
+  products: TRADE_SKUS.filter(({ category }) => category === id),
+}));
+const icons = {
+  study: ['M12 4v16M4 12h16','M3 7h18v10H3zM8 21h8m-4-4v4','M4 7h16v13H4zM9 7V4h6v3','M2 10l10-5 10 5-10 5zM6 12v5c2 3 10 3 12 0v-5','M4 20V9m5 11V4m5 16v-8m5 8V7','M3 4h18v14H8l-5 3z'],
+  travel: ['M2 10l10-5 10 5-10 5zM6 12v5c2 3 10 3 12 0v-5','M4 7h16v13H4zM9 7V4h6v3','M2 11h20M5 7l7-4 7 4M5 16v4h14v-4'],
+  trade: ['M3 7h18v14H3zM8 7V4h8v3','M4 20V8l5 3V8l6 3V5h5v15z','M4 12l5 5L20 6','M7 3h7l4 4v14H7zM10 11h5m-5 4h5','M2 8h13v10H2zm13 4h4l3 4v2h-7','M3 4h18v14H8l-5 3z'],
+};
+---
+<BaseLayout exactMetadata locale={locale} mobileWhatsAppHref={wa} title={t.meta.title} description={t.meta.description} path={route} image={`/og/${d.image}.jpg`}
+  crumbs={[{ name: t.hero.crumb, url: translatePath(route, locale) }]}
+  jsonLd={[serviceSchema({ name: t.hero.title, description: t.meta.description, url: translatePath(route, locale), serviceType: t.hero.title, areaServed: [...d.areaServed] }), faqSchema(pageFaqs)]}>
+  <DeskHero locale={locale} crumb={t.hero.crumb} title={t.hero.title} lede={t.hero.lede} qa={t.hero} purpose={d.purpose} legacyPlannerFragment={study ? 'apply' : trade ? 'enquire' : undefined} />
+  <section class="section pp-bordered" aria-labelledby={`${d.id}-h`}>
+    <div class="wrap">
+      <h2 id={`${d.id}-h`} class="h-section pp-heading">{t.overview.title}</h2>
+      <p class="lead pp-lead">{t.overview.text}</p>
+      <ul class:list={['pp-overview', { 'pp-overview-cards': trade }]}>
+        {t.overview.items.map((item, i) => <li class:list={[{ card: trade }]}>
+          <div class="pp-overview-label"><span class="pp-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={icons[d.purpose][i]} /></svg></span><h3>{item.title}</h3></div>
+          <p>{item.text}</p>
+        </li>)}
+      </ul>
+      {t.overview.plan && <a href={t.overview.plan.href} class="btn btn-primary pp-plan">{t.overview.plan.label}<span aria-hidden="true" class="rtl-arrow">→</span></a>}
+      {trade && <p class="pp-message">{trade.fee}</p>}
+    </div>
+  </section>
+  {study && <>
+    <section class="section pp-muted" aria-labelledby="handle-h">
+      <div class="wrap pp-split">
+        <div><h2 id="handle-h" class="h-section">{study.handle.title}</h2><p class="lead pp-lead">{study.handle.text}</p></div>
+        <ul class="pp-feature-grid">
+          {study.handle.items.map((item, i) => <li class="card pp-feature"><span class="pp-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d={icons.study[i]} /></svg></span><p><strong>{item}</strong></p></li>)}
+        </ul>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="unis-h">
+      <div class="wrap">
+        <div class="pp-campus-head"><span class="pp-campus-stat">{study.universities.stat}</span><h2 id="unis-h" class="h-section">{study.universities.title}</h2></div>
+        <p class="lead pp-lead">{study.universities.text}</p>
+        <div class="pp-campus-image"><Picture src={campus} alt={study.universities.imageAlt} widths={[640, 1000, 1440]} sizes="(max-width: 1440px) 100vw, 1360px" formats={['avif', 'webp']} loading="lazy" /></div>
+        <p class="pp-city-line">{study.universities.cityLabel} <strong>{study.universities.cities.join(' · ')}</strong></p>
+        <ul class="pp-chips pp-mobile-chips">{study.universities.cities.map((city) => <li>{city}</li>)}</ul>
+        <ol class="pp-proof-grid">{study.universities.items.map((item, i) => <li><span class="pp-step" aria-hidden="true">/{String(i + 1).padStart(2, '0')}</span><h3>{item.title}</h3><p>{item.text}</p></li>)}</ol>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="journey-h">
+      <div class="wrap">
+        <h2 id="journey-h" class="h-section pp-heading">{study.journey.title}</h2>
+        <ol class="pp-journey">{study.journey.items.map((item, i) => <li><span class="pp-index" aria-hidden="true">{i + 1}</span><h3>{item.title}</h3><p>{item.text}</p></li>)}</ol>
+        <p class="pp-after-arrival">{study.journey.note}</p>
+      </div>
+    </section>
+    <section class="section pp-muted" aria-labelledby="partner-h">
+      <div class="wrap">
+        <h2 id="partner-h" class="h-section pp-heading">{study.partners.title}</h2>
+        <p class="lead pp-lead">{study.partners.text}</p>
+        <div class="pp-two-col">{study.partners.items.map((item) => <article class="card pp-box"><h3>{item.title}</h3><ul class="pp-checks">{item.points.map(point => <li>{point}</li>)}</ul></article>)}</div>
+        <p class="pp-partner-note">{study.partners.note}{' '}<a class="link" href={study.partners.email.href}>{study.partners.email.label}</a></p>
+      </div>
+    </section>
+  </>}
+  {travel && <>
+    <section class="section pp-muted" aria-labelledby="itinerary-h">
+      <div class="wrap">
+        <h2 id="itinerary-h" class="h-section pp-heading">{travel.itinerary.title}</h2>
+        <p class="lead pp-lead">{travel.itinerary.text}</p>
+        <div class="pp-itinerary">{travel.itinerary.items.map((item) => <details class="card" open={item.open}><summary>{item.question}<span aria-hidden="true"></span></summary><ol>{item.steps.map((step, i) => <li><span class="pp-index" aria-hidden="true">{i + 1}</span>{step}</li>)}</ol></details>)}</div>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="included-h">
+      <div class="wrap pp-split">
+        <div><h2 id="included-h" class="h-section">{travel.included.title}</h2><p class="lead pp-lead">{travel.included.text}</p><p class="pp-message"><strong>{travel.included.stat}</strong><span>{travel.included.statLabel}</span></p></div>
+        <ul class="pp-feature-grid pp-feature-stack">{travel.included.items.map((item, i) => <li class="card pp-feature"><span class="pp-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d={icons.trade[i + 3]} /></svg></span><div><h3>{item.title}</h3><p>{item.text}</p></div></li>)}</ul>
+      </div>
+      <div class="wrap pp-city-group"><p>{travel.included.cityLabel}</p><ul class="pp-chips">{travel.included.cities.map((city, i) => <li class="pp-city-chip"><a class="link" href={translatePath(travelCityPaths[i] ?? '/cities', locale)}>{city}</a></li>)}</ul></div>
+    </section>
+  </>}
+  {trade && <>
+    <section class="section pp-muted" aria-labelledby="options-h">
+      <div class="wrap">
+        <h2 id="options-h" class="h-section pp-heading">{trade.options.title}</h2>
+        <p class="lead pp-lead">{trade.options.text}</p>
+        <div class="pp-two-col">{trade.options.items.map((item, i) => <article class="card pp-box"><h3>{item.title}</h3><p>{item.text}</p><a class:list={['btn', i ? 'btn-primary' : 'btn-quiet']} href={item.link.href.startsWith('/') ? translatePath('/tools/trade-cost-calculator', locale) : item.link.href}>{item.link.label}<span class="rtl-arrow" aria-hidden="true">→</span></a></article>)}</div>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="network-h">
+      <div class="wrap pp-split">
+        <div><h2 id="network-h" class="h-section">{trade.network.title}</h2><p class="lead pp-lead">{trade.network.text}</p><div class="pp-network"><p>{trade.network.statTitle}</p><p><strong>{trade.network.stat}</strong><span>{trade.network.statLabel}</span></p></div></div>
+        <div><ul class="pp-chips">{trade.network.categories.map((c) => <li>{c}</li>)}</ul><ol class="pp-feature-grid pp-network-steps">{trade.network.steps.map((item, i) => <li class="card pp-feature"><span class="pp-index" aria-hidden="true">{i + 1}</span><strong>{item}</strong></li>)}</ol></div>
+      </div>
+    </section>
+    <section id="catalog" class="section pp-muted pp-legacy-anchor" aria-labelledby="catalog-h">
+      <div class="wrap">
+        <h2 id="catalog-h" class="h-section pp-heading">{catalog.eyebrow}</h2>
+        <div class="pp-two-col">
+          {catalogGroups.map((group) => (
+            <details class="card pp-box">
+              <summary>{group.name}</summary>
+              <ul>
+                {group.products.map((item) => (
+                  <li>
+                    <span class="num">{item.sku}</span>{' '}<strong>{item.name}</strong>{' '}
+                    <a class="link" href={whatsappHref('china', catalog.quotePrefill.replace('{sku}', item.sku).replace('{name}', item.name))}
+                      aria-label={catalog.quoteAria.replace('{sku}', item.sku).replace('{name}', item.name)}
+                      target="_blank" rel="noopener noreferrer">{catalog.quote}</a>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+  </>}
+  <section class="section pp-bordered" aria-labelledby="faq-h">
+    <div class="wrap pp-split pp-faq-split">
+      <h2 id="faq-h" class="h-section">{t.faq.title}</h2>
+      <div class="pp-faq">{pageFaqs.map((item) => <details><summary>{item.question}<span aria-hidden="true"></span></summary><p>{item.answer}</p></details>)}</div>
+    </div>
+  </section>
+  <section class="pp-cta wrap" aria-labelledby="cta-h">
+    <div class="pp-cta-panel">
+      <svg viewBox="0 0 1200 750" class="pp-cta-decoration" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><path d="M865 70c-175 102-105 157 22 190 249 65 189 194 36 233-153 39-191 126-121 204" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 8" /><circle cx="865" cy="70" r="8" fill="currentColor" /><circle cx="803" cy="697" r="8" fill="currentColor" /></svg>
+      <div><h2 id="cta-h" class="h-section">{t.cta.title}</h2><p class="lead pp-lead">{t.cta.text}</p><div class="pp-cta-actions"><a href={t.cta.plan.href} class="btn btn-primary">{t.cta.plan.label}<span class="rtl-arrow" aria-hidden="true">→</span></a><a href={wa} target="_blank" rel="noopener noreferrer" class="btn btn-quiet">{t.cta.whatsapp.label}</a></div></div>
+    </div>
+  </section>
+</BaseLayout>
+
+
+<style>
+  .pp-city-group .pp-chips .pp-city-chip {
+    padding-inline: 0;
+  }
+  .pp-city-chip a {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 2.75rem;
+    padding-inline: 1rem;
+  }
+  .pp-city-chip a:focus-visible {
+    border-radius: var(--radius-pill);
+    outline-offset: -3px;
+  }
+</style>

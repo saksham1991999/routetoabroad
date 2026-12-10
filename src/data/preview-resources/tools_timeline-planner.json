@@ -1,0 +1,848 @@
+{
+  "en": {
+    "title": "China Intake Timeline Planner",
+    "description": "Plan your month-by-month study timeline for China intakes, including application, scholarship, and visa milestones.",
+    "heading": "China intake timeline planner",
+    "paragraphs": [
+      "Plan your month-by-month study timeline for China intakes, including application, scholarship, and visa milestones.",
+      "Most missed China intakes happen because timelines start too late, not because students are unqualified. This planner counts backward from your target intake month and highlights what should already be finished versus what comes next."
+    ],
+    "bodyHeading": "China intake timeline planner",
+    "faq": {
+      "heading": "Timeline planner FAQs",
+      "items": [
+        {
+          "question": "Why plan this far in advance?",
+          "answer": "Because documents, attestations, scholarship windows, and visa files all have different lead times. Backward planning prevents last-minute bottlenecks."
+        },
+        {
+          "question": "Are these dates exact for every university?",
+          "answer": "No. They are planning anchors based on common windows. You still need to verify each university and embassy timeline for your route."
+        },
+        {
+          "question": "Can I still apply if I am behind schedule?",
+          "answer": "Often yes, but your options may narrow. The timeline helps you see what remains realistic and where faster paths are still possible."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Back",
+        "next": "Build timeline",
+        "submit": "Build timeline",
+        "step": "Step {step} of 1"
+      },
+      "ready": {
+        "heading": "Answer the questions to get your result",
+        "body": "Your result appears here with a ready-to-send WhatsApp message."
+      },
+      "sub": "Generate a backwards timeline so you know what is already due and what comes next.",
+      "content": [
+        {
+          "kind": "select",
+          "label": "Target intake month",
+          "values": [
+            {
+              "label": "Select intake month",
+              "value": ""
+            },
+            {
+              "label": "Mar 2027",
+              "value": "2027-03"
+            },
+            {
+              "label": "Sep 2027",
+              "value": "2027-09"
+            },
+            {
+              "label": "Mar 2028",
+              "value": "2028-03"
+            },
+            {
+              "label": "Sep 2028",
+              "value": "2028-09"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Target intake month",
+          "values": [
+            {
+              "label": "Select intake month",
+              "value": ""
+            },
+            {
+              "label": "Mar 2027",
+              "value": "2027-03"
+            },
+            {
+              "label": "Sep 2027",
+              "value": "2027-09"
+            },
+            {
+              "label": "Mar 2028",
+              "value": "2028-03"
+            },
+            {
+              "label": "Sep 2028",
+              "value": "2028-09"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "ar": {
+    "title": "مخطط مواعيد الالتحاق بالدراسة في الصين",
+    "description": "خطّط للدراسة في الصين شهرًا بشهر، انطلاقًا من شهر بدء الدراسة المستهدف، وحدّد مواعيد التقديم والمنح الدراسية وتأشيرة الطالب.",
+    "heading": "مخطط الجدول الزمني للدراسة في الصين",
+    "paragraphs": [
+      "خطّط للدراسة في الصين شهرًا بشهر، انطلاقًا من شهر بدء الدراسة المستهدف، وحدّد مواعيد التقديم والمنح الدراسية وتأشيرة الطالب.",
+      "يفوّت معظم الطلاب موعد بدء الدراسة في الصين لأنهم يبدؤون التخطيط متأخرين، لا لأنهم لا يستوفون الشروط. يحسب هذا المخطط المواعيد بالرجوع من شهر بدء الدراسة المستهدف، ويوضح ما كان ينبغي إنجازه وما الخطوة التالية."
+    ],
+    "bodyHeading": "مخطط الجدول الزمني للدراسة في الصين",
+    "faq": {
+      "heading": "أسئلة مخطط الجدول الزمني",
+      "items": [
+        {
+          "question": "لماذا أبدأ التخطيط مبكرًا إلى هذا الحد؟",
+          "answer": "لأن تجهيز المستندات وتصديقها والتقديم للمنح الدراسية وإعداد ملف تأشيرة الطالب يستغرق كل منها وقتًا مختلفًا. والتخطيط بالرجوع من موعد بدء الدراسة يجنّبك تراكم الإجراءات في اللحظة الأخيرة."
+        },
+        {
+          "question": "هل هذه المواعيد دقيقة لكل جامعة؟",
+          "answer": "لا. إنها مواعيد استرشادية مبنية على الفترات المعتادة. لا بد من التحقق من مواعيد كل جامعة ومن مواعيد السفارة المعنية بمسارك."
+        },
+        {
+          "question": "هل لا يزال بإمكاني التقديم إذا تأخرت عن الجدول؟",
+          "answer": "غالبًا نعم، لكن خياراتك قد تضيق. يساعدك الجدول على معرفة الخيارات التي لا تزال واقعية والمسارات الأسرع التي ما زالت متاحة."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "رجوع",
+        "next": "إنشاء الجدول الزمني",
+        "submit": "إنشاء الجدول الزمني",
+        "step": "الخطوة {step} من 1"
+      },
+      "ready": {
+        "heading": "أجب عن الأسئلة لتحصل على نتيجتك",
+        "body": "تظهر نتيجتك هنا، مع رسالة جاهزة للإرسال عبر واتساب."
+      },
+      "sub": "أنشئ جدولًا يرجع من موعد بدء الدراسة، لتعرف ما انقضى موعده وما الخطوة التالية.",
+      "content": [
+        {
+          "kind": "select",
+          "label": "شهر بدء الدراسة المستهدف",
+          "values": [
+            {
+              "label": "اختر شهر دفعة القبول",
+              "value": ""
+            },
+            {
+              "label": "Mar 2027",
+              "value": "2027-03"
+            },
+            {
+              "label": "Sep 2027",
+              "value": "2027-09"
+            },
+            {
+              "label": "Mar 2028",
+              "value": "2028-03"
+            },
+            {
+              "label": "Sep 2028",
+              "value": "2028-09"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "شهر بدء الدراسة المستهدف",
+          "values": [
+            {
+              "label": "اختر شهر دفعة القبول",
+              "value": ""
+            },
+            {
+              "label": "Mar 2027",
+              "value": "2027-03"
+            },
+            {
+              "label": "Sep 2027",
+              "value": "2027-09"
+            },
+            {
+              "label": "Mar 2028",
+              "value": "2028-03"
+            },
+            {
+              "label": "Sep 2028",
+              "value": "2028-09"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "de": {
+    "title": "Zeitplan für den Studienstart in China",
+    "description": "Monatlicher Zeitplan bis zum Studienstart in China: Bewerbung, Stipendium, Visum JW202 und X1.",
+    "heading": "Zeitplan für den Studienstart in China",
+    "paragraphs": [
+      "Monatlicher Zeitplan bis zum Studienstart in China: Bewerbung, Stipendium, Visum JW202 und X1.",
+      "Verpasste Studienstarts in China entstehen meist, weil der Zeitplan zu spät beginnt, nicht weil die Noten fehlen. Dieser Planer rechnet vom Wunschmonat zurück und zeigt, was schon erledigt sein sollte und was als Nächstes ansteht."
+    ],
+    "bodyHeading": "Zeitplan für den Studienstart in China",
+    "faq": {
+      "heading": "Fragen zum Zeitplan",
+      "items": [
+        {
+          "question": "Warum so weit im Voraus planen?",
+          "answer": "Unterlagen, Beglaubigungen, Stipendienfenster und Visumakten haben unterschiedliche Vorlaufzeiten. Wer vom Studienstart zurückrechnet, vermeidet Engpässe in letzter Minute."
+        },
+        {
+          "question": "Gelten diese Daten für jede Hochschule?",
+          "answer": "Nein. Es sind Planungsanker nach üblichen Fenstern. Prüfen Sie den Zeitplan jeder Hochschule und der Botschaft für Ihren Weg."
+        },
+        {
+          "question": "Kann ich mich noch bewerben, wenn ich hinter dem Plan liege?",
+          "answer": "Oft ja, aber die Auswahl wird enger. Der Zeitplan zeigt, was noch realistisch ist und wo ein schnellerer Weg bleibt."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Zurück",
+        "next": "Zeitplan erstellen",
+        "submit": "Zeitplan erstellen",
+        "step": "Schritt {step} von 1"
+      },
+      "ready": {
+        "heading": "Beantworten Sie die Fragen, um Ihr Ergebnis zu sehen",
+        "body": "Hier erscheint Ihr Ergebnis mit einer fertigen WhatsApp-Nachricht."
+      },
+      "sub": "Erstellen Sie einen Zeitplan rückwärts, damit klar ist, was bereits fällig ist und was als Nächstes kommt.",
+      "content": [
+        {
+          "kind": "select",
+          "label": "Gewünschter Studienstart",
+          "values": [
+            {
+              "label": "Studienstart auswählen",
+              "value": ""
+            },
+            {
+              "label": "Mar 2027",
+              "value": "2027-03"
+            },
+            {
+              "label": "Sep 2027",
+              "value": "2027-09"
+            },
+            {
+              "label": "Mar 2028",
+              "value": "2028-03"
+            },
+            {
+              "label": "Sep 2028",
+              "value": "2028-09"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Gewünschter Studienstart",
+          "values": [
+            {
+              "label": "Studienstart auswählen",
+              "value": ""
+            },
+            {
+              "label": "Mar 2027",
+              "value": "2027-03"
+            },
+            {
+              "label": "Sep 2027",
+              "value": "2027-09"
+            },
+            {
+              "label": "Mar 2028",
+              "value": "2028-03"
+            },
+            {
+              "label": "Sep 2028",
+              "value": "2028-09"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "es": {
+    "title": "Calendario de convocatorias para estudiar en China",
+    "description": "Calcule cuándo preparar los documentos, solicitar admisión y becas y tramitar el visado de estudiante según el mes de inicio en China.",
+    "heading": "Calendario para solicitar admisión en China",
+    "paragraphs": [
+      "Calcule cuándo preparar los documentos, solicitar admisión y becas y tramitar el visado de estudiante según el mes de inicio en China.",
+      "Empezar tarde suele ser la principal razón por la que se pierde una convocatoria, más que la falta de méritos. Este calendario orientativo parte del mes en que quiere empezar y calcula hacia atrás: verá qué plazos han pasado y qué pasos vienen después."
+    ],
+    "bodyHeading": "Calendario para solicitar admisión en China",
+    "faq": {
+      "heading": "Preguntas sobre el calendario de solicitudes",
+      "items": [
+        {
+          "question": "¿Por qué conviene planificar con tanta antelación?",
+          "answer": "Los documentos, las legalizaciones, las convocatorias de becas y el trámite del visado tienen plazos distintos. Si planifica a partir del mes de inicio, evita contratiempos de última hora."
+        },
+        {
+          "question": "¿Son fechas exactas para todas las universidades?",
+          "answer": "No. Son fechas orientativas basadas en plazos habituales. Confirme las fechas para su programa con la universidad y la embajada."
+        },
+        {
+          "question": "¿Puedo postular si voy con retraso?",
+          "answer": "Muchas veces sí, aunque puede haber menos opciones. El calendario le ayuda a ver qué trámites todavía puede completar y dónde puede avanzar más rápido."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Atrás",
+        "next": "Crear calendario",
+        "submit": "Crear calendario",
+        "step": "Paso {step} de 1"
+      },
+      "ready": {
+        "heading": "Responda las preguntas para ver su resultado",
+        "body": "El resultado aparece aquí, con un mensaje de WhatsApp listo para enviar."
+      },
+      "sub": "Genere un calendario hacia atrás para ver qué plazos ya vencieron y qué viene después.",
+      "content": [
+        {
+          "kind": "select",
+          "label": "Mes previsto de inicio",
+          "values": [
+            {
+              "label": "Seleccione el mes de inicio",
+              "value": ""
+            },
+            {
+              "label": "Mar 2027",
+              "value": "2027-03"
+            },
+            {
+              "label": "Sep 2027",
+              "value": "2027-09"
+            },
+            {
+              "label": "Mar 2028",
+              "value": "2028-03"
+            },
+            {
+              "label": "Sep 2028",
+              "value": "2028-09"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Mes previsto de inicio",
+          "values": [
+            {
+              "label": "Seleccione el mes de inicio",
+              "value": ""
+            },
+            {
+              "label": "Mar 2027",
+              "value": "2027-03"
+            },
+            {
+              "label": "Sep 2027",
+              "value": "2027-09"
+            },
+            {
+              "label": "Mar 2028",
+              "value": "2028-03"
+            },
+            {
+              "label": "Sep 2028",
+              "value": "2028-09"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "fr": {
+    "title": "Calendrier de rentrée pour étudier en Chine",
+    "description": "Préparez votre rentrée en Chine mois par mois, de la candidature à la demande de visa étudiant, en repérant les échéances des bourses d’études.",
+    "heading": "Études en Chine : calendrier de rentrée",
+    "paragraphs": [
+      "Préparez votre rentrée en Chine mois par mois, de la candidature à la demande de visa étudiant, en repérant les échéances des bourses d’études.",
+      "Si des étudiants manquent leur rentrée en Chine, c’est le plus souvent parce qu’ils ont commencé trop tard. Le calendrier remonte à partir du mois de rentrée visé pour vous montrer les échéances déjà passées et la prochaine étape à prévoir."
+    ],
+    "bodyHeading": "Études en Chine : calendrier de rentrée",
+    "faq": {
+      "heading": "Questions sur le calendrier de candidature",
+      "items": [
+        {
+          "question": "Pourquoi s’y prendre aussi tôt ?",
+          "answer": "La préparation des documents, l’obtention des attestations, les demandes de bourse et le visa suivent des délais différents. En partant de la date de rentrée, vous évitez les blocages de dernière minute."
+        },
+        {
+          "question": "Ces dates sont-elles exactes pour toutes les universités ?",
+          "answer": "Non. Ce sont des repères basés sur les périodes habituelles. Pour votre projet, vérifiez toujours le calendrier de chaque université et celui de l’ambassade."
+        },
+        {
+          "question": "Puis-je encore candidater si j’ai pris du retard ?",
+          "answer": "Souvent, oui, mais vos possibilités peuvent se réduire. Le calendrier vous montre ce qui reste réaliste et quelles options peuvent encore avancer plus vite."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Retour",
+        "next": "Créer mon calendrier",
+        "submit": "Créer mon calendrier",
+        "step": "Étape {step} sur 1"
+      },
+      "ready": {
+        "heading": "Répondez aux questions pour obtenir votre résultat",
+        "body": "Votre résultat s’affiche ici, avec un message WhatsApp prêt à envoyer."
+      },
+      "sub": "Créez un calendrier à rebours pour voir ce qui aurait déjà dû être fait et ce qui vient ensuite.",
+      "content": [
+        {
+          "kind": "select",
+          "label": "Mois de rentrée visé",
+          "values": [
+            {
+              "label": "Choisir le mois de rentrée",
+              "value": ""
+            },
+            {
+              "label": "Mar 2027",
+              "value": "2027-03"
+            },
+            {
+              "label": "Sep 2027",
+              "value": "2027-09"
+            },
+            {
+              "label": "Mar 2028",
+              "value": "2028-03"
+            },
+            {
+              "label": "Sep 2028",
+              "value": "2028-09"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Mois de rentrée visé",
+          "values": [
+            {
+              "label": "Choisir le mois de rentrée",
+              "value": ""
+            },
+            {
+              "label": "Mar 2027",
+              "value": "2027-03"
+            },
+            {
+              "label": "Sep 2027",
+              "value": "2027-09"
+            },
+            {
+              "label": "Mar 2028",
+              "value": "2028-03"
+            },
+            {
+              "label": "Sep 2028",
+              "value": "2028-09"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "hi": {
+    "title": "चीन इंटेक टाइमलाइन प्लानर",
+    "description": "लक्ष्य इंटेक से पीछे गिनकर चीन पढ़ाई की महीने-दर-महीने टाइमलाइन बनाएँ: आवेदन, छात्रवृत्ति और वीज़ा।",
+    "heading": "चीन इंटेक टाइमलाइन प्लानर",
+    "paragraphs": [
+      "लक्ष्य इंटेक से पीछे गिनकर चीन पढ़ाई की महीने-दर-महीने टाइमलाइन बनाएँ: आवेदन, छात्रवृत्ति और वीज़ा।",
+      "चीन के ज़्यादातर छूटे इंटेक देर से शुरू हुई टाइमलाइन की वजह से होते हैं, योग्यता की कमी से नहीं। यह प्लानर लक्ष्य इंटेक महीने से पीछे गिनता है, और दिखाता है क्या पूरा हो चुका है और आगे क्या है।"
+    ],
+    "bodyHeading": "चीन इंटेक टाइमलाइन प्लानर",
+    "faq": {
+      "heading": "टाइमलाइन प्लानर के सामान्य प्रश्न",
+      "items": [
+        {
+          "question": "इतने पहले योजना क्यों?",
+          "answer": "क्योंकि दस्तावेज़, सत्यापन, छात्रवृत्ति विंडो और वीज़ा फ़ाइल, सबका समय अलग होता है। पीछे से योजना आखिरी वक्त की अड़चन रोकती है।"
+        },
+        {
+          "question": "क्या ये तारीखें हर विश्वविद्यालय के लिए ठीक हैं?",
+          "answer": "नहीं। ये आम विंडो पर आधारित योजना के सहारे हैं। अपने रास्ते के लिए हर विश्वविद्यालय और दूतावास की टाइमलाइन फिर भी जाँचें।"
+        },
+        {
+          "question": "शेड्यूल से पीछे हों तो भी आवेदन हो सकता है?",
+          "answer": "अक्सर हाँ, पर विकल्प सिकुड़ सकते हैं। टाइमलाइन दिखाती है क्या अभी यथार्थ है, और कहाँ तेज़ रास्ता अभी भी खुला है।"
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "पीछे",
+        "next": "टाइमलाइन बनाएँ",
+        "submit": "टाइमलाइन बनाएँ",
+        "step": "चरण {step} / 1"
+      },
+      "ready": {
+        "heading": "नतीजा पाने के लिए सवालों के जवाब दें",
+        "body": "नतीजा यहाँ दिखेगा, साथ में भेजने के लिए तैयार WhatsApp संदेश।"
+      },
+      "sub": "पीछे से टाइमलाइन बनाएँ, ताकि पता चले क्या पहले ही देय है और आगे क्या आता है।",
+      "content": [
+        {
+          "kind": "select",
+          "label": "लक्ष्य इंटेक महीना",
+          "values": [
+            {
+              "label": "इंटेक महीना चुनें",
+              "value": ""
+            },
+            {
+              "label": "Mar 2027",
+              "value": "2027-03"
+            },
+            {
+              "label": "Sep 2027",
+              "value": "2027-09"
+            },
+            {
+              "label": "Mar 2028",
+              "value": "2028-03"
+            },
+            {
+              "label": "Sep 2028",
+              "value": "2028-09"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "लक्ष्य इंटेक महीना",
+          "values": [
+            {
+              "label": "इंटेक महीना चुनें",
+              "value": ""
+            },
+            {
+              "label": "Mar 2027",
+              "value": "2027-03"
+            },
+            {
+              "label": "Sep 2027",
+              "value": "2027-09"
+            },
+            {
+              "label": "Mar 2028",
+              "value": "2028-03"
+            },
+            {
+              "label": "Sep 2028",
+              "value": "2028-09"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "ja": {
+    "title": "中国留学の入学期プランナー",
+    "description": "中国留学の入学期に向け、出願、奨学金、ビザの節目を月ごとに逆算します。遅れがちな手続きと次に終えることを先に見られ、大学ごとの日付は別途確認します。",
+    "heading": "中国留学の入学期プランナー",
+    "paragraphs": [
+      "中国留学の入学期に向け、出願、奨学金、ビザの節目を月ごとに逆算します。遅れがちな手続きと次に終えることを先に見られ、大学ごとの日付は別途確認します。",
+      "中国留学の入学期を逃す理由の多くは、力不足ではなく開始が遅いことです。このプランナーは目標の入学月から逆算し、もう終わっているはずのことと、次に来ることを分けます。"
+    ],
+    "bodyHeading": "中国留学の入学期プランナー",
+    "faq": {
+      "heading": "日程プランナーのよくある質問",
+      "items": [
+        {
+          "question": "なぜ、こんなに早く計画するのですか？",
+          "answer": "書類、認証、奨学金の窓口、ビザ書類で、必要な先行期間が違うからです。逆算すると、直前の詰まりを避けられます。"
+        },
+        {
+          "question": "この日付は、どの大学でも正確ですか？",
+          "answer": "いいえ。よくある期間に基づく計画の錨です。ルートごとに、大学と大使館の日程を確認する必要があります。"
+        },
+        {
+          "question": "遅れても出願できますか？",
+          "answer": "できることが多いですが、選択肢は狭まります。日程表は、何がまだ現実的か、どこなら速く進めるかを見るためのものです。"
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "戻る",
+        "next": "日程を作る",
+        "submit": "日程を作る",
+        "step": "ステップ {step} / 1"
+      },
+      "ready": {
+        "heading": "質問に答えると結果が出ます",
+        "body": "結果はここに表示され、そのまま送れるWhatsApp文面も用意されます。"
+      },
+      "sub": "入学月から逆算した日程を作り、すでに過ぎたことと、次に来ることを分けます。",
+      "content": [
+        {
+          "kind": "select",
+          "label": "目標の入学月",
+          "values": [
+            {
+              "label": "入学月を選択",
+              "value": ""
+            },
+            {
+              "label": "Mar 2027",
+              "value": "2027-03"
+            },
+            {
+              "label": "Sep 2027",
+              "value": "2027-09"
+            },
+            {
+              "label": "Mar 2028",
+              "value": "2028-03"
+            },
+            {
+              "label": "Sep 2028",
+              "value": "2028-09"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "目標の入学月",
+          "values": [
+            {
+              "label": "入学月を選択",
+              "value": ""
+            },
+            {
+              "label": "Mar 2027",
+              "value": "2027-03"
+            },
+            {
+              "label": "Sep 2027",
+              "value": "2027-09"
+            },
+            {
+              "label": "Mar 2028",
+              "value": "2028-03"
+            },
+            {
+              "label": "Sep 2028",
+              "value": "2028-09"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "pt": {
+    "title": "Cronograma de ingresso na China",
+    "description": "Planeje mês a mês o ingresso na China: candidatura, bolsa e marcos do visto, a partir do mês em que você quer começar.",
+    "heading": "Cronograma de ingresso na China",
+    "paragraphs": [
+      "Planeje mês a mês o ingresso na China: candidatura, bolsa e marcos do visto, a partir do mês em que você quer começar.",
+      "A maioria dos ingressos perdidos na China começa tarde demais, não por falta de qualificação. O planejador conta para trás a partir do mês de ingresso e mostra o que já deveria estar pronto e o que vem agora."
+    ],
+    "bodyHeading": "Cronograma de ingresso na China",
+    "faq": {
+      "heading": "Dúvidas do cronograma de ingresso",
+      "items": [
+        {
+          "question": "Por que planejar com tanta antecedência?",
+          "answer": "Porque documento, autenticação, janela de bolsa e dossiê de visto têm prazos diferentes. Planejar de trás para a frente evita o aperto de última hora."
+        },
+        {
+          "question": "Estas datas valem para toda universidade?",
+          "answer": "Não. São âncoras de planejamento, com base nas janelas mais comuns. Confirme o calendário de cada universidade e da embaixada da sua rota."
+        },
+        {
+          "question": "Ainda dá para me candidatar se estou atrasado?",
+          "answer": "Muitas vezes sim, mas as opções podem estreitar. O cronograma mostra o que ainda é realista e onde ainda existe um caminho mais rápido."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Voltar",
+        "next": "Montar cronograma",
+        "submit": "Montar cronograma",
+        "step": "Passo {step} de 1"
+      },
+      "ready": {
+        "heading": "Responda às perguntas para ver o resultado",
+        "body": "O resultado aparece aqui, com a mensagem pronta para o WhatsApp."
+      },
+      "sub": "Gere um cronograma de trás para a frente, para ver o que já venceu e o que vem agora.",
+      "content": [
+        {
+          "kind": "select",
+          "label": "Mês de ingresso pretendido",
+          "values": [
+            {
+              "label": "Escolha o mês de ingresso",
+              "value": ""
+            },
+            {
+              "label": "Mar 2027",
+              "value": "2027-03"
+            },
+            {
+              "label": "Sep 2027",
+              "value": "2027-09"
+            },
+            {
+              "label": "Mar 2028",
+              "value": "2028-03"
+            },
+            {
+              "label": "Sep 2028",
+              "value": "2028-09"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Mês de ingresso pretendido",
+          "values": [
+            {
+              "label": "Escolha o mês de ingresso",
+              "value": ""
+            },
+            {
+              "label": "Mar 2027",
+              "value": "2027-03"
+            },
+            {
+              "label": "Sep 2027",
+              "value": "2027-09"
+            },
+            {
+              "label": "Mar 2028",
+              "value": "2028-03"
+            },
+            {
+              "label": "Sep 2028",
+              "value": "2028-09"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "zh": {
+    "title": "来华留学申请时间规划器",
+    "description": "选定来华留学的目标入学批次，按月倒推出选校、准备材料、提交申请、申请奖学金和办理学生签证的关键节点。查看哪些时间已过、下一步该做什么，再与目标院校和使领馆公布的日期核对。",
+    "heading": "来华留学申请时间规划器",
+    "paragraphs": [
+      "选定来华留学的目标入学批次，按月倒推出选校、准备材料、提交申请、申请奖学金和办理学生签证的关键节点。查看哪些时间已过、下一步该做什么，再与目标院校和使领馆公布的日期核对。",
+      "错过来华留学入学批次，多半是因为准备得太晚，而不是不符合申请条件。选定入学月份后，规划器会倒推各项准备的时间，告诉你哪些事项按计划应已完成、接下来该做什么。"
+    ],
+    "bodyHeading": "来华留学申请时间规划器",
+    "faq": {
+      "heading": "申请时间规划常见问题",
+      "items": [
+        {
+          "question": "为什么要提前这么久规划？",
+          "answer": "准备材料、办理认证、申请奖学金和办理学生签证所需的时间各不相同。从入学月份倒推，可以避免临近截止时才发现来不及。"
+        },
+        {
+          "question": "每所大学都按这些日期执行吗？",
+          "answer": "不是。这些节点按常见的时间安排估算，仅供规划参考。请按你的申请方向，逐一核对院校和使领馆公布的时间。"
+        },
+        {
+          "question": "进度落后了，还能申请吗？",
+          "answer": "通常还可以，但选择可能会少一些。用时间表看看哪些选项仍然可行、哪些途径可以更快推进。"
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "上一步",
+        "next": "生成时间表",
+        "submit": "生成时间表",
+        "step": "第 {step} 步，共 1 步"
+      },
+      "ready": {
+        "heading": "回答问题后即可看到结果",
+        "body": "结果会显示在这里，并附上可直接发送的 WhatsApp 消息。"
+      },
+      "sub": "从入学月份倒推时间表，看清哪些节点已经过去、接下来要做什么。",
+      "content": [
+        {
+          "kind": "select",
+          "label": "目标入学月份",
+          "values": [
+            {
+              "label": "选择入学月份",
+              "value": ""
+            },
+            {
+              "label": "Mar 2027",
+              "value": "2027-03"
+            },
+            {
+              "label": "Sep 2027",
+              "value": "2027-09"
+            },
+            {
+              "label": "Mar 2028",
+              "value": "2028-03"
+            },
+            {
+              "label": "Sep 2028",
+              "value": "2028-09"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "目标入学月份",
+          "values": [
+            {
+              "label": "选择入学月份",
+              "value": ""
+            },
+            {
+              "label": "Mar 2027",
+              "value": "2027-03"
+            },
+            {
+              "label": "Sep 2027",
+              "value": "2027-09"
+            },
+            {
+              "label": "Mar 2028",
+              "value": "2028-03"
+            },
+            {
+              "label": "Sep 2028",
+              "value": "2028-09"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

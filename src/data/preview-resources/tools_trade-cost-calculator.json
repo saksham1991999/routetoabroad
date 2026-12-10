@@ -1,0 +1,1748 @@
+{
+  "en": {
+    "title": "China Trade Landed Cost Calculator",
+    "description": "Estimate landed-cost ranges for sourcing from China to your destination using origin port, shipment mode, product category, FOB value, and volume.",
+    "heading": "China trade landed-cost calculator",
+    "paragraphs": [
+      "Estimate landed-cost ranges for sourcing from China to your destination using origin port, shipment mode, product category, FOB value, and volume.",
+      "Landed cost is a range made from freight, insurance, duties, and destination handling, not just FOB price. This calculator helps you compare low-high outcomes before placing orders so you can plan margins with fewer surprises."
+    ],
+    "bodyHeading": "China trade landed-cost calculator",
+    "faq": {
+      "heading": "Trade cost calculator FAQs",
+      "items": [
+        {
+          "question": "Is this a final landed-cost quote?",
+          "answer": "No. It is a planning estimate. Final landed cost depends on exact HS code, consignee profile, broker fees, and real-time freight offers."
+        },
+        {
+          "question": "Why do ranges widen for some destinations?",
+          "answer": "Longer lanes, customs variance, and wider duty bands create larger uncertainty windows, so low-high ranges are more realistic than single numbers."
+        },
+        {
+          "question": "Which destination countries does it cover?",
+          "answer": "It covers multiple destination regions worldwide for cargo sourced from China, including India, GCC, Africa, Europe, the Americas, and Southeast Asia."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Back",
+        "next": "Next",
+        "submit": "Show my result",
+        "step": "Step {step} of {total}"
+      },
+      "ready": {
+        "heading": "Answer the questions to get your result",
+        "body": "Your result appears here with a ready-to-send WhatsApp message."
+      },
+      "sub": "Estimate landed-cost ranges for global sourcing from China, then send your numbers for a route-level quote.",
+      "content": [
+        {
+          "kind": "select",
+          "label": "China origin port region",
+          "values": [
+            {
+              "label": "Select origin",
+              "value": ""
+            },
+            {
+              "label": "Shenzhen",
+              "value": "shenzhen"
+            },
+            {
+              "label": "Guangzhou",
+              "value": "guangzhou"
+            },
+            {
+              "label": "Ningbo",
+              "value": "ningbo"
+            },
+            {
+              "label": "Shanghai",
+              "value": "shanghai"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "China origin port region",
+          "values": [
+            {
+              "label": "Select origin",
+              "value": ""
+            },
+            {
+              "label": "Shenzhen",
+              "value": "shenzhen"
+            },
+            {
+              "label": "Guangzhou",
+              "value": "guangzhou"
+            },
+            {
+              "label": "Ningbo",
+              "value": "ningbo"
+            },
+            {
+              "label": "Shanghai",
+              "value": "shanghai"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Destination market",
+          "values": [
+            {
+              "label": "Select destination",
+              "value": ""
+            },
+            {
+              "label": "India",
+              "value": "india"
+            },
+            {
+              "label": "GCC",
+              "value": "gcc"
+            },
+            {
+              "label": "Africa",
+              "value": "africa"
+            },
+            {
+              "label": "Europe",
+              "value": "europe"
+            },
+            {
+              "label": "Americas",
+              "value": "americas"
+            },
+            {
+              "label": "Southeast Asia",
+              "value": "sea"
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Shipping mode",
+          "values": [
+            {
+              "label": "Sea FCL 20 ft",
+              "value": null
+            },
+            {
+              "label": "Sea FCL 40HQ",
+              "value": null
+            },
+            {
+              "label": "Sea LCL",
+              "value": null
+            },
+            {
+              "label": "Air cargo",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Product category",
+          "values": [
+            {
+              "label": "Select category",
+              "value": ""
+            },
+            {
+              "label": "Electronics",
+              "value": "electronics"
+            },
+            {
+              "label": "Solar components",
+              "value": "solar"
+            },
+            {
+              "label": "EV parts and accessories",
+              "value": "ev"
+            },
+            {
+              "label": "Machinery",
+              "value": "machinery"
+            },
+            {
+              "label": "Textiles",
+              "value": "textiles"
+            },
+            {
+              "label": "Hardware",
+              "value": "hardware"
+            }
+          ]
+        },
+        {
+          "kind": "input",
+          "label": "FOB cargo value (USD)",
+          "values": []
+        },
+        {
+          "kind": "input",
+          "label": "Shipment volume (CBM)",
+          "values": []
+        }
+      ]
+    }
+  },
+  "ar": {
+    "title": "حاسبة التكلفة عند الوصول من الصين",
+    "description": "قدّر نطاق التكلفة الإجمالية عند الوصول لبضائعك المورّدة من الصين إلى وجهتك، بحسب ميناء الشحن وطريقته وفئة المنتج وقيمة FOB وحجم الشحنة.",
+    "heading": "حاسبة التكلفة الإجمالية عند الوصول من الصين",
+    "paragraphs": [
+      "قدّر نطاق التكلفة الإجمالية عند الوصول لبضائعك المورّدة من الصين إلى وجهتك، بحسب ميناء الشحن وطريقته وفئة المنتج وقيمة FOB وحجم الشحنة.",
+      "لا تقتصر التكلفة الإجمالية عند الوصول على سعر FOB، بل تشمل الشحن والتأمين والرسوم الجمركية ومناولة الشحنة في الوجهة. تساعدك هذه الحاسبة على مقارنة الحدين الأدنى والأعلى للتكلفة قبل إرسال طلبات الشراء، لتقدّر هوامش الربح وتحدّ من المفاجآت."
+    ],
+    "bodyHeading": "حاسبة التكلفة الإجمالية عند الوصول من الصين",
+    "faq": {
+      "heading": "أسئلة حاسبة تكلفة التجارة",
+      "items": [
+        {
+          "question": "هل هذا عرض سعر نهائي للتكلفة الإجمالية عند الوصول؟",
+          "answer": "لا. هذا تقدير للتخطيط. تعتمد التكلفة الإجمالية عند الوصول على رمز التصنيف الجمركي (HS) الدقيق، وبيانات المرسل إليه، وأتعاب المخلّص الجمركي، وأسعار الشحن المتاحة وقت الطلب."
+        },
+        {
+          "question": "لماذا يتّسع نطاق التكلفة لبعض الوجهات؟",
+          "answer": "تزيد مسارات الشحن الأطول، وتفاوت الإجراءات الجمركية، وتباين الرسوم من صعوبة التقدير. لذلك فإن عرض حدّ أدنى وحدّ أعلى أكثر واقعية من عرض رقم واحد."
+        },
+        {
+          "question": "ما دول الوجهة التي تغطيها الحاسبة؟",
+          "answer": "تغطي الحاسبة عدة مناطق حول العالم للبضائع المورّدة من الصين، وتشمل الهند ودول مجلس التعاون الخليجي (GCC) وأفريقيا وأوروبا والأمريكتين وجنوب شرق آسيا."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "رجوع",
+        "next": "التالي",
+        "submit": "اعرض نتيجتي",
+        "step": "الخطوة {step} من {total}"
+      },
+      "ready": {
+        "heading": "أجب عن الأسئلة لتحصل على نتيجتك",
+        "body": "تظهر نتيجتك هنا، مع رسالة جاهزة للإرسال عبر واتساب."
+      },
+      "sub": "قدّر نطاق التكلفة الإجمالية عند الوصول لبضائع مورّدة من الصين، ثم أرسل أرقامك لطلب عرض سعر للمسار.",
+      "content": [
+        {
+          "kind": "select",
+          "label": "منطقة ميناء الشحن في الصين",
+          "values": [
+            {
+              "label": "اختر ميناء الشحن",
+              "value": ""
+            },
+            {
+              "label": "شنتشن",
+              "value": "shenzhen"
+            },
+            {
+              "label": "قوانغتشو",
+              "value": "guangzhou"
+            },
+            {
+              "label": "نينغبو",
+              "value": "ningbo"
+            },
+            {
+              "label": "شنغهاي",
+              "value": "shanghai"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "منطقة ميناء الشحن في الصين",
+          "values": [
+            {
+              "label": "اختر ميناء الشحن",
+              "value": ""
+            },
+            {
+              "label": "شنتشن",
+              "value": "shenzhen"
+            },
+            {
+              "label": "قوانغتشو",
+              "value": "guangzhou"
+            },
+            {
+              "label": "نينغبو",
+              "value": "ningbo"
+            },
+            {
+              "label": "شنغهاي",
+              "value": "shanghai"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "سوق الوجهة",
+          "values": [
+            {
+              "label": "اختر الوجهة",
+              "value": ""
+            },
+            {
+              "label": "الهند",
+              "value": "india"
+            },
+            {
+              "label": "دول مجلس التعاون الخليجي (GCC)",
+              "value": "gcc"
+            },
+            {
+              "label": "أفريقيا",
+              "value": "africa"
+            },
+            {
+              "label": "أوروبا",
+              "value": "europe"
+            },
+            {
+              "label": "الأمريكتان",
+              "value": "americas"
+            },
+            {
+              "label": "جنوب شرق آسيا",
+              "value": "sea"
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "طريقة الشحن",
+          "values": [
+            {
+              "label": "شحن بحري FCL بحاوية 20 قدمًا",
+              "value": null
+            },
+            {
+              "label": "شحن بحري FCL بحاوية 40HQ",
+              "value": null
+            },
+            {
+              "label": "شحن بحري LCL",
+              "value": null
+            },
+            {
+              "label": "شحن جوي",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "فئة المنتج",
+          "values": [
+            {
+              "label": "اختر الفئة",
+              "value": ""
+            },
+            {
+              "label": "إلكترونيات",
+              "value": "electronics"
+            },
+            {
+              "label": "مكوّنات أنظمة الطاقة الشمسية",
+              "value": "solar"
+            },
+            {
+              "label": "قطع وملحقات المركبات الكهربائية (EV)",
+              "value": "ev"
+            },
+            {
+              "label": "آلات",
+              "value": "machinery"
+            },
+            {
+              "label": "منسوجات",
+              "value": "textiles"
+            },
+            {
+              "label": "عدد وأدوات صناعية",
+              "value": "hardware"
+            }
+          ]
+        },
+        {
+          "kind": "input",
+          "label": "قيمة البضاعة وفق شرط FOB (USD)",
+          "values": []
+        },
+        {
+          "kind": "input",
+          "label": "حجم الشحنة (CBM)",
+          "values": []
+        }
+      ]
+    }
+  },
+  "de": {
+    "title": "Gesamtimportkosten aus China berechnen",
+    "description": "Kostenspanne für die Einfuhr aus China: Abgangshafen, Versandart, Warengruppe, FOB-Wert und Volumen.",
+    "heading": "Gesamtimportkosten aus China schätzen",
+    "paragraphs": [
+      "Kostenspanne für die Einfuhr aus China: Abgangshafen, Versandart, Warengruppe, FOB-Wert und Volumen.",
+      "Die Gesamtimportkosten sind eine Spanne aus Fracht, Versicherung, Abgaben und Abwicklung im Zielland, nicht nur der FOB-Preis. Der Rechner vergleicht eine niedrige und eine hohe Schätzung, bevor Sie bestellen, damit die Marge weniger Überraschungen enthält."
+    ],
+    "bodyHeading": "Gesamtimportkosten aus China schätzen",
+    "faq": {
+      "heading": "Fragen zum Rechner für Gesamtimportkosten",
+      "items": [
+        {
+          "question": "Ist das ein verbindliches Angebot für die Gesamtimportkosten?",
+          "answer": "Nein. Es ist eine Planungsschätzung. Die endgültigen Kosten hängen vom genauen HS-Code, vom Empfänger, von den Speditionsgebühren und von aktuellen Frachtraten ab."
+        },
+        {
+          "question": "Warum werden die Spannen für manche Ziele breiter?",
+          "answer": "Längere Strecken, Unterschiede im Zoll und breitere Abgabensätze vergrößern die Unsicherheit. Eine Spanne ist dann ehrlicher als eine einzelne Zahl."
+        },
+        {
+          "question": "Welche Zielländer deckt der Rechner ab?",
+          "answer": "Er deckt mehrere Zielregionen für Ware aus China ab, darunter Indien, die Golfstaaten, Afrika, Europa, Nord- und Südamerika und Südostasien."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Zurück",
+        "next": "Weiter",
+        "submit": "Mein Ergebnis anzeigen",
+        "step": "Schritt {step} von {total}"
+      },
+      "ready": {
+        "heading": "Beantworten Sie die Fragen, um Ihr Ergebnis zu sehen",
+        "body": "Hier erscheint Ihr Ergebnis mit einer fertigen WhatsApp-Nachricht."
+      },
+      "sub": "Schätzen Sie die Spanne der Gesamtimportkosten für die Beschaffung aus China und senden Sie die Zahlen für eine erste Einschätzung.",
+      "content": [
+        {
+          "kind": "select",
+          "label": "Abgangsregion in China",
+          "values": [
+            {
+              "label": "Abgang auswählen",
+              "value": ""
+            },
+            {
+              "label": "Shenzhen",
+              "value": "shenzhen"
+            },
+            {
+              "label": "Guangzhou",
+              "value": "guangzhou"
+            },
+            {
+              "label": "Ningbo",
+              "value": "ningbo"
+            },
+            {
+              "label": "Shanghai",
+              "value": "shanghai"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Abgangsregion in China",
+          "values": [
+            {
+              "label": "Abgang auswählen",
+              "value": ""
+            },
+            {
+              "label": "Shenzhen",
+              "value": "shenzhen"
+            },
+            {
+              "label": "Guangzhou",
+              "value": "guangzhou"
+            },
+            {
+              "label": "Ningbo",
+              "value": "ningbo"
+            },
+            {
+              "label": "Shanghai",
+              "value": "shanghai"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Zielmarkt",
+          "values": [
+            {
+              "label": "Ziel auswählen",
+              "value": ""
+            },
+            {
+              "label": "Indien",
+              "value": "india"
+            },
+            {
+              "label": "Golfstaaten (GCC)",
+              "value": "gcc"
+            },
+            {
+              "label": "Afrika",
+              "value": "africa"
+            },
+            {
+              "label": "Europa",
+              "value": "europe"
+            },
+            {
+              "label": "Nord- und Südamerika",
+              "value": "americas"
+            },
+            {
+              "label": "Südostasien",
+              "value": "sea"
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Versandart",
+          "values": [
+            {
+              "label": "Seefracht FCL 20 Fuß",
+              "value": null
+            },
+            {
+              "label": "Seefracht FCL 40HQ",
+              "value": null
+            },
+            {
+              "label": "Seefracht LCL",
+              "value": null
+            },
+            {
+              "label": "Luftfracht",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Warengruppe",
+          "values": [
+            {
+              "label": "Warengruppe auswählen",
+              "value": ""
+            },
+            {
+              "label": "Elektronik",
+              "value": "electronics"
+            },
+            {
+              "label": "Solarkomponenten",
+              "value": "solar"
+            },
+            {
+              "label": "Teile und Zubehör für Elektrofahrzeuge",
+              "value": "ev"
+            },
+            {
+              "label": "Maschinen",
+              "value": "machinery"
+            },
+            {
+              "label": "Textilien",
+              "value": "textiles"
+            },
+            {
+              "label": "Beschläge und Eisenwaren",
+              "value": "hardware"
+            }
+          ]
+        },
+        {
+          "kind": "input",
+          "label": "FOB-Warenwert (USD)",
+          "values": []
+        },
+        {
+          "kind": "input",
+          "label": "Sendungsvolumen (CBM)",
+          "values": []
+        }
+      ]
+    }
+  },
+  "es": {
+    "title": "Calculadora del costo de importar de China",
+    "description": "Estime el costo total de importar de China según el puerto de origen, el destino, el tipo de envío, el producto, su valor FOB y el volumen.",
+    "heading": "Calculadora de costos para importar de China",
+    "paragraphs": [
+      "Estime el costo total de importar de China según el puerto de origen, el destino, el tipo de envío, el producto, su valor FOB y el volumen.",
+      "El costo total de importación incluye el flete, el seguro, los aranceles y los gastos en destino, además del precio FOB. Compare los rangos orientativos antes de hacer un pedido para calcular su margen con menos imprevistos."
+    ],
+    "bodyHeading": "Calculadora de costos para importar de China",
+    "faq": {
+      "heading": "Preguntas sobre la calculadora de costos de importación",
+      "items": [
+        {
+          "question": "¿Es una cotización final del costo total de importación?",
+          "answer": "No. Es una estimación orientativa. El costo final depende del código arancelario (HS) exacto, el perfil del consignatario, los honorarios del agente de aduanas y las tarifas de flete vigentes."
+        },
+        {
+          "question": "¿Por qué el rango es más amplio en algunos destinos?",
+          "answer": "Las rutas más largas y las variaciones en los trámites aduaneros y los aranceles aumentan la incertidumbre. Por eso un rango es más realista que una sola cifra."
+        },
+        {
+          "question": "¿Qué destinos cubre la calculadora?",
+          "answer": "Permite estimar envíos desde China a India, los países del Consejo de Cooperación del Golfo (GCC), África, Europa, América y el sudeste asiático."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Atrás",
+        "next": "Siguiente",
+        "submit": "Ver mi resultado",
+        "step": "Paso {step} de {total}"
+      },
+      "ready": {
+        "heading": "Responda las preguntas para ver su resultado",
+        "body": "El resultado aparece aquí, con un mensaje de WhatsApp listo para enviar."
+      },
+      "sub": "Estime rangos del costo total de importar de China y envíe las cifras para pedir una cotización de la ruta.",
+      "content": [
+        {
+          "kind": "select",
+          "label": "Zona del puerto de origen en China",
+          "values": [
+            {
+              "label": "Seleccione el origen",
+              "value": ""
+            },
+            {
+              "label": "Shenzhen",
+              "value": "shenzhen"
+            },
+            {
+              "label": "Cantón (Guangzhou)",
+              "value": "guangzhou"
+            },
+            {
+              "label": "Ningbo",
+              "value": "ningbo"
+            },
+            {
+              "label": "Shanghái",
+              "value": "shanghai"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Zona del puerto de origen en China",
+          "values": [
+            {
+              "label": "Seleccione el origen",
+              "value": ""
+            },
+            {
+              "label": "Shenzhen",
+              "value": "shenzhen"
+            },
+            {
+              "label": "Cantón (Guangzhou)",
+              "value": "guangzhou"
+            },
+            {
+              "label": "Ningbo",
+              "value": "ningbo"
+            },
+            {
+              "label": "Shanghái",
+              "value": "shanghai"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Mercado de destino",
+          "values": [
+            {
+              "label": "Seleccione el destino",
+              "value": ""
+            },
+            {
+              "label": "India",
+              "value": "india"
+            },
+            {
+              "label": "Países del Golfo (GCC)",
+              "value": "gcc"
+            },
+            {
+              "label": "África",
+              "value": "africa"
+            },
+            {
+              "label": "Europa",
+              "value": "europe"
+            },
+            {
+              "label": "América",
+              "value": "americas"
+            },
+            {
+              "label": "Sudeste Asiático",
+              "value": "sea"
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Modalidad de envío",
+          "values": [
+            {
+              "label": "Marítimo FCL de 20 pies",
+              "value": null
+            },
+            {
+              "label": "Marítimo FCL 40HQ",
+              "value": null
+            },
+            {
+              "label": "Marítimo LCL",
+              "value": null
+            },
+            {
+              "label": "Carga aérea",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Categoría de producto",
+          "values": [
+            {
+              "label": "Seleccione la categoría",
+              "value": ""
+            },
+            {
+              "label": "Electrónica",
+              "value": "electronics"
+            },
+            {
+              "label": "Componentes para energía solar",
+              "value": "solar"
+            },
+            {
+              "label": "Piezas y accesorios para vehículos eléctricos",
+              "value": "ev"
+            },
+            {
+              "label": "Maquinaria",
+              "value": "machinery"
+            },
+            {
+              "label": "Textiles",
+              "value": "textiles"
+            },
+            {
+              "label": "Artículos de ferretería",
+              "value": "hardware"
+            }
+          ]
+        },
+        {
+          "kind": "input",
+          "label": "Valor FOB de la carga (USD)",
+          "values": []
+        },
+        {
+          "kind": "input",
+          "label": "Volumen del envío en m³ (CBM)",
+          "values": []
+        }
+      ]
+    }
+  },
+  "fr": {
+    "title": "Calculateur du coût rendu depuis la Chine",
+    "description": "Estimez le coût rendu de vos achats en Chine selon le port de départ, le mode de transport, la catégorie de produit, la valeur FOB et le volume.",
+    "heading": "Coût rendu des importations depuis la Chine",
+    "paragraphs": [
+      "Estimez le coût rendu de vos achats en Chine selon le port de départ, le mode de transport, la catégorie de produit, la valeur FOB et le volume.",
+      "Le coût rendu ne se limite pas au prix FOB : il comprend aussi le fret, l’assurance, les droits et les frais à destination. Le calculateur vous donne une fourchette avant de passer commande pour vous aider à prévoir vos marges."
+    ],
+    "bodyHeading": "Coût rendu des importations depuis la Chine",
+    "faq": {
+      "heading": "Questions sur l’estimateur de coût rendu",
+      "items": [
+        {
+          "question": "Cette estimation du coût rendu vaut-elle devis définitif ?",
+          "answer": "Non. Elle sert à préparer votre budget. Le coût rendu final dépend du code douanier exact (SH), du profil du destinataire, des honoraires du courtier en douane et des offres de fret au moment de l’expédition."
+        },
+        {
+          "question": "Pourquoi les fourchettes sont-elles plus larges pour certaines destinations ?",
+          "answer": "Plus les trajets sont longs et plus les procédures douanières et les taux de droits varient, plus le coût est incertain. Une fourchette est donc plus réaliste qu’un montant unique."
+        },
+        {
+          "question": "Quelles destinations sont couvertes ?",
+          "answer": "L’outil couvre plusieurs régions pour les marchandises achetées en Chine, dont l’Inde, les pays du Golfe (CCG), l’Afrique, l’Europe, les Amériques et l’Asie du Sud-Est."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Retour",
+        "next": "Suivant",
+        "submit": "Afficher mon résultat",
+        "step": "Étape {step} sur {total}"
+      },
+      "ready": {
+        "heading": "Répondez aux questions pour obtenir votre résultat",
+        "body": "Votre résultat s’affiche ici, avec un message WhatsApp prêt à envoyer."
+      },
+      "sub": "Estimez des fourchettes de coût rendu pour vos achats en Chine, puis envoyez vos chiffres pour un devis adapté à votre trajet.",
+      "content": [
+        {
+          "kind": "select",
+          "label": "Port de départ en Chine",
+          "values": [
+            {
+              "label": "Choisir le départ",
+              "value": ""
+            },
+            {
+              "label": "Shenzhen",
+              "value": "shenzhen"
+            },
+            {
+              "label": "Canton (Guangzhou)",
+              "value": "guangzhou"
+            },
+            {
+              "label": "Ningbo",
+              "value": "ningbo"
+            },
+            {
+              "label": "Shanghai",
+              "value": "shanghai"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Port de départ en Chine",
+          "values": [
+            {
+              "label": "Choisir le départ",
+              "value": ""
+            },
+            {
+              "label": "Shenzhen",
+              "value": "shenzhen"
+            },
+            {
+              "label": "Canton (Guangzhou)",
+              "value": "guangzhou"
+            },
+            {
+              "label": "Ningbo",
+              "value": "ningbo"
+            },
+            {
+              "label": "Shanghai",
+              "value": "shanghai"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Marché de destination",
+          "values": [
+            {
+              "label": "Choisir la destination",
+              "value": ""
+            },
+            {
+              "label": "Inde",
+              "value": "india"
+            },
+            {
+              "label": "Pays du Golfe (CCG)",
+              "value": "gcc"
+            },
+            {
+              "label": "Afrique",
+              "value": "africa"
+            },
+            {
+              "label": "Europe",
+              "value": "europe"
+            },
+            {
+              "label": "Amériques",
+              "value": "americas"
+            },
+            {
+              "label": "Asie du Sud-Est",
+              "value": "sea"
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Mode de transport",
+          "values": [
+            {
+              "label": "Maritime — conteneur complet (FCL) 20 pieds",
+              "value": null
+            },
+            {
+              "label": "Maritime — conteneur complet (FCL) 40HQ",
+              "value": null
+            },
+            {
+              "label": "Maritime — groupage (LCL)",
+              "value": null
+            },
+            {
+              "label": "Fret aérien",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Catégorie de produits",
+          "values": [
+            {
+              "label": "Choisir la catégorie",
+              "value": ""
+            },
+            {
+              "label": "Électronique",
+              "value": "electronics"
+            },
+            {
+              "label": "Composants pour installations solaires",
+              "value": "solar"
+            },
+            {
+              "label": "Pièces et accessoires pour véhicules électriques",
+              "value": "ev"
+            },
+            {
+              "label": "Machines",
+              "value": "machinery"
+            },
+            {
+              "label": "Textiles",
+              "value": "textiles"
+            },
+            {
+              "label": "Quincaillerie",
+              "value": "hardware"
+            }
+          ]
+        },
+        {
+          "kind": "input",
+          "label": "Valeur FOB des marchandises (USD)",
+          "values": []
+        },
+        {
+          "kind": "input",
+          "label": "Volume de l’expédition (m³, ou CBM)",
+          "values": []
+        }
+      ]
+    }
+  },
+  "hi": {
+    "title": "चीन ट्रेड लैंडेड कॉस्ट कैलकुलेटर",
+    "description": "मूल पोर्ट, शिपमेंट मोड, प्रोडक्ट, FOB मूल्य और CBM से चीन सोर्सिंग की लैंडेड कॉस्ट रेंज का अनुमान लगाएँ।",
+    "heading": "चीन ट्रेड लैंडेड कॉस्ट कैलकुलेटर",
+    "paragraphs": [
+      "मूल पोर्ट, शिपमेंट मोड, प्रोडक्ट, FOB मूल्य और CBM से चीन सोर्सिंग की लैंडेड कॉस्ट रेंज का अनुमान लगाएँ।",
+      "लैंडेड कॉस्ट सिर्फ़ FOB कीमत नहीं है। यह फ्रेट, बीमा, ड्यूटी और गंतव्य हैंडलिंग से बनी रेंज है। ऑर्डर से पहले कम-ज़्यादा नतीजे तुलना करें, ताकि मार्जिन में कम चौंक हो।"
+    ],
+    "bodyHeading": "चीन ट्रेड लैंडेड कॉस्ट कैलकुलेटर",
+    "faq": {
+      "heading": "ट्रेड लागत कैलकुलेटर के सामान्य प्रश्न",
+      "items": [
+        {
+          "question": "क्या यह अंतिम लैंडेड कॉस्ट कोट है?",
+          "answer": "नहीं। यह योजना का अनुमान है। अंतिम लैंडेड कॉस्ट सटीक HS कोड, कंसाइनी प्रोफ़ाइल, ब्रोकर फीस और रीयल-टाइम फ्रेट ऑफ़र पर निर्भर करती है।"
+        },
+        {
+          "question": "कुछ गंतव्यों पर रेंज चौड़ी क्यों होती है?",
+          "answer": "लंबी लेन, कस्टम का फ़र्क और चौड़े ड्यूटी बैंड अनिश्चितता बढ़ाते हैं। इसलिए कम-ज़्यादा रेंज एक संख्या से ज़्यादा यथार्थ है।"
+        },
+        {
+          "question": "यह किन गंतव्य देशों को कवर करता है?",
+          "answer": "यह चीन से सोर्स हुए कार्गो के लिए कई गंतव्य क्षेत्र कवर करता है, जिनमें भारत, GCC, अफ्रीका, यूरोप, अमेरिकाज़ और दक्षिण-पूर्व एशिया शामिल हैं।"
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "पीछे",
+        "next": "आगे",
+        "submit": "मेरा नतीजा दिखाएँ",
+        "step": "चरण {step} / {total}"
+      },
+      "ready": {
+        "heading": "नतीजा पाने के लिए सवालों के जवाब दें",
+        "body": "नतीजा यहाँ दिखेगा, साथ में भेजने के लिए तैयार WhatsApp संदेश।"
+      },
+      "sub": "चीन से सोर्सिंग की लैंडेड कॉस्ट रेंज का अनुमान लगाएँ, फिर रास्ते के कोट के लिए आंकड़े भेजें।",
+      "content": [
+        {
+          "kind": "select",
+          "label": "चीन का मूल पोर्ट क्षेत्र",
+          "values": [
+            {
+              "label": "मूल चुनें",
+              "value": ""
+            },
+            {
+              "label": "शेन्ज़ेन",
+              "value": "shenzhen"
+            },
+            {
+              "label": "गुआंगझोउ",
+              "value": "guangzhou"
+            },
+            {
+              "label": "निंगबो",
+              "value": "ningbo"
+            },
+            {
+              "label": "शंघाई",
+              "value": "shanghai"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "चीन का मूल पोर्ट क्षेत्र",
+          "values": [
+            {
+              "label": "मूल चुनें",
+              "value": ""
+            },
+            {
+              "label": "शेन्ज़ेन",
+              "value": "shenzhen"
+            },
+            {
+              "label": "गुआंगझोउ",
+              "value": "guangzhou"
+            },
+            {
+              "label": "निंगबो",
+              "value": "ningbo"
+            },
+            {
+              "label": "शंघाई",
+              "value": "shanghai"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "गंतव्य बाज़ार",
+          "values": [
+            {
+              "label": "गंतव्य चुनें",
+              "value": ""
+            },
+            {
+              "label": "भारत",
+              "value": "india"
+            },
+            {
+              "label": "GCC",
+              "value": "gcc"
+            },
+            {
+              "label": "अफ्रीका",
+              "value": "africa"
+            },
+            {
+              "label": "यूरोप",
+              "value": "europe"
+            },
+            {
+              "label": "अमेरिकाज़",
+              "value": "americas"
+            },
+            {
+              "label": "दक्षिण-पूर्व एशिया",
+              "value": "sea"
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "शिपिंग मोड",
+          "values": [
+            {
+              "label": "समुद्री FCL 20 ft",
+              "value": null
+            },
+            {
+              "label": "समुद्री FCL 40HQ",
+              "value": null
+            },
+            {
+              "label": "समुद्री LCL",
+              "value": null
+            },
+            {
+              "label": "एयर कार्गो",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "प्रोडक्ट श्रेणी",
+          "values": [
+            {
+              "label": "कैटेगरी चुनें",
+              "value": ""
+            },
+            {
+              "label": "इलेक्ट्रॉनिक्स",
+              "value": "electronics"
+            },
+            {
+              "label": "सोलर कंपोनेंट",
+              "value": "solar"
+            },
+            {
+              "label": "EV पार्ट्स और एक्सेसरीज़",
+              "value": "ev"
+            },
+            {
+              "label": "मशीनरी",
+              "value": "machinery"
+            },
+            {
+              "label": "टेक्सटाइल",
+              "value": "textiles"
+            },
+            {
+              "label": "हार्डवेयर",
+              "value": "hardware"
+            }
+          ]
+        },
+        {
+          "kind": "input",
+          "label": "FOB कार्गो मूल्य (USD)",
+          "values": []
+        },
+        {
+          "kind": "input",
+          "label": "शिपमेंट वॉल्यूम (CBM)",
+          "values": []
+        }
+      ]
+    }
+  },
+  "ja": {
+    "title": "中国調達の着地コスト計算機",
+    "description": "出港地、輸送形態、製品分野、FOB金額、容積から、中国調達の着地コストの幅を試算します。発注前に低〜高を比べ、マージンの見通しを立てられます。",
+    "heading": "中国調達の着地コスト計算機",
+    "paragraphs": [
+      "出港地、輸送形態、製品分野、FOB金額、容積から、中国調達の着地コストの幅を試算します。発注前に低〜高を比べ、マージンの見通しを立てられます。",
+      "着地コストはFOB価格だけではなく、運賃、保険、関税、仕向地の取扱いで幅ができます。この計算機は発注前に低〜高を比べ、想定外を減らしてマージンを見るためのものです。"
+    ],
+    "bodyHeading": "中国調達の着地コスト計算機",
+    "faq": {
+      "heading": "貿易費用計算機のよくある質問",
+      "items": [
+        {
+          "question": "これは着地コストの最終見積ですか？",
+          "answer": "いいえ。計画の試算です。最終の着地コストは、正確なHSコード、荷受人の属性、通関手数料、その時点の運賃によります。"
+        },
+        {
+          "question": "仕向地によって幅が広くなるのはなぜですか？",
+          "answer": "距離の長い航路、税関のばらつき、関税帯の広さが不確実性を大きくします。一点より、低〜高のほうが現実的です。"
+        },
+        {
+          "question": "どの仕向国をカバーしますか？",
+          "answer": "中国から調達した貨物の、世界の複数地域です。インド、GCC、アフリカ、欧州、南北アメリカ、東南アジアを含みます。"
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "戻る",
+        "next": "次へ",
+        "submit": "結果を見る",
+        "step": "ステップ {step} / {total}"
+      },
+      "ready": {
+        "heading": "質問に答えると結果が出ます",
+        "body": "結果はここに表示され、そのまま送れるWhatsApp文面も用意されます。"
+      },
+      "sub": "中国からの世界向け調達で着地コストの幅を試算し、ルート単位の見積用に数字を送れます。",
+      "content": [
+        {
+          "kind": "select",
+          "label": "中国の出港地域",
+          "values": [
+            {
+              "label": "出港地を選択",
+              "value": ""
+            },
+            {
+              "label": "深圳",
+              "value": "shenzhen"
+            },
+            {
+              "label": "広州",
+              "value": "guangzhou"
+            },
+            {
+              "label": "寧波",
+              "value": "ningbo"
+            },
+            {
+              "label": "上海",
+              "value": "shanghai"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "中国の出港地域",
+          "values": [
+            {
+              "label": "出港地を選択",
+              "value": ""
+            },
+            {
+              "label": "深圳",
+              "value": "shenzhen"
+            },
+            {
+              "label": "広州",
+              "value": "guangzhou"
+            },
+            {
+              "label": "寧波",
+              "value": "ningbo"
+            },
+            {
+              "label": "上海",
+              "value": "shanghai"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "仕向市場",
+          "values": [
+            {
+              "label": "仕向地を選択",
+              "value": ""
+            },
+            {
+              "label": "インド",
+              "value": "india"
+            },
+            {
+              "label": "GCC（湾岸）",
+              "value": "gcc"
+            },
+            {
+              "label": "アフリカ",
+              "value": "africa"
+            },
+            {
+              "label": "欧州",
+              "value": "europe"
+            },
+            {
+              "label": "南北アメリカ",
+              "value": "americas"
+            },
+            {
+              "label": "東南アジア",
+              "value": "sea"
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "輸送形態",
+          "values": [
+            {
+              "label": "海上 FCL 20フィート",
+              "value": null
+            },
+            {
+              "label": "海上 FCL 40HQ",
+              "value": null
+            },
+            {
+              "label": "海上 LCL（混載）",
+              "value": null
+            },
+            {
+              "label": "航空貨物",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "製品分野",
+          "values": [
+            {
+              "label": "製品分野を選択",
+              "value": ""
+            },
+            {
+              "label": "電子機器",
+              "value": "electronics"
+            },
+            {
+              "label": "太陽光の部材",
+              "value": "solar"
+            },
+            {
+              "label": "EVの部品と付属品",
+              "value": "ev"
+            },
+            {
+              "label": "機械",
+              "value": "machinery"
+            },
+            {
+              "label": "繊維",
+              "value": "textiles"
+            },
+            {
+              "label": "金物・ハードウェア",
+              "value": "hardware"
+            }
+          ]
+        },
+        {
+          "kind": "input",
+          "label": "FOB貨物金額（米ドル）",
+          "values": []
+        },
+        {
+          "kind": "input",
+          "label": "貨物容積（CBM）",
+          "values": []
+        }
+      ]
+    }
+  },
+  "pt": {
+    "title": "Calculadora de custo landed na China",
+    "description": "Estime a faixa de custo landed do sourcing na China: porto de origem, modal, categoria, valor FOB e volume.",
+    "heading": "Calculadora de custo landed na China",
+    "paragraphs": [
+      "Estime a faixa de custo landed do sourcing na China: porto de origem, modal, categoria, valor FOB e volume.",
+      "Custo landed é uma faixa: frete, seguro, impostos e manuseio no destino, não só o preço FOB. A calculadora compara o resultado baixo e o alto antes do pedido, para a margem ter menos surpresa."
+    ],
+    "bodyHeading": "Calculadora de custo landed na China",
+    "faq": {
+      "heading": "Dúvidas da calculadora de custo landed",
+      "items": [
+        {
+          "question": "Isto é a cotação final de custo landed?",
+          "answer": "Não. É uma estimativa de planejamento. O custo landed final depende do código HS exato, do perfil do importador, das taxas do despachante e do frete do dia."
+        },
+        {
+          "question": "Por que a faixa abre mais em alguns destinos?",
+          "answer": "Rotas mais longas, variação aduaneira e bandas de imposto mais largas aumentam a incerteza. A faixa baixa–alta é mais realista do que um número só."
+        },
+        {
+          "question": "Quais países de destino entram?",
+          "answer": "Entram várias regiões do mundo para carga originada na China: Índia, GCC, África, Europa, Américas e Sudeste Asiático."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Voltar",
+        "next": "Próximo",
+        "submit": "Ver meu resultado",
+        "step": "Passo {step} de {total}"
+      },
+      "ready": {
+        "heading": "Responda às perguntas para ver o resultado",
+        "body": "O resultado aparece aqui, com a mensagem pronta para o WhatsApp."
+      },
+      "sub": "Estime a faixa de custo landed do sourcing na China e envie os números para uma cotação no nível da rota.",
+      "content": [
+        {
+          "kind": "select",
+          "label": "Região do porto de origem na China",
+          "values": [
+            {
+              "label": "Escolha a origem",
+              "value": ""
+            },
+            {
+              "label": "Shenzhen",
+              "value": "shenzhen"
+            },
+            {
+              "label": "Guangzhou",
+              "value": "guangzhou"
+            },
+            {
+              "label": "Ningbo",
+              "value": "ningbo"
+            },
+            {
+              "label": "Xangai",
+              "value": "shanghai"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Região do porto de origem na China",
+          "values": [
+            {
+              "label": "Escolha a origem",
+              "value": ""
+            },
+            {
+              "label": "Shenzhen",
+              "value": "shenzhen"
+            },
+            {
+              "label": "Guangzhou",
+              "value": "guangzhou"
+            },
+            {
+              "label": "Ningbo",
+              "value": "ningbo"
+            },
+            {
+              "label": "Xangai",
+              "value": "shanghai"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Mercado de destino",
+          "values": [
+            {
+              "label": "Escolha o destino",
+              "value": ""
+            },
+            {
+              "label": "Índia",
+              "value": "india"
+            },
+            {
+              "label": "GCC",
+              "value": "gcc"
+            },
+            {
+              "label": "África",
+              "value": "africa"
+            },
+            {
+              "label": "Europa",
+              "value": "europe"
+            },
+            {
+              "label": "Américas",
+              "value": "americas"
+            },
+            {
+              "label": "Sudeste Asiático",
+              "value": "sea"
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Modal de frete",
+          "values": [
+            {
+              "label": "Marítimo FCL 20 pés",
+              "value": null
+            },
+            {
+              "label": "Marítimo FCL 40HQ",
+              "value": null
+            },
+            {
+              "label": "Marítimo LCL",
+              "value": null
+            },
+            {
+              "label": "Carga aérea",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "Categoria do produto",
+          "values": [
+            {
+              "label": "Escolha a categoria",
+              "value": ""
+            },
+            {
+              "label": "Eletrônicos",
+              "value": "electronics"
+            },
+            {
+              "label": "Componentes solares",
+              "value": "solar"
+            },
+            {
+              "label": "Peças e acessórios de veículo elétrico",
+              "value": "ev"
+            },
+            {
+              "label": "Máquinas",
+              "value": "machinery"
+            },
+            {
+              "label": "Têxteis",
+              "value": "textiles"
+            },
+            {
+              "label": "Ferragens",
+              "value": "hardware"
+            }
+          ]
+        },
+        {
+          "kind": "input",
+          "label": "Valor FOB da carga (US$)",
+          "values": []
+        },
+        {
+          "kind": "input",
+          "label": "Volume da carga (CBM)",
+          "values": []
+        }
+      ]
+    }
+  },
+  "zh": {
+    "title": "中国采购到岸总成本计算器",
+    "description": "从中国采购，货物运到目的地一共要花多少钱？选择起运港、目的地、运输方式和商品类别，再输入 FOB 货值和货物体积，即可估算运费、保险费、进口税费、目的地清关及配送费用和到岸总成本区间。",
+    "heading": "中国采购到岸总成本计算器",
+    "paragraphs": [
+      "从中国采购，货物运到目的地一共要花多少钱？选择起运港、目的地、运输方式和商品类别，再输入 FOB 货值和货物体积，即可估算运费、保险费、进口税费、目的地清关及配送费用和到岸总成本区间。",
+      "算到岸总成本，不能只看 FOB 价格，还要计入运费、保险费、进口税费和目的地操作费等。这个计算器给出费用上下限，方便你在下单前比较不同方案，让利润测算更有把握。"
+    ],
+    "bodyHeading": "中国采购到岸总成本计算器",
+    "faq": {
+      "heading": "采购到岸总成本估算常见问题",
+      "items": [
+        {
+          "question": "这是到岸总成本的最终报价吗？",
+          "answer": "不是，仅供做预算时参考。最终到岸总成本取决于准确的 HS 编码、收货人情况、报关代理费用和实时运费报价。"
+        },
+        {
+          "question": "为什么有些目的地的费用区间更宽？",
+          "answer": "运输距离更长、海关处理方式不同，或适用税率跨度更大，都可能增加成本的不确定性，因此用区间估算比用单一金额更实际。"
+        },
+        {
+          "question": "支持哪些目的地国家和地区？",
+          "answer": "适用于从中国发往全球多个市场的货物，包括印度、海合会（GCC）成员国、非洲、欧洲、美洲和东南亚。"
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "上一步",
+        "next": "下一步",
+        "submit": "查看我的结果",
+        "step": "第 {step} 步，共 {total} 步"
+      },
+      "ready": {
+        "heading": "回答问题后即可看到结果",
+        "body": "结果会显示在这里，并附上可直接发送的 WhatsApp 消息。"
+      },
+      "sub": "先估算从中国发货的到岸总成本区间，再把数字发给贸易服务台，方便按这条线路继续询价。",
+      "content": [
+        {
+          "kind": "select",
+          "label": "中国起运港所在地区",
+          "values": [
+            {
+              "label": "选择起运港",
+              "value": ""
+            },
+            {
+              "label": "深圳",
+              "value": "shenzhen"
+            },
+            {
+              "label": "广州",
+              "value": "guangzhou"
+            },
+            {
+              "label": "宁波",
+              "value": "ningbo"
+            },
+            {
+              "label": "上海",
+              "value": "shanghai"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "中国起运港所在地区",
+          "values": [
+            {
+              "label": "选择起运港",
+              "value": ""
+            },
+            {
+              "label": "深圳",
+              "value": "shenzhen"
+            },
+            {
+              "label": "广州",
+              "value": "guangzhou"
+            },
+            {
+              "label": "宁波",
+              "value": "ningbo"
+            },
+            {
+              "label": "上海",
+              "value": "shanghai"
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "目的地市场",
+          "values": [
+            {
+              "label": "选择目的地",
+              "value": ""
+            },
+            {
+              "label": "印度",
+              "value": "india"
+            },
+            {
+              "label": "海合会（GCC）",
+              "value": "gcc"
+            },
+            {
+              "label": "非洲",
+              "value": "africa"
+            },
+            {
+              "label": "欧洲",
+              "value": "europe"
+            },
+            {
+              "label": "美洲",
+              "value": "americas"
+            },
+            {
+              "label": "东南亚",
+              "value": "sea"
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "运输方式",
+          "values": [
+            {
+              "label": "海运整箱（20 英尺）",
+              "value": null
+            },
+            {
+              "label": "海运整箱（40HQ 高柜）",
+              "value": null
+            },
+            {
+              "label": "海运拼箱",
+              "value": null
+            },
+            {
+              "label": "空运",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "商品类别",
+          "values": [
+            {
+              "label": "选择商品类别",
+              "value": ""
+            },
+            {
+              "label": "电子产品",
+              "value": "electronics"
+            },
+            {
+              "label": "太阳能部件",
+              "value": "solar"
+            },
+            {
+              "label": "电动汽车零部件及配件",
+              "value": "ev"
+            },
+            {
+              "label": "机械设备",
+              "value": "machinery"
+            },
+            {
+              "label": "纺织品",
+              "value": "textiles"
+            },
+            {
+              "label": "五金",
+              "value": "hardware"
+            }
+          ]
+        },
+        {
+          "kind": "input",
+          "label": "FOB 货值（美元）",
+          "values": []
+        },
+        {
+          "kind": "input",
+          "label": "货物体积（立方米，CBM）",
+          "values": []
+        }
+      ]
+    }
+  }
+}

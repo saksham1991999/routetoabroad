@@ -1,0 +1,744 @@
+{
+  "home": {
+    "en": [
+      {
+        "question": "Do you guarantee admission or a scholarship?",
+        "answer": "No. We don't guarantee admissions and we never use fake scholarship letters or altered documents. We match you with recognised universities that fit your marks, budget and goals, and we prepare your files properly."
+      },
+      {
+        "question": "Which universities do you work with?",
+        "answer": "More than forty partner universities across China, including in Beijing, Shanghai and Hangzhou. Every one is listed by China's Ministry of Education. Medical programmes must also appear in the World Directory of Medical Schools."
+      },
+      {
+        "question": "What happens after I send my plan?",
+        "answer": "An advisor reads it and replies within one working day. For students, the first step is a free call on your marks, budget and goals, with an honest answer, including when a route is not right."
+      },
+      {
+        "question": "Can you help with the visa?",
+        "answer": "Yes. For students we track the admission letter and the applicable study-visa documents and help with the medical, embassy appointment and interview. For travellers we prepare visa files and book flights, rail and hotels."
+      },
+      {
+        "question": "How does the trade desk get paid?",
+        "answer": "We work on a success-fee model: we are paid when your goods ship. Factories are audited on site before any commitment is made."
+      },
+      {
+        "question": "Who is behind RouteToAbroad?",
+        "answer": "Route to Abroad LLC, registered in Wyoming, USA, with a registered business in Chongqing, China. The company is led by founder and CEO Minhaj Al Shukoor."
+      }
+    ],
+    "zh": [
+      {
+        "question": "你们能保证录取或拿到奖学金吗？",
+        "answer": "不能。我们不承诺保录取，不伪造奖学金信函，也不篡改文件。我们会按您的成绩、预算和目标匹配认可院校，并协助备齐申请材料。"
+      },
+      {
+        "question": "你们和哪些中国高校合作？",
+        "answer": "我们在全国有 40+ 所合作院校，覆盖北京、上海、杭州等城市，院校均列于中国教育部相关名录。医学项目还须符合《世界医学院校名录》的相关要求。"
+      },
+      {
+        "question": "发送方案后会怎样？",
+        "answer": "顾问会阅读您填写的信息，并在一个工作日内回复。留学咨询从免费通话开始：我们会了解您的成绩、预算和目标，也会坦诚说明哪些方案不适合您。"
+      },
+      {
+        "question": "可以协助办理签证吗？",
+        "answer": "可以。留学方面，我们跟进录取通知书和 所需的签证材料，并协助准备体检、使馆预约和面谈；旅行方面，我们协助准备签证材料，也可安排机票、火车票和酒店。"
+      },
+      {
+        "question": "采购服务什么时候收费？",
+        "answer": "我们采用发运后收费模式：货物发运后才收取服务费。在作出采购承诺之前，我们会先实地验厂。"
+      },
+      {
+        "question": "Route to Abroad 是什么公司？",
+        "answer": "Route to Abroad LLC 注册于美国怀俄明州，在中国重庆设有依法登记的经营主体。创始人兼首席执行官是 Minhaj Al Shukoor。"
+      }
+    ],
+    "fr": [
+      {
+        "question": "Garantissez-vous une admission ou une bourse ?",
+        "answer": "Non. Nous ne garantissons aucune admission et n’utilisons ni fausse lettre de bourse ni document modifié. Nous préparons votre dossier pour des universités reconnues, choisies selon vos notes, votre budget et vos objectifs."
+      },
+      {
+        "question": "Avec quelles universités travaillez-vous ?",
+        "answer": "Avec plus de 40 universités partenaires en Chine, notamment à Pékin, Shanghai et Hangzhou. Toutes figurent sur la liste du ministère chinois de l’Éducation. Pour la médecine, l’établissement doit aussi figurer au World Directory of Medical Schools."
+      },
+      {
+        "question": "Que se passe-t-il après l’envoi de mon projet ?",
+        "answer": "Un conseiller lit votre demande et vous répond sous un jour ouvré. Pour les études, le premier échange est un appel gratuit sur vos notes, votre budget et vos objectifs. Si une piste ne vous convient pas, nous vous le disons."
+      },
+      {
+        "question": "Pouvez-vous m’aider à obtenir un visa pour la Chine ?",
+        "answer": "Oui. Pour les études, nous suivons la lettre d’admission et les justificatifs de visa nécessaires, et vous aidons à préparer la visite médicale, le rendez-vous à l’ambassade et l’entretien. Pour les voyages, nous préparons le dossier de visa et réservons les vols, les trains et les hôtels."
+      },
+      {
+        "question": "Comment le pôle commerce est-il rémunéré ?",
+        "answer": "Nos honoraires au succès sont dus à l’expédition de vos marchandises. Les usines sont auditées sur place avant tout engagement."
+      },
+      {
+        "question": "Qui dirige Route to Abroad ?",
+        "answer": "Le fondateur et PDG est Minhaj Al Shukoor. Route to Abroad LLC est enregistrée dans le Wyoming, aux États-Unis, et nous exerçons en Chine par une entreprise immatriculée à Chongqing."
+      }
+    ],
+    "ar": [
+      {
+        "question": "هل تضمنون القبول أو المنحة الدراسية؟",
+        "answer": "لا نضمن القبول أو المنحة، ولا نستخدم خطابات منح مزيفة أو مستندات معدّلة. نرشّح لك جامعات معترفًا بها تناسب درجاتك وميزانيتك وأهدافك، ونعدّ ملفك وفق المتطلبات."
+      },
+      {
+        "question": "مع أي جامعات تعملون؟",
+        "answer": "نتعاون مع 40+ جامعة شريكة في أنحاء الصين، منها جامعات في بكين وشنغهاي وهانغتشو. جميعها مدرجة لدى وزارة التعليم الصينية، ويجب أن تُدرج برامج الطب أيضًا في الدليل العالمي لكليات الطب."
+      },
+      {
+        "question": "ماذا يحدث بعد إرسال خطتي؟",
+        "answer": "يراجعها مستشار ويرد خلال يوم عمل واحد. وللطلاب نبدأ بمكالمة مجانية لمراجعة الدرجات والميزانية والأهداف؛ ونخبرك بصراحة إن كان المسار لا يناسبك."
+      },
+      {
+        "question": "هل تساعدون في إجراءات التأشيرة؟",
+        "answer": "نعم. للطلاب نتابع خطاب القبول ووثائق التأشيرة المطلوبة ونساعد في الفحص الطبي وموعد السفارة والتحضير للمقابلة. وللمسافرين نعدّ ملفات التأشيرة ونحجز الطيران والقطارات والفنادق."
+      },
+      {
+        "question": "متى تُدفع أتعاب قسم التجارة؟",
+        "answer": "نعمل بنموذج الأتعاب عند النجاح: نستحق أتعابنا عند شحن بضائعك. وندقق المصانع ميدانيًا قبل أي التزام."
+      },
+      {
+        "question": "من يقف وراء RouteToAbroad؟",
+        "answer": "تعمل Route to Abroad LLC من مقرها المسجّل في وايومنغ بالولايات المتحدة، ومن خلال منشأة مسجّلة في تشونغتشينغ بالصين. يقود الشركة مؤسسها ورئيسها التنفيذي Minhaj Al Shukoor."
+      }
+    ],
+    "es": [
+      {
+        "question": "¿Garantizan la admisión o una beca?",
+        "answer": "No. No garantizamos la admisión ni usamos cartas de beca falsas ni documentos alterados. Buscamos universidades reconocidas que encajen con sus calificaciones, presupuesto y objetivos, y preparamos bien su solicitud."
+      },
+      {
+        "question": "¿Con qué universidades trabajan?",
+        "answer": "Colaboramos con más de 40 universidades en China, entre ellas instituciones de Pekín, Shanghái y Hangzhou. Todas figuran en el registro del Ministerio de Educación de China. Para medicina, también exigimos que figuren en el World Directory of Medical Schools."
+      },
+      {
+        "question": "¿Qué pasa después de enviar mi plan?",
+        "answer": "Un asesor revisa su plan y responde en un día hábil. Si quiere estudiar, empezamos con una llamada gratuita sobre sus calificaciones, presupuesto y objetivos. Si una opción no le conviene, se lo diremos."
+      },
+      {
+        "question": "¿Me pueden ayudar con el visado?",
+        "answer": "Sí. Para estudiantes, hacemos seguimiento de la carta de admisión y de los documentos de visado correspondientes, y ayudamos con el examen médico, la cita y la entrevista consular. Para viajeros, preparamos la solicitud y reservamos vuelos, trenes y hoteles."
+      },
+      {
+        "question": "¿Cuándo cobra el equipo de comercio?",
+        "answer": "Trabajamos con honorarios por éxito: cobramos cuando se envía la mercancía. Auditamos las fábricas en persona antes de asumir cualquier compromiso."
+      },
+      {
+        "question": "¿Quién está detrás de Route to Abroad?",
+        "answer": "Route to Abroad LLC está registrada en Wyoming, Estados Unidos, y opera en China a través de un negocio registrado en Chongqing. El fundador y director general es Minhaj Al Shukoor."
+      }
+    ],
+    "de": [
+      {
+        "question": "Garantieren Sie eine Zulassung oder ein Stipendium?",
+        "answer": "Nein. Wir garantieren keine Zulassung und verwenden weder gefälschte Stipendienbescheide noch veränderte Unterlagen. Wir suchen anerkannte Hochschulen, die zu Ihren Noten, Ihrem Budget und Ihren Zielen passen, und bereiten Ihre Bewerbung sorgfältig vor."
+      },
+      {
+        "question": "Mit welchen Hochschulen arbeiten Sie zusammen?",
+        "answer": "Mit mehr als 40 Partnerhochschulen in ganz China, unter anderem in Peking, Shanghai und Hangzhou. Alle sind beim chinesischen Bildungsministerium gelistet. Medizinische Fakultäten müssen außerdem im World Directory of Medical Schools verzeichnet sein."
+      },
+      {
+        "question": "Was passiert, nachdem ich meinen Plan gesendet habe?",
+        "answer": "Unser Beratungsteam liest Ihren Plan und antwortet innerhalb eines Werktags. Wenn Sie studieren möchten, sprechen wir zunächst kostenlos über Ihre Noten, Ihr Budget und Ihre Ziele. Wir sagen Ihnen auch offen, wenn ein Studienweg nicht zu Ihnen passt."
+      },
+      {
+        "question": "Helfen Sie beim Visumantrag?",
+        "answer": "Ja. Für Studierende behalten wir Zulassungsbescheid und die erforderlichen Visumunterlagen im Blick und helfen bei der ärztlichen Untersuchung, beim Botschaftstermin und bei der Vorbereitung auf das Gespräch. Für Reisende bereiten wir die Visumunterlagen vor und buchen Flüge, Züge und Hotels."
+      },
+      {
+        "question": "Wie wird die Handelsberatung vergütet?",
+        "answer": "Wir arbeiten mit einem Erfolgshonorar, das beim Versand Ihrer Ware fällig wird. Bevor Sie sich verpflichten, prüfen wir die Fabrik vor Ort."
+      },
+      {
+        "question": "Wer steht hinter Route to Abroad?",
+        "answer": "Route to Abroad LLC ist in Wyoming, USA, registriert und betreibt in Chongqing ein eingetragenes Gewerbe. Gründer und Geschäftsführer ist Minhaj Al Shukoor."
+      }
+    ],
+    "ja": [
+      {
+        "question": "入学や奨学金は保証されますか？",
+        "answer": "保証しません。入学の確約、偽の奨学金通知、改ざんした書類は使いません。成績、予算、目標に合う、認められた大学を選び、書類を正しく整えます。"
+      },
+      {
+        "question": "どの大学と仕事をしていますか？",
+        "answer": "北京、上海、杭州を含む、中国各地の提携大学が40以上あります。いずれも中国教育部のリストに掲載されています。医学課程は、世界医学大学名鑑（World Directory of Medical Schools）にも掲載されている必要があります。"
+      },
+      {
+        "question": "計画を送ったあと、どうなりますか？",
+        "answer": "アドバイザーが読み、1営業日以内に返信します。留学の場合、最初は成績・予算・目標についての無料通話です。そのルートが合わないときも、そのままお伝えします。"
+      },
+      {
+        "question": "ビザも手伝ってもらえますか？",
+        "answer": "はい。留学生は入学許可書と必要なビザ書類の進行を追い、健康診断、大使館の予約、面接の準備を手伝います。旅行者はビザ書類を整え、航空便、鉄道、ホテルを手配します。"
+      },
+      {
+        "question": "貿易デスクの報酬はどうなりますか？",
+        "answer": "成功報酬です。商品が出荷されたときに報酬をいただきます。約束の前に、工場を現地で監査します。"
+      },
+      {
+        "question": "RouteToAbroadの運営は誰ですか？",
+        "answer": "米国ワイオミング州のRoute to Abroad LLCと、中国・重慶の登録事業者です。創業者兼CEOのMinhaj Al Shukoorが率いています。"
+      }
+    ],
+    "pt": [
+      {
+        "question": "Vocês garantem admissão ou bolsa?",
+        "answer": "Não. Não garantimos admissão e nunca usamos carta falsa de bolsa nem documento alterado. Indicamos universidades reconhecidas que cabem nas suas notas, no orçamento e no objetivo, e preparamos o dossiê direito."
+      },
+      {
+        "question": "Com quais universidades vocês trabalham?",
+        "answer": "Mais de quarenta universidades parceiras na China, inclusive em Pequim, Xangai e Hangzhou. Todas estão listadas pelo Ministério da Educação da China. Programa de medicina também precisa constar no World Directory of Medical Schools."
+      },
+      {
+        "question": "O que acontece depois que eu envio o plano?",
+        "answer": "Um consultor lê e responde em até um dia útil. Para estudante, o primeiro passo é uma conversa gratuita sobre notas, orçamento e objetivo, com resposta honesta, inclusive quando a rota não serve."
+      },
+      {
+        "question": "Vocês ajudam com o visto?",
+        "answer": "Sim. Para estudante, acompanhamos a carta de admissão e os documentos de visto necessários e ajudamos no exame médico, no agendamento da embaixada e na entrevista. Para viajante, preparamos o dossiê do visto e reservamos voo, trem e hotel."
+      },
+      {
+        "question": "Como a mesa de comércio é paga?",
+        "answer": "Trabalhamos com taxa de sucesso: recebemos quando a mercadoria embarca. A fábrica é auditada no local antes de qualquer compromisso."
+      },
+      {
+        "question": "Quem está por trás da RouteToAbroad?",
+        "answer": "A Route to Abroad LLC, registrada em Wyoming, EUA, com um negócio registrado em Chongqing, China. A empresa é liderada pelo fundador e CEO Minhaj Al Shukoor."
+      }
+    ],
+    "hi": [
+      {
+        "question": "क्या एडमिशन या छात्रवृत्ति की गारंटी है?",
+        "answer": "नहीं। हम एडमिशन की गारंटी नहीं देते, और नकली छात्रवृत्ति पत्र या बदले हुए दस्तावेज़ कभी इस्तेमाल नहीं करते। अंक, बजट और लक्ष्य के हिसाब से मान्यता-प्राप्त विश्वविद्यालय मिलाते हैं, और फ़ाइल ठीक से तैयार करते हैं।"
+      },
+      {
+        "question": "आप किन विश्वविद्यालयों के साथ काम करते हैं?",
+        "answer": "चीन भर में चालीस से अधिक पार्टनर विश्वविद्यालय, बीजिंग, शंघाई और हांगझोउ समेत। हर एक चीन के शिक्षा मंत्रालय की सूची में है। मेडिकल प्रोग्राम World Directory of Medical Schools में भी होने चाहिए।"
+      },
+      {
+        "question": "योजना भेजने के बाद क्या होता है?",
+        "answer": "सलाहकार पढ़कर एक कार्य दिवस में जवाब देता है। छात्रों के लिए पहला कदम अंक, बजट और लक्ष्य पर मुफ़्त कॉल है — ईमानदार जवाब, यह भी कि रास्ता सही नहीं है।"
+      },
+      {
+        "question": "वीज़ा में मदद मिलेगी?",
+        "answer": "हाँ। छात्रों के लिए एडमिशन लेटर और वीज़ा के लिए ज़रूरी दस्तावेज़ ट्रैक करते हैं, मेडिकल, एम्बेसी अपॉइंटमेंट और इंटरव्यू में मदद करते हैं। यात्रियों के लिए वीज़ा फ़ाइल, फ़्लाइट, रेल और होटल।"
+      },
+      {
+        "question": "ट्रेड डेस्क का भुगतान कैसे होता है?",
+        "answer": "सक्सेस फीस मॉडल: माल शिप होने पर भुगतान। किसी भी कमिटमेंट से पहले फ़ैक्टरी का ऑन-साइट ऑडिट।"
+      },
+      {
+        "question": "RouteToAbroad के पीछे कौन है?",
+        "answer": "Route to Abroad LLC, वायोमिंग, USA में रजिस्टर्ड, और चोंगकिंग, चीन में रजिस्टर्ड व्यवसाय। कंपनी के संस्थापक और CEO Minhaj Al Shukoor हैं।"
+      }
+    ]
+  },
+  "pillars": {
+    "en": {
+      "study-in-china": [
+        {
+          "question": "Are the programmes taught in English?",
+          "answer": "Yes. We place international students on English-taught programmes. Chinese language programmes follow the HSK 1-6 pathway, with exam registration handled."
+        },
+        {
+          "question": "Is the MBBS degree recognised?",
+          "answer": "We place medical students only at universities listed by China's Ministry of Education and in the World Directory of Medical Schools. Your advisor explains what that means for licensing in your own country."
+        },
+        {
+          "question": "Can I get a scholarship?",
+          "answer": "We prepare Chinese Government (CSC) and university scholarship applications. Your shortlist shows the scholarship options for each programme. No one can promise a scholarship, and we won't."
+        },
+        {
+          "question": "What happens when I arrive?",
+          "answer": "Airport pickup, dormitory registration, residence permit, SIM card and bank account. After that you have a named contact who answers when you or your parents call."
+        }
+      ],
+      "china-travel": [
+        {
+          "question": "What kinds of China trips do you handle?",
+          "answer": "Educational tours, business delegations, and private or group trips. We tailor the route to your dates, group profile, and goals."
+        },
+        {
+          "question": "Do you handle visa and logistics?",
+          "answer": "Yes. We prepare visa files and handle flights, high-speed rail, hotels, and local transport."
+        },
+        {
+          "question": "Can you plan food preferences in advance?",
+          "answer": "Yes. Vegetarian and halal dining can be arranged before travel so your group itinerary runs smoothly."
+        },
+        {
+          "question": "How does support work during the trip?",
+          "answer": "You get one WhatsApp desk for the whole journey, with 24/7 support while you are in China."
+        }
+      ],
+      "china-sourcing": [
+        {
+          "question": "How do you find suppliers?",
+          "answer": "We build supplier shortlists from a network of 200+ vetted factories and match options to your product and quantity needs."
+        },
+        {
+          "question": "When do you charge your fee?",
+          "answer": "We work on a success-fee model: we are paid when your goods ship."
+        },
+        {
+          "question": "Do you inspect quality before shipment?",
+          "answer": "Yes. We run AQL inspections during production and again before shipment where needed."
+        },
+        {
+          "question": "Can you support customs and shipping?",
+          "answer": "Yes. We support HS classification, certificates of origin, and sea or air logistics including LCL and FCL."
+        }
+      ]
+    },
+    "ar": {
+      "study-in-china": [
+        {
+          "question": "هل تُدرّس البرامج بالإنجليزية؟",
+          "answer": "نعم، نساعد الطلاب الدوليين على الالتحاق ببرامج تُدرّس بالإنجليزية. أما برامج اللغة الصينية فتتبع مستويات HSK من 1 إلى 6، ونتولى التسجيل في الاختبار."
+        },
+        {
+          "question": "هل شهادة الطب (MBBS) معترف بها؟",
+          "answer": "نساعد طلاب الطب على الالتحاق بجامعات مدرجة لدى وزارة التعليم الصينية وفي الدليل العالمي لكليات الطب. يوضّح لك مستشارك ما يعنيه ذلك لمتطلبات الترخيص المهني في بلدك."
+        },
+        {
+          "question": "هل يمكنني الحصول على منحة دراسية؟",
+          "answer": "نعدّ طلبات منح الحكومة الصينية (CSC) ومنح الجامعات. وفي قائمتك المختصرة ستجد خيارات المنح لكل برنامج. لا نَعِد بمنحة مضمونة."
+        },
+        {
+          "question": "ما الدعم الذي أحصل عليه بعد الوصول؟",
+          "answer": "نرتّب الاستقبال من المطار وتسجيل السكن وتصريح الإقامة وشريحة الهاتف والحساب المصرفي. وبعدها يبقى لك ولأسرتك شخص محدد للتواصل عند الحاجة."
+        }
+      ],
+      "china-travel": [
+        {
+          "question": "ما أنواع الرحلات التي تنظّمونها في الصين؟",
+          "answer": "ننظّم جولات تعليمية ووفود أعمال ورحلات خاصة أو جماعية. نصمّم البرنامج وفق مواعيدكم واهتمامات المجموعة وأهدافها."
+        },
+        {
+          "question": "هل تتولّون إجراءات التأشيرة والتنقل؟",
+          "answer": "نعم. نعدّ ملفات التأشيرة وننسّق الطيران والقطارات السريعة والفنادق والتنقل المحلي."
+        },
+        {
+          "question": "هل يمكن ترتيب الوجبات مسبقًا؟",
+          "answer": "نعم. نرتّب الخيارات النباتية والحلال قبل السفر ليتوافق برنامج المجموعة مع احتياجاتها."
+        },
+        {
+          "question": "كيف أتواصل معكم أثناء الرحلة؟",
+          "answer": "لكم مكتب واتساب واحد طوال الرحلة، مع دعم على مدار الساعة (24/7) أثناء وجودكم في الصين."
+        }
+      ],
+      "china-sourcing": [
+        {
+          "question": "كيف تجدون الموردين؟",
+          "answer": "نرشّح موردين من شبكة تضم 200+ مصنع خضع للتدقيق، وفق مواصفات المنتج والكمية المطلوبة."
+        },
+        {
+          "question": "متى تستحقون أتعابكم؟",
+          "answer": "نعمل بنموذج الأتعاب عند النجاح: نستحق أتعابنا عند شحن بضائعك."
+        },
+        {
+          "question": "هل تفحصون الجودة قبل الشحن؟",
+          "answer": "نعم. نجري فحوصات وفق معيار AQL أثناء الإنتاج، ونكرّرها قبل الشحن عند الحاجة."
+        },
+        {
+          "question": "هل تساعدون في الجمارك والشحن؟",
+          "answer": "نعم. نساعد في التصنيف الجمركي (HS) وشهادات المنشأ والشحن البحري أو الجوي، بما فيه الشحن المجمّع (LCL) والحاوية الكاملة (FCL)."
+        }
+      ]
+    },
+    "de": {
+      "study-in-china": [
+        {
+          "question": "Werden die Studiengänge auf Englisch unterrichtet?",
+          "answer": "Ja. Wir vermitteln internationale Studierende in englischsprachige Studiengänge. Die Chinesischkurse sind auf die Stufen HSK 1–6 ausgerichtet. Wir übernehmen die Prüfungsanmeldung."
+        },
+        {
+          "question": "Ist ein MBBS-Abschluss aus China anerkannt?",
+          "answer": "Wir vermitteln Medizinstudierende nur an Hochschulen, die beim chinesischen Bildungsministerium und im World Directory of Medical Schools verzeichnet sind. Unsere Studienberatung erklärt Ihnen, was das für die Berufszulassung in Ihrem Land bedeutet."
+        },
+        {
+          "question": "Kann ich ein Stipendium bekommen?",
+          "answer": "Wir bereiten Bewerbungen für das chinesische Regierungsstipendium (CSC) und für Hochschulstipendien vor. In Ihrer Hochschulauswahl sehen Sie, welche Stipendien für die einzelnen Studiengänge infrage kommen. Eine Zusage kann niemand garantieren."
+        },
+        {
+          "question": "Was passiert nach meiner Ankunft?",
+          "answer": "Wir organisieren die Abholung am Flughafen und helfen bei der Anmeldung im Wohnheim, der Aufenthaltserlaubnis, der SIM-Karte und dem Bankkonto. Auch danach haben Sie und Ihre Eltern eine feste Ansprechperson."
+        }
+      ],
+      "china-travel": [
+        {
+          "question": "Welche China-Reisen organisieren Sie?",
+          "answer": "Bildungsreisen, Geschäftsdelegationen sowie Privat- und Gruppenreisen. Der Reiseverlauf richtet sich nach Ihren Terminen, Ihrer Gruppe und Ihren Zielen."
+        },
+        {
+          "question": "Übernehmen Sie Visumunterlagen und Reiseorganisation?",
+          "answer": "Ja. Wir bereiten die Visumunterlagen vor und kümmern uns um Flüge, Schnellzüge, Hotels und den Transport vor Ort."
+        },
+        {
+          "question": "Können Sie Wünsche zur Verpflegung vorab berücksichtigen?",
+          "answer": "Ja. Vegetarische oder Halal-Verpflegung können wir vor der Abreise für Ihre Gruppe organisieren."
+        },
+        {
+          "question": "Wie erreichen wir Sie während der Reise?",
+          "answer": "Für die gesamte Reise haben Sie eine WhatsApp-Anlaufstelle. Während Ihres Aufenthalts in China sind wir dort rund um die Uhr erreichbar."
+        }
+      ],
+      "china-sourcing": [
+        {
+          "question": "Wie finden Sie geeignete Lieferanten?",
+          "answer": "Wir wählen aus einem Netz von 200+ geprüften Fabriken die Lieferanten aus, die zu Ihrem Produkt und Ihrer Bestellmenge passen."
+        },
+        {
+          "question": "Wann wird Ihr Honorar fällig?",
+          "answer": "Unser Erfolgshonorar wird beim Versand Ihrer Ware fällig."
+        },
+        {
+          "question": "Prüfen Sie die Qualität vor dem Versand?",
+          "answer": "Ja. Wir prüfen nach AQL während der Fertigung und bei Bedarf erneut vor dem Versand."
+        },
+        {
+          "question": "Unterstützen Sie bei Zoll und Versand?",
+          "answer": "Ja. Wir helfen bei der HS-Einreihung, bei Ursprungszeugnissen und bei der See- oder Luftfracht, einschließlich LCL und FCL."
+        }
+      ]
+    },
+    "es": {
+      "study-in-china": [
+        {
+          "question": "¿Los programas se imparten en inglés?",
+          "answer": "Sí. Ayudamos a estudiantes internacionales a ingresar en programas impartidos en inglés. Los cursos de chino siguen los niveles HSK 1–6 y nos encargamos de la inscripción al examen."
+        },
+        {
+          "question": "¿Tiene reconocimiento el título de medicina (MBBS)?",
+          "answer": "Solo tramitamos solicitudes para universidades que figuran en el registro del Ministerio de Educación de China y en el World Directory of Medical Schools. Su asesor le explicará qué implica para ejercer en su país."
+        },
+        {
+          "question": "¿Puedo solicitar una beca?",
+          "answer": "Preparamos solicitudes de becas del Gobierno chino (CSC) y de las universidades. Su selección de programas incluye las becas disponibles para cada uno. La concesión no está garantizada."
+        },
+        {
+          "question": "¿Qué apoyo tendré al llegar?",
+          "answer": "Le recogemos en el aeropuerto y le ayudamos con el ingreso a la residencia, el permiso de residencia, la tarjeta SIM y la cuenta bancaria. Después, usted y su familia tendrán una persona de contacto."
+        }
+      ],
+      "china-travel": [
+        {
+          "question": "¿Qué tipos de viaje organizan en China?",
+          "answer": "Viajes educativos, delegaciones empresariales y viajes privados o en grupo. Adaptamos el itinerario a sus fechas, al perfil del grupo y a sus objetivos."
+        },
+        {
+          "question": "¿Gestionan el visado y la logística?",
+          "answer": "Sí. Preparamos la solicitud de visado y gestionamos los vuelos, los trenes de alta velocidad, los hoteles y el transporte local."
+        },
+        {
+          "question": "¿Pueden organizar las comidas con antelación?",
+          "answer": "Sí. Podemos organizar comidas vegetarianas y halal antes del viaje para facilitar la logística del grupo."
+        },
+        {
+          "question": "¿Qué atención ofrecen durante el viaje?",
+          "answer": "Tendrá un único canal de atención por WhatsApp durante todo el viaje, disponible las 24 horas mientras esté en China."
+        }
+      ],
+      "china-sourcing": [
+        {
+          "question": "¿Cómo encuentran proveedores?",
+          "answer": "Seleccionamos proveedores de una red de más de 200 fábricas verificadas según el producto y la cantidad que necesite."
+        },
+        {
+          "question": "¿En qué momento cobran sus honorarios?",
+          "answer": "Trabajamos con honorarios por éxito: cobramos cuando se envía la mercancía."
+        },
+        {
+          "question": "¿Inspeccionan la mercancía antes de enviarla?",
+          "answer": "Sí. Realizamos inspecciones AQL durante la producción y, si hace falta, repetimos la inspección antes del envío."
+        },
+        {
+          "question": "¿Ayudan con la aduana y el envío?",
+          "answer": "Sí. Le ayudamos con la clasificación arancelaria (HS), los certificados de origen y el transporte por aire o mar, incluidas las modalidades LCL y FCL."
+        }
+      ]
+    },
+    "fr": {
+      "study-in-china": [
+        {
+          "question": "Les cours sont-ils dispensés en anglais ?",
+          "answer": "Oui, nous accompagnons les étudiants internationaux vers des cursus enseignés en anglais. Les cursus de chinois préparent au HSK du niveau 1 au niveau 6, et nous prenons en charge l’inscription à l’examen."
+        },
+        {
+          "question": "Le diplôme de médecine MBBS est-il reconnu ?",
+          "answer": "Nous orientons les étudiants en médecine uniquement vers des établissements reconnus par le ministère chinois de l’Éducation et inscrits au World Directory of Medical Schools. Votre conseiller vous explique ce que cela implique pour exercer dans votre pays."
+        },
+        {
+          "question": "Puis-je obtenir une bourse d’études ?",
+          "answer": "Nous préparons les demandes de bourse du gouvernement chinois (CSC) et des universités. Votre sélection précise les possibilités pour chaque cursus. Nous ne promettons jamais l’attribution d’une bourse."
+        },
+        {
+          "question": "Comment se passe mon arrivée en Chine ?",
+          "answer": "Accueil à l’aéroport, installation en résidence, demande de titre de séjour, carte SIM et compte bancaire : nous vous accompagnons sur place. Ensuite, vous et vos parents gardez un contact attitré."
+        }
+      ],
+      "china-travel": [
+        {
+          "question": "Quels voyages en Chine organisez-vous ?",
+          "answer": "Des séjours éducatifs, des délégations d’affaires et des voyages privés ou en groupe. L’itinéraire tient compte de vos dates, des participants et du but du séjour."
+        },
+        {
+          "question": "Prenez-vous en charge le visa et les réservations ?",
+          "answer": "Oui. Nous préparons les dossiers de visa et organisons les vols, les trajets en train à grande vitesse, les hôtels et les transports locaux."
+        },
+        {
+          "question": "Peut-on prévoir des repas végétariens ou halal ?",
+          "answer": "Oui. Nous pouvons les réserver avant le départ pour votre groupe."
+        },
+        {
+          "question": "Qui contacter pendant le voyage ?",
+          "answer": "Vous avez un seul contact WhatsApp pour tout le séjour, joignable 24 h/24 pendant votre présence en Chine."
+        }
+      ],
+      "china-sourcing": [
+        {
+          "question": "Comment trouvez-vous les fournisseurs ?",
+          "answer": "Nous sélectionnons des fournisseurs dans un réseau de plus de 200 usines vérifiées, selon le produit et les quantités recherchés."
+        },
+        {
+          "question": "À quel moment facture-t-on les honoraires ?",
+          "answer": "Nos honoraires au succès sont dus à l’expédition de vos marchandises."
+        },
+        {
+          "question": "Vérifiez-vous la qualité avant l’expédition ?",
+          "answer": "Oui. Nous effectuons des inspections AQL en cours de production et, si nécessaire, avant l’expédition."
+        },
+        {
+          "question": "Pouvez-vous aider pour la douane et le transport ?",
+          "answer": "Oui. Nous vous aidons pour le classement SH (HS), les certificats d’origine et le fret maritime ou aérien, en conteneur partagé (LCL) ou complet (FCL)."
+        }
+      ]
+    },
+    "hi": {
+      "study-in-china": [
+        {
+          "question": "क्या प्रोग्राम अंग्रेज़ी में पढ़ाए जाते हैं?",
+          "answer": "हाँ। हम अंतरराष्ट्रीय छात्रों को अंग्रेज़ी माध्यम प्रोग्राम में रखते हैं। चीनी भाषा के प्रोग्राम HSK 1-6 के रास्ते पर चलते हैं, परीक्षा रजिस्ट्रेशन हम संभालते हैं।"
+        },
+        {
+          "question": "क्या MBBS डिग्री मान्य है?",
+          "answer": "हम मेडिकल छात्रों को सिर्फ़ उन्हीं विश्वविद्यालयों में रखते हैं जो चीन के शिक्षा मंत्रालय और World Directory of Medical Schools में सूचीबद्ध हैं। आपके देश में लाइसेंसिंग का मतलब सलाहकार समझाता है।"
+        },
+        {
+          "question": "क्या छात्रवृत्ति मिल सकती है?",
+          "answer": "हम चीनी सरकार (CSC) और विश्वविद्यालय छात्रवृत्ति के आवेदन तैयार करते हैं। शॉर्टलिस्ट में हर प्रोग्राम की छात्रवृत्ति दिखती है। कोई वादा नहीं कर सकता, और हम नहीं करेंगे।"
+        },
+        {
+          "question": "पहुँचने पर क्या होता है?",
+          "answer": "एयरपोर्ट पिकअप, डॉर्मिटरी रजिस्ट्रेशन, रेज़िडेंस परमिट, SIM और बैंक अकाउंट। उसके बाद एक नाम वाला संपर्क, जब आप या आपके माता-पिता कॉल करें।"
+        }
+      ],
+      "china-travel": [
+        {
+          "question": "आप किस तरह की चीन यात्रा संभालते हैं?",
+          "answer": "शैक्षिक टूर, बिज़नेस डेलिगेशन, और निजी या ग्रुप यात्रा। रास्ता आपकी तारीखों, ग्रुप और लक्ष्य के हिसाब से बनता है।"
+        },
+        {
+          "question": "वीज़ा और लॉजिस्टिक्स आप संभालते हैं?",
+          "answer": "हाँ। वीज़ा फ़ाइल तैयार करते हैं, और फ़्लाइट, हाई-स्पीड रेल, होटल व लोकल ट्रांसपोर्ट संभालते हैं।"
+        },
+        {
+          "question": "खाने की पसंद पहले से प्लान हो सकती है?",
+          "answer": "हाँ। शाकाहारी और हलाल भोजन यात्रा से पहले तय हो सकता है, ताकि ग्रुप का दिन सुचारु रहे।"
+        },
+        {
+          "question": "यात्रा के दौरान सपोर्ट कैसे मिलता है?",
+          "answer": "पूरी यात्रा के लिए एक WhatsApp डेस्क, चीन में रहते हुए 24/7 सपोर्ट।"
+        }
+      ],
+      "china-sourcing": [
+        {
+          "question": "सप्लायर कैसे खोजते हैं?",
+          "answer": "200+ जाँची हुई फ़ैक्टरियों के नेटवर्क से शॉर्टलिस्ट बनती है, आपके प्रोडक्ट और मात्रा के हिसाब से।"
+        },
+        {
+          "question": "फीस कब लेते हैं?",
+          "answer": "सक्सेस फीस मॉडल: माल शिप होने पर भुगतान।"
+        },
+        {
+          "question": "शिपमेंट से पहले क्वालिटी जाँच होती है?",
+          "answer": "हाँ। प्रोडक्शन के दौरान और ज़रूरत हो तो शिपमेंट से पहले AQL जाँच।"
+        },
+        {
+          "question": "कस्टम्स और शिपिंग में सपोर्ट मिलता है?",
+          "answer": "हाँ। HS क्लासिफ़िकेशन, ऑरिजिन सर्टिफ़िकेट, और LCL व FCL सहित सी या एयर लॉजिस्टिक्स।"
+        }
+      ]
+    },
+    "ja": {
+      "study-in-china": [
+        {
+          "question": "授業は英語ですか？",
+          "answer": "はい。留学生は英語で学ぶプログラムに案内します。中国語の課程はHSK 1〜6の道筋で、試験の申し込みも担当します。"
+        },
+        {
+          "question": "MBBSの学位は認められますか？",
+          "answer": "医学の留学先は、中国教育部のリストと世界医学大学名鑑の両方に載る大学だけです。自国の免許に何を意味するかは、アドバイザーが説明します。"
+        },
+        {
+          "question": "奨学金は取れますか？",
+          "answer": "中国政府奨学金（CSC）と大学奨学金の申請を準備します。候補リストには、プログラムごとの奨学金の選択肢を出します。奨学金を約束する人はいません。当社もしません。"
+        },
+        {
+          "question": "到着したら何をしてもらえますか？",
+          "answer": "空港出迎え、寮の登録、居留許可、SIM、銀行口座まで対応します。その後は、学生本人やご両親が電話したときに出る、名前の分かる担当がつきます。"
+        }
+      ],
+      "china-travel": [
+        {
+          "question": "どんな中国旅行を扱いますか？",
+          "answer": "教育ツアー、ビジネス視察団、個人またはグループ旅行です。日程、人数、目的に合わせてルートを組みます。"
+        },
+        {
+          "question": "ビザと移動も担当しますか？",
+          "answer": "はい。ビザ書類を整え、航空便、高速鉄道、ホテル、現地交通を手配します。"
+        },
+        {
+          "question": "食事の希望は事前に組めますか？",
+          "answer": "はい。ベジタリアンとハラールは出発前に手配でき、団体の日程が滞りにくくなります。"
+        },
+        {
+          "question": "旅行中のサポートはどうなりますか？",
+          "answer": "旅程全体で一つのWhatsAppデスクが対応し、中国滞在中は24時間支援します。"
+        }
+      ],
+      "china-sourcing": [
+        {
+          "question": "サプライヤーはどう見つけますか？",
+          "answer": "審査済み工場200以上のネットワークから候補を作り、製品と数量に合うものを合わせます。"
+        },
+        {
+          "question": "報酬はいつ発生しますか？",
+          "answer": "成功報酬です。商品が出荷されたときに報酬をいただきます。"
+        },
+        {
+          "question": "出荷前に品質を見ますか？",
+          "answer": "はい。生産中と、必要な場合は出荷前に、AQL検査を行います。"
+        },
+        {
+          "question": "通関と輸送も支援しますか？",
+          "answer": "はい。HS分類、原産地証明書、海上・航空（LCLとFCL）を支援します。"
+        }
+      ]
+    },
+    "pt": {
+      "study-in-china": [
+        {
+          "question": "Os programas são em inglês?",
+          "answer": "Sim. Colocamos estudantes internacionais em programas em inglês. O percurso de língua chinesa segue o HSK 1–6, e a inscrição na prova fica conosco."
+        },
+        {
+          "question": "O diploma de MBBS é reconhecido?",
+          "answer": "Só colocamos estudante de medicina em universidade listada pelo Ministério da Educação da China e no World Directory of Medical Schools. O consultor explica o que isso significa para a habilitação no seu país."
+        },
+        {
+          "question": "Consigo bolsa?",
+          "answer": "Preparamos a candidatura à bolsa do governo chinês (CSC) e à bolsa da universidade. A lista curta mostra as opções de bolsa de cada programa. Ninguém pode prometer bolsa, e nós não prometemos."
+        },
+        {
+          "question": "O que acontece quando eu chego?",
+          "answer": "Recepção no aeroporto, registro no dormitório, permissão de residência, chip e conta bancária. Depois disso, há um contato nomeado que atende quando você ou os seus pais ligam."
+        }
+      ],
+      "china-travel": [
+        {
+          "question": "Que tipos de viagem à China vocês conduzem?",
+          "answer": "Tour educacional, delegação de negócios e viagem particular ou em grupo. Ajustamos a rota às datas, ao perfil do grupo e ao objetivo."
+        },
+        {
+          "question": "Vocês cuidam do visto e da logística?",
+          "answer": "Sim. Preparamos o dossiê do visto e conduzimos voo, trem de alta velocidade, hotel e transporte local."
+        },
+        {
+          "question": "Dá para planejar a comida antes?",
+          "answer": "Sim. Refeição vegetariana e halal pode ser combinada antes da viagem, para o roteiro do grupo correr sem atrito."
+        },
+        {
+          "question": "Como funciona o apoio durante a viagem?",
+          "answer": "Você tem uma mesa no WhatsApp para a viagem inteira, com apoio 24 horas enquanto estiver na China."
+        }
+      ],
+      "china-sourcing": [
+        {
+          "question": "Como vocês encontram fornecedores?",
+          "answer": "Montamos a lista a partir de uma rede de mais de 200 fábricas verificadas e cruzamos as opções com o seu produto e a quantidade."
+        },
+        {
+          "question": "Quando vocês cobram a taxa?",
+          "answer": "Trabalhamos com taxa de sucesso: recebemos quando a mercadoria embarca."
+        },
+        {
+          "question": "Vocês inspecionam a qualidade antes do embarque?",
+          "answer": "Sim. Fazemos inspeção AQL durante a produção e de novo antes do embarque, quando necessário."
+        },
+        {
+          "question": "Vocês apoiam alfândega e frete?",
+          "answer": "Sim. Apoiamos classificação HS, certificado de origem e logística marítima ou aérea, inclusive LCL e FCL."
+        }
+      ]
+    },
+    "zh": {
+      "study-in-china": [
+        {
+          "question": "来华留学有英语授课项目吗？",
+          "answer": "有。我们协助国际学生申请英语授课项目。汉语项目按 HSK 1–6 级规划学习，并可协助报名考试。"
+        },
+        {
+          "question": "在中国取得的 MBBS 学位在国外受认可吗？",
+          "answer": "我们只推荐列于中国教育部相关名录及《世界医学院校名录》的医学类院校。能否在您所在国家执业，由当地监管部门决定；顾问可以协助您核对要求。"
+        },
+        {
+          "question": "来华留学生可以申请哪些奖学金？",
+          "answer": "我们协助准备中国政府奖学金（CSC）及高校奖学金申请。择校清单会列出各项目可申请的奖学金；我们不会承诺获奖。"
+        },
+        {
+          "question": "抵达中国后，你们提供哪些帮助？",
+          "answer": "我们协助接机、宿舍登记、办理居留许可、开通手机卡和银行开户。此后仍有一位明确的对接人，您或家长有事可以直接联系。"
+        }
+      ],
+      "china-travel": [
+        {
+          "question": "可以安排哪些来华旅行？",
+          "answer": "我们可安排研学考察、商务代表团、私人或团体旅行，并根据出行日期、团组构成和旅行目的定制路线。"
+        },
+        {
+          "question": "你们协助办理签证和预订交通住宿吗？",
+          "answer": "是的。我们协助准备签证材料，并安排机票、高铁、酒店和当地交通。"
+        },
+        {
+          "question": "能提前安排素食或清真餐饮吗？",
+          "answer": "可以。出发前告诉我们团组的餐饮需求，我们会提前安排素食或清真餐饮。"
+        },
+        {
+          "question": "在中国旅行期间怎样联系你们？",
+          "answer": "全程由同一个 WhatsApp 服务台对接；在华期间可全天候联系。"
+        }
+      ],
+      "china-sourcing": [
+        {
+          "question": "你们如何筛选中国供应商？",
+          "answer": "我们从 200+ 家经过审核的工厂中，按产品规格和采购量筛选供应商。"
+        },
+        {
+          "question": "采购服务什么时候收费？",
+          "answer": "我们采用发运后收费模式：货物发运后才收取服务费。"
+        },
+        {
+          "question": "发运前会做质检吗？",
+          "answer": "会。我们在生产过程中安排 AQL 抽检，必要时在发运前再检一次。"
+        },
+        {
+          "question": "可以协助报关和国际运输吗？",
+          "answer": "可以。我们协助办理 HS 编码归类、原产地证书，以及海运或空运，海运可选拼箱或整箱。"
+        }
+      ]
+    }
+  }
+}

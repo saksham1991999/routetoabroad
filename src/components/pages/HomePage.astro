@@ -18,12 +18,12 @@
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import RoutePlanner from '../RoutePlanner.astro';
+import RouteMap from '../RouteMap.astro';
 import { Picture } from 'astro:assets';
-import { GENERAL_FAQS } from '../../data/faqs';
+import { previewHomeFaqs } from '../../data/faqs';
 import { faqSchema, howToSchema } from '../../lib/schema';
-import { SITE, CLAIMS } from '../../lib/site';
+import { CLAIMS, whatsappHref } from '../../lib/site';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
-import { uiFor } from '../../i18n/ui';
 import { FOUNDERS } from '../../data/founders';
 import { HOME } from '../../i18n/pages/home';
 
@@ -32,7 +32,6 @@ interface Props {
 }
 const { locale = DEFAULT_LOCALE } = Astro.props;
 const t = HOME[locale];
-const ui = uiFor(locale);
 const lp = (path: string) => translatePath(path, locale);
 
 const campusImg = (await import('../../assets/images/campus-ink.jpg')).default;
@@ -40,10 +39,10 @@ const travelImg = (await import('../../assets/images/travel-great-wall.jpg')).de
 const tradeImg = (await import('../../assets/images/trade-port.jpg')).default;
 
 const founder = FOUNDERS[locale][0];
-const homeFaqs = GENERAL_FAQS[locale].slice(0, 6);
-const waHref = `${SITE.whatsapp}?text=${encodeURIComponent(ui.chat.whatsappPrefill)}`;
+const homeFaqs = previewHomeFaqs(locale);
+const waHref = (index: 0 | 1 | 2 | 3) => whatsappHref('china', t.desks.prefill[index]);
 
-/* ---- proof stats: values from CLAIMS, labels from home.ts ---------------- */
+/* Portuguese deliberately omits the student count in the reference. */
 function num(value: string): number {
   return Number(value.replace(/[^0-9.]/g, '')) || 0;
 }
@@ -52,22 +51,8 @@ const stats = [
   { display: CLAIMS.partnerUniversities, count: num(CLAIMS.partnerUniversities), suffix: '+', label: t.stats.labels[1] },
   { display: CLAIMS.studentsPlaced, count: num(CLAIMS.studentsPlaced), suffix: '+', label: t.stats.labels[2] },
   { display: CLAIMS.visaSuccessRate, count: num(CLAIMS.visaSuccessRate), suffix: '%', label: t.stats.labels[3] },
-  { display: '200+', count: 200, suffix: '+', label: t.stats.labels[4] },
-];
-
-/* ---- route map projection -----------------------------------------------
- * Two-point linear fit against the reference map: United States
- * (lon -98 / lat 39) → (148.4, 107.1) and China (lon 106.5 / lat 29.6) →
- * (639, 137.6). Both the SSR default and the client script use it. */
-const CHINA_PT: [number, number] = [639, 137.6];
-const project = (lat: number, lon: number): [number, number] => [
-  Math.max(110, Math.min(870, 2.399 * lon + 383.5)),
-  Math.max(40, Math.min(400, -3.245 * lat + 233.7)),
-];
-const US_PT = project(39, -98);
-
-/** Programme labels shared with the education desk card. */
-const programmes = [ui.forms.education.programmes[0], ui.forms.education.programmes[1], ui.forms.education.programmes[2], ui.forms.education.programmes[4], ui.forms.education.programmes[5], ui.forms.education.programmes[3]];
+  { display: CLAIMS.vettedFactories, count: num(CLAIMS.vettedFactories), suffix: '+', label: t.stats.labels[4] },
+].filter((stat) => stat.label !== null);
 
 const howTo = howToSchema({
   name: t.journey.title,
@@ -76,7 +61,7 @@ const howTo = howToSchema({
 });
 ---
 
-<BaseLayout
+<BaseLayout exactMetadata
   locale={locale}
   title={t.meta.title}
   description={t.meta.description}
@@ -90,25 +75,7 @@ const howTo = howToSchema({
         <h1 class="h-display plan-h1">{t.hero.h1}</h1>
         <p class="plan-sub">{t.hero.sub}</p>
 
-        <div class="hero-map" aria-hidden="true">
-          <img class="hero-map-bg" src="/img/world-map.svg" alt="" width="830" height="410" loading="eager" />
-          <svg class="hero-map-route" viewBox="80 10 830 410" role="img" aria-label="Map: route from United States to China">
-            <path data-map-dash d="" fill="none" stroke="#B9B6AD" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5.88 8.82" />
-            <path data-map-solid d="" fill="none" stroke="#2142E6" stroke-width="5.15" stroke-linecap="round" />
-            <circle data-map-china-halo cx={CHINA_PT[0]} cy={CHINA_PT[1]} r="11.76" fill="#F4F2EC" />
-            <circle data-map-china-dot cx={CHINA_PT[0]} cy={CHINA_PT[1]} r="8.09" fill="#2142E6" />
-            <text data-map-china-label x={CHINA_PT[0]} y={CHINA_PT[1] - 23.5} text-anchor="middle" font-size="19.12" font-weight="600" fill="#0B1533" paint-order="stroke" stroke="#F4F2EC" stroke-width="4" stroke-linejoin="round">China</text>
-            <circle data-map-origin-halo cx={US_PT[0]} cy={US_PT[1]} r="11.03" fill="#F4F2EC" />
-            <circle data-map-origin-dot cx={US_PT[0]} cy={US_PT[1]} r="7.35" fill="#0B1533" />
-            <text data-map-origin-label x={US_PT[0]} y={US_PT[1] + 35.3} text-anchor="middle" font-size="19.12" font-weight="600" fill="#0B1533" paint-order="stroke" stroke="#F4F2EC" stroke-width="4" stroke-linejoin="round">United States</text>
-            <g data-map-plane transform="translate(400 60)">
-              <g transform="scale(0.32) rotate(24) translate(-410 -337)">
-                <polygon fill="#2142E6" points="375.54,312.137 390.54,331.512 444.915,310.262" />
-                <polygon fill="#2142E6" points="411.165,362.762 444.29,313.387 395.54,340.262" />
-              </g>
-            </g>
-          </svg>
-        </div>
+        <RouteMap locale={locale} />
       </div>
 
       <div class="plan-aside">
@@ -149,7 +116,7 @@ const howTo = howToSchema({
       <div class="desks-grid">
         <article class="card desk-card desk-card--lead">
           <div class="desk-media">
-            <Picture src={campusImg} alt="Line drawing of a Chinese university campus with a clock tower" widths={[640, 960, 1280]} sizes="(max-width: 64rem) 100vw, 56vw" formats={['avif', 'webp']} loading="lazy" />
+            <Picture src={campusImg} alt={t.desks.alts[0]} widths={[640, 960, 1280]} sizes="(min-width: 1024px) 680px, 100vw" formats={['avif', 'webp']} loading="lazy" />
           </div>
           <div class="desk-body">
             <div class="desk-label-row">
@@ -161,7 +128,7 @@ const howTo = howToSchema({
             <h3 class="desk-title desk-title--lead">{t.desks.eduTitle}</h3>
             <p class="desk-text">{t.desks.eduBody}</p>
             <ul class="desk-bullets">
-              {programmes.map((p) => (
+              {t.desks.programmes.map((p) => (
                 <li>
                   <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
                   {p}
@@ -169,7 +136,7 @@ const howTo = howToSchema({
               ))}
             </ul>
             <div class="desk-actions">
-              <a class="btn btn-primary" href={waHref} target="_blank" rel="noopener">{t.desks.whatsapp}</a>
+              <a class="btn btn-primary" href={waHref(0)} target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#25D366" /><path fill="#fff" d="M17.47 14.38c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.15-.42-2.19-1.35-.81-.72-1.36-1.62-1.52-1.89-.16-.27-.02-.42.12-.55.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.53-.44-.46-.61-.46h-.52c-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.27s.98 2.63 1.11 2.81c.14.18 1.92 2.93 4.65 4.11.65.28 1.16.45 1.55.58.65.21 1.25.18 1.72.11.52-.08 1.6-.65 1.83-1.29.23-.63.23-1.18.16-1.29-.07-.11-.25-.18-.52-.32Z" /></svg>{t.desks.whatsapp[0]}</a>
               <a class="btn btn-ghost" href={lp('/study-in-china')}>{t.desks.studyCta}</a>
             </div>
           </div>
@@ -177,7 +144,7 @@ const howTo = howToSchema({
 
         <article id="travel" class="card desk-card">
           <div class="desk-media desk-media--small">
-            <Picture src={travelImg} alt="The Great Wall at sunrise, winding over green hills" widths={[480, 800, 1200]} sizes="(max-width: 64rem) 100vw, 40vw" formats={['avif', 'webp']} loading="lazy" />
+            <Picture src={travelImg} alt={t.desks.alts[1]} widths={[480, 800, 1200]} sizes="(min-width: 1024px) 520px, 100vw" formats={['avif', 'webp']} loading="lazy" />
           </div>
           <div class="desk-body">
             <div class="desk-label-row">
@@ -189,14 +156,14 @@ const howTo = howToSchema({
             <h3 class="h-card">{t.desks.travelTitle}</h3>
             <p class="desk-text">{t.desks.travelBody}</p>
             <div class="desk-actions">
-              <a class="btn btn-quiet" href={waHref} target="_blank" rel="noopener">{t.desks.whatsapp}</a>
+              <a class="btn btn-quiet" href={waHref(1)} target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#25D366" /><path fill="#fff" d="M17.47 14.38c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.15-.42-2.19-1.35-.81-.72-1.36-1.62-1.52-1.89-.16-.27-.02-.42.12-.55.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.53-.44-.46-.61-.46h-.52c-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.27s.98 2.63 1.11 2.81c.14.18 1.92 2.93 4.65 4.11.65.28 1.16.45 1.55.58.65.21 1.25.18 1.72.11.52-.08 1.6-.65 1.83-1.29.23-.63.23-1.18.16-1.29-.07-.11-.25-.18-.52-.32Z" /></svg>{t.desks.whatsapp[1]}</a>
             </div>
           </div>
         </article>
 
         <article id="trade" class="card desk-card">
           <div class="desk-media desk-media--small">
-            <Picture src={tradeImg} alt="Container port in China at dawn with cranes and stacked containers" widths={[480, 800, 1200]} sizes="(max-width: 64rem) 100vw, 40vw" formats={['avif', 'webp']} loading="lazy" />
+            <Picture src={tradeImg} alt={t.desks.alts[2]} widths={[480, 800, 1200]} sizes="(min-width: 1024px) 520px, 100vw" formats={['avif', 'webp']} loading="lazy" />
           </div>
           <div class="desk-body">
             <div class="desk-label-row">
@@ -208,7 +175,7 @@ const howTo = howToSchema({
             <h3 class="h-card">{t.desks.tradeTitle}</h3>
             <p class="desk-text">{t.desks.tradeBody}</p>
             <div class="desk-actions">
-              <a class="btn btn-quiet" href={waHref} target="_blank" rel="noopener">{t.desks.whatsapp}</a>
+              <a class="btn btn-quiet" href={waHref(2)} target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#25D366" /><path fill="#fff" d="M17.47 14.38c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.15-.42-2.19-1.35-.81-.72-1.36-1.62-1.52-1.89-.16-.27-.02-.42.12-.55.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.53-.44-.46-.61-.46h-.52c-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.27s.98 2.63 1.11 2.81c.14.18 1.92 2.93 4.65 4.11.65.28 1.16.45 1.55.58.65.21 1.25.18 1.72.11.52-.08 1.6-.65 1.83-1.29.23-.63.23-1.18.16-1.29-.07-.11-.25-.18-.52-.32Z" /></svg>{t.desks.whatsapp[2]}</a>
             </div>
           </div>
         </article>
@@ -288,14 +255,14 @@ const howTo = howToSchema({
         <figure class="card trust-leader">
           <p class="trust-card-label">{t.trust.leadership}</p>
           <div class="trust-founder">
-            <span class="trust-avatar" aria-hidden="true">{founder.initials}</span>
+            <span class="trust-avatar" aria-hidden="true"><img src="/brand/RouteToAbroad_Mark_Blue.svg" alt="" width="40" height="34" loading="lazy" /></span>
             <div>
               <p class="trust-founder-name">{founder.name}</p>
-              <p class="trust-founder-role">{founder.role}</p>
+              <p class="trust-founder-role">{t.trust.founderRole}</p>
             </div>
           </div>
-          <blockquote class="trust-quote">“{t.trust.quote}”</blockquote>
-          <figcaption class="trust-bio">{founder.bio}</figcaption>
+          <blockquote class="trust-quote">{t.trust.quote}</blockquote>
+          <figcaption class="trust-bio">{t.trust.founderBio}</figcaption>
         </figure>
 
         <div class="card trust-reg">
@@ -309,21 +276,13 @@ const howTo = howToSchema({
           <div class="trust-reg-cols">
             <div>
               <p class="trust-col-label">{t.trust.usLabel}</p>
-              <dl class="trust-dl">
-                <dt>{t.trust.legalName}</dt><dd>{SITE.legalName}</dd>
-                <dt>{t.trust.jurisdiction}</dt><dd>State of Wyoming, USA</dd>
-                <dt>{t.trust.office}</dt><dd>{SITE.registeredOffice.street}, {SITE.registeredOffice.city}, {SITE.registeredOffice.region} {SITE.registeredOffice.postal}, USA</dd>
-              </dl>
+              <a class="trust-verify" href="https://wyobiz.wyo.gov" target="_blank" rel="noopener">{t.trust.verifyUS}</a>
             </div>
             <div>
               <p class="trust-col-label">{t.trust.cnLabel}</p>
-              <dl class="trust-dl">
-                <dt>{t.trust.offices}</dt>
-                <dd>{SITE.offices.map((o) => `${o.city}, ${o.country === 'IN' ? 'India' : 'China'}`).join(' · ')}</dd>
-              </dl>
+              <a class="trust-verify" href="https://www.gsxt.gov.cn" target="_blank" rel="noopener">{t.trust.verifyCN}</a>
             </div>
           </div>
-          <p class="trust-verify">{t.trust.verifyNote}</p>
         </div>
       </div>
     </div>
@@ -356,7 +315,7 @@ const howTo = howToSchema({
           <p class="lead">{t.cta.lede}</p>
           <div class="cta-actions">
             <a class="btn btn-primary" href="#plan">{t.cta.plan}</a>
-            <a class="btn btn-quiet" href={waHref} target="_blank" rel="noopener">
+            <a class="btn btn-quiet" href={waHref(3)} target="_blank" rel="noopener">
               <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#25D366" /><path fill="#fff" d="M17.47 14.38c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.15-.42-2.19-1.35-.81-.72-1.36-1.62-1.52-1.89-.16-.27-.02-.42.12-.55.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.53-.44-.46-.61-.46h-.52c-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.27s.98 2.63 1.11 2.81c.14.18 1.92 2.93 4.65 4.11.65.28 1.16.45 1.55.58.65.21 1.25.18 1.72.11.52-.08 1.6-.65 1.83-1.29.23-.63.23-1.18.16-1.29-.07-.11-.25-.18-.52-.32Z" /></svg>
               {t.cta.whatsapp}
             </a>
@@ -398,19 +357,6 @@ const howTo = howToSchema({
   }
   @media (min-width: 1024px) { .plan-sub { margin-top: 20px; font-size: 20px; } }
 
-  .hero-map {
-    position: relative;
-    margin-top: 24px;
-    aspect-ratio: 1000 / 391;
-    -webkit-mask-image: radial-gradient(ellipse 75% 70% at 50% 50%, #000 60%, transparent 100%);
-    mask-image: radial-gradient(ellipse 75% 70% at 50% 50%, #000 60%, transparent 100%);
-    display: none;
-  }
-  @media (min-width: 768px) { .hero-map { display: block; margin-top: 32px; } }
-  @media (min-width: 1024px) { .hero-map { margin-top: 40px; } }
-  .hero-map-bg, .hero-map-route { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .hero-map-bg { object-fit: contain; }
-
   /* ---------------- stats ---------------- */
   .stats-band { border-top: 1px solid var(--color-line); }
   .stats-h { max-width: 760px; }
@@ -437,7 +383,7 @@ const howTo = howToSchema({
   }
   .desk-card { overflow: hidden; display: flex; flex-direction: column; }
   .desk-media { position: relative; aspect-ratio: 16 / 8; background: var(--color-paper); overflow: hidden; }
-  .desk-media :global(img) { width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%; }
+  .desk-media :global(img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%; }
   .desk-media--small { aspect-ratio: 16 / 9; }
   @media (min-width: 1024px) { .desk-media--small { aspect-ratio: 16 / 6; } }
   .desk-body { display: flex; flex-direction: column; flex: 1; padding: 24px; }
@@ -522,10 +468,7 @@ const howTo = howToSchema({
   .trust-reg-cols { margin-top: 24px; display: grid; gap: 24px; }
   @media (min-width: 640px) { .trust-reg-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   .trust-col-label { font-size: 14px; font-weight: 600; color: var(--color-blue); }
-  .trust-dl { margin-top: 12px; display: grid; gap: 12px; }
-  .trust-dl dt { font-size: 13px; color: var(--color-ink-3); }
-  .trust-dl dd { margin: 2px 0 0; font-size: 15px; line-height: 1.375; overflow-wrap: anywhere; }
-  .trust-verify { margin-top: 24px; font-size: 14px; color: var(--color-ink-3); }
+  .trust-verify { display: inline-flex; align-items: center; min-height: 44px; margin-top: 8px; font-size: 15px; color: var(--color-blue); text-decoration: underline; }
 
   /* ---------------- faq ---------------- */
   .faq-band { border-top: 1px solid var(--color-line); }

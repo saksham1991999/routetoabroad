@@ -1,0 +1,2077 @@
+{
+  "en": {
+    "title": "China Glossary: Study, Visa, Travel, Trade Terms",
+    "description": "A practical A-Z glossary for study, travel, and sourcing terms used across China routes.",
+    "heading": "China Glossary",
+    "paragraphs": [
+      "A practical A-Z glossary for study, travel, and sourcing terms used across China routes.",
+      "This glossary explains the terms you see across admissions, visas, travel planning, and sourcing work in plain language. Use it as a quick decoding layer while reading guides, compare pages, and desk workflows. When one term changes your route decision, confirm the latest official policy before filing.",
+      "Last updated: 2026-12-07"
+    ],
+    "bodyHeading": "Which China route terms matter most for your decision?",
+    "chips": [
+      "Education",
+      "Trade",
+      "Travel",
+      "Exams & Language",
+      "Visas"
+    ],
+    "groups": [
+      {
+        "id": "letter-a",
+        "label": "A",
+        "terms": [
+          {
+            "id": "admission-notice",
+            "copy": [
+              "Education",
+              "Admission Notice",
+              "The official university offer letter confirming programme, intake, and key admission details used in student-visa processing."
+            ]
+          },
+          {
+            "id": "aql-inspection",
+            "copy": [
+              "Trade",
+              "AQL Inspection",
+              "Acceptable Quality Limit sampling method used to evaluate defect levels in production lots before shipment release."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-b",
+        "label": "B",
+        "terms": [
+          {
+            "id": "bis-certification",
+            "copy": [
+              "Trade",
+              "BIS Certification",
+              "Destination-market product certification requirement that applies to specific imported product categories."
+            ]
+          },
+          {
+            "id": "bill-of-lading",
+            "copy": [
+              "Trade",
+              "Bill of Lading (B/L)",
+              "Carrier-issued shipment title document used in sea freight operations and payment-release workflows."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-c",
+        "label": "C",
+        "terms": [
+          {
+            "id": "canton-fair",
+            "copy": [
+              "Trade",
+              "Canton Fair",
+              "Major trade fair in Guangzhou held in multiple phases, commonly used for supplier discovery and product scouting."
+            ]
+          },
+          {
+            "id": "csc-scholarship",
+            "copy": [
+              "Education",
+              "CSC Scholarship",
+              "China Scholarship Council programme covering selected combinations of tuition, accommodation, insurance, and stipend support."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-f",
+        "label": "F",
+        "terms": [
+          {
+            "id": "fcl-lcl",
+            "copy": [
+              "Trade",
+              "FCL / LCL",
+              "FCL is full container load under one booking; LCL is shared container load where cargo space is consolidated across shippers."
+            ]
+          },
+          {
+            "id": "fmge-next",
+            "copy": [
+              "Education",
+              "FMGE / NExT",
+              "Licensing pathway terms relevant to medical graduates planning to practise in regulated destination systems."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-g",
+        "label": "G",
+        "terms": [
+          {
+            "id": "golden-week",
+            "copy": [
+              "Travel",
+              "Golden Week",
+              "Peak national holiday periods that increase travel demand and can affect transport capacity and pricing."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-h",
+        "label": "H",
+        "terms": [
+          {
+            "id": "hs-code",
+            "copy": [
+              "Trade",
+              "HS Code",
+              "International product classification code used for customs duty, compliance treatment, and import controls."
+            ]
+          },
+          {
+            "id": "hsk",
+            "copy": [
+              "Exams & Language",
+              "HSK",
+              "Standardized Chinese-language proficiency framework used for language progression and programme requirements."
+            ]
+          },
+          {
+            "id": "hskk",
+            "copy": [
+              "Exams & Language",
+              "HSKK",
+              "Speaking-focused language test commonly paired with written-language pathways in selected programme contexts."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-i",
+        "label": "I",
+        "terms": [
+          {
+            "id": "intake-windows",
+            "copy": [
+              "Education",
+              "Intake (September / March)",
+              "Primary admission windows used by many universities, with September usually offering wider programme availability."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-j",
+        "label": "J",
+        "terms": [
+          {
+            "id": "jw202-jw201",
+            "copy": [
+              "Visas",
+              "JW202 / JW201",
+              "Study visa forms issued through official channels and used with admission records for student-visa applications."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-l",
+        "label": "L",
+        "terms": [
+          {
+            "id": "letter-of-credit",
+            "copy": [
+              "Trade",
+              "Letter of Credit (LC)",
+              "Bank-mediated payment instrument where release occurs when agreed documentation conditions are met."
+            ]
+          },
+          {
+            "id": "l-visa",
+            "copy": [
+              "Visas",
+              "L Visa",
+              "Tourism-category visa lane used for private and sightseeing travel purposes."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-m",
+        "label": "M",
+        "terms": [
+          {
+            "id": "m-visa",
+            "copy": [
+              "Visas",
+              "M Visa",
+              "Business-category visa lane used for commercial visits such as supplier meetings and trade events."
+            ]
+          },
+          {
+            "id": "moe-listed-university",
+            "copy": [
+              "Education",
+              "MOE-listed University",
+              "Institution listed for authorized international enrolment under relevant education authority frameworks."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-p",
+        "label": "P",
+        "terms": [
+          {
+            "id": "physical-exam-form",
+            "copy": [
+              "Education",
+              "Physical Examination Form",
+              "Medical-check document required in selected study visa and residence filing workflows."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-r",
+        "label": "R",
+        "terms": [
+          {
+            "id": "residence-permit",
+            "copy": [
+              "Visas",
+              "Residence Permit",
+              "Post-arrival long-stay status document used after entry on eligible study visa categories."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-t",
+        "label": "T",
+        "terms": [
+          {
+            "id": "telegraphic-transfer",
+            "copy": [
+              "Trade",
+              "Telegraphic Transfer (TT)",
+              "Cross-border bank transfer method frequently used in staged supplier payment structures."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-x",
+        "label": "X",
+        "terms": [
+          {
+            "id": "x1-visa",
+            "copy": [
+              "Visas",
+              "X1 Visa",
+              "Long-study visa category for programmes above short-course duration thresholds, followed by residence conversion steps."
+            ]
+          },
+          {
+            "id": "x2-visa",
+            "copy": [
+              "Visas",
+              "X2 Visa",
+              "Short-study visa category for programmes within short-course duration limits."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "ar": {
+    "title": "مصطلحات الصين: الدراسة والتأشيرة والسفر والتجارة",
+    "description": "شرح مبسّط لمصطلحات الدراسة في الصين والسفر إليها والتوريد منها، بما فيها تأشيرة الطالب ومنحة CSC وبوليصة الشحن وفحص AQL.",
+    "heading": "دليل مصطلحات الصين: الدراسة والسفر والتوريد",
+    "paragraphs": [
+      "شرح مبسّط لمصطلحات الدراسة في الصين والسفر إليها والتوريد منها، بما فيها تأشيرة الطالب ومنحة CSC وبوليصة الشحن وفحص AQL.",
+      "يوضّح هذا الدليل مصطلحات القبول الجامعي والتأشيرات وتخطيط الرحلات والتوريد من الصين. ارجع إليه عند قراءة الأدلة والمقارنات أو متابعة إجراءاتك. إذا كان أحد المصطلحات يؤثر في قرارك، فتحقّق من أحدث الشروط الرسمية قبل التقديم.",
+      "آخر تحديث: 2026-12-07"
+    ],
+    "bodyHeading": "ما مصطلحات الدراسة والسفر والتوريد التي تحتاج إلى معرفتها؟",
+    "chips": [
+      "التعليم",
+      "التجارة",
+      "السفر",
+      "الاختبارات واللغة",
+      "التأشيرات"
+    ],
+    "groups": []
+  },
+  "de": {
+    "title": "Glossar China: Studium, Visum, Reise, Handel",
+    "description": "Begriffe zu Zulassung, Visum, HSK, CSC, Beschaffung und Versand aus China, kurz und ohne Fachchinesisch erklärt.",
+    "heading": "Glossar zu China: Studium, Reise, Handel",
+    "paragraphs": [
+      "Begriffe zu Zulassung, Visum, HSK, CSC, Beschaffung und Versand aus China, kurz und ohne Fachchinesisch erklärt.",
+      "Dieses Glossar erklärt die Begriffe, die in Zulassung, Visum, Reiseplanung und Beschaffung immer wieder vorkommen. Nutzen Sie es beim Lesen der Ratgeber, Vergleiche und Abläufe. Wenn ein Begriff Ihre Entscheidung verändert, prüfen Sie die aktuelle amtliche Regelung, bevor Sie einreichen.",
+      "Zuletzt aktualisiert: 2026-12-07"
+    ],
+    "bodyHeading": "Welche Begriffe entscheiden über Ihren Weg nach China?",
+    "chips": [
+      "Studium",
+      "Handel",
+      "Reisen",
+      "Prüfungen und Sprache",
+      "Visa"
+    ],
+    "groups": [
+      {
+        "id": "letter-a",
+        "label": "A",
+        "terms": [
+          {
+            "id": "aql-inspection",
+            "copy": [
+              "Handel",
+              "AQL-Prüfung",
+              "Stichprobenverfahren nach dem Acceptable Quality Limit. Es bewertet Fehlerquoten in einem Fertigungslos, bevor die Ware zum Versand freigegeben wird."
+            ]
+          },
+          {
+            "id": "letter-of-credit",
+            "copy": [
+              "Handel",
+              "Akkreditiv (LC)",
+              "Bankinstrument, bei dem die Zahlung erfolgt, sobald die vereinbarten Dokumente vorliegen."
+            ]
+          },
+          {
+            "id": "residence-permit",
+            "copy": [
+              "Visa",
+              "Aufenthaltserlaubnis",
+              "Aufenthaltsstatus nach der Einreise. Er wird beantragt, wenn Sie mit einem dafür vorgesehenen Studienvisum eingereist sind."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-b",
+        "label": "B",
+        "terms": [
+          {
+            "id": "bis-certification",
+            "copy": [
+              "Handel",
+              "BIS-Zertifizierung",
+              "Produktzulassung im Zielland. Sie gilt für bestimmte Warengruppen bei der Einfuhr."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-c",
+        "label": "C",
+        "terms": [
+          {
+            "id": "canton-fair",
+            "copy": [
+              "Handel",
+              "Canton Fair",
+              "Große Handelsmesse in Guangzhou, die in mehreren Phasen stattfindet. Sie wird häufig genutzt, um Lieferanten und Produkte zu sichten."
+            ]
+          },
+          {
+            "id": "csc-scholarship",
+            "copy": [
+              "Studium",
+              "CSC-Stipendium",
+              "Programm des China Scholarship Council. Je nach Zusage können Studiengebühren, Unterkunft, Versicherung und ein monatlicher Zuschuss ganz oder teilweise übernommen werden."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-f",
+        "label": "F",
+        "terms": [
+          {
+            "id": "fcl-lcl",
+            "copy": [
+              "Handel",
+              "FCL / LCL",
+              "FCL ist ein ganzer Container unter einer Buchung. LCL ist eine Teilladung: Der Container wird mit Sendungen mehrerer Verlader gefüllt."
+            ]
+          },
+          {
+            "id": "fmge-next",
+            "copy": [
+              "Studium",
+              "FMGE / NExT",
+              "Bezeichnungen für den Zulassungsweg von Medizinabsolventen, die in einem regulierten Land praktizieren wollen."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-g",
+        "label": "G",
+        "terms": [
+          {
+            "id": "golden-week",
+            "copy": [
+              "Reisen",
+              "Goldene Woche",
+              "Nationale Feiertagszeiten mit besonders hoher Reisenachfrage. Kapazität und Preise bei Bahn, Flug und Hotels können sich deutlich verändern."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-h",
+        "label": "H",
+        "terms": [
+          {
+            "id": "hs-code",
+            "copy": [
+              "Handel",
+              "HS-Code",
+              "Internationale Warennummer für Zoll, Abgaben und Einfuhrbeschränkungen."
+            ]
+          },
+          {
+            "id": "hsk",
+            "copy": [
+              "Prüfungen und Sprache",
+              "HSK",
+              "Standardisierte Prüfung für Chinesisch als Fremdsprache. Sie beschreibt das Sprachniveau und wird in vielen Studiengängen als Nachweis verlangt."
+            ]
+          },
+          {
+            "id": "hskk",
+            "copy": [
+              "Prüfungen und Sprache",
+              "HSKK",
+              "Mündliche Chinesischprüfung. Sie wird in manchen Studiengängen neben dem schriftlichen HSK verlangt."
+            ]
+          },
+          {
+            "id": "moe-listed-university",
+            "copy": [
+              "Studium",
+              "Hochschule auf der MOE-Liste",
+              "Hochschule, die für die Aufnahme internationaler Studierender im Rahmen der zuständigen Bildungsbehörde gelistet ist."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-j",
+        "label": "J",
+        "terms": [
+          {
+            "id": "jw202-jw201",
+            "copy": [
+              "Visa",
+              "JW202 / JW201",
+              "Formulare für das Studienvisum. Sie werden über den amtlichen Weg ausgestellt und zusammen mit dem Zulassungsbescheid eingereicht."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-k",
+        "label": "K",
+        "terms": [
+          {
+            "id": "bill-of-lading",
+            "copy": [
+              "Handel",
+              "Konnossement (B/L)",
+              "Das vom Beförderer ausgestellte Transportdokument in der Seefracht. Es dient als Warenpapier und in der Zahlungsabwicklung."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-s",
+        "label": "S",
+        "terms": [
+          {
+            "id": "intake-windows",
+            "copy": [
+              "Studium",
+              "Studienstart (September / März)",
+              "Die beiden üblichen Zulassungsfenster. Im September ist das Angebot an Studiengängen in der Regel größer."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-v",
+        "label": "V",
+        "terms": [
+          {
+            "id": "l-visa",
+            "copy": [
+              "Visa",
+              "Visum L",
+              "Visumkategorie für Tourismus, Privatreisen und Besichtigungen."
+            ]
+          },
+          {
+            "id": "m-visa",
+            "copy": [
+              "Visa",
+              "Visum M",
+              "Visumkategorie für geschäftliche Aufenthalte, etwa Lieferantentermine und Messebesuche."
+            ]
+          },
+          {
+            "id": "visa-free-transit",
+            "copy": [
+              "Reisen",
+              "Visumfreie Transitzeit von 240 Stunden",
+              "Transitregel für einen kurzen Aufenthalt unter bestimmten Staatsangehörigkeiten und mit Weiterreise. Prüfen Sie den aktuellen Umfang vor der Planung."
+            ]
+          },
+          {
+            "id": "x1-visa",
+            "copy": [
+              "Visa",
+              "Visum X1",
+              "Visum für ein längeres Studium oberhalb der Grenze für Kurzprogramme. Nach der Ankunft folgt die Umwandlung in eine Aufenthaltserlaubnis."
+            ]
+          },
+          {
+            "id": "x2-visa",
+            "copy": [
+              "Visa",
+              "Visum X2",
+              "Visum für ein kurzes Studium innerhalb der Dauergrenze für Kurzprogramme."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-z",
+        "label": "Z",
+        "terms": [
+          {
+            "id": "admission-notice",
+            "copy": [
+              "Studium",
+              "Zulassungsbescheid",
+              "Das offizielle Angebot der Hochschule. Es nennt Studiengang, Studienstart und die Angaben, die für das Studierendenvisum gebraucht werden."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "es": {
+    "title": "Glosario de China: estudios, visado, viajes y comercio",
+    "description": "Consulte el significado de JW202, HSK, visado X1, inspección AQL y otros términos útiles para estudiar, viajar o buscar proveedores en China.",
+    "heading": "Glosario de China: estudios, viajes e importación",
+    "paragraphs": [
+      "Consulte el significado de JW202, HSK, visado X1, inspección AQL y otros términos útiles para estudiar, viajar o buscar proveedores en China.",
+      "Este glosario explica en lenguaje sencillo los términos más usados para solicitar la admisión a una universidad, tramitar un visado, organizar un viaje y buscar proveedores en China. Consúltelo al leer las guías, comparar opciones o revisar cómo trabaja cada equipo. Si su decisión depende de alguno de estos términos, confirme la normativa oficial vigente antes de presentar la solicitud.",
+      "Última actualización: 2026-12-07"
+    ],
+    "bodyHeading": "¿Qué términos conviene conocer para planificar sus estudios, su viaje o sus importaciones?",
+    "chips": [
+      "Estudios",
+      "Comercio",
+      "Viajes",
+      "Exámenes e idiomas",
+      "Visados"
+    ],
+    "groups": [
+      {
+        "id": "letter-b",
+        "label": "B",
+        "terms": [
+          {
+            "id": "csc-scholarship",
+            "copy": [
+              "Estudios",
+              "Beca del CSC",
+              "Beca del Consejo de Becas de China que, según la modalidad, puede cubrir una combinación de matrícula, alojamiento, seguro y una asignación económica."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-c",
+        "label": "C",
+        "terms": [
+          {
+            "id": "admission-notice",
+            "copy": [
+              "Estudios",
+              "Carta de admisión",
+              "Carta oficial en la que la universidad confirma la oferta de una plaza, el programa, la convocatoria y los datos de admisión que se usan para tramitar el visado de estudiante."
+            ]
+          },
+          {
+            "id": "bis-certification",
+            "copy": [
+              "Comercio",
+              "Certificación BIS",
+              "Requisito de certificación del mercado de destino que se aplica a determinadas categorías de productos importados."
+            ]
+          },
+          {
+            "id": "bill-of-lading",
+            "copy": [
+              "Comercio",
+              "Conocimiento de embarque (B/L)",
+              "Documento emitido por el transportista que representa la titularidad de la mercancía. Se utiliza en el transporte marítimo y para autorizar pagos."
+            ]
+          },
+          {
+            "id": "hs-code",
+            "copy": [
+              "Comercio",
+              "Código del Sistema Armonizado (HS)",
+              "Código internacional de clasificación de productos que se usa para determinar los aranceles, los requisitos normativos y los controles de importación aplicables."
+            ]
+          },
+          {
+            "id": "intake-windows",
+            "copy": [
+              "Estudios",
+              "Convocatoria (septiembre / marzo)",
+              "Principales períodos de admisión en muchas universidades. La convocatoria de septiembre suele ofrecer más programas."
+            ]
+          },
+          {
+            "id": "letter-of-credit",
+            "copy": [
+              "Comercio",
+              "Carta de crédito (LC)",
+              "Instrumento de pago en el que interviene un banco. El pago se efectúa cuando se cumplen las condiciones acordadas sobre la documentación."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-f",
+        "label": "F",
+        "terms": [
+          {
+            "id": "canton-fair",
+            "copy": [
+              "Comercio",
+              "Feria de Cantón",
+              "Feria comercial que se celebra en varias fases en Cantón. Es un punto de encuentro para buscar proveedores y conocer nuevos productos."
+            ]
+          },
+          {
+            "id": "fcl-lcl",
+            "copy": [
+              "Comercio",
+              "FCL / LCL",
+              "FCL significa que se reserva un contenedor completo. En un envío LCL, se agrupan cargas de varios remitentes en un mismo contenedor."
+            ]
+          },
+          {
+            "id": "fmge-next",
+            "copy": [
+              "Estudios",
+              "FMGE / NExT",
+              "Términos relacionados con los procesos de habilitación para profesionales de la medicina que desean ejercer en países donde la profesión está regulada."
+            ]
+          },
+          {
+            "id": "physical-exam-form",
+            "copy": [
+              "Estudios",
+              "Formulario de examen médico",
+              "Documento sobre el examen médico que se exige en algunos trámites de visado de estudiante y permiso de residencia."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-h",
+        "label": "H",
+        "terms": [
+          {
+            "id": "hsk",
+            "copy": [
+              "Exámenes e idiomas",
+              "HSK",
+              "Sistema estandarizado de niveles de dominio del chino que permite medir el progreso y que se utiliza para establecer requisitos de idioma en los programas de estudio."
+            ]
+          },
+          {
+            "id": "hskk",
+            "copy": [
+              "Exámenes e idiomas",
+              "HSKK",
+              "Prueba de expresión oral que, en determinados programas, suele complementar los componentes escritos del aprendizaje del chino."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-i",
+        "label": "I",
+        "terms": [
+          {
+            "id": "aql-inspection",
+            "copy": [
+              "Comercio",
+              "Inspección AQL",
+              "Método de muestreo basado en el límite de calidad aceptable. Sirve para evaluar el nivel de defectos de un lote de producción antes de autorizar su envío."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-j",
+        "label": "J",
+        "terms": [
+          {
+            "id": "jw202-jw201",
+            "copy": [
+              "Visados",
+              "JW202 / JW201",
+              "Formularios oficiales que se presentan junto con los documentos de admisión al solicitar un visado de estudiante."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-p",
+        "label": "P",
+        "terms": [
+          {
+            "id": "residence-permit",
+            "copy": [
+              "Visados",
+              "Permiso de residencia",
+              "Documento que autoriza una estancia prolongada y que se tramita tras entrar al país con un visado de estudiante de una categoría que permite solicitarlo."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-s",
+        "label": "S",
+        "terms": [
+          {
+            "id": "golden-week",
+            "copy": [
+              "Viajes",
+              "Semana Dorada",
+              "Períodos festivos nacionales en los que aumenta la demanda de viajes y pueden variar la disponibilidad y los precios del transporte."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-t",
+        "label": "T",
+        "terms": [
+          {
+            "id": "telegraphic-transfer",
+            "copy": [
+              "Comercio",
+              "Transferencia telegráfica (TT)",
+              "Transferencia bancaria internacional que se usa con frecuencia cuando se paga a proveedores en varias etapas."
+            ]
+          },
+          {
+            "id": "visa-free-transit",
+            "copy": [
+              "Viajes",
+              "Tránsito sin visado de hasta 240 horas",
+              "Política que permite una estancia breve en tránsito si se cumplen determinados requisitos de nacionalidad y de continuación del viaje. Consulte las condiciones vigentes antes de planificarlo."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-u",
+        "label": "U",
+        "terms": [
+          {
+            "id": "moe-listed-university",
+            "copy": [
+              "Estudios",
+              "Universidad incluida en la lista del MOE",
+              "Institución que figura en la lista del Ministerio de Educación de China y está autorizada a matricular estudiantes internacionales conforme a la normativa aplicable."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-v",
+        "label": "V",
+        "terms": [
+          {
+            "id": "l-visa",
+            "copy": [
+              "Visados",
+              "Visado L",
+              "Categoría de visado de turismo para viajes privados y visitas turísticas."
+            ]
+          },
+          {
+            "id": "m-visa",
+            "copy": [
+              "Visados",
+              "Visado M",
+              "Categoría de visado de negocios para visitas comerciales, como reuniones con proveedores y asistencia a ferias."
+            ]
+          },
+          {
+            "id": "x1-visa",
+            "copy": [
+              "Visados",
+              "Visado X1",
+              "Visado para programas de estudio que superan la duración máxima de los cursos cortos. Después de la llegada, se tramita el permiso de residencia."
+            ]
+          },
+          {
+            "id": "x2-visa",
+            "copy": [
+              "Visados",
+              "Visado X2",
+              "Visado para programas de estudio que no superan la duración máxima establecida para los cursos cortos."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "fr": {
+    "title": "Glossaire Chine : études, visa, voyage, commerce",
+    "description": "Que veulent dire CSC, JW202, HSK, AQL ou LCL ? Retrouvez les définitions utiles pour vos études, votre voyage ou vos achats en Chine.",
+    "heading": "Glossaire Chine : études, visas et sourcing",
+    "paragraphs": [
+      "Que veulent dire CSC, JW202, HSK, AQL ou LCL ? Retrouvez les définitions utiles pour vos études, votre voyage ou vos achats en Chine.",
+      "Le JW202 sert au dossier de visa étudiant, le HSK évalue le niveau de chinois et le LCL désigne le transport en conteneur partagé. Ce glossaire définit les termes que vous rencontrerez dans les dossiers d’admission, les formalités de voyage et le sourcing en Chine. Pour une démarche officielle, vérifiez toujours les règles en vigueur avant de déposer votre dossier.",
+      "Dernière mise à jour: 2026-12-07"
+    ],
+    "bodyHeading": "Que signifient les sigles et termes utilisés pour préparer un projet en Chine ?",
+    "chips": [
+      "Éducation",
+      "Commerce",
+      "Voyage",
+      "Examens et langue",
+      "Visas"
+    ],
+    "groups": [
+      {
+        "id": "letter-b",
+        "label": "B",
+        "terms": [
+          {
+            "id": "csc-scholarship",
+            "copy": [
+              "Éducation",
+              "Bourse CSC",
+              "Bourse du China Scholarship Council qui peut couvrir, selon la formule, les frais de scolarité, le logement, l’assurance et une allocation."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-c",
+        "label": "C",
+        "terms": [
+          {
+            "id": "bis-certification",
+            "copy": [
+              "Commerce",
+              "Certification BIS",
+              "Certification exigée pour certaines catégories de produits importés, selon les règles du marché de destination."
+            ]
+          },
+          {
+            "id": "bill-of-lading",
+            "copy": [
+              "Commerce",
+              "Connaissement maritime (B/L)",
+              "Document établi par le transporteur maritime qui peut servir de titre sur les marchandises. Il intervient dans la remise de la cargaison et le déclenchement du paiement."
+            ]
+          },
+          {
+            "id": "hs-code",
+            "copy": [
+              "Commerce",
+              "Code douanier SH (HS)",
+              "Code du Système harmonisé qui classe les marchandises et sert à déterminer les droits de douane, les exigences de conformité et les contrôles à l’importation."
+            ]
+          },
+          {
+            "id": "letter-of-credit",
+            "copy": [
+              "Commerce",
+              "Crédit documentaire (LC)",
+              "Mode de paiement par lequel une banque s’engage à payer si les documents présentés respectent les conditions convenues."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-f",
+        "label": "F",
+        "terms": [
+          {
+            "id": "canton-fair",
+            "copy": [
+              "Commerce",
+              "Foire de Canton",
+              "Grand salon commercial organisé en plusieurs phases à Canton (Guangzhou), utile pour repérer des produits et rencontrer des fournisseurs."
+            ]
+          },
+          {
+            "id": "fcl-lcl",
+            "copy": [
+              "Commerce",
+              "FCL / LCL",
+              "En FCL, vous réservez un conteneur complet. En LCL, votre marchandise voyage en groupage avec celle d’autres expéditeurs."
+            ]
+          },
+          {
+            "id": "fmge-next",
+            "copy": [
+              "Éducation",
+              "FMGE / NExT",
+              "Sigles liés aux démarches d’autorisation d’exercice qui peuvent concerner les diplômés en médecine, selon les règles du pays où ils souhaitent exercer."
+            ]
+          },
+          {
+            "id": "physical-exam-form",
+            "copy": [
+              "Éducation",
+              "Formulaire d’examen médical",
+              "Document qui atteste la visite médicale et peut être demandé pour un visa étudiant ou un titre de séjour."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-h",
+        "label": "H",
+        "terms": [
+          {
+            "id": "hsk",
+            "copy": [
+              "Examens et langue",
+              "HSK",
+              "Examen standardisé de chinois qui permet d’évaluer votre niveau et, le cas échéant, de prouver que vous remplissez les conditions linguistiques d’un cursus."
+            ]
+          },
+          {
+            "id": "hskk",
+            "copy": [
+              "Examens et langue",
+              "HSKK",
+              "Examen d’expression orale en chinois. Certains cursus le demandent en complément de l’évaluation écrite."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-i",
+        "label": "I",
+        "terms": [
+          {
+            "id": "aql-inspection",
+            "copy": [
+              "Commerce",
+              "Inspection AQL",
+              "Contrôle par échantillonnage qui permet de décider, selon une limite de qualité définie, si un lot respecte les critères convenus avant expédition."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-j",
+        "label": "J",
+        "terms": [
+          {
+            "id": "jw202-jw201",
+            "copy": [
+              "Visas",
+              "JW202 / JW201",
+              "Formulaires délivrés par les voies officielles, à joindre à la lettre d’admission pour la demande de visa étudiant."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-l",
+        "label": "L",
+        "terms": [
+          {
+            "id": "admission-notice",
+            "copy": [
+              "Éducation",
+              "Lettre d’admission",
+              "Document officiel par lequel l’université confirme votre admission, le cursus et la rentrée. Il fait partie du dossier de demande de visa étudiant."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-r",
+        "label": "R",
+        "terms": [
+          {
+            "id": "intake-windows",
+            "copy": [
+              "Éducation",
+              "Rentrée (septembre ou mars)",
+              "De nombreuses universités recrutent pour ces deux rentrées. Le choix de cursus est généralement plus large en septembre."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-s",
+        "label": "S",
+        "terms": [
+          {
+            "id": "golden-week",
+            "copy": [
+              "Voyage",
+              "Semaine d’or (Golden Week)",
+              "Période de congés nationaux pendant laquelle la demande de voyages augmente, ce qui peut réduire les places disponibles et faire monter les prix."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-t",
+        "label": "T",
+        "terms": [
+          {
+            "id": "residence-permit",
+            "copy": [
+              "Visas",
+              "Titre de séjour",
+              "Document de séjour de longue durée à demander après l’arrivée en Chine si votre catégorie de visa étudiant le prévoit."
+            ]
+          },
+          {
+            "id": "visa-free-transit",
+            "copy": [
+              "Voyage",
+              "Transit sans visa de 240 heures",
+              "Régime qui permet un court séjour en transit sous conditions de nationalité et de poursuite du voyage. Vérifiez les règles en vigueur avant de réserver."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-u",
+        "label": "U",
+        "terms": [
+          {
+            "id": "moe-listed-university",
+            "copy": [
+              "Éducation",
+              "Université reconnue par le ministère de l’Éducation",
+              "Établissement figurant sur une liste officielle des universités autorisées à accueillir des étudiants internationaux."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-v",
+        "label": "V",
+        "terms": [
+          {
+            "id": "l-visa",
+            "copy": [
+              "Visas",
+              "Visa L",
+              "Visa chinois de tourisme destiné aux voyages privés et aux visites touristiques."
+            ]
+          },
+          {
+            "id": "m-visa",
+            "copy": [
+              "Visas",
+              "Visa M",
+              "Visa chinois d’affaires pour les déplacements commerciaux, par exemple un rendez-vous fournisseur ou un salon professionnel."
+            ]
+          },
+          {
+            "id": "telegraphic-transfer",
+            "copy": [
+              "Commerce",
+              "Virement international (TT)",
+              "Transfert bancaire transfrontalier couramment utilisé pour régler un fournisseur en plusieurs fois."
+            ]
+          },
+          {
+            "id": "x1-visa",
+            "copy": [
+              "Visas",
+              "Visa X1",
+              "Visa étudiant pour les cursus de longue durée. Une fois en Chine, vous devez effectuer les démarches pour obtenir un titre de séjour."
+            ]
+          },
+          {
+            "id": "x2-visa",
+            "copy": [
+              "Visas",
+              "Visa X2",
+              "Visa étudiant réservé aux cursus de courte durée, dans la limite prévue par la réglementation."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "title": "चीन ग्लोसरी: पढ़ाई, वीज़ा, यात्रा, व्यापार",
+    "description": "चीन में पढ़ाई, यात्रा और सोर्सिंग के व्यावहारिक शब्द: एडमिशन और वीज़ा से लेकर फ्रेट, कैंटन फेयर और रेज़िडेंस परमिट तक।",
+    "heading": "चीन ग्लोसरी: पढ़ाई, वीज़ा और सोर्सिंग",
+    "paragraphs": [
+      "चीन में पढ़ाई, यात्रा और सोर्सिंग के व्यावहारिक शब्द: एडमिशन और वीज़ा से लेकर फ्रेट, कैंटन फेयर और रेज़िडेंस परमिट तक।",
+      "यह ग्लोसरी एडमिशन, वीज़ा, यात्रा की प्लानिंग और सोर्सिंग में दिखने वाले शब्द सीधी भाषा में खोलती है। गाइड और तुलना पेज पढ़ते समय एजुकेशन डेस्क, ट्रैवल डेस्क और ट्रेड डेस्क के लिए इसे छोटे शब्दकोश की तरह रखें। कोई शब्द आपका रूट बदल दे, तो आवेदन से पहले ताज़ा आधिकारिक नियम कन्फर्म कर लें।",
+      "आखिरी अपडेट: 2026-12-07"
+    ],
+    "bodyHeading": "आपके फ़ैसले के लिए कौन-से चीन रूट शब्द सबसे ज़्यादा मायने रखते हैं?",
+    "chips": [
+      "शिक्षा",
+      "व्यापार",
+      "यात्रा",
+      "परीक्षा और भाषा",
+      "वीज़ा"
+    ],
+    "groups": [
+      {
+        "id": "letter-a",
+        "label": "A",
+        "terms": [
+          {
+            "id": "aql-inspection",
+            "copy": [
+              "व्यापार",
+              "AQL जाँच",
+              "यह क्वालिटी कंट्रोल की AQL सैंपलिंग जाँच है, जो शिपमेंट से पहले फ़ैक्टरी लॉट में डिफेक्ट का स्तर स्वीकार्य सीमा के हिसाब से देखती है।"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-b",
+        "label": "B",
+        "terms": [
+          {
+            "id": "bis-certification",
+            "copy": [
+              "व्यापार",
+              "BIS प्रमाणन",
+              "यह आयात वाले बाज़ार का प्रोडक्ट प्रमाणन है, जो चुनिंदा आयातित प्रोडक्ट श्रेणियों पर लागू होता है।"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-c",
+        "label": "C",
+        "terms": [
+          {
+            "id": "csc-scholarship",
+            "copy": [
+              "शिक्षा",
+              "CSC छात्रवृत्ति",
+              "यह CSC का छात्रवृत्ति प्रोग्राम है, जिसमें ट्यूशन, आवास, बीमा और स्टाइपेंड के चुने हुए संयोजन कवर हो सकते हैं।"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-f",
+        "label": "F",
+        "terms": [
+          {
+            "id": "fcl-lcl",
+            "copy": [
+              "व्यापार",
+              "FCL / LCL",
+              "FCL एक बुकिंग में पूरा कंटेनर लोड है, और LCL शेयर कंटेनर लोड है जिसमें कई भेजने वालों का कार्गो एक साथ भरा जाता है।"
+            ]
+          },
+          {
+            "id": "fmge-next",
+            "copy": [
+              "शिक्षा",
+              "FMGE / NExT",
+              "ये मेडिकल ग्रेजुएट के लाइसेंस रास्ते के शब्द हैं, जब प्रैक्टिस वहाँ करनी हो जहाँ लाइसेंस के नियम लागू हों।"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-h",
+        "label": "H",
+        "terms": [
+          {
+            "id": "hs-code",
+            "copy": [
+              "व्यापार",
+              "HS कोड",
+              "यह अंतरराष्ट्रीय प्रोडक्ट वर्गीकरण कोड है, जो कस्टम ड्यूटी, नियम-पालन और आयात नियंत्रण के लिए इस्तेमाल होता है।"
+            ]
+          },
+          {
+            "id": "hsk",
+            "copy": [
+              "परीक्षा और भाषा",
+              "HSK परीक्षा",
+              "यह चीनी भाषा दक्षता का मानक ढाँचा है, जो भाषा की प्रगति और प्रोग्राम की शर्तों के लिए इस्तेमाल होता है।"
+            ]
+          },
+          {
+            "id": "hskk",
+            "copy": [
+              "परीक्षा और भाषा",
+              "HSKK परीक्षा",
+              "यह बोलने पर केंद्रित भाषा परीक्षा है, जो चुनिंदा प्रोग्राम में लिखित भाषा के रास्ते के साथ जोड़ी जाती है।"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-j",
+        "label": "J",
+        "terms": [
+          {
+            "id": "jw202-jw201",
+            "copy": [
+              "वीज़ा",
+              "JW202 / JW201 फ़ॉर्म",
+              "ये आधिकारिक चैनल से जारी पढ़ाई के वीज़ा फ़ॉर्म हैं, जो छात्र वीज़ा आवेदन में एडमिशन रिकॉर्ड के साथ इस्तेमाल होते हैं।"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-l",
+        "label": "L",
+        "terms": [
+          {
+            "id": "l-visa",
+            "copy": [
+              "वीज़ा",
+              "L वीज़ा",
+              "यह पर्यटन श्रेणी का वीज़ा है, जो निजी यात्रा और दर्शनीय स्थल देखने के लिए इस्तेमाल होता है।"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-m",
+        "label": "M",
+        "terms": [
+          {
+            "id": "m-visa",
+            "copy": [
+              "वीज़ा",
+              "M वीज़ा",
+              "यह बिज़नेस श्रेणी का वीज़ा है, जो सप्लायर मीटिंग और ट्रेड इवेंट जैसी व्यावसायिक यात्रा के लिए इस्तेमाल होता है।"
+            ]
+          },
+          {
+            "id": "moe-listed-university",
+            "copy": [
+              "शिक्षा",
+              "MOE-सूचीबद्ध विश्वविद्यालय",
+              "यह संस्थान संबंधित शिक्षा प्राधिकरण के ढाँचे में अंतरराष्ट्रीय छात्रों के अधिकृत एडमिशन के लिए सूचीबद्ध है।"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-x",
+        "label": "X",
+        "terms": [
+          {
+            "id": "x1-visa",
+            "copy": [
+              "वीज़ा",
+              "X1 वीज़ा",
+              "यह लंबी पढ़ाई का वीज़ा है, उन प्रोग्राम के लिए जिनकी अवधि छोटे कोर्स की सीमा से ऊपर हो, और इसके बाद रेज़िडेंस परमिट में बदलने के कदम आते हैं।"
+            ]
+          },
+          {
+            "id": "x2-visa",
+            "copy": [
+              "वीज़ा",
+              "X2 वीज़ा",
+              "यह छोटी पढ़ाई का वीज़ा है, उन प्रोग्राम के लिए जो छोटे कोर्स की अवधि की सीमा के अंदर हों।"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "ja": {
+    "title": "中国の用語集｜留学・ビザ・旅行・貿易",
+    "description": "中国への留学、ビザ、旅行、調達で繰り返し出る用語を、決定に使う順で短く解説します。ガイドや比較を読むときの引き辞書で、提出前の確認にも使えます。",
+    "heading": "中国ルートの用語集",
+    "paragraphs": [
+      "中国への留学、ビザ、旅行、調達で繰り返し出る用語を、決定に使う順で短く解説します。ガイドや比較を読むときの引き辞書で、提出前の確認にも使えます。",
+      "この用語集は、入学、ビザ、旅行計画、調達で出てくる言葉を、平易な日本語で説明します。ガイド、比較、デスクの手順を読むときの解読層として使ってください。一つの用語がルートの判断を変えるときは、提出前に最新の公式方針を確認してください。",
+      "最終更新: 2026-12-07"
+    ],
+    "bodyHeading": "ルートの判断で、最初に押さえる中国の用語はどれですか？",
+    "chips": [
+      "留学",
+      "貿易",
+      "旅行",
+      "試験と中国語",
+      "ビザ"
+    ],
+    "groups": [
+      {
+        "id": "letter-a",
+        "label": "A",
+        "terms": [
+          {
+            "id": "aql-inspection",
+            "copy": [
+              "貿易",
+              "AQL検査",
+              "出荷を出す前に、生産ロットの不良水準を抜取で評価する合格品質水準（Acceptable Quality Limit）の方法です。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-b",
+        "label": "B",
+        "terms": [
+          {
+            "id": "bis-certification",
+            "copy": [
+              "貿易",
+              "BIS認証",
+              "特定の輸入製品分野に適用される、仕向市場側の製品認証の要件です。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-c",
+        "label": "C",
+        "terms": [
+          {
+            "id": "csc-scholarship",
+            "copy": [
+              "留学",
+              "CSC奨学金",
+              "中国政府奨学金（China Scholarship Council）です。学費、宿舎、保険、生活費の組み合わせを、選ばれた範囲で支えます。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-f",
+        "label": "F",
+        "terms": [
+          {
+            "id": "fcl-lcl",
+            "copy": [
+              "貿易",
+              "FCL / LCL（貸切と混載）",
+              "FCLは一つの予約でコンテナを貸切る形態です。LCLは複数の荷主でコンテナのスペースを分かち合う混載です。"
+            ]
+          },
+          {
+            "id": "fmge-next",
+            "copy": [
+              "留学",
+              "FMGE / NExT",
+              "規制のある国で診療しようとする医学部卒業生に関係する、免許経路の用語です。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-h",
+        "label": "H",
+        "terms": [
+          {
+            "id": "hs-code",
+            "copy": [
+              "貿易",
+              "HSコード",
+              "関税、コンプライアンス上の扱い、輸入規制に使う、国際的な製品分類コードです。"
+            ]
+          },
+          {
+            "id": "hsk",
+            "copy": [
+              "試験と中国語",
+              "HSK",
+              "中国語の習熟度を段階で示す標準の枠組みです。語学の進行と、プログラムの要件に使われます。"
+            ]
+          },
+          {
+            "id": "hskk",
+            "copy": [
+              "試験と中国語",
+              "HSKK",
+              "話す力に焦点を置いた中国語の試験です。一部のプログラムでは、筆記の経路と組んで求められます。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-j",
+        "label": "J",
+        "terms": [
+          {
+            "id": "jw202-jw201",
+            "copy": [
+              "ビザ",
+              "JW202 / JW201",
+              "公式の経路で発行される留学ビザ用の様式です。入学の記録と一緒に、学生ビザの申請に使います。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-l",
+        "label": "L",
+        "terms": [
+          {
+            "id": "l-visa",
+            "copy": [
+              "ビザ",
+              "Lビザ",
+              "観光区分のビザです。個人旅行や観光を目的とする滞在に使います。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-m",
+        "label": "M",
+        "terms": [
+          {
+            "id": "m-visa",
+            "copy": [
+              "ビザ",
+              "Mビザ",
+              "商務区分のビザです。サプライヤーとの面会や見本市など、商用の訪問に使います。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-x",
+        "label": "X",
+        "terms": [
+          {
+            "id": "x1-visa",
+            "copy": [
+              "ビザ",
+              "X1ビザ",
+              "短期課程の期間を超える学習向けの長期学生ビザです。入国後に居留許可へ切り替える手順が続きます。"
+            ]
+          },
+          {
+            "id": "x2-visa",
+            "copy": [
+              "ビザ",
+              "X2ビザ",
+              "短期課程の期間内に収まる学習向けの、短期学生ビザです。"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "pt": {
+    "title": "Glossário da China: estudos, visto e comércio",
+    "description": "Termos de estudo, visto, viagem e sourcing na China, em linguagem direta: bolsa CSC, JW202, visto X1, HSK, AQL, FCL e Feira de Cantão.",
+    "heading": "Glossário da rota à China",
+    "paragraphs": [
+      "Termos de estudo, visto, viagem e sourcing na China, em linguagem direta: bolsa CSC, JW202, visto X1, HSK, AQL, FCL e Feira de Cantão.",
+      "Este glossário explica, em linguagem direta, os termos que aparecem em admissão, visto, viagem e sourcing na China. Use como camada rápida enquanto lê guias, comparações e o fluxo das mesas. Se um termo mudar a decisão da rota, confirme a regra oficial vigente antes de protocolar.",
+      "Atualizado em: 2026-12-07"
+    ],
+    "bodyHeading": "Quais termos da rota à China mais pesam na sua decisão?",
+    "chips": [
+      "Estudos",
+      "Comércio",
+      "Viagens",
+      "Provas e idioma",
+      "Vistos"
+    ],
+    "groups": [
+      {
+        "id": "letter-b",
+        "label": "B",
+        "terms": [
+          {
+            "id": "csc-scholarship",
+            "copy": [
+              "Estudos",
+              "Bolsa CSC",
+              "Programa do China Scholarship Council que pode cobrir combinações de mensalidade, moradia, seguro e ajuda de custo."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-c",
+        "label": "C",
+        "terms": [
+          {
+            "id": "admission-notice",
+            "copy": [
+              "Estudos",
+              "Carta de admissão",
+              "A oferta oficial da universidade, com programa, ingresso e os dados usados no pedido do visto de estudante. Em inglês, Admission Notice."
+            ]
+          },
+          {
+            "id": "bis-certification",
+            "copy": [
+              "Comércio",
+              "Certificação BIS",
+              "Certificação exigida no mercado de destino para categorias específicas de produto importado."
+            ]
+          },
+          {
+            "id": "bill-of-lading",
+            "copy": [
+              "Comércio",
+              "Conhecimento de embarque (B/L)",
+              "Documento de título da carga emitido pelo transportador, usado no frete marítimo e na liberação do pagamento."
+            ]
+          },
+          {
+            "id": "hs-code",
+            "copy": [
+              "Comércio",
+              "Código HS",
+              "Código internacional de classificação do produto, usado para imposto de importação, conformidade e controle aduaneiro."
+            ]
+          },
+          {
+            "id": "letter-of-credit",
+            "copy": [
+              "Comércio",
+              "Carta de crédito (LC)",
+              "Instrumento de pagamento via banco, liberado quando as condições documentais combinadas são cumpridas."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-f",
+        "label": "F",
+        "terms": [
+          {
+            "id": "canton-fair",
+            "copy": [
+              "Comércio",
+              "Feira de Cantão",
+              "Grande feira comercial em Guangzhou, em várias fases, usada para descobrir fornecedor e ver produto. Em inglês, Canton Fair."
+            ]
+          },
+          {
+            "id": "fcl-lcl",
+            "copy": [
+              "Comércio",
+              "FCL e LCL",
+              "FCL é o contêiner exclusivo de uma reserva. LCL é o contêiner compartilhado, com carga consolidada de vários embarcadores."
+            ]
+          },
+          {
+            "id": "fmge-next",
+            "copy": [
+              "Estudos",
+              "FMGE e NExT",
+              "Termos da via de habilitação para quem se forma em medicina e pretende exercer em sistemas regulados no destino."
+            ]
+          },
+          {
+            "id": "physical-exam-form",
+            "copy": [
+              "Estudos",
+              "Formulário de exame médico",
+              "Documento do exame de saúde exigido em alguns fluxos de visto de estudante e de permissão de residência."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-h",
+        "label": "H",
+        "terms": [
+          {
+            "id": "hsk",
+            "copy": [
+              "Provas e idioma",
+              "HSK",
+              "Escala padronizada de proficiência em chinês, usada na progressão do idioma e nas exigências de alguns programas."
+            ]
+          },
+          {
+            "id": "hskk",
+            "copy": [
+              "Provas e idioma",
+              "HSKK",
+              "Prova de chinês focada na fala, muitas vezes combinada com a trilha escrita em programas selecionados."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-i",
+        "label": "I",
+        "terms": [
+          {
+            "id": "aql-inspection",
+            "copy": [
+              "Comércio",
+              "Inspeção AQL",
+              "Amostragem pelo limite de qualidade aceitável, usada para medir defeitos no lote antes de liberar o embarque."
+            ]
+          },
+          {
+            "id": "intake-windows",
+            "copy": [
+              "Estudos",
+              "Ingresso (setembro e março)",
+              "Janelas principais de admissão de muitas universidades. Setembro costuma oferecer mais programas."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-j",
+        "label": "J",
+        "terms": [
+          {
+            "id": "jw202-jw201",
+            "copy": [
+              "Vistos",
+              "JW202 e JW201",
+              "Formulários do visto de estudante emitidos por canais oficiais e usados, com a admissão, no pedido do visto."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-p",
+        "label": "P",
+        "terms": [
+          {
+            "id": "residence-permit",
+            "copy": [
+              "Vistos",
+              "Permissão de residência",
+              "Documento de permanência longa obtido depois da entrada, para quem chegou com a categoria de visto de estudante elegível."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-s",
+        "label": "S",
+        "terms": [
+          {
+            "id": "golden-week",
+            "copy": [
+              "Viagens",
+              "Semana Dourada",
+              "Períodos de feriado nacional em que a demanda de viagem sobe e pode apertar vaga e preço de transporte. Em inglês, Golden Week."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-t",
+        "label": "T",
+        "terms": [
+          {
+            "id": "telegraphic-transfer",
+            "copy": [
+              "Comércio",
+              "Transferência telegráfica (TT)",
+              "Transferência bancária internacional, frequente em pagamentos parcelados ao fornecedor."
+            ]
+          },
+          {
+            "id": "visa-free-transit",
+            "copy": [
+              "Viagens",
+              "Trânsito sem visto de 240 horas",
+              "Política de trânsito que permite uma estadia curta sob condições de nacionalidade e de viagem de continuação. Confirme o alcance vigente antes de planejar."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-u",
+        "label": "U",
+        "terms": [
+          {
+            "id": "moe-listed-university",
+            "copy": [
+              "Estudos",
+              "Universidade listada pelo MOE",
+              "Instituição autorizada a matricular estudantes internacionais no quadro do Ministério da Educação da China."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-v",
+        "label": "V",
+        "terms": [
+          {
+            "id": "l-visa",
+            "copy": [
+              "Vistos",
+              "Visto L",
+              "Categoria de visto de turismo, para viagem particular e passeio."
+            ]
+          },
+          {
+            "id": "m-visa",
+            "copy": [
+              "Vistos",
+              "Visto M",
+              "Categoria de visto de negócios, para visita comercial, reunião com fornecedor e feira."
+            ]
+          },
+          {
+            "id": "x1-visa",
+            "copy": [
+              "Vistos",
+              "Visto X1",
+              "Visto de estudos longos, para programas acima do limite de curso curto, seguido da conversão em permissão de residência."
+            ]
+          },
+          {
+            "id": "x2-visa",
+            "copy": [
+              "Vistos",
+              "Visto X2",
+              "Visto de estudos curtos, para programas dentro do limite de duração de curso curto."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "title": "来华留学、签证、旅行与贸易术语表",
+    "description": "查阅来华留学、中国旅行和从中国采购的常用术语。按字母查找中国政府奖学金（CSC）、JW202、X1 学生签证、居留许可、过境免签、拼箱和整箱，了解各术语在申请或发货时的用途。",
+    "heading": "来华留学、签证、旅行与贸易术语表",
+    "paragraphs": [
+      "查阅来华留学、中国旅行和从中国采购的常用术语。按字母查找中国政府奖学金（CSC）、JW202、X1 学生签证、居留许可、过境免签、拼箱和整箱，了解各术语在申请或发货时的用途。",
+      "申请来华留学时，CSC 指中国政府奖学金，JW202 是办理学生签证时用到的申请表；从中国采购时，LCL 和 FCL 分别指海运拼箱和整箱。这里按字母解释留学、签证、旅行和贸易中常见的术语，方便您对照指南或单证查阅。如果某个术语关系到申请资格或行程安排，提交材料或预订前请核实最新官方规定。",
+      "最近更新: 2026-12-07"
+    ],
+    "bodyHeading": "来华留学、签证、旅行和贸易常用术语是什么意思？",
+    "chips": [
+      "留学",
+      "贸易",
+      "旅行",
+      "考试与语言",
+      "签证"
+    ],
+    "groups": [
+      {
+        "id": "letter-a",
+        "label": "A",
+        "terms": [
+          {
+            "id": "admission-notice",
+            "copy": [
+              "留学",
+              "Admission Notice（录取通知书）",
+              "高校签发的正式录取文件，列明录取项目、入学批次等关键信息，也是办理学生签证时使用的材料。"
+            ]
+          },
+          {
+            "id": "aql-inspection",
+            "copy": [
+              "贸易",
+              "AQL 抽检",
+              "按接收质量限（AQL）对生产批次抽样检验，在发运前评估该批货物的缺陷情况。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-b",
+        "label": "B",
+        "terms": [
+          {
+            "id": "bis-certification",
+            "copy": [
+              "贸易",
+              "BIS 认证",
+              "进口目的市场对部分商品类别设定的一项产品认证要求。"
+            ]
+          },
+          {
+            "id": "bill-of-lading",
+            "copy": [
+              "贸易",
+              "B/L（海运提单）",
+              "由承运人签发的海运物权凭证，可用于办理海运交付手续，也可按约定作为放款或付款的凭证。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-c",
+        "label": "C",
+        "terms": [
+          {
+            "id": "canton-fair",
+            "copy": [
+              "贸易",
+              "Canton Fair（广交会）",
+              "在广州分期举办的大型贸易展会，全称中国进出口商品交易会，采购商常用来寻找供应商和考察产品。"
+            ]
+          },
+          {
+            "id": "csc-scholarship",
+            "copy": [
+              "留学",
+              "CSC：中国政府奖学金",
+              "由国家留学基金管理委员会管理的奖学金。资助可涵盖学费、住宿、保险和生活津贴中的部分或全部项目。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-f",
+        "label": "F",
+        "terms": [
+          {
+            "id": "fcl-lcl",
+            "copy": [
+              "贸易",
+              "FCL / LCL（整箱 / 拼箱）",
+              "整箱（FCL）是一次订舱使用整个集装箱；拼箱（LCL）是将不同发货人的货物集中装入同一个集装箱，共享箱内空间。"
+            ]
+          },
+          {
+            "id": "fmge-next",
+            "copy": [
+              "留学",
+              "FMGE / NExT（医学执业考试相关术语）",
+              "医学毕业生在计划取得执业资格时可能遇到的考试缩写。是否适用，要看计划执业地的监管规定。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-g",
+        "label": "G",
+        "terms": [
+          {
+            "id": "golden-week",
+            "copy": [
+              "旅行",
+              "Golden Week（黄金周）",
+              "中国出行需求集中的全国性假期。交通运力可能更紧张，出行价格也可能受到影响。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-h",
+        "label": "H",
+        "terms": [
+          {
+            "id": "hs-code",
+            "copy": [
+              "贸易",
+              "HS 编码",
+              "海关使用的国际商品分类编码，用于确定适用的关税、合规要求和进口管制措施。"
+            ]
+          },
+          {
+            "id": "hsk",
+            "copy": [
+              "考试与语言",
+              "HSK（汉语水平考试）",
+              "评估汉语水平的标准化考试，可用于衡量学习进度；部分留学项目也用它设定语言要求。"
+            ]
+          },
+          {
+            "id": "hskk",
+            "copy": [
+              "考试与语言",
+              "HSKK（汉语水平口语考试）",
+              "考查汉语口语能力的考试。部分项目会将它与汉语水平考试（HSK）的笔试成绩一并考虑。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-i",
+        "label": "I",
+        "terms": [
+          {
+            "id": "intake-windows",
+            "copy": [
+              "留学",
+              "Intake（入学批次：9 月 / 3 月）",
+              "许多高校按不同月份安排入学批次。与 3 月批次相比，9 月批次通常有更多专业和项目可选。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-j",
+        "label": "J",
+        "terms": [
+          {
+            "id": "jw202-jw201",
+            "copy": [
+              "签证",
+              "JW202 / JW201（来华留学签证申请表）",
+              "由官方渠道出具的来华留学签证申请表，办理学生签证时通常和录取通知书等材料一并提交。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-l",
+        "label": "L",
+        "terms": [
+          {
+            "id": "letter-of-credit",
+            "copy": [
+              "贸易",
+              "LC（信用证）",
+              "由银行办理的付款工具。提交的单据符合信用证约定条件后，由银行按约付款。"
+            ]
+          },
+          {
+            "id": "l-visa",
+            "copy": [
+              "签证",
+              "L 签证（旅游签证）",
+              "用于来华观光等个人旅游活动的签证类别。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-m",
+        "label": "M",
+        "terms": [
+          {
+            "id": "m-visa",
+            "copy": [
+              "签证",
+              "M 签证（商务签证）",
+              "用于来华开展商贸活动的签证类别，例如拜访供应商或参加贸易展会。"
+            ]
+          },
+          {
+            "id": "moe-listed-university",
+            "copy": [
+              "留学",
+              "MOE-listed University（教育部名录内高校）",
+              "列入有关教育主管部门名录、按相关规定获准招收国际学生的高校。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-p",
+        "label": "P",
+        "terms": [
+          {
+            "id": "physical-exam-form",
+            "copy": [
+              "留学",
+              "Physical Examination Form（体格检查表）",
+              "记录体检结果的文件，办理部分学生签证或居留许可时需要提供。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-r",
+        "label": "R",
+        "terms": [
+          {
+            "id": "residence-permit",
+            "copy": [
+              "签证",
+              "Residence Permit（居留许可）",
+              "持符合条件的学生签证入境后办理的证件，用于在中国长期居留。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-t",
+        "label": "T",
+        "terms": [
+          {
+            "id": "telegraphic-transfer",
+            "copy": [
+              "贸易",
+              "TT（电汇）",
+              "通过银行办理的跨境汇款方式，常用于按约定分阶段向供应商付款。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-v",
+        "label": "V",
+        "terms": [
+          {
+            "id": "visa-free-transit",
+            "copy": [
+              "旅行",
+              "Visa-free Transit（240 小时过境免签）",
+              "符合国籍和后续行程等条件的旅客，可在过境中国时免办签证并短期停留。安排行程前，请核实最新适用范围。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-x",
+        "label": "X",
+        "terms": [
+          {
+            "id": "x1-visa",
+            "copy": [
+              "签证",
+              "X1 学生签证",
+              "来华长期学习使用的学生签证，适用于学习时间超过短期学习期限的项目。入境后还需按规定办理居留许可。"
+            ]
+          },
+          {
+            "id": "x2-visa",
+            "copy": [
+              "签证",
+              "X2 学生签证",
+              "适用于来华短期学习的学生签证，学习期限须在短期学习规定的范围内。"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

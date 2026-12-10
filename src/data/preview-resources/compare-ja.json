@@ -1,0 +1,860 @@
+{
+  "csc-type-a-vs-type-b-scholarship": {
+    "title": "CSC奨学金 タイプAとタイプB｜比較",
+    "heading": "CSC奨学金 タイプAとタイプB",
+    "description": "CSCのタイプAとタイプBを、申請経路、締切、主導権、プロフィールとの相性で比べます。見出しの支給額だけで選ばず、保持できる支給は一つです。",
+    "summary": "タイプBは、大学を指定して出す大学院志願者の主導権が強くなりがちです。タイプAは、本国の推薦経路と枠に依存します。どちらもCSCの支給に届き得ますが、手続きを誰が持つかが違います。期待する金額の見出しではなく、自分の出願の文脈で選んでください。",
+    "lede": "CSCのタイプAとタイプBを、申請経路、締切、主導権、プロフィールとの相性で比べます。見出しの支給額だけで選ばず、保持できる支給は一つです。",
+    "updated": "最終更新: 2026-12-07",
+    "tocHeading": "このページの内容",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "比較表"
+      },
+      {
+        "id": "verdict",
+        "title": "直接の大学院戦略には、タイプBが合いやすい"
+      },
+      {
+        "id": "eligibility",
+        "title": "タイプAとタイプBで、CSCの資格はどう違いますか？"
+      },
+      {
+        "id": "timing",
+        "title": "どちらの経路も、いつ準備を始めるべきですか？"
+      }
+    ],
+    "faqs": {
+      "heading": "CSC奨学金 タイプAとタイプBについて聞く",
+      "items": [
+        {
+          "question": "同じ周期に、タイプAとタイプBの両方を出せますか？",
+          "answer": "出せます。多くの志願者が両方を追います。ただし、最終的に保持できる支給は一つです。"
+        },
+        {
+          "question": "タイプBのほうが、奨学金の確率は保証されますか？",
+          "answer": "どの経路も支給は保証しません。タイプBは相性と主導権を上げられますが、結果はなお競争です。"
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "次に関連する手順",
+      "items": [
+        {
+          "href": "/guides/csc-scholarship",
+          "title": "CSC申請ガイドの全文を読む",
+          "text": "日程、書類の基準、経路の計画の詳細です。"
+        },
+        {
+          "href": "/tools/scholarship-eligibility",
+          "title": "奨学金ルートの適合を見る",
+          "text": "書類一式を整える前に、短いルート確認をします。"
+        },
+        {
+          "href": "/study-in-china",
+          "title": "留学デスクで奨学金ルートを計画する",
+          "text": "候補リスト、資金の方針、ビザの時期を一つの計画につなげます。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "自分の案件向けの提案が要りますか？",
+      "body": "時期と目標を共有してください。Route to Abroadが、現実的なルートと次の行動を一緒に選びます。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81RouteToAbroad%E3%81%AE%E7%95%99%E5%AD%A6%E3%83%87%E3%82%B9%E3%82%AF%E3%81%A7%E3%81%99%E3%80%82%E3%80%8CCSC%E5%A5%A8%E5%AD%A6%E9%87%91%20%E3%82%BF%E3%82%A4%E3%83%97A%E3%81%A8%E3%82%BF%E3%82%A4%E3%83%97B%E3%80%8D%E3%81%AE%E6%AF%94%E8%BC%83%E3%82%92%E8%AA%AD%E3%81%BF%E3%80%81%E3%83%AB%E3%83%BC%E3%83%88%E9%81%B8%E3%81%B3%E3%82%92%E6%89%8B%E4%BC%9D%E3%81%A3%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E3%81%A7%E3%81%99%E3%80%82",
+          "label": "留学デスクにWhatsApp"
+        }
+      ]
+    },
+    "table": {
+      "heading": "CSCのタイプAとタイプB、どちらを選ぶべきですか？",
+      "headers": [
+        "項目",
+        "タイプA（政府経路）",
+        "タイプB（大学経路）"
+      ],
+      "rows": [
+        [
+          "Application channel",
+          "Home-country embassy or education ministry.",
+          "The Chinese university's own portal."
+        ],
+        [
+          "Degrees it usually funds",
+          "Bachelor's, master's, PhD, and some visiting scholars.",
+          "Mainly master's and PhD, plus selected bachelor's tracks."
+        ],
+        [
+          "Agency number",
+          "The embassy or dispatching authority code.",
+          "The university's own agency code."
+        ],
+        [
+          "University choices",
+          "Up to three preferences. None is guaranteed.",
+          "One primary university per Type B application."
+        ],
+        [
+          "Typical deadline",
+          "Often January to February, set by the home embassy.",
+          "Often December to March, set by each university."
+        ],
+        [
+          "Pre-admission letter",
+          "Helpful, and still subject to the national quota.",
+          "Often decisive. Supervisor backing carries the file."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "直接の大学院戦略には、タイプBが合いやすい",
+      "body": "多くの修士・博士の志願者にとって、タイプBが実務上の初期値です。学部との一致と、早めの指導教員との整合が報われます。タイプAは、大使館や省庁の経路が自分のプロフィールに整っているときに、なお価値があります。"
+    },
+    "sections": [
+      {
+        "id": "eligibility",
+        "heading": "タイプAとタイプBで、CSCの資格はどう違いますか？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "奨学金の質を見る中核は似ています。学力、明確な学習意図、揃った書類です。大きな違いは、誰が最初に評価し、転送するかです。"
+          },
+          {
+            "kind": "p",
+            "text": "特定の研究室や指導教員との一致がいちばん強いプロフィールなら、大学へ直接出す経路のほうが、物語が通りやすいです。"
+          }
+        ]
+      },
+      {
+        "id": "timing",
+        "heading": "どちらの経路も、いつ準備を始めるべきですか？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "窓口が開く前に準備を始めてください。推薦状と志望理由の質を、急いで落とさないためです。遅れた提出は、実力より完成度で負けることが多いです。"
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-16",
+    "dateModified": "2026-12-07"
+  },
+  "lcl-vs-fcl-china-shipping": {
+    "title": "中国発送のLCLとFCL｜比較",
+    "heading": "中国発送のLCLとFCL",
+    "description": "中国からの混載（LCL）とコンテナ貸切（FCL）を、量の相性、荷扱いのリスク、着地コストの動きで比べます。見積の一行だけで決めないための比較です。",
+    "summary": "LCLは、小さめの試しの量に実用的なことが多いです。FCLは、貨物量がコンテナ1本の経済性を正当化できると強くなります。分かれ目は運賃だけでなく、仕向地の取扱いと損傷リスクです。見積の一行ではなく、着地コスト全体と確実性で決めてください。",
+    "lede": "中国からの混載（LCL）とコンテナ貸切（FCL）を、量の相性、荷扱いのリスク、着地コストの動きで比べます。見積の一行だけで決めないための比較です。",
+    "updated": "最終更新: 2026-12-07",
+    "tocHeading": "このページの内容",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "比較表"
+      },
+      {
+        "id": "verdict",
+        "title": "試しはLCL、規模はFCL"
+      },
+      {
+        "id": "cost-model",
+        "title": "LCLとFCLの着地コストは、どう比べるべきですか？"
+      },
+      {
+        "id": "risk-choice",
+        "title": "LCLとFCLで、運用上のリスクはどう違いますか？"
+      }
+    ],
+    "faqs": {
+      "heading": "中国発送のLCLとFCLについて聞く",
+      "items": [
+        {
+          "question": "初回の出荷は、LCLのほうが必ず安いですか？",
+          "answer": "必ずではありません。LCLは最初安く見えても、仕向地の取扱いが着地コスト全体を動かすことがあります。請求の構造全体を比べてください。"
+        },
+        {
+          "question": "複数のサプライヤーで、一つのFCLを共有できますか？",
+          "answer": "できます。混載の手順を計画すれば、複数サプライヤーの貨物を一つのコンテナで動かせます。"
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "次に関連する手順",
+      "items": [
+        {
+          "href": "/compare/sea-vs-air-freight",
+          "title": "海上と航空の選び方を比べる",
+          "text": "速さと費用のトレードオフで、輸送形態を選びます。"
+        },
+        {
+          "href": "/tools/trade-cost-calculator",
+          "title": "着地コストの幅を試す",
+          "text": "輸送形態を決める前に、構造のある費用試算をします。"
+        },
+        {
+          "href": "/china-sourcing",
+          "title": "貿易デスクに輸送計画を依頼する",
+          "text": "製品の量と仕向地を共有し、合う航路の組み合わせを選びます。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "自分の案件向けの提案が要りますか？",
+      "body": "時期と目標を共有してください。Route to Abroadが、現実的なルートと次の行動を一緒に選びます。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81RouteToAbroad%E3%81%AE%E8%B2%BF%E6%98%93%E3%83%87%E3%82%B9%E3%82%AF%E3%81%A7%E3%81%99%E3%80%82%E3%80%8C%E4%B8%AD%E5%9B%BD%E7%99%BA%E9%80%81%E3%81%AELCL%E3%81%A8FCL%E3%80%8D%E3%81%AE%E6%AF%94%E8%BC%83%E3%82%92%E8%AA%AD%E3%81%BF%E3%80%81%E8%AA%BF%E9%81%94%E3%83%AB%E3%83%BC%E3%83%88%E3%81%AE%E9%81%B8%E6%8A%9E%E3%82%92%E6%89%8B%E4%BC%9D%E3%81%A3%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E3%81%A7%E3%81%99%E3%80%82",
+          "label": "貿易デスクにWhatsApp"
+        }
+      ]
+    },
+    "table": {
+      "heading": "中国からのLCLとFCL、実務上の分かれ目はどこですか？",
+      "headers": [
+        "項目",
+        "LCL（混載）",
+        "FCL（貸切）"
+      ],
+      "rows": [
+        [
+          "Useful shipment size",
+          "About 1 to 13 cubic metres.",
+          "About 14 to 28 cubic metres in a 20-foot box. Larger volumes suit a 40-foot box."
+        ],
+        [
+          "How you are charged",
+          "Per cubic metre or tonne, plus destination warehouse fees.",
+          "A flatter rate per container."
+        ],
+        [
+          "Door-to-door time",
+          "Often a few extra days for consolidation and unpacking.",
+          "Faster port handling once the box is sealed."
+        ],
+        [
+          "Damage and loss",
+          "Higher. More hands at the shared warehouse.",
+          "Lower. Sealed at the factory or the consolidation point."
+        ],
+        [
+          "Destination charges",
+          "Easy to underquote. Per-cubic-metre fees surprise people.",
+          "More predictable terminal and clearance charges per box."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "試しはLCL、規模はFCL",
+      "body": "製品と需要を小さい量で確かめるときはLCLです。繰り返しの需要と出荷量が、コンテナの経済性と確実性を予測しやすくしたところでFCLへ移ります。"
+    },
+    "sections": [
+      {
+        "id": "cost-model",
+        "heading": "LCLとFCLの着地コストは、どう比べるべきですか？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "出港地、運賃、仕向地の取扱い、通関、内陸配送を一つのモデルに入れてください。海上運賃の見出しだけでは、LCLの仕向地側の上乗せが隠れます。"
+          },
+          {
+            "kind": "p",
+            "text": "継続発注では、1回の出荷だけでなく、四半期の流れと、損傷を織り込んだ単価で見てください。"
+          }
+        ]
+      },
+      {
+        "id": "risk-choice",
+        "heading": "LCLとFCLで、運用上のリスクはどう違いますか？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "LCLは少量の柔軟さに優れますが、荷扱いのつなぎ目が増えます。FCLは、出荷が定期的で量が安定すると、管理しやすくなります。"
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
+  },
+  "mbbs-china-vs-india": {
+    "title": "MBBSは中国かインドか｜比較",
+    "heading": "MBBSは中国かインドか",
+    "description": "中国とインドのMBBSを、費用の構造、認定の計画、言語、ルートのリスクで比べます。学費の見出しより先に、ルートの質で判断するための比較です。",
+    "summary": "実務上の比較は、中国対インドの公立上位枠ではなく、中国対インドで取れる私立枠であることが多いです。中国は多くの家庭で学位全体の費用を下げられますが、成否は大学の選定、語学の規律、免許の準備にかかります。費用の見出しより先に、ルートの質を選んでください。",
+    "lede": "中国とインドのMBBSを、費用の構造、認定の計画、言語、ルートのリスクで比べます。学費の見出しより先に、ルートの質で判断するための比較です。",
+    "updated": "最終更新: 2026-12-07",
+    "tocHeading": "このページの内容",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "比較表"
+      },
+      {
+        "id": "verdict",
+        "title": "見出しの比較より、ルートの質"
+      },
+      {
+        "id": "fees",
+        "title": "中国のMBBS費用は、インドの選択肢とどう見比べますか？"
+      },
+      {
+        "id": "recognition",
+        "title": "この比較で、どの認定確認が重要ですか？"
+      }
+    ],
+    "faqs": {
+      "heading": "MBBSは中国かインドかについて聞く",
+      "items": [
+        {
+          "question": "Is a Chinese MBBS better than a private MBBS in India?",
+          "answer": "On cost, an MOE-listed Chinese course is often much lower than a private Indian seat. On clinical familiarity, the Indian college wins. On recognition for India practice, China requires FMGE or NExT. Neither route is automatic."
+        },
+        {
+          "question": "Can I practise in India after MBBS from China?",
+          "answer": "Yes, if the university and your admission year meet NMC rules and you pass FMGE or NExT, then complete the required internship registration. Preparation during the degree matters."
+        },
+        {
+          "question": "Which route is cheaper overall?",
+          "answer": "A Chinese MBBS in a less expensive city can land near about US$35,000 to US$45,000 all-in on a planning estimate. Indian private seats are commonly quoted from about 60 lakh rupees in tuition alone. Government Indian seats are cheaper than both and scarce."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "次に関連する手順",
+      "items": [
+        {
+          "href": "/guides/mbbs-in-china",
+          "title": "中国のMBBSガイド全文を読む",
+          "text": "認定、費用、言語、日程の計画を確認します。"
+        },
+        {
+          "href": "/tools/cost-calculator",
+          "title": "MBBSの予算幅を試算する",
+          "text": "最終の候補を決める前に、構造のある費用モデルを作ります。"
+        },
+        {
+          "href": "/study-in-china",
+          "title": "留学デスクにMBBSのルートを相談する",
+          "text": "予算と免許の計画に合う、現実的な候補リストを受け取ります。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "自分の案件向けの提案が要りますか？",
+      "body": "時期と目標を共有してください。Route to Abroadが、現実的なルートと次の行動を一緒に選びます。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81RouteToAbroad%E3%81%AE%E7%95%99%E5%AD%A6%E3%83%87%E3%82%B9%E3%82%AF%E3%81%A7%E3%81%99%E3%80%82%E3%80%8CMBBS%E3%81%AF%E4%B8%AD%E5%9B%BD%E3%81%8B%E3%82%A4%E3%83%B3%E3%83%89%E3%81%8B%E3%80%8D%E3%81%AE%E6%AF%94%E8%BC%83%E3%82%92%E8%AA%AD%E3%81%BF%E3%80%81%E3%83%AB%E3%83%BC%E3%83%88%E9%81%B8%E3%81%B3%E3%82%92%E6%89%8B%E4%BC%9D%E3%81%A3%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E3%81%A7%E3%81%99%E3%80%82",
+          "label": "留学デスクにWhatsApp"
+        }
+      ]
+    },
+    "table": {
+      "heading": "中国とインドのMBBS、家庭はどう判断すべきですか？",
+      "headers": [
+        "項目",
+        "中国のMBBS",
+        "インドのMBBS"
+      ],
+      "rows": [
+        [
+          "Tuition per year",
+          "Often US$3,500 to US$8,000 at MOE-listed schools. Planning estimate.",
+          "Government seats are far cheaper. Private seats are often several lakh rupees a year."
+        ],
+        [
+          "Full course cost",
+          "Often about US$38,500 to US$83,000 over roughly 5.5 years, before flights. Planning estimate.",
+          "Government seats stay comparatively low. Private seats are often quoted from about 60 lakh rupees upward."
+        ],
+        [
+          "Licence to practise in India",
+          "FMGE or NExT, plus NMC rules for your admission year, including NEET-UG.",
+          "NExT and university registration. FMGE does not apply to Indian graduates."
+        ],
+        [
+          "Language",
+          "English in class for many programmes. About HSK 4 before clinical work.",
+          "English or a regional language you already use in clinic."
+        ],
+        [
+          "Admission gate",
+          "NEET-UG qualification for the India licence path, plus Class 12 science.",
+          "NEET rank for government seats. NEET qualification for many private seats."
+        ],
+        [
+          "Living costs",
+          "Often about US$300 to US$850 a month by city. Planning estimate.",
+          "Varies widely by city. Price the city, not a national average."
+        ],
+        [
+          "Scholarships",
+          "CSC and university awards can cut tuition. They are competitive, not guaranteed.",
+          "Uncommon at private colleges. State quotas exist."
+        ],
+        [
+          "Main risk",
+          "An unlisted university, or ignoring Chinese until clinical year.",
+          "Seat scarcity, and the price of a private seat."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "見出しの比較より、ルートの質",
+      "body": "強い国内の公立の選択肢があるなら、それはなお有力です。それがないとき、認定と免許の計画を初日から中核に置けば、確認済みの中国ルートは実務的になり得ます。"
+    },
+    "sections": [
+      {
+        "id": "fees",
+        "heading": "中国のMBBS費用は、インドの選択肢とどう見比べますか？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "学費の数字一つを切り離して比べないでください。学位全体の費用、想定される生活費、免許準備の要件を一緒に見てください。"
+          },
+          {
+            "kind": "p",
+            "text": "確認済みの費用通知と、その入学期のシートを使い、約束の前に低・中・高の幅を作ってください。"
+          }
+        ]
+      },
+      {
+        "id": "recognition",
+        "heading": "この比較で、どの認定確認が重要ですか？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "国際ルートでは、機関の確認と、渡航先の免許経路の準備は譲れません。国内ルートでも、試験の準備と学業の一貫性は同じくらい重要です。"
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  },
+  "mbbs-china-vs-kyrgyzstan": {
+    "title": "MBBSは中国かキルギスか｜比較",
+    "heading": "MBBSは中国かキルギスか",
+    "description": "中国とキルギスのMBBSを、予算、施設の厚み、臨床環境、免許準備のリスクで比べます。どちらも認定確認と免許の準備は必須で、学費の見出しだけでは決めません。",
+    "summary": "キルギスは学費の見出しが低くなり得ます。中国の定着した大学は、大きなキャンパスの基盤と病院との統合が強いことが多いです。正しい判断は、予算の上限と、機関の質のばらつきをどこまで受けられるかによります。どちらのルートでも、認定の確認と免許の準備は必須です。",
+    "lede": "中国とキルギスのMBBSを、予算、施設の厚み、臨床環境、免許準備のリスクで比べます。どちらも認定確認と免許の準備は必須で、学費の見出しだけでは決めません。",
+    "updated": "最終更新: 2026-12-07",
+    "tocHeading": "このページの内容",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "比較表"
+      },
+      {
+        "id": "verdict",
+        "title": "予算優先か、安定優先か"
+      },
+      {
+        "id": "selection",
+        "title": "どちらの国でも、家庭はどう安全に候補を絞りますか？"
+      },
+      {
+        "id": "licensing",
+        "title": "入学前に、免許の計画をどこまでしておくべきですか？"
+      }
+    ],
+    "faqs": {
+      "heading": "MBBSは中国かキルギスかについて聞く",
+      "items": [
+        {
+          "question": "安いMBBSのルートは、長い目で必ず有利ですか？",
+          "answer": "必ずではありません。低い学費は、機関の支援の弱さや、あとからの準備負担で相殺されることがあります。"
+        },
+        {
+          "question": "計画をきちんとすれば、どちらの国でも成り立ちますか？",
+          "answer": "成り立ちます。決め手は、規律のある機関の選定と、一貫した免許の準備です。"
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "次に関連する手順",
+      "items": [
+        {
+          "href": "/guides/mbbs-in-china",
+          "title": "中国のMBBS計画の要点を見る",
+          "text": "認定、費用、言語、日程の案内を詳しく見ます。"
+        },
+        {
+          "href": "/tools/fit-check",
+          "title": "ルートの適合チェックを行う",
+          "text": "留学先を決める前に、最初のルートの合図を得ます。"
+        },
+        {
+          "href": "/study-in-china",
+          "title": "最終の留学先を決める前に留学デスクへ相談する",
+          "text": "認定と入学期の方針を、責任の所在が明確な一つのチームと比べます。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "自分の案件向けの提案が要りますか？",
+      "body": "時期と目標を共有してください。Route to Abroadが、現実的なルートと次の行動を一緒に選びます。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81RouteToAbroad%E3%81%AE%E7%95%99%E5%AD%A6%E3%83%87%E3%82%B9%E3%82%AF%E3%81%A7%E3%81%99%E3%80%82%E3%80%8CMBBS%E3%81%AF%E4%B8%AD%E5%9B%BD%E3%81%8B%E3%82%AD%E3%83%AB%E3%82%AE%E3%82%B9%E3%81%8B%E3%80%8D%E3%81%AE%E6%AF%94%E8%BC%83%E3%82%92%E8%AA%AD%E3%81%BF%E3%80%81%E3%83%AB%E3%83%BC%E3%83%88%E9%81%B8%E3%81%B3%E3%82%92%E6%89%8B%E4%BC%9D%E3%81%A3%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E3%81%A7%E3%81%99%E3%80%82",
+          "label": "留学デスクにWhatsApp"
+        }
+      ]
+    },
+    "table": {
+      "heading": "中国とキルギスのMBBS、より安定するのはどちらですか？",
+      "headers": [
+        "項目",
+        "中国のMBBS",
+        "キルギスのMBBS"
+      ],
+      "rows": [
+        [
+          "Full course cost",
+          "Often about US$38,500 to US$65,000 at MOE-listed public schools. Planning estimate.",
+          "Often about US$22,000 to US$32,000 at private academies. Planning estimate."
+        ],
+        [
+          "Licensing exam record",
+          "Stronger at established MOE-listed public schools. Still not guaranteed.",
+          "Uneven across newer private campuses. Check the campus, not the country."
+        ],
+        [
+          "Language in the ward",
+          "English in class for many programmes, plus about HSK 4 for patients.",
+          "English in class, plus Russian or Kyrgyz for many ward interactions."
+        ],
+        [
+          "Campus and hospitals",
+          "Large public universities and affiliated hospitals built for international intake.",
+          "Varies by city. Intake is concentrated in smaller private academies."
+        ],
+        [
+          "Scholarships",
+          "CSC and some provincial or university awards. Competitive.",
+          "Limited. Most students are self-funded."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "予算優先か、安定優先か",
+      "body": "予算の上限が厳しいなら、キルギスは範囲に残り得ます。機関の厚みと大学の幅に予算を伸ばせるなら、中国のルートのほうが学術基盤は予測しやすいことが多いです。"
+    },
+    "sections": [
+      {
+        "id": "selection",
+        "heading": "どちらの国でも、家庭はどう安全に候補を絞りますか？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "硬い絞り込みの枠を使ってください。認定の状態、文書化された教育の構造、臨床の露出、学生支援です。"
+          },
+          {
+            "kind": "p",
+            "text": "機関レベルの確認の証拠がない、代理店だけの話は避けてください。"
+          }
+        ]
+      },
+      {
+        "id": "licensing",
+        "heading": "入学前に、免許の計画をどこまでしておくべきですか？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "学位のルートを選ぶ前に、診療したい国の免許要件を確認してください。試験準備の見込みを、複数年の計画に入れてください。"
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
+  },
+  "sea-vs-air-freight": {
+    "title": "中国からの海上輸送と航空｜比較",
+    "heading": "中国からの海上輸送と航空",
+    "description": "中国調達の海上と航空を、速さ、費用の圧力、リスク、在庫計画で比べます。一つの形態に固定せず、通常の量と急ぎの例外で、役割を分けて使ってください。",
+    "summary": "単価の経済性では海上が勝つことが多く、速さと急ぎでは航空が勝ちます。成熟した調達は両方を使います。予測できる量は海上、立ち上げや欠品の例外は航空です。正しい選択は一つの忠誠ではなく、組み合わせです。",
+    "lede": "中国調達の海上と航空を、速さ、費用の圧力、リスク、在庫計画で比べます。一つの形態に固定せず、通常の量と急ぎの例外で、役割を分けて使ってください。",
+    "updated": "最終更新: 2026-12-07",
+    "tocHeading": "このページの内容",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "比較表"
+      },
+      {
+        "id": "verdict",
+        "title": "形態は混ぜて使う"
+      },
+      {
+        "id": "landed-cost",
+        "title": "海上と航空の着地コストは、どうモデル化しますか？"
+      },
+      {
+        "id": "planning",
+        "title": "運賃の想定外を減らす計画は何ですか？"
+      }
+    ],
+    "faqs": {
+      "heading": "中国からの海上輸送と航空について聞く",
+      "items": [
+        {
+          "question": "When does air freight from China make sense?",
+          "answer": "When a launch date is fixed, when the goods are valuable enough that freight is a small share of the price, or when you are covering a stockout. Bulk replenishment is usually sea."
+        },
+        {
+          "question": "How much cheaper is sea freight?",
+          "answer": "On a China–India planning range, sea is often about 5 to 8 times cheaper per kilogram than air, before the cost of holding inventory. A full container is usually the only economical way to move bulk."
+        },
+        {
+          "question": "LCL or FCL for a first order?",
+          "answer": "LCL while the shipment is still a trial. Move to FCL when volume makes the all-in cost per unit win. See the LCL versus FCL comparison for the cube bands."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "次に関連する手順",
+      "items": [
+        {
+          "href": "/compare/lcl-vs-fcl-china-shipping",
+          "title": "海上はLCLかFCLかを選ぶ",
+          "text": "形態を決めたあと、海上の計画を詰めます。"
+        },
+        {
+          "href": "/tools/trade-cost-calculator",
+          "title": "運賃を含む着地コストを試算する",
+          "text": "輸送形態を約束する前に、費用の幅を出します。"
+        },
+        {
+          "href": "/china-sourcing",
+          "title": "貿易デスクと輸送形態を組み立てる",
+          "text": "急ぎと予算から、現実的な形態の戦略に落とし込みます。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "自分の案件向けの提案が要りますか？",
+      "body": "時期と目標を共有してください。Route to Abroadが、現実的なルートと次の行動を一緒に選びます。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81RouteToAbroad%E3%81%AE%E8%B2%BF%E6%98%93%E3%83%87%E3%82%B9%E3%82%AF%E3%81%A7%E3%81%99%E3%80%82%E3%80%8C%E4%B8%AD%E5%9B%BD%E3%81%8B%E3%82%89%E3%81%AE%E6%B5%B7%E4%B8%8A%E8%BC%B8%E9%80%81%E3%81%A8%E8%88%AA%E7%A9%BA%E3%80%8D%E3%81%AE%E6%AF%94%E8%BC%83%E3%82%92%E8%AA%AD%E3%81%BF%E3%80%81%E8%AA%BF%E9%81%94%E3%83%AB%E3%83%BC%E3%83%88%E3%81%AE%E9%81%B8%E6%8A%9E%E3%82%92%E6%89%8B%E4%BC%9D%E3%81%A3%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E3%81%A7%E3%81%99%E3%80%82",
+          "label": "貿易デスクにWhatsApp"
+        }
+      ]
+    },
+    "table": {
+      "heading": "中国からの海上と航空は、いつ使い分けますか？",
+      "headers": [
+        "項目",
+        "海上輸送",
+        "航空貨物"
+      ],
+      "rows": [
+        [
+          "Transit",
+          "Often 18 to 25 days port to port on a China–India lane, plus customs. Other destinations differ.",
+          "Often 3 to 7 days door to door, including clearance."
+        ],
+        [
+          "Relative cost",
+          "The baseline for bulk.",
+          "Often about 5 to 8 times sea per kilogram. A planning range, not a tariff."
+        ],
+        [
+          "Best cargo",
+          "Bulk, replenishment, and low value density.",
+          "Launches, samples, spares, and some electronics."
+        ],
+        [
+          "How it is booked",
+          "LCL for trials, FCL when the cube justifies a box.",
+          "Consolidation or a direct flight, charged on chargeable weight."
+        ],
+        [
+          "Main risk",
+          "Port congestion and blank sailings around holiday weeks.",
+          "Capacity prices spike around trade-fair season."
+        ],
+        [
+          "Cash flow",
+          "Slower inventory, lower freight.",
+          "Faster inventory, freight-heavy cost."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "形態は混ぜて使う",
+      "body": "多くの調達では、計画した量は海上が運び、航空は急ぎの出来事のために残します。緊急の移動がその場しのぎにならないよう、両方の経路を先に作ってください。"
+    },
+    "sections": [
+      {
+        "id": "landed-cost",
+        "heading": "海上と航空の着地コストは、どうモデル化しますか？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "輸送形態は、単独の見積ではなく、単価の経済性と販売の想定の中で比べてください。速い形態でも、利益率が高い品や期限が厳しい品では効率的であり得ます。"
+          }
+        ]
+      },
+      {
+        "id": "planning",
+        "heading": "運賃の想定外を減らす計画は何ですか？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "通常は海上、緊急は航空と決め、切り替える閾値を置いてください。在庫が逼迫したときの、その場の割増を避けられます。"
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  },
+  "tsinghua-vs-peking": {
+    "title": "清華大学と北京大学｜比較",
+    "heading": "清華大学と北京大学",
+    "description": "清華大学と北京大学を、学問の強み、プログラムの相性、留学生のプロフィールの一致で比べます。順位の略称より分野の一致で選び、どちらも選抜は厳しいです。",
+    "summary": "威信の略称ではなく、分野の一致で選んでください。清華大学は工学と技術の深さで選ばれることが多く、北京大学は人文、政策、広い社会科学で選ばれることが多いです。どちらも入学の競争は厳しいです。一般的な順位の主張より、プログラムに合う物語が重要です。",
+    "lede": "清華大学と北京大学を、学問の強み、プログラムの相性、留学生のプロフィールの一致で比べます。順位の略称より分野の一致で選び、どちらも選抜は厳しいです。",
+    "updated": "最終更新: 2026-12-07",
+    "tocHeading": "このページの内容",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "比較表"
+      },
+      {
+        "id": "verdict",
+        "title": "判断は分野の一致が先"
+      },
+      {
+        "id": "scholarship",
+        "title": "どちらの大学もCSCの経路に対応しますか？"
+      },
+      {
+        "id": "application",
+        "title": "この二校への出願は、どう計画すべきですか？"
+      }
+    ],
+    "faqs": {
+      "heading": "清華大学と北京大学について聞く",
+      "items": [
+        {
+          "question": "留学生にとって、どちらかが常に入りやすいですか？",
+          "answer": "一般にはそうではありません。選抜はプログラムと学位の段階に大きく依存し、どちらも非常に競争的です。"
+        },
+        {
+          "question": "両方に出すべきですか、一校に絞るべきですか？",
+          "answer": "プログラムの一致の論理で出してください。分野ごとの位置づけを明確にして、両方を入れる志願者は多いです。"
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "次に関連する手順",
+      "items": [
+        {
+          "href": "/universities/tsinghua-university",
+          "title": "清華大学のプロフィールを読む",
+          "text": "清華大学のプログラムの文脈と、候補の絞り方です。"
+        },
+        {
+          "href": "/universities/peking-university",
+          "title": "北京大学のプロフィールを読む",
+          "text": "北京大学の相性と、計画上の注記です。"
+        },
+        {
+          "href": "/tools/scholarship-eligibility",
+          "title": "奨学金ルートの適合を確認する",
+          "text": "提出前に、奨学金の相性の最初の合図を得ます。"
+        },
+        {
+          "href": "/study-in-china",
+          "title": "留学デスクと候補リストを作る",
+          "text": "この比較を、プログラムの相性と入学期の判断に落とします。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "自分の案件向けの提案が要りますか？",
+      "body": "時期と目標を共有してください。Route to Abroadが、現実的なルートと次の行動を一緒に選びます。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81RouteToAbroad%E3%81%AE%E7%95%99%E5%AD%A6%E3%83%87%E3%82%B9%E3%82%AF%E3%81%A7%E3%81%99%E3%80%82%E3%80%8C%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%A6%E3%81%A8%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E3%80%8D%E3%81%AE%E6%AF%94%E8%BC%83%E3%82%92%E8%AA%AD%E3%81%BF%E3%80%81%E3%83%AB%E3%83%BC%E3%83%88%E9%81%B8%E3%81%B3%E3%82%92%E6%89%8B%E4%BC%9D%E3%81%A3%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E3%81%A7%E3%81%99%E3%80%82",
+          "label": "留学デスクにWhatsApp"
+        }
+      ]
+    },
+    "table": {
+      "heading": "清華大学と北京大学、目標のプログラムに合うのはどちらですか？",
+      "headers": [
+        "項目",
+        "清華大学",
+        "北京大学"
+      ],
+      "rows": [
+        [
+          "Identity",
+          "Engineering and technology.",
+          "Humanities, sciences, and policy."
+        ],
+        [
+          "How rankings are usually read",
+          "Often placed among the global top 25, and higher in engineering. Rankings move.",
+          "Often placed among the global top 15 overall. Rankings move."
+        ],
+        [
+          "International flagships",
+          "Computer science, AI, engineering, and management programmes including Schwarzman.",
+          "Economics, international relations, Chinese studies, and Yenching."
+        ],
+        [
+          "Campus",
+          "Haidian. Labs and a collegiate engineering campus.",
+          "Haidian. Gardens and Weiming Lake, across the district."
+        ],
+        [
+          "Who thrives",
+          "Builders and researchers in STEM.",
+          "Analysts in policy, humanities, and many sciences."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "判断は分野の一致が先",
+      "body": "どちらも精鋭です。良いほうは、学部の強みと指導の文脈が、自分の分野に合うほうです。出願はブランドだけの位置づけではなく、プログラムの証拠の上に組んでください。"
+    },
+    "sections": [
+      {
+        "id": "scholarship",
+        "heading": "どちらの大学もCSCの経路に対応しますか？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "はい。どちらも奨学金計画のルートで使われ、どちらも競争は非常に厳しいです。結果は大学名単独ではなく、プロフィールの質とプログラムの一致によります。"
+          }
+        ]
+      },
+      {
+        "id": "application",
+        "heading": "この二校への出願は、どう計画すべきですか？",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "狙いを絞った志望理由、現実的な予備、プログラムが指導教員との一致を求めるなら早めの連絡、を使ってください。"
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  }
+}
