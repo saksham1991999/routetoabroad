@@ -1,4 +1,5 @@
 import type { Locale } from '../../lib/i18n';
+import { CLAIMS } from '../../lib/site';
 import type { PlannerStrings } from './home';
 
 /** Locale-specific options, result details and hand-off wording for the planner. */
@@ -104,8 +105,8 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     },
     study: {
       metrics: [
-        ["98%", "student visa success rate"],
-        ["40+", "partner universities across China"]
+        [CLAIMS.visaSuccessRate, "student visa success rate"],
+        [CLAIMS.partnerUniversities, "partner universities across China"]
       ],
       stepsTitle: "Your five stops",
       listTitle: "What we handle for you",
@@ -131,7 +132,7 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     },
     trade: {
       metrics: [
-        ["200+", "vetted factories in our sourcing network"]
+        [CLAIMS.vettedFactories, "vetted factories in our sourcing network"]
       ],
       stepsTitle: "How your order moves",
       steps: ["Product sourcing", "Factory audits", "Quality control", "Customs & compliance", "Logistics"],
@@ -199,8 +200,8 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     },
     study: {
       metrics: [
-        ["98%", "学生签证通过率"],
-        ["40+", "中国合作院校"]
+        [CLAIMS.visaSuccessRate, "学生签证通过率"],
+        [CLAIMS.partnerUniversities, "中国合作院校"]
       ],
       stepsTitle: "留学申请五步",
       listTitle: "我们可以为您办理",
@@ -215,7 +216,7 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     },
     trade: {
       metrics: [
-        ["200+", "家审核合格的采购网络工厂"]
+        [CLAIMS.vettedFactories, "家审核合格的采购网络工厂"]
       ],
       stepsTitle: "订单如何交付",
       steps: ["产品采购", "工厂审核", "质量控制", "报关与合规", "物流"],
@@ -301,8 +302,8 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     },
     study: {
       metrics: [
-        ["98%", "de visas étudiants obtenus"],
-        ["40+", "universités partenaires en Chine"]
+        [CLAIMS.visaSuccessRate, "de visas étudiants obtenus"],
+        [CLAIMS.partnerUniversities, "universités partenaires en Chine"]
       ],
       stepsTitle: "Votre parcours en cinq étapes",
       listTitle: "Ce que nous prenons en charge",
@@ -328,7 +329,7 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     },
     trade: {
       metrics: [
-        ["200+", "usines vérifiées dans notre réseau d’approvisionnement"]
+        [CLAIMS.vettedFactories, "usines vérifiées dans notre réseau d’approvisionnement"]
       ],
       stepsTitle: "Les étapes de votre commande",
       steps: ["Sourcing produits", "Audits d’usine", "Contrôle qualité", "Douane et conformité", "Logistique"],
@@ -407,8 +408,8 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     },
     study: {
       metrics: [
-        ["98%", "نسبة نجاح تأشيرات الطلاب"],
-        ["40+", "جامعة شريكة في أنحاء الصين"]
+        [CLAIMS.visaSuccessRate, "نسبة نجاح تأشيرات الطلاب"],
+        [CLAIMS.partnerUniversities, "جامعة شريكة في أنحاء الصين"]
       ],
       stepsTitle: "مسارك في 5 خطوات",
       listTitle: "ما نتولاه عنك",
@@ -434,7 +435,7 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     },
     trade: {
       metrics: [
-        ["200+", "مصنع خضع للتدقيق ضمن شبكة التوريد لدينا"]
+        [CLAIMS.vettedFactories, "مصنع خضع للتدقيق ضمن شبكة التوريد لدينا"]
       ],
       stepsTitle: "كيف تصل طلبيتك إليك؟",
       steps: ["توريد المنتجات", "تدقيق المصانع", "مراقبة الجودة", "الجمارك والامتثال", "اللوجستيات"],
@@ -520,8 +521,8 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     },
     study: {
       metrics: [
-        ["98%", "de éxito en solicitudes de visados de estudiante"],
-        ["40+", "universidades asociadas en China"]
+        [CLAIMS.visaSuccessRate, "de éxito en solicitudes de visados de estudiante"],
+        [CLAIMS.partnerUniversities, "universidades asociadas en China"]
       ],
       stepsTitle: "Las cinco etapas",
       listTitle: "De qué nos encargamos",
@@ -547,7 +548,7 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     },
     trade: {
       metrics: [
-        ["200+", "fábricas verificadas en nuestra red de proveedores"]
+        [CLAIMS.vettedFactories, "fábricas verificadas en nuestra red de proveedores"]
       ],
       stepsTitle: "El recorrido de su pedido",
       steps: ["Búsqueda de proveedores", "Auditorías de fábrica", "Control de calidad", "Aduanas y cumplimiento", "Logística"],
@@ -633,8 +634,8 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     },
     study: {
       metrics: [
-        ["98%", "Erfolgsquote bei Studierendenvisa"],
-        ["40+", "Partnerhochschulen in ganz China"]
+        [CLAIMS.visaSuccessRate, "Erfolgsquote bei Studierendenvisa"],
+        [CLAIMS.partnerUniversities, "Partnerhochschulen in ganz China"]
       ],
       stepsTitle: "In fünf Schritten zum Studium",
       listTitle: "Das übernehmen wir für Sie",
@@ -660,7 +661,7 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     },
     trade: {
       metrics: [
-        ["200+", "geprüfte Fabriken in unserem Beschaffungsnetz"]
+        [CLAIMS.vettedFactories, "geprüfte Fabriken in unserem Beschaffungsnetz"]
       ],
       stepsTitle: "So läuft Ihre Bestellung ab",
       steps: ["Warenbeschaffung", "Werksprüfungen", "Qualitätskontrolle", "Zoll und Vorschriften", "Logistik"],
@@ -728,8 +729,8 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     },
     study: {
       metrics: [
-        ["98%", "学生ビザの成功率"],
-        ["40+", "中国各地の提携大学"]
+        [CLAIMS.visaSuccessRate, "学生ビザの成功率"],
+        [CLAIMS.partnerUniversities, "中国各地の提携大学"]
       ],
       stepsTitle: "5つのステップ",
       listTitle: "当社が担当すること",
@@ -744,7 +745,7 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     },
     trade: {
       metrics: [
-        ["200+", "調達ネットワークの審査済み工場"]
+        [CLAIMS.vettedFactories, "調達ネットワークの審査済み工場"]
       ],
       stepsTitle: "注文の流れ",
       steps: ["製品の調達", "工場監査", "品質検査", "通関とコンプライアンス", "物流"],
@@ -823,8 +824,8 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     },
     study: {
       metrics: [
-        ["98%", "de sucesso em vistos de estudante"],
-        ["40+", "universidades parceiras na China"]
+        [CLAIMS.visaSuccessRate, "de sucesso em vistos de estudante"],
+        [CLAIMS.partnerUniversities, "universidades parceiras na China"]
       ],
       stepsTitle: "As suas cinco paradas",
       listTitle: "O que conduzimos para você",
@@ -850,7 +851,7 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     },
     trade: {
       metrics: [
-        ["200+", "fábricas verificadas na nossa rede de sourcing"]
+        [CLAIMS.vettedFactories, "fábricas verificadas na nossa rede de sourcing"]
       ],
       stepsTitle: "Como o pedido se move",
       steps: ["Sourcing de produto", "Auditoria de fábrica", "Controle de qualidade", "Alfândega e conformidade", "Logística"],
@@ -925,8 +926,8 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     },
     study: {
       metrics: [
-        ["98%", "स्टूडेंट वीज़ा सफलता दर"],
-        ["40+", "चीन भर में पार्टनर विश्वविद्यालय"]
+        [CLAIMS.visaSuccessRate, "स्टूडेंट वीज़ा सफलता दर"],
+        [CLAIMS.partnerUniversities, "चीन भर में पार्टनर विश्वविद्यालय"]
       ],
       stepsTitle: "आपके पाँच पड़ाव",
       listTitle: "हम आपके लिए क्या संभालते हैं",
@@ -952,7 +953,7 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     },
     trade: {
       metrics: [
-        ["200+", "सोर्सिंग नेटवर्क में जाँची हुई फ़ैक्टरियाँ"]
+        [CLAIMS.vettedFactories, "सोर्सिंग नेटवर्क में जाँची हुई फ़ैक्टरियाँ"]
       ],
       stepsTitle: "आपका ऑर्डर कैसे आगे बढ़ता है",
       steps: ["प्रोडक्ट सोर्सिंग", "फ़ैक्टरी ऑडिट", "क्वालिटी कंट्रोल", "कस्टम्स और अनुपालन", "लॉजिस्टिक्स"],
