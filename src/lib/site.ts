@@ -166,6 +166,20 @@ export const PILLARS = {
 
 export type PillarKey = keyof typeof PILLARS;
 
+/** Rebase imported resource CTAs onto configured regional desks, preserving the draft. */
+export function resourceWhatsAppHref(href?: string): string | null {
+  if (!href) return null;
+  const imported = /^https:\/\/wa\.me\/(86|91)\d+(?:\?text=([^&#]*))?$/.exec(href);
+  if (!imported) return null;
+  const region = imported[1] === '86' ? 'china' : 'india';
+  if (imported[2] == null) return region === 'china' ? SITE.whatsappChina : SITE.whatsappIndia;
+  try {
+    return whatsappHref(region, decodeURIComponent(imported[2].replace(/\+/g, ' ')));
+  } catch {
+    return null;
+  }
+}
+
 /**
  * Public claims, per the new site: 10+ years, 40+ partner universities,
  * 50,000+ students placed, 98% student-visa success, 200+ vetted factories.
