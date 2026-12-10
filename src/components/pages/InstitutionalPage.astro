@@ -25,7 +25,12 @@ const source = import.meta.glob<Record<string, PageData>>('../../data/institutio
 });
 const page = source[`../../data/institutional/${locale}--${path.split("/")[1]}.json`]?.[path];
 if (!page) throw new Error(`Missing institutional page: ${locale} ${path}`);
-const vocab = vocabulary as unknown as Record<string, string>[];
+const vocab = (vocabulary as unknown as Record<string, string>[]).map((attrs) => {
+  const contact = /^site-whatsapp:(china|india)(\?.*)?$/.exec(attrs.href ?? '');
+  if (!contact) return attrs;
+  const base = contact[1] === 'china' ? SITE.whatsappChina : SITE.whatsappIndia;
+  return { ...attrs, href: base + (contact[2] ?? '') };
+});
 const body = renderInstitutional(page.sections, vocab, page.text);
 const facts = institutionalFacts(page.sections, vocab, page.text);
 const [directory, slug] = path.split('/').filter(Boolean);
