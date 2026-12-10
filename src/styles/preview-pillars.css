@@ -1,4 +1,5 @@
 /* Public Route to Abroad preview, expressed using the existing Astro tokens. */
+.pp-legacy-anchor { display: block; scroll-margin-block-start: calc(var(--header-h) + 1rem); }
 .pp-bordered { border-block-start: 1px solid var(--color-line); }
 .pp-muted { background: color-mix(in srgb, var(--color-paper-2) 60%, transparent); }
 .pp-heading { max-inline-size: 47.5rem; }

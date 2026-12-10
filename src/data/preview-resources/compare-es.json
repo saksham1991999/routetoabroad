@@ -1,0 +1,860 @@
+{
+  "csc-type-a-vs-type-b-scholarship": {
+    "title": "Beca CSC tipo A o tipo B: diferencias | Comparativas",
+    "heading": "Beca CSC tipo A o tipo B: diferencias",
+    "description": "Compare las becas CSC de tipo A y B por canal de solicitud, plazos y libertad para elegir universidad. Vea qué vía encaja con su perfil.",
+    "summary": "La beca CSC de tipo B suele dar más margen para elegir universidad en un posgrado. La de tipo A depende de la nominación en el país de origen y de sus cupos. Ambas vías pueden dar acceso a una beca CSC: elija según quién tramita la solicitud y cómo encaja su perfil, además de la financiación prevista.",
+    "lede": "Compare las becas CSC de tipo A y B por canal de solicitud, plazos y libertad para elegir universidad. Vea qué vía encaja con su perfil.",
+    "updated": "Última actualización: 2026-12-07",
+    "tocHeading": "En esta página",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "Tabla comparativa"
+      },
+      {
+        "id": "verdict",
+        "title": "El tipo B suele convenir para solicitar un posgrado directamente"
+      },
+      {
+        "id": "eligibility",
+        "title": "¿Qué requisitos cambian entre las becas CSC de tipo A y B?"
+      },
+      {
+        "id": "timing",
+        "title": "¿Cuándo conviene preparar la solicitud de la beca CSC?"
+      }
+    ],
+    "faqs": {
+      "heading": "Consulta sobre Beca CSC tipo A o tipo B: diferencias",
+      "items": [
+        {
+          "question": "¿Puedo solicitar la beca CSC de tipo A y de tipo B en la misma convocatoria?",
+          "answer": "Sí. Muchas personas solicitan la beca por las dos vías, pero solo se puede aceptar una beca al final."
+        },
+        {
+          "question": "¿Es más fácil conseguir una beca CSC por la vía de tipo B?",
+          "answer": "No necesariamente. El tipo B permite orientar mejor la solicitud y elegir la universidad con mayor libertad, pero el proceso sigue siendo competitivo y ninguna vía garantiza la beca."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "Otros pasos que puede dar",
+      "items": [
+        {
+          "href": "/guides/csc-scholarship",
+          "title": "Consultar la guía de solicitud de la beca CSC",
+          "text": "Revise el calendario, la documentación exigida y cómo preparar la solicitud."
+        },
+        {
+          "href": "/tools/scholarship-eligibility",
+          "title": "Consultar los requisitos de beca según su perfil",
+          "text": "Haga una primera comprobación antes de reunir toda la documentación."
+        },
+        {
+          "href": "/study-in-china",
+          "title": "Planifique la beca con el equipo de educación",
+          "text": "Una la lista de universidades, la estrategia de financiamiento y los plazos del visado en un solo plan."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "¿Qué opción tiene más sentido en su caso?",
+      "body": "Comparta su objetivo y sus plazos. Route to Abroad le ayudará a elegir y a concretar el siguiente paso.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Hola%2C%20equipo%20de%20educaci%C3%B3n%20de%20Route%20to%20Abroad.%20He%20le%C3%ADdo%20la%20comparativa%20%C2%ABBeca%20CSC%20tipo%20A%20o%20tipo%20B%3A%20diferencias%C2%BB.%20%C2%BFPodr%C3%ADan%20ayudarme%20a%20elegir%3F",
+          "label": "Consultar a educación por WhatsApp"
+        }
+      ]
+    },
+    "table": {
+      "heading": "Beca CSC tipo A o tipo B: ¿cuál conviene solicitar?",
+      "headers": [
+        "Criterio",
+        "Tipo A (vía gubernamental)",
+        "Tipo B (vía universitaria)"
+      ],
+      "rows": [
+        [
+          "Application channel",
+          "Home-country embassy or education ministry.",
+          "The Chinese university's own portal."
+        ],
+        [
+          "Degrees it usually funds",
+          "Bachelor's, master's, PhD, and some visiting scholars.",
+          "Mainly master's and PhD, plus selected bachelor's tracks."
+        ],
+        [
+          "Agency number",
+          "The embassy or dispatching authority code.",
+          "The university's own agency code."
+        ],
+        [
+          "University choices",
+          "Up to three preferences. None is guaranteed.",
+          "One primary university per Type B application."
+        ],
+        [
+          "Typical deadline",
+          "Often January to February, set by the home embassy.",
+          "Often December to March, set by each university."
+        ],
+        [
+          "Pre-admission letter",
+          "Helpful, and still subject to the national quota.",
+          "Often decisive. Supervisor backing carries the file."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "El tipo B suele convenir para solicitar un posgrado directamente",
+      "body": "Para muchas personas que solicitan una maestría o un doctorado, el tipo B es la opción más práctica: cuenta la afinidad con el departamento y el contacto temprano con un posible director de investigación. El tipo A sigue siendo útil si la embajada o el ministerio ofrece una vía bien definida para su perfil."
+    },
+    "sections": [
+      {
+        "id": "eligibility",
+        "heading": "¿Qué requisitos cambian entre las becas CSC de tipo A y B?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "En ambas vías cuentan un buen expediente académico, objetivos de estudio claros y la documentación completa. La diferencia principal está en quién evalúa y remite primero la solicitud."
+          },
+          {
+            "kind": "p",
+            "text": "Si su perfil encaja con un laboratorio o un director de investigación concreto, la vía universitaria suele permitir explicar mejor esa afinidad."
+          }
+        ]
+      },
+      {
+        "id": "timing",
+        "heading": "¿Cuándo conviene preparar la solicitud de la beca CSC?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Empiece antes de que abra la convocatoria para preparar con calma las cartas de recomendación y de motivación. Con poco margen, es más fácil quedar fuera por un expediente incompleto que por falta de méritos."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-16",
+    "dateModified": "2026-12-07"
+  },
+  "lcl-vs-fcl-china-shipping": {
+    "title": "LCL o FCL para importar de China | Comparativas",
+    "heading": "LCL o FCL para importar de China",
+    "description": "Compare un envío en contenedor compartido (LCL) y uno en contenedor completo (FCL) desde China por volumen, manipulación y costo total de importación.",
+    "summary": "El contenedor compartido (LCL) suele convenir para pedidos de prueba pequeños. El contenedor completo (FCL) gana atractivo cuando el volumen justifica pagarlo entero. Compare el costo total de importación, los cargos en destino y el riesgo de daños, además de la tarifa del flete.",
+    "lede": "Compare un envío en contenedor compartido (LCL) y uno en contenedor completo (FCL) desde China por volumen, manipulación y costo total de importación.",
+    "updated": "Última actualización: 2026-12-07",
+    "tocHeading": "En esta página",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "Tabla comparativa"
+      },
+      {
+        "id": "verdict",
+        "title": "LCL para probar, FCL para envíos de mayor volumen"
+      },
+      {
+        "id": "cost-model",
+        "title": "¿Cómo comparar el costo total de importación con LCL y FCL?"
+      },
+      {
+        "id": "risk-choice",
+        "title": "¿Qué riesgos logísticos cambian entre LCL y FCL?"
+      }
+    ],
+    "faqs": {
+      "heading": "Consulta sobre LCL o FCL para importar de China",
+      "items": [
+        {
+          "question": "¿Es LCL siempre más barato para los primeros envíos?",
+          "answer": "No siempre. LCL puede parecer más barato al principio, pero los cargos en destino pueden cambiar el costo total de importación. Compare todos los conceptos de la factura."
+        },
+        {
+          "question": "¿Se puede enviar mercancía de varios proveedores en un FCL?",
+          "answer": "Sí. Si coordina la consolidación, puede reunir carga de varios proveedores en un solo contenedor."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "Otros pasos que puede dar",
+      "items": [
+        {
+          "href": "/compare/sea-vs-air-freight",
+          "title": "Comparar el transporte marítimo y el aéreo",
+          "text": "Elija el medio de transporte según el plazo y el costo."
+        },
+        {
+          "href": "/tools/trade-cost-calculator",
+          "title": "Estimar el costo total de importación",
+          "text": "Calcule un rango de costos antes de decidir cómo enviar la mercancía."
+        },
+        {
+          "href": "/china-sourcing",
+          "title": "Pida un plan de envío al equipo de comercio",
+          "text": "Indique el volumen y el destino para elegir la combinación de envíos."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "¿Qué opción tiene más sentido en su caso?",
+      "body": "Comparta su objetivo y sus plazos. Route to Abroad le ayudará a elegir y a concretar el siguiente paso.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Hola%2C%20equipo%20de%20comercio%20de%20Route%20to%20Abroad.%20He%20le%C3%ADdo%20la%20comparativa%20%C2%ABLCL%20o%20FCL%20para%20importar%20de%20China%C2%BB.%20%C2%BFQu%C3%A9%20opci%C3%B3n%20de%20importaci%C3%B3n%20me%20conviene%3F",
+          "label": "Consultar a comercio por WhatsApp"
+        }
+      ]
+    },
+    "table": {
+      "heading": "¿A partir de qué volumen conviene pasar de LCL a FCL al importar de China?",
+      "headers": [
+        "Criterio",
+        "LCL",
+        "FCL"
+      ],
+      "rows": [
+        [
+          "Useful shipment size",
+          "About 1 to 13 cubic metres.",
+          "About 14 to 28 cubic metres in a 20-foot box. Larger volumes suit a 40-foot box."
+        ],
+        [
+          "How you are charged",
+          "Per cubic metre or tonne, plus destination warehouse fees.",
+          "A flatter rate per container."
+        ],
+        [
+          "Door-to-door time",
+          "Often a few extra days for consolidation and unpacking.",
+          "Faster port handling once the box is sealed."
+        ],
+        [
+          "Damage and loss",
+          "Higher. More hands at the shared warehouse.",
+          "Lower. Sealed at the factory or the consolidation point."
+        ],
+        [
+          "Destination charges",
+          "Easy to underquote. Per-cubic-metre fees surprise people.",
+          "More predictable terminal and clearance charges per box."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "LCL para probar, FCL para envíos de mayor volumen",
+      "body": "Use LCL para probar productos y medir la demanda con pedidos pequeños. Pase a FCL cuando la demanda recurrente y el volumen permitan prever mejor el costo por contenedor y la fiabilidad de los envíos."
+    },
+    "sections": [
+      {
+        "id": "cost-model",
+        "heading": "¿Cómo comparar el costo total de importación con LCL y FCL?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Sume los gastos en origen, el flete, la manipulación en destino, el despacho aduanero y la entrega terrestre. La tarifa marítima por sí sola puede ocultar los cargos de LCL en destino."
+          },
+          {
+            "kind": "p",
+            "text": "Si hace pedidos recurrentes, evalúe el conjunto de envíos del trimestre y ajuste el costo por unidad según el riesgo de daños."
+          }
+        ]
+      },
+      {
+        "id": "risk-choice",
+        "heading": "¿Qué riesgos logísticos cambian entre LCL y FCL?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "LCL da flexibilidad con volúmenes pequeños, pero la mercancía se manipula más veces. FCL permite controlar mejor el envío cuando la frecuencia y el volumen se estabilizan."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
+  },
+  "mbbs-china-vs-india": {
+    "title": "Medicina (MBBS) en China o India | Comparativas",
+    "heading": "Medicina (MBBS) en China o India",
+    "description": "Compare los programas MBBS de China e India por el costo total, el reconocimiento del título, el idioma y los requisitos para ejercer.",
+    "summary": "Si no hay una buena plaza pública disponible en India, compare el programa MBBS en China con las plazas privadas a las que puede optar en India. Estudiar en China puede reducir el costo total para muchas familias. Para que la opción sea viable, elija una universidad reconocida y prepare desde el inicio el idioma y la habilitación profesional.",
+    "lede": "Compare los programas MBBS de China e India por el costo total, el reconocimiento del título, el idioma y los requisitos para ejercer.",
+    "updated": "Última actualización: 2026-12-07",
+    "tocHeading": "En esta página",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "Tabla comparativa"
+      },
+      {
+        "id": "verdict",
+        "title": "Compare el programa, además del costo de la matrícula"
+      },
+      {
+        "id": "fees",
+        "title": "¿Cómo comparar el costo de estudiar medicina (MBBS) en China e India?"
+      },
+      {
+        "id": "recognition",
+        "title": "¿Cómo comprobar el reconocimiento del título de medicina?"
+      }
+    ],
+    "faqs": {
+      "heading": "Consulta sobre Medicina (MBBS) en China o India",
+      "items": [
+        {
+          "question": "Is a Chinese MBBS better than a private MBBS in India?",
+          "answer": "On cost, an MOE-listed Chinese course is often much lower than a private Indian seat. On clinical familiarity, the Indian college wins. On recognition for India practice, China requires FMGE or NExT. Neither route is automatic."
+        },
+        {
+          "question": "Can I practise in India after MBBS from China?",
+          "answer": "Yes, if the university and your admission year meet NMC rules and you pass FMGE or NExT, then complete the required internship registration. Preparation during the degree matters."
+        },
+        {
+          "question": "Which route is cheaper overall?",
+          "answer": "A Chinese MBBS in a less expensive city can land near about US$35,000 to US$45,000 all-in on a planning estimate. Indian private seats are commonly quoted from about 60 lakh rupees in tuition alone. Government Indian seats are cheaper than both and scarce."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "Otros pasos que puede dar",
+      "items": [
+        {
+          "href": "/guides/mbbs-in-china",
+          "title": "Leer la guía para estudiar medicina (MBBS) en China",
+          "text": "Consulte el reconocimiento, los costos, el idioma y el calendario."
+        },
+        {
+          "href": "/tools/cost-calculator",
+          "title": "Estimar el presupuesto para estudiar medicina (MBBS)",
+          "text": "Calcule un rango de gastos antes de cerrar su lista de programas."
+        },
+        {
+          "href": "/study-in-china",
+          "title": "Consulte las rutas de MBBS con el equipo de educación",
+          "text": "Obtenga una lista realista según su presupuesto y el plan para ejercer."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "¿Qué opción tiene más sentido en su caso?",
+      "body": "Comparta su objetivo y sus plazos. Route to Abroad le ayudará a elegir y a concretar el siguiente paso.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Hola%2C%20equipo%20de%20educaci%C3%B3n%20de%20Route%20to%20Abroad.%20He%20le%C3%ADdo%20la%20comparativa%20%C2%ABMedicina%20(MBBS)%20en%20China%20o%20India%C2%BB.%20%C2%BFPodr%C3%ADan%20ayudarme%20a%20elegir%3F",
+          "label": "Consultar a educación por WhatsApp"
+        }
+      ]
+    },
+    "table": {
+      "heading": "¿Conviene estudiar medicina (MBBS) en China o en India?",
+      "headers": [
+        "Criterio",
+        "MBBS en China",
+        "MBBS en India"
+      ],
+      "rows": [
+        [
+          "Tuition per year",
+          "Often US$3,500 to US$8,000 at MOE-listed schools. Planning estimate.",
+          "Government seats are far cheaper. Private seats are often several lakh rupees a year."
+        ],
+        [
+          "Full course cost",
+          "Often about US$38,500 to US$83,000 over roughly 5.5 years, before flights. Planning estimate.",
+          "Government seats stay comparatively low. Private seats are often quoted from about 60 lakh rupees upward."
+        ],
+        [
+          "Licence to practise in India",
+          "FMGE or NExT, plus NMC rules for your admission year, including NEET-UG.",
+          "NExT and university registration. FMGE does not apply to Indian graduates."
+        ],
+        [
+          "Language",
+          "English in class for many programmes. About HSK 4 before clinical work.",
+          "English or a regional language you already use in clinic."
+        ],
+        [
+          "Admission gate",
+          "NEET-UG qualification for the India licence path, plus Class 12 science.",
+          "NEET rank for government seats. NEET qualification for many private seats."
+        ],
+        [
+          "Living costs",
+          "Often about US$300 to US$850 a month by city. Planning estimate.",
+          "Varies widely by city. Price the city, not a national average."
+        ],
+        [
+          "Scholarships",
+          "CSC and university awards can cut tuition. They are competitive, not guaranteed.",
+          "Uncommon at private colleges. State quotas exist."
+        ],
+        [
+          "Main risk",
+          "An unlisted university, or ignoring Chinese until clinical year.",
+          "Seat scarcity, and the price of a private seat."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "Compare el programa, además del costo de la matrícula",
+      "body": "Si tiene acceso a una buena plaza pública en India, sigue siendo una opción atractiva. Si no, un programa en China puede ser viable si verifica el reconocimiento del título y prepara la habilitación profesional desde el inicio."
+    },
+    "sections": [
+      {
+        "id": "fees",
+        "heading": "¿Cómo comparar el costo de estudiar medicina (MBBS) en China e India?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Compare el costo de toda la carrera, los gastos de vida previstos y la preparación necesaria para ejercer. La matrícula por sí sola no refleja el costo total."
+          },
+          {
+            "kind": "p",
+            "text": "Consulte las tarifas oficiales y la información de la convocatoria vigente. Prepare estimaciones bajas, medias y altas antes de comprometerse."
+          }
+        ]
+      },
+      {
+        "id": "recognition",
+        "heading": "¿Cómo comprobar el reconocimiento del título de medicina?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Si estudia en el extranjero, verifique el reconocimiento de la institución y los requisitos para ejercer donde piensa trabajar. Si estudia en India, la preparación de los exámenes y la constancia académica siguen siendo esenciales."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  },
+  "mbbs-china-vs-kyrgyzstan": {
+    "title": "Medicina (MBBS) en China o Kirguistán | Comparativas",
+    "heading": "Medicina (MBBS) en China o Kirguistán",
+    "description": "Compare los programas MBBS de China y Kirguistán por presupuesto, instalaciones, prácticas clínicas y requisitos para ejercer.",
+    "summary": "La matrícula puede ser más baja en Kirguistán, mientras que las universidades consolidadas de China suelen ofrecer campus más equipados y una mejor integración con hospitales. La elección depende del presupuesto y de cuánto varíe la calidad entre los centros que considere. En ambos casos, compruebe el reconocimiento del título y planifique la habilitación profesional antes de inscribirse.",
+    "lede": "Compare los programas MBBS de China y Kirguistán por presupuesto, instalaciones, prácticas clínicas y requisitos para ejercer.",
+    "updated": "Última actualización: 2026-12-07",
+    "tocHeading": "En esta página",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "Tabla comparativa"
+      },
+      {
+        "id": "verdict",
+        "title": "Menor costo inicial o instalaciones más previsibles"
+      },
+      {
+        "id": "selection",
+        "title": "¿Qué comprobar antes de elegir una facultad de medicina?"
+      },
+      {
+        "id": "licensing",
+        "title": "¿Qué requisitos para ejercer debe revisar antes de matricularse?"
+      }
+    ],
+    "faqs": {
+      "heading": "Consulta sobre Medicina (MBBS) en China o Kirguistán",
+      "items": [
+        {
+          "question": "¿El programa MBBS más barato conviene siempre a largo plazo?",
+          "answer": "No siempre. Una matrícula más baja puede salir cara si la universidad ofrece menos apoyo o si después hace falta más preparación."
+        },
+        {
+          "question": "¿Son viables los dos destinos si se planifica bien?",
+          "answer": "Sí. Lo decisivo es verificar la institución antes de elegirla y prepararse de forma constante para obtener la habilitación profesional."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "Otros pasos que puede dar",
+      "items": [
+        {
+          "href": "/guides/mbbs-in-china",
+          "title": "Consultar qué necesita para estudiar medicina (MBBS) en China",
+          "text": "Revise en detalle el reconocimiento, los costos, el idioma y el calendario."
+        },
+        {
+          "href": "/tools/fit-check",
+          "title": "Comprobar qué opción encaja con su perfil",
+          "text": "Obtenga una primera orientación antes de elegir el destino."
+        },
+        {
+          "href": "/study-in-china",
+          "title": "Hable con el equipo de educación antes de elegir el destino",
+          "text": "Compare el reconocimiento del título y la estrategia de convocatoria con un mismo equipo."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "¿Qué opción tiene más sentido en su caso?",
+      "body": "Comparta su objetivo y sus plazos. Route to Abroad le ayudará a elegir y a concretar el siguiente paso.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Hola%2C%20equipo%20de%20educaci%C3%B3n%20de%20Route%20to%20Abroad.%20He%20le%C3%ADdo%20la%20comparativa%20%C2%ABMedicina%20(MBBS)%20en%20China%20o%20Kirguist%C3%A1n%C2%BB.%20%C2%BFPodr%C3%ADan%20ayudarme%20a%20elegir%3F",
+          "label": "Consultar a educación por WhatsApp"
+        }
+      ]
+    },
+    "table": {
+      "heading": "¿Dónde estudiar medicina (MBBS): China o Kirguistán?",
+      "headers": [
+        "Criterio",
+        "MBBS en China",
+        "MBBS en Kirguistán"
+      ],
+      "rows": [
+        [
+          "Full course cost",
+          "Often about US$38,500 to US$65,000 at MOE-listed public schools. Planning estimate.",
+          "Often about US$22,000 to US$32,000 at private academies. Planning estimate."
+        ],
+        [
+          "Licensing exam record",
+          "Stronger at established MOE-listed public schools. Still not guaranteed.",
+          "Uneven across newer private campuses. Check the campus, not the country."
+        ],
+        [
+          "Language in the ward",
+          "English in class for many programmes, plus about HSK 4 for patients.",
+          "English in class, plus Russian or Kyrgyz for many ward interactions."
+        ],
+        [
+          "Campus and hospitals",
+          "Large public universities and affiliated hospitals built for international intake.",
+          "Varies by city. Intake is concentrated in smaller private academies."
+        ],
+        [
+          "Scholarships",
+          "CSC and some provincial or university awards. Competitive.",
+          "Limited. Most students are self-funded."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "Menor costo inicial o instalaciones más previsibles",
+      "body": "Si su presupuesto es ajustado, Kirguistán puede seguir siendo una opción. Si puede destinar más presupuesto y busca más universidades con buenas instalaciones, en China suele ser más fácil prever con qué infraestructura académica contará."
+    },
+    "sections": [
+      {
+        "id": "selection",
+        "heading": "¿Qué comprobar antes de elegir una facultad de medicina?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Verifique el reconocimiento oficial, el plan de estudios documentado, las condiciones de las prácticas clínicas y la atención al estudiante."
+          },
+          {
+            "kind": "p",
+            "text": "No se base solo en lo que diga una agencia: solicite documentación que pueda verificar con la universidad."
+          }
+        ]
+      },
+      {
+        "id": "licensing",
+        "heading": "¿Qué requisitos para ejercer debe revisar antes de matricularse?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Antes de elegir programa, confirme los requisitos de habilitación del país donde quiera ejercer. Incluya la preparación de los exámenes en su plan de estudios de varios años."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
+  },
+  "sea-vs-air-freight": {
+    "title": "Transporte marítimo o aéreo desde China | Comparativas",
+    "heading": "Transporte marítimo o aéreo desde China",
+    "description": "Compare el transporte marítimo y el aéreo desde China por plazo, costo por unidad, riesgos y necesidades de reposición de inventario.",
+    "summary": "Para importar de China, el transporte marítimo suele costar menos por unidad; el aéreo es más rápido y conviene para urgencias. Una combinación habitual es enviar por mar el volumen previsto y reservar el avión para lanzamientos o faltantes. Decida según el plazo y el costo de cada envío.",
+    "lede": "Compare el transporte marítimo y el aéreo desde China por plazo, costo por unidad, riesgos y necesidades de reposición de inventario.",
+    "updated": "Última actualización: 2026-12-07",
+    "tocHeading": "En esta página",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "Tabla comparativa"
+      },
+      {
+        "id": "verdict",
+        "title": "Mar para los envíos previstos, avión para las urgencias"
+      },
+      {
+        "id": "landed-cost",
+        "title": "¿Cómo comparar el costo total de importar por mar y por avión?"
+      },
+      {
+        "id": "planning",
+        "title": "¿Cómo planificar los envíos para evitar sobrecostos?"
+      }
+    ],
+    "faqs": {
+      "heading": "Consulta sobre Transporte marítimo o aéreo desde China",
+      "items": [
+        {
+          "question": "When does air freight from China make sense?",
+          "answer": "When a launch date is fixed, when the goods are valuable enough that freight is a small share of the price, or when you are covering a stockout. Bulk replenishment is usually sea."
+        },
+        {
+          "question": "How much cheaper is sea freight?",
+          "answer": "On a China–India planning range, sea is often about 5 to 8 times cheaper per kilogram than air, before the cost of holding inventory. A full container is usually the only economical way to move bulk."
+        },
+        {
+          "question": "LCL or FCL for a first order?",
+          "answer": "LCL while the shipment is still a trial. Move to FCL when volume makes the all-in cost per unit win. See the LCL versus FCL comparison for the cube bands."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "Otros pasos que puede dar",
+      "items": [
+        {
+          "href": "/compare/lcl-vs-fcl-china-shipping",
+          "title": "Elegir entre LCL y FCL para el envío marítimo",
+          "text": "Si va a enviar por mar, compare el contenedor compartido con el completo."
+        },
+        {
+          "href": "/tools/trade-cost-calculator",
+          "title": "Estimar el costo total de importación con flete",
+          "text": "Calcule un rango de costos antes de elegir el medio de transporte."
+        },
+        {
+          "href": "/china-sourcing",
+          "title": "Defina el medio de transporte con el equipo de comercio",
+          "text": "Convierta la urgencia y el presupuesto en una estrategia de envío fiable."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "¿Qué opción tiene más sentido en su caso?",
+      "body": "Comparta su objetivo y sus plazos. Route to Abroad le ayudará a elegir y a concretar el siguiente paso.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Hola%2C%20equipo%20de%20comercio%20de%20Route%20to%20Abroad.%20He%20le%C3%ADdo%20la%20comparativa%20%C2%ABTransporte%20mar%C3%ADtimo%20o%20a%C3%A9reo%20desde%20China%C2%BB.%20%C2%BFQu%C3%A9%20opci%C3%B3n%20de%20importaci%C3%B3n%20me%20conviene%3F",
+          "label": "Consultar a comercio por WhatsApp"
+        }
+      ]
+    },
+    "table": {
+      "heading": "¿Cuándo conviene importar de China por mar o por avión?",
+      "headers": [
+        "Criterio",
+        "Transporte marítimo",
+        "Transporte aéreo"
+      ],
+      "rows": [
+        [
+          "Transit",
+          "Often 18 to 25 days port to port on a China–India lane, plus customs. Other destinations differ.",
+          "Often 3 to 7 days door to door, including clearance."
+        ],
+        [
+          "Relative cost",
+          "The baseline for bulk.",
+          "Often about 5 to 8 times sea per kilogram. A planning range, not a tariff."
+        ],
+        [
+          "Best cargo",
+          "Bulk, replenishment, and low value density.",
+          "Launches, samples, spares, and some electronics."
+        ],
+        [
+          "How it is booked",
+          "LCL for trials, FCL when the cube justifies a box.",
+          "Consolidation or a direct flight, charged on chargeable weight."
+        ],
+        [
+          "Main risk",
+          "Port congestion and blank sailings around holiday weeks.",
+          "Capacity prices spike around trade-fair season."
+        ],
+        [
+          "Cash flow",
+          "Slower inventory, lower freight.",
+          "Faster inventory, freight-heavy cost."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "Mar para los envíos previstos, avión para las urgencias",
+      "body": "En la mayoría de las operaciones de importación conviene mover por mar el volumen previsto y reservar el avión para las urgencias. Prepare las dos opciones de antemano para no improvisar cuando falte mercancía."
+    },
+    "sections": [
+      {
+        "id": "landed-cost",
+        "heading": "¿Cómo comparar el costo total de importar por mar y por avión?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Compare el costo por unidad y las ventas previstas, además de las cotizaciones de flete. El envío más rápido puede compensar si la mercancía tiene un margen alto o si la fecha de entrega es decisiva."
+          }
+        ]
+      },
+      {
+        "id": "planning",
+        "heading": "¿Cómo planificar los envíos para evitar sobrecostos?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Defina rutas marítimas habituales, reserve una opción aérea para urgencias y fije cuándo pasar de una a otra. Así evitará pagar tarifas de urgencia por decisiones de última hora cuando escasee el inventario."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  },
+  "tsinghua-vs-peking": {
+    "title": "Tsinghua o Universidad de Pekín | Comparativas",
+    "heading": "Tsinghua o Universidad de Pekín",
+    "description": "Compare Tsinghua y la Universidad de Pekín por áreas de estudio, programas y perfil de admisión para estudiantes internacionales.",
+    "summary": "Tsinghua suele ser la opción preferida para ingeniería y tecnología; la Universidad de Pekín destaca en humanidades, políticas públicas y ciencias sociales. La admisión es competitiva en ambas. Elija por la afinidad con el programa y explique esa afinidad en su solicitud: importa más que la posición en una clasificación general.",
+    "lede": "Compare Tsinghua y la Universidad de Pekín por áreas de estudio, programas y perfil de admisión para estudiantes internacionales.",
+    "updated": "Última actualización: 2026-12-07",
+    "tocHeading": "En esta página",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "Tabla comparativa"
+      },
+      {
+        "id": "verdict",
+        "title": "Elija por el área de estudio y la orientación del programa"
+      },
+      {
+        "id": "scholarship",
+        "title": "¿Se puede solicitar una beca CSC para Tsinghua y la Universidad de Pekín?"
+      },
+      {
+        "id": "application",
+        "title": "¿Cómo preparar la solicitud para Tsinghua o la Universidad de Pekín?"
+      }
+    ],
+    "faqs": {
+      "heading": "Consulta sobre Tsinghua o Universidad de Pekín",
+      "items": [
+        {
+          "question": "¿En cuál es más fácil ingresar como estudiante internacional?",
+          "answer": "No hay una regla general. La selectividad depende mucho del programa y del nivel de estudios, y ambas universidades son muy competitivas."
+        },
+        {
+          "question": "¿Conviene solicitar admisión a las dos universidades?",
+          "answer": "Solicite admisión donde el programa encaje con su objetivo. Muchas personas incluyen ambas universidades y explican en cada solicitud por qué les interesa el área concreta."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "Otros pasos que puede dar",
+      "items": [
+        {
+          "href": "/universities/tsinghua-university",
+          "title": "Consultar el perfil de la Universidad Tsinghua",
+          "text": "Conozca sus programas y valore si encajan con sus objetivos."
+        },
+        {
+          "href": "/universities/peking-university",
+          "title": "Consultar el perfil de la Universidad de Pekín",
+          "text": "Revise las áreas destacadas y cómo preparar su solicitud."
+        },
+        {
+          "href": "/tools/scholarship-eligibility",
+          "title": "Consultar los requisitos de acceso a una beca",
+          "text": "Compruebe si su perfil encaja antes de presentar la solicitud."
+        },
+        {
+          "href": "/study-in-china",
+          "title": "Prepare su lista con el equipo de educación",
+          "text": "Pase de esta comparativa a la elección de programa y de convocatoria."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "¿Qué opción tiene más sentido en su caso?",
+      "body": "Comparta su objetivo y sus plazos. Route to Abroad le ayudará a elegir y a concretar el siguiente paso.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Hola%2C%20equipo%20de%20educaci%C3%B3n%20de%20Route%20to%20Abroad.%20He%20le%C3%ADdo%20la%20comparativa%20%C2%ABTsinghua%20o%20Universidad%20de%20Pek%C3%ADn%C2%BB.%20%C2%BFPodr%C3%ADan%20ayudarme%20a%20elegir%3F",
+          "label": "Consultar a educación por WhatsApp"
+        }
+      ]
+    },
+    "table": {
+      "heading": "¿Qué universidad conviene según la carrera: Tsinghua o Pekín?",
+      "headers": [
+        "Criterio",
+        "Universidad Tsinghua",
+        "Universidad de Pekín"
+      ],
+      "rows": [
+        [
+          "Identity",
+          "Engineering and technology.",
+          "Humanities, sciences, and policy."
+        ],
+        [
+          "How rankings are usually read",
+          "Often placed among the global top 25, and higher in engineering. Rankings move.",
+          "Often placed among the global top 15 overall. Rankings move."
+        ],
+        [
+          "International flagships",
+          "Computer science, AI, engineering, and management programmes including Schwarzman.",
+          "Economics, international relations, Chinese studies, and Yenching."
+        ],
+        [
+          "Campus",
+          "Haidian. Labs and a collegiate engineering campus.",
+          "Haidian. Gardens and Weiming Lake, across the district."
+        ],
+        [
+          "Who thrives",
+          "Builders and researchers in STEM.",
+          "Analysts in policy, humanities, and many sciences."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "Elija por el área de estudio y la orientación del programa",
+      "body": "Ambas universidades son de primer nivel. Compare las fortalezas del departamento y las opciones de dirección académica en su área. En la solicitud, explique con detalles del programa por qué quiere estudiar allí, más allá del prestigio de la universidad."
+    },
+    "sections": [
+      {
+        "id": "scholarship",
+        "heading": "¿Se puede solicitar una beca CSC para Tsinghua y la Universidad de Pekín?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Sí, ambas universidades son opciones en las vías de beca CSC y la competencia es alta. La concesión depende de la solidez del perfil y de su afinidad con el programa, no solo del nombre de la institución."
+          }
+        ]
+      },
+      {
+        "id": "application",
+        "heading": "¿Cómo preparar la solicitud para Tsinghua o la Universidad de Pekín?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Adapte su carta de motivación a cada programa y mantenga alternativas realistas. Si el programa indica que hay que identificar a un posible director de investigación, póngase en contacto con esa persona con tiempo."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  }
+}

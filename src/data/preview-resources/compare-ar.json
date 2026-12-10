@@ -1,0 +1,860 @@
+{
+  "csc-type-a-vs-type-b-scholarship": {
+    "title": "منح الحكومة الصينية (CSC): مقارنة Type A وType B | المقارنات",
+    "heading": "منح الحكومة الصينية (CSC): مقارنة Type A وType B",
+    "description": "قارن مسارَي Type A وType B لمنح الحكومة الصينية (CSC) من حيث قناة التقديم والمواعيد وحرية اختيار الجامعة ومدى ملاءمتهما للمتقدمين.",
+    "summary": "يمنح Type B عادةً متقدمي الدراسات العليا حرية أكبر في اختيار جامعة بعينها والتقديم إليها مباشرةً، بينما يعتمد Type A على ترشيح الجهات الرسمية في بلدك والحصص المحددة. ويمكنك الحصول على منحة CSC عبر أيٍّ من المسارين، لكن الجهة التي تدير الطلب تختلف. اختر المسار بحسب وضعك عند التقديم، ولا تكتفِ بالنظر إلى قيمة التمويل المعلنة.",
+    "lede": "قارن مسارَي Type A وType B لمنح الحكومة الصينية (CSC) من حيث قناة التقديم والمواعيد وحرية اختيار الجامعة ومدى ملاءمتهما للمتقدمين.",
+    "updated": "آخر تحديث: 2026-12-07",
+    "tocHeading": "في هذه الصفحة",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "جدول المقارنة"
+      },
+      {
+        "id": "verdict",
+        "title": "Type B غالبًا أنسب للتقديم المباشر للدراسات العليا"
+      },
+      {
+        "id": "eligibility",
+        "title": "كيف تختلف أهلية الحصول على منحة CSC بين Type A وType B؟"
+      },
+      {
+        "id": "timing",
+        "title": "متى تبدأ التحضير لأيٍّ من المسارين؟"
+      }
+    ],
+    "faqs": {
+      "heading": "أسئلة عن منح الحكومة الصينية (CSC): مقارنة Type A وType B",
+      "items": [
+        {
+          "question": "هل يمكنني التقديم عبر Type A وType B في الدورة نفسها؟",
+          "answer": "نعم، وهذا ما يفعله كثير من المتقدمين. يمكنك التقديم عبر القناتين، لكن لا يمكنك قبول أكثر من منحة دراسية واحدة في النهاية."
+        },
+        {
+          "question": "هل يضمن Type B فرصة أفضل للحصول على منحة دراسية؟",
+          "answer": "لا. لا يضمن أي مسار الحصول على منحة. قد يمنحك Type B حرية اختيار أكبر ويساعدك في العثور على برنامج أنسب، لكن المنافسة تظل قائمة."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "خطوات ذات صلة",
+      "items": [
+        {
+          "href": "/guides/csc-scholarship",
+          "title": "اقرأ دليل التقديم الكامل لمنح CSC",
+          "text": "تعرّف على مواعيد التقديم ومتطلبات المستندات وكيفية اختيار المسار."
+        },
+        {
+          "href": "/tools/scholarship-eligibility",
+          "title": "تحقّق من مسار المنحة المناسب لك",
+          "text": "أجرِ تقييمًا سريعًا قبل تجهيز ملف التقديم الكامل."
+        },
+        {
+          "href": "/study-in-china",
+          "title": "خطّط لمسار منحتك مع قسم التعليم",
+          "text": "اربط القائمة المختصرة واستراتيجية التمويل ومواعيد التأشيرة في خطة واحدة."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "أي خيار يناسب حالتك؟",
+      "body": "شارك Route to Abroad هدفك والوقت المتاح لك، لنساعدك في اختيار المسار وتحديد الخطوة التالية.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%82%D8%B3%D9%85%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D9%81%D9%8A%20RouteToAbroad%D8%8C%20%D9%82%D8%B1%D8%A3%D8%AA%20%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9%20%C2%AB%D9%85%D9%86%D8%AD%20%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A%D8%A9%20(CSC)%3A%20%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9%20Type%20A%20%D9%88Type%20B%C2%BB%20%D9%88%D8%A3%D9%88%D8%AF%20%D9%85%D8%B4%D9%88%D8%B1%D8%AA%D9%83%D9%85%20%D9%81%D9%8A%20%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%20%D8%A7%D9%84%D8%A3%D9%86%D8%B3%D8%A8.",
+          "label": "راسل قسم التعليم عبر واتساب"
+        }
+      ]
+    },
+    "table": {
+      "heading": "منحة CSC: هل تختار Type A أم Type B؟",
+      "headers": [
+        "المعيار",
+        "Type A (القناة الحكومية)",
+        "Type B (القناة الجامعية)"
+      ],
+      "rows": [
+        [
+          "Application channel",
+          "Home-country embassy or education ministry.",
+          "The Chinese university's own portal."
+        ],
+        [
+          "Degrees it usually funds",
+          "Bachelor's, master's, PhD, and some visiting scholars.",
+          "Mainly master's and PhD, plus selected bachelor's tracks."
+        ],
+        [
+          "Agency number",
+          "The embassy or dispatching authority code.",
+          "The university's own agency code."
+        ],
+        [
+          "University choices",
+          "Up to three preferences. None is guaranteed.",
+          "One primary university per Type B application."
+        ],
+        [
+          "Typical deadline",
+          "Often January to February, set by the home embassy.",
+          "Often December to March, set by each university."
+        ],
+        [
+          "Pre-admission letter",
+          "Helpful, and still subject to the national quota.",
+          "Often decisive. Supervisor backing carries the file."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "Type B غالبًا أنسب للتقديم المباشر للدراسات العليا",
+      "body": "غالبًا ما يكون Type B نقطة البداية العملية لكثير من متقدمي الماجستير والدكتوراه، إذ يعطي وزنًا لمدى توافق اهتماماتك مع القسم وللتنسيق المبكر مع المشرف. ويظل Type A خيارًا مفيدًا إذا كانت إجراءات السفارة أو الوزارة واضحة ومناسبة لملفك."
+    },
+    "sections": [
+      {
+        "id": "eligibility",
+        "heading": "كيف تختلف أهلية الحصول على منحة CSC بين Type A وType B؟",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "تتشابه المعايير الأساسية في المسارين: سجل أكاديمي قوي، وهدف دراسي واضح، ومستندات مكتملة. والفرق الرئيسي هو الجهة التي تقيّم طلبك وتحيله أولًا."
+          },
+          {
+            "kind": "p",
+            "text": "إذا كانت قوة ملفك تتضح أكثر عند ربطه بمختبر أو مشرف بعينه، فغالبًا ما يتيح لك التقديم المباشر إلى الجامعة توضيح هذا التوافق بصورة أفضل."
+          }
+        ]
+      },
+      {
+        "id": "timing",
+        "heading": "متى تبدأ التحضير لأيٍّ من المسارين؟",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "ابدأ قبل فتح باب التقديم حتى تتمكن من إعداد خطابات التوصية وبيان الغرض من الدراسة دون استعجال. غالبًا ما يضعف التقديم المتأخر الطلب بسبب نقص المستندات، لا ضعف المؤهلات."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-16",
+    "dateModified": "2026-12-07"
+  },
+  "lcl-vs-fcl-china-shipping": {
+    "title": "الشحن من الصين: شحن مشترك (LCL) أم حاوية كاملة (FCL)؟",
+    "heading": "الشحن من الصين: شحن مشترك (LCL) أم حاوية كاملة (FCL)؟",
+    "description": "قارن الشحن في حاوية مشتركة أو حاوية كاملة من الصين بحسب حجم الشحنة ومخاطر المناولة والتكلفة الإجمالية عند الوصول.",
+    "summary": "يناسب الشحن المشترك (LCL) عادةً الشحنات التجريبية الصغيرة، بينما تصبح الحاوية الكاملة (FCL) أجدى عندما يبرّر حجم البضائع تكلفتها. ولا تتحدد نقطة التحوّل بأجرة الشحن وحدها، بل أيضًا بتكاليف المناولة عند الوصول واحتمال التلف. قارن التكلفة الإجمالية عند الوصول وموثوقية الشحن، ولا تعتمد على بند واحد في عرض السعر.",
+    "lede": "قارن الشحن في حاوية مشتركة أو حاوية كاملة من الصين بحسب حجم الشحنة ومخاطر المناولة والتكلفة الإجمالية عند الوصول.",
+    "updated": "آخر تحديث: 2026-12-07",
+    "tocHeading": "في هذه الصفحة",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "جدول المقارنة"
+      },
+      {
+        "id": "verdict",
+        "title": "LCL لاختبار السوق وFCL لزيادة حجم الشحنات"
+      },
+      {
+        "id": "cost-model",
+        "title": "كيف تقارن التكلفة الإجمالية عند الوصول بين LCL وFCL؟"
+      },
+      {
+        "id": "risk-choice",
+        "title": "كيف تختلف المخاطر التشغيلية بين LCL وFCL؟"
+      }
+    ],
+    "faqs": {
+      "heading": "أسئلة عن الشحن من الصين: شحن مشترك (LCL) أم حاوية كاملة (FCL)؟",
+      "items": [
+        {
+          "question": "هل يكون LCL دائمًا أقل تكلفة للشحنات الأولى؟",
+          "answer": "ليس دائمًا. قد يبدو LCL أقل تكلفة في البداية، لكن رسوم المناولة عند الوجهة قد تغيّر التكلفة الإجمالية عند الوصول. قارن جميع بنود الفاتورة."
+        },
+        {
+          "question": "هل يمكن شحن بضائع عدة موردين في شحنة FCL واحدة؟",
+          "answer": "نعم، إذا رتّبت تجميع الشحنات مسبقًا، يمكنك نقل بضائع عدة موردين في حاوية واحدة."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "خطوات ذات صلة",
+      "items": [
+        {
+          "href": "/compare/sea-vs-air-freight",
+          "title": "قارن الشحن البحري بالشحن الجوي",
+          "text": "اختر وسيلة الشحن بحسب أولوياتك في السرعة والتكلفة."
+        },
+        {
+          "href": "/tools/trade-cost-calculator",
+          "title": "قدّر نطاق التكلفة الإجمالية عند الوصول",
+          "text": "احسب بنود التكلفة قبل اعتماد طريقة الشحن."
+        },
+        {
+          "href": "/china-sourcing",
+          "title": "احصل على خطة شحن من قسم التجارة",
+          "text": "شارك حجم المنتج ووجهة الشحن لاختيار المزيج المناسب من طرق الشحن."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "أي خيار يناسب حالتك؟",
+      "body": "شارك Route to Abroad هدفك والوقت المتاح لك، لنساعدك في اختيار المسار وتحديد الخطوة التالية.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%82%D8%B3%D9%85%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D9%81%D9%8A%20RouteToAbroad%D8%8C%20%D9%82%D8%B1%D8%A3%D8%AA%20%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9%20%C2%AB%D8%A7%D9%84%D8%B4%D8%AD%D9%86%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%8A%D9%86%3A%20%D8%B4%D8%AD%D9%86%20%D9%85%D8%B4%D8%AA%D8%B1%D9%83%20(LCL)%20%D8%A3%D9%85%20%D8%AD%D8%A7%D9%88%D9%8A%D8%A9%20%D9%83%D8%A7%D9%85%D9%84%D8%A9%20(FCL)%D8%9F%C2%BB%20%D9%88%D8%A3%D9%88%D8%AF%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%AA%D9%83%D9%85%20%D9%81%D9%8A%20%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1%20%D9%85%D8%B3%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AA%D9%88%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A3%D9%86%D8%B3%D8%A8.",
+          "label": "راسل قسم التجارة عبر واتساب"
+        }
+      ]
+    },
+    "table": {
+      "heading": "متى يكون FCL أجدى من LCL للشحن من الصين؟",
+      "headers": [
+        "المعيار",
+        "LCL",
+        "FCL"
+      ],
+      "rows": [
+        [
+          "Useful shipment size",
+          "About 1 to 13 cubic metres.",
+          "About 14 to 28 cubic metres in a 20-foot box. Larger volumes suit a 40-foot box."
+        ],
+        [
+          "How you are charged",
+          "Per cubic metre or tonne, plus destination warehouse fees.",
+          "A flatter rate per container."
+        ],
+        [
+          "Door-to-door time",
+          "Often a few extra days for consolidation and unpacking.",
+          "Faster port handling once the box is sealed."
+        ],
+        [
+          "Damage and loss",
+          "Higher. More hands at the shared warehouse.",
+          "Lower. Sealed at the factory or the consolidation point."
+        ],
+        [
+          "Destination charges",
+          "Easy to underquote. Per-cubic-metre fees surprise people.",
+          "More predictable terminal and clearance charges per box."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "LCL لاختبار السوق وFCL لزيادة حجم الشحنات",
+      "body": "استخدم LCL لاختبار المنتجات والطلب عليها بكميات صغيرة. وانتقل إلى FCL عندما يتكرر الطلب ويصبح حجم الشحنة كافيًا لتقدير تكاليف الحاوية وموثوقية الشحن بصورة أدق."
+    },
+    "sections": [
+      {
+        "id": "cost-model",
+        "heading": "كيف تقارن التكلفة الإجمالية عند الوصول بين LCL وFCL؟",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "اجمع تكاليف بلد المنشأ وأجرة الشحن والمناولة عند الوصول والتخليص الجمركي والتوصيل الداخلي في حساب واحد. فقد لا يُظهر سعر الشحن البحري المعلن الرسوم الإضافية لشحنات LCL عند الوصول."
+          },
+          {
+            "kind": "p",
+            "text": "إذا كنت تطلب البضائع بانتظام، فقيّم حركة الشحن خلال كل ربع سنة واحسب تكلفة الوحدة بعد احتساب التلف، ولا تكتفِ بتقدير شحنة واحدة."
+          }
+        ]
+      },
+      {
+        "id": "risk-choice",
+        "heading": "كيف تختلف المخاطر التشغيلية بين LCL وFCL؟",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "يوفّر LCL مرونة كبيرة للشحنات الصغيرة، لكن البضائع تمرّ بمراحل مناولة أكثر. ويمنحك FCL تحكّمًا أكبر عندما تنتظم الشحنات ويستقر حجمها."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
+  },
+  "mbbs-china-vs-india": {
+    "title": "دراسة الطب (MBBS) في الصين أم الهند؟ | المقارنات",
+    "heading": "دراسة الطب (MBBS) في الصين أم الهند؟",
+    "description": "قارن دراسة الطب (MBBS) في الصين والهند من حيث الرسوم وتكاليف المعيشة والاعتراف بالشهادة ومتطلبات اللغة والترخيص ومخاطر كل مسار.",
+    "summary": "إذا لم يتوفر مقعد حكومي جيد في الهند، فالمقارنة العملية عادةً هي بين دراسة الطب في الصين والمقاعد المتاحة في الكليات الخاصة في الهند. قد تخفّض الدراسة في الصين التكلفة الإجمالية لكثير من الأسر، لكن نجاح المسار يعتمد على اختيار الجامعة والمواظبة على تعلّم اللغة والاستعداد للترخيص. قيّم جودة المسار قبل النظر إلى الرسوم المعلنة.",
+    "lede": "قارن دراسة الطب (MBBS) في الصين والهند من حيث الرسوم وتكاليف المعيشة والاعتراف بالشهادة ومتطلبات اللغة والترخيص ومخاطر كل مسار.",
+    "updated": "آخر تحديث: 2026-12-07",
+    "tocHeading": "في هذه الصفحة",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "جدول المقارنة"
+      },
+      {
+        "id": "verdict",
+        "title": "جودة مسار دراسة الطب أهم من الرسوم المعلنة"
+      },
+      {
+        "id": "fees",
+        "title": "كيف تقارن رسوم دراسة الطب (MBBS) في الصين والهند؟"
+      },
+      {
+        "id": "recognition",
+        "title": "ما الذي يجب التحقق منه بشأن الاعتراف بالشهادة؟"
+      }
+    ],
+    "faqs": {
+      "heading": "أسئلة عن دراسة الطب (MBBS) في الصين أم الهند؟",
+      "items": [
+        {
+          "question": "Is a Chinese MBBS better than a private MBBS in India?",
+          "answer": "On cost, an MOE-listed Chinese course is often much lower than a private Indian seat. On clinical familiarity, the Indian college wins. On recognition for India practice, China requires FMGE or NExT. Neither route is automatic."
+        },
+        {
+          "question": "Can I practise in India after MBBS from China?",
+          "answer": "Yes, if the university and your admission year meet NMC rules and you pass FMGE or NExT, then complete the required internship registration. Preparation during the degree matters."
+        },
+        {
+          "question": "Which route is cheaper overall?",
+          "answer": "A Chinese MBBS in a less expensive city can land near about US$35,000 to US$45,000 all-in on a planning estimate. Indian private seats are commonly quoted from about 60 lakh rupees in tuition alone. Government Indian seats are cheaper than both and scarce."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "خطوات ذات صلة",
+      "items": [
+        {
+          "href": "/guides/mbbs-in-china",
+          "title": "اقرأ الدليل الكامل لدراسة الطب (MBBS) في الصين",
+          "text": "راجع الاعتراف بالشهادة والرسوم ومتطلبات اللغة والجدول الزمني للتحضير."
+        },
+        {
+          "href": "/tools/cost-calculator",
+          "title": "قدّر ميزانيتك لدراسة الطب (MBBS)",
+          "text": "احسب بنود التكلفة قبل اعتماد قائمتك المختصرة للجامعات."
+        },
+        {
+          "href": "/study-in-china",
+          "title": "ناقش مسارات الطب (MBBS) مع قسم التعليم",
+          "text": "احصل على قائمة مختصرة واقعية تتوافق مع ميزانيتك وتخطيط الترخيص المهني."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "أي خيار يناسب حالتك؟",
+      "body": "شارك Route to Abroad هدفك والوقت المتاح لك، لنساعدك في اختيار المسار وتحديد الخطوة التالية.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%82%D8%B3%D9%85%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D9%81%D9%8A%20RouteToAbroad%D8%8C%20%D9%82%D8%B1%D8%A3%D8%AA%20%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9%20%C2%AB%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%B7%D8%A8%20(MBBS)%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%8A%D9%86%20%D8%A3%D9%85%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%9F%C2%BB%20%D9%88%D8%A3%D9%88%D8%AF%20%D9%85%D8%B4%D9%88%D8%B1%D8%AA%D9%83%D9%85%20%D9%81%D9%8A%20%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%20%D8%A7%D9%84%D8%A3%D9%86%D8%B3%D8%A8.",
+          "label": "راسل قسم التعليم عبر واتساب"
+        }
+      ]
+    },
+    "table": {
+      "heading": "كيف تختار الأسرة بين دراسة الطب (MBBS) في الصين والهند؟",
+      "headers": [
+        "المعيار",
+        "الطب (MBBS) في الصين",
+        "الطب (MBBS) في الهند"
+      ],
+      "rows": [
+        [
+          "Tuition per year",
+          "Often US$3,500 to US$8,000 at MOE-listed schools. Planning estimate.",
+          "Government seats are far cheaper. Private seats are often several lakh rupees a year."
+        ],
+        [
+          "Full course cost",
+          "Often about US$38,500 to US$83,000 over roughly 5.5 years, before flights. Planning estimate.",
+          "Government seats stay comparatively low. Private seats are often quoted from about 60 lakh rupees upward."
+        ],
+        [
+          "Licence to practise in India",
+          "FMGE or NExT, plus NMC rules for your admission year, including NEET-UG.",
+          "NExT and university registration. FMGE does not apply to Indian graduates."
+        ],
+        [
+          "Language",
+          "English in class for many programmes. About HSK 4 before clinical work.",
+          "English or a regional language you already use in clinic."
+        ],
+        [
+          "Admission gate",
+          "NEET-UG qualification for the India licence path, plus Class 12 science.",
+          "NEET rank for government seats. NEET qualification for many private seats."
+        ],
+        [
+          "Living costs",
+          "Often about US$300 to US$850 a month by city. Planning estimate.",
+          "Varies widely by city. Price the city, not a national average."
+        ],
+        [
+          "Scholarships",
+          "CSC and university awards can cut tuition. They are competitive, not guaranteed.",
+          "Uncommon at private colleges. State quotas exist."
+        ],
+        [
+          "Main risk",
+          "An unlisted university, or ignoring Chinese until clinical year.",
+          "Seat scarcity, and the price of a private seat."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "جودة مسار دراسة الطب أهم من الرسوم المعلنة",
+      "body": "إذا توفر مقعد حكومي جيد في الهند، فهو خيار قوي. وإذا لم يتوفر، فقد تكون الدراسة في جامعة صينية تحققت من وضعها خيارًا عمليًا، بشرط أن تضع الاعتراف بالشهادة والتخطيط للترخيص في صلب القرار منذ البداية."
+    },
+    "sections": [
+      {
+        "id": "fees",
+        "heading": "كيف تقارن رسوم دراسة الطب (MBBS) في الصين والهند؟",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "لا تقارن الرسوم الدراسية بمعزل عن بقية التكاليف. قارن إجمالي تكلفة الدراسة حتى التخرج، وتكاليف المعيشة المتوقعة، ومتطلبات الاستعداد للترخيص."
+          },
+          {
+            "kind": "p",
+            "text": "استند إلى خطابات رسوم موثّقة وجداول القبول للدفعة الحالية، ثم ضع تقديرات منخفضة ومتوسطة ومرتفعة قبل الالتزام."
+          }
+        ]
+      },
+      {
+        "id": "recognition",
+        "heading": "ما الذي يجب التحقق منه بشأن الاعتراف بالشهادة؟",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "عند الدراسة في الخارج، لا غنى عن التحقق من وضع الجامعة والاستعداد لمتطلبات الترخيص في البلد الذي تنوي العمل فيه. وعند الدراسة داخل الهند، لا يقلّ الاستعداد للامتحانات والحفاظ على مستوى أكاديمي ثابت أهميةً."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  },
+  "mbbs-china-vs-kyrgyzstan": {
+    "title": "دراسة الطب (MBBS) في الصين أم قيرغيزستان؟ | المقارنات",
+    "heading": "دراسة الطب (MBBS) في الصين أم قيرغيزستان؟",
+    "description": "قارن دراسة الطب (MBBS) في الصين وقيرغيزستان من حيث الميزانية والبنية التحتية والتدريب السريري وتحديات الاستعداد للترخيص.",
+    "summary": "قد تكون الرسوم الدراسية المعلنة في قيرغيزستان أقل، لكن الجامعات الصينية العريقة غالبًا ما تمتلك بنية تحتية أقوى في حرمها الجامعي الكبير وتربط الدراسة بالتدريب في المستشفيات على نحو أفضل. يعتمد الاختيار على سقف ميزانيتك ومدى تقبّلك لتفاوت جودة الجامعات. وفي كلا المسارين، لا غنى عن التحقق من الاعتراف بالجامعة والاستعداد للترخيص.",
+    "lede": "قارن دراسة الطب (MBBS) في الصين وقيرغيزستان من حيث الميزانية والبنية التحتية والتدريب السريري وتحديات الاستعداد للترخيص.",
+    "updated": "آخر تحديث: 2026-12-07",
+    "tocHeading": "في هذه الصفحة",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "جدول المقارنة"
+      },
+      {
+        "id": "verdict",
+        "title": "ما الأولوية: ميزانية أقل أم استقرار أكاديمي أكبر؟"
+      },
+      {
+        "id": "selection",
+        "title": "كيف تُعِدّ الأسر قائمة جامعات موثوقة في أيٍّ من البلدين؟"
+      },
+      {
+        "id": "licensing",
+        "title": "كيف تخطّط للترخيص المهني قبل التسجيل؟"
+      }
+    ],
+    "faqs": {
+      "heading": "أسئلة عن دراسة الطب (MBBS) في الصين أم قيرغيزستان؟",
+      "items": [
+        {
+          "question": "هل يكون مسار الطب (MBBS) الأقل تكلفة أفضل على المدى الطويل؟",
+          "answer": "ليس دائمًا. فقد تتراجع فائدة الرسوم الأقل إذا كان دعم الجامعة أضعف أو تطلّب الاستعداد للترخيص جهدًا إضافيًا لاحقًا."
+        },
+        {
+          "question": "هل يمكن أن يكون أيٌّ من البلدين خيارًا مناسبًا مع التخطيط الجيد؟",
+          "answer": "نعم. العامل الحاسم هو اختيار الجامعة وفق معايير واضحة والاستعداد للترخيص بانتظام."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "خطوات ذات صلة",
+      "items": [
+        {
+          "href": "/guides/mbbs-in-china",
+          "title": "راجع أساسيات التخطيط لدراسة الطب (MBBS) في الصين",
+          "text": "اطّلع بالتفصيل على الاعتراف بالشهادة والرسوم ومتطلبات اللغة ومواعيد التحضير."
+        },
+        {
+          "href": "/tools/fit-check",
+          "title": "تحقّق من مدى ملاءمة مسار الدراسة لك",
+          "text": "احصل على تقييم أولي لمدى ملاءمة المسار لك قبل اختيار وجهتك."
+        },
+        {
+          "href": "/study-in-china",
+          "title": "تحدث مع قسم التعليم قبل اعتماد وجهتك النهائية",
+          "text": "قارن الاعتراف الأكاديمي واستراتيجية دفعة القبول مع فريق واحد مسؤول."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "أي خيار يناسب حالتك؟",
+      "body": "شارك Route to Abroad هدفك والوقت المتاح لك، لنساعدك في اختيار المسار وتحديد الخطوة التالية.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%82%D8%B3%D9%85%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D9%81%D9%8A%20RouteToAbroad%D8%8C%20%D9%82%D8%B1%D8%A3%D8%AA%20%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9%20%C2%AB%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%B7%D8%A8%20(MBBS)%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%8A%D9%86%20%D8%A3%D9%85%20%D9%82%D9%8A%D8%B1%D8%BA%D9%8A%D8%B2%D8%B3%D8%AA%D8%A7%D9%86%D8%9F%C2%BB%20%D9%88%D8%A3%D9%88%D8%AF%20%D9%85%D8%B4%D9%88%D8%B1%D8%AA%D9%83%D9%85%20%D9%81%D9%8A%20%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%20%D8%A7%D9%84%D8%A3%D9%86%D8%B3%D8%A8.",
+          "label": "راسل قسم التعليم عبر واتساب"
+        }
+      ]
+    },
+    "table": {
+      "heading": "الطب (MBBS) في الصين أم قيرغيزستان: أيهما أكثر استقرارًا؟",
+      "headers": [
+        "المعيار",
+        "الطب (MBBS) في الصين",
+        "الطب (MBBS) في قيرغيزستان"
+      ],
+      "rows": [
+        [
+          "Full course cost",
+          "Often about US$38,500 to US$65,000 at MOE-listed public schools. Planning estimate.",
+          "Often about US$22,000 to US$32,000 at private academies. Planning estimate."
+        ],
+        [
+          "Licensing exam record",
+          "Stronger at established MOE-listed public schools. Still not guaranteed.",
+          "Uneven across newer private campuses. Check the campus, not the country."
+        ],
+        [
+          "Language in the ward",
+          "English in class for many programmes, plus about HSK 4 for patients.",
+          "English in class, plus Russian or Kyrgyz for many ward interactions."
+        ],
+        [
+          "Campus and hospitals",
+          "Large public universities and affiliated hospitals built for international intake.",
+          "Varies by city. Intake is concentrated in smaller private academies."
+        ],
+        [
+          "Scholarships",
+          "CSC and some provincial or university awards. Competitive.",
+          "Limited. Most students are self-funded."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "ما الأولوية: ميزانية أقل أم استقرار أكاديمي أكبر؟",
+      "body": "إذا كان سقف ميزانيتك ثابتًا، فقد تظل قيرغيزستان ضمن الخيارات. وإذا أمكنك زيادة الميزانية لتوسيع خياراتك واختيار جامعة أقوى، فغالبًا ما توفّر الدراسة في الصين بنية تحتية أكاديمية يسهل توقّع مستواها."
+    },
+    "sections": [
+      {
+        "id": "selection",
+        "heading": "كيف تُعِدّ الأسر قائمة جامعات موثوقة في أيٍّ من البلدين؟",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "ضع معايير واضحة للقائمة المختصرة: الاعتراف بالجامعة، وخطة تدريس موثّقة، وطبيعة التدريب السريري، ومدى توفر دعم للطلاب."
+          },
+          {
+            "kind": "p",
+            "text": "لا تعتمد على كلام الوكيل وحده دون أدلة تتيح التحقق من وضع الجامعة نفسها."
+          }
+        ]
+      },
+      {
+        "id": "licensing",
+        "heading": "كيف تخطّط للترخيص المهني قبل التسجيل؟",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "قبل اختيار البرنامج، تأكّد من متطلبات الترخيص في البلد الذي تنوي مزاولة المهنة فيه. وأدرج متطلبات الاستعداد للامتحانات في خطتك على مدى سنوات الدراسة."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
+  },
+  "sea-vs-air-freight": {
+    "title": "الشحن البحري أم الجوي من الصين؟ | المقارنات",
+    "heading": "الشحن البحري أم الجوي من الصين؟",
+    "description": "قارن الشحن البحري والجوي عند التوريد من الصين بحسب سرعة الوصول وتكلفة الشحن ومخاطر التأخير وأثر كل وسيلة على تخطيط المخزون.",
+    "summary": "الشحن البحري عادةً أقل تكلفة لكل وحدة، والشحن الجوي أسرع وأنسب للشحنات العاجلة. في عمليات التوريد المستقرة، يشيع الجمع بينهما: البحر للكميات المخطط لها، والجو عند إطلاق منتج أو سدّ نقص في المخزون. اختر المزيج الذي يلبي احتياجك.",
+    "lede": "قارن الشحن البحري والجوي عند التوريد من الصين بحسب سرعة الوصول وتكلفة الشحن ومخاطر التأخير وأثر كل وسيلة على تخطيط المخزون.",
+    "updated": "آخر تحديث: 2026-12-07",
+    "tocHeading": "في هذه الصفحة",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "جدول المقارنة"
+      },
+      {
+        "id": "verdict",
+        "title": "البحر للشحنات المخطط لها والجو للشحنات العاجلة"
+      },
+      {
+        "id": "landed-cost",
+        "title": "كيف تحسب التكلفة الإجمالية عند الوصول بحرًا وجوًا؟"
+      },
+      {
+        "id": "planning",
+        "title": "كيف تخطّط لتفادي مفاجآت الشحن؟"
+      }
+    ],
+    "faqs": {
+      "heading": "أسئلة عن الشحن البحري أم الجوي من الصين؟",
+      "items": [
+        {
+          "question": "When does air freight from China make sense?",
+          "answer": "When a launch date is fixed, when the goods are valuable enough that freight is a small share of the price, or when you are covering a stockout. Bulk replenishment is usually sea."
+        },
+        {
+          "question": "How much cheaper is sea freight?",
+          "answer": "On a China–India planning range, sea is often about 5 to 8 times cheaper per kilogram than air, before the cost of holding inventory. A full container is usually the only economical way to move bulk."
+        },
+        {
+          "question": "LCL or FCL for a first order?",
+          "answer": "LCL while the shipment is still a trial. Move to FCL when volume makes the all-in cost per unit win. See the LCL versus FCL comparison for the cube bands."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "خطوات ذات صلة",
+      "items": [
+        {
+          "href": "/compare/lcl-vs-fcl-china-shipping",
+          "title": "اختر بين LCL وFCL للشحن البحري",
+          "text": "إذا اخترت الشحن البحري، حدّد نوع الشحن بالحاويات الأنسب لشحنتك."
+        },
+        {
+          "href": "/tools/trade-cost-calculator",
+          "title": "قدّر التكلفة الإجمالية عند الوصول شاملةً الشحن",
+          "text": "احسب نطاق التكلفة قبل اعتماد وسيلة الشحن."
+        },
+        {
+          "href": "/china-sourcing",
+          "title": "حدّد وسيلة الشحن مع قسم التجارة",
+          "text": "حوّل درجة الاستعجال والميزانية إلى استراتيجية شحن يمكن الاعتماد عليها."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "أي خيار يناسب حالتك؟",
+      "body": "شارك Route to Abroad هدفك والوقت المتاح لك، لنساعدك في اختيار المسار وتحديد الخطوة التالية.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%82%D8%B3%D9%85%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D9%81%D9%8A%20RouteToAbroad%D8%8C%20%D9%82%D8%B1%D8%A3%D8%AA%20%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9%20%C2%AB%D8%A7%D9%84%D8%B4%D8%AD%D9%86%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%20%D8%A3%D9%85%20%D8%A7%D9%84%D8%AC%D9%88%D9%8A%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D8%9F%C2%BB%20%D9%88%D8%A3%D9%88%D8%AF%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%AA%D9%83%D9%85%20%D9%81%D9%8A%20%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1%20%D9%85%D8%B3%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AA%D9%88%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A3%D9%86%D8%B3%D8%A8.",
+          "label": "راسل قسم التجارة عبر واتساب"
+        }
+      ]
+    },
+    "table": {
+      "heading": "متى تستخدم الشحن البحري أو الجوي من الصين؟",
+      "headers": [
+        "المعيار",
+        "الشحن البحري",
+        "الشحن الجوي"
+      ],
+      "rows": [
+        [
+          "Transit",
+          "Often 18 to 25 days port to port on a China–India lane, plus customs. Other destinations differ.",
+          "Often 3 to 7 days door to door, including clearance."
+        ],
+        [
+          "Relative cost",
+          "The baseline for bulk.",
+          "Often about 5 to 8 times sea per kilogram. A planning range, not a tariff."
+        ],
+        [
+          "Best cargo",
+          "Bulk, replenishment, and low value density.",
+          "Launches, samples, spares, and some electronics."
+        ],
+        [
+          "How it is booked",
+          "LCL for trials, FCL when the cube justifies a box.",
+          "Consolidation or a direct flight, charged on chargeable weight."
+        ],
+        [
+          "Main risk",
+          "Port congestion and blank sailings around holiday weeks.",
+          "Capacity prices spike around trade-fair season."
+        ],
+        [
+          "Cash flow",
+          "Slower inventory, lower freight.",
+          "Faster inventory, freight-heavy cost."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "البحر للشحنات المخطط لها والجو للشحنات العاجلة",
+      "body": "في معظم عمليات التوريد، اشحن الكميات المخطط لها بحرًا واحتفظ بالشحن الجوي للحالات العاجلة. رتّب المسارين مسبقًا حتى تعرف كيف تتصرف عند الحاجة إلى شحنة طارئة."
+    },
+    "sections": [
+      {
+        "id": "landed-cost",
+        "heading": "كيف تحسب التكلفة الإجمالية عند الوصول بحرًا وجوًا؟",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "قارن وسيلتَي الشحن ضمن حساب ربحية الوحدة ونسبة المبيعات المتوقعة من المخزون، ولا تنظر إلى عروض الشحن بمعزل عن ذلك. فقد يكون الشحن الأسرع مجديًا للسلع ذات الهامش المرتفع أو التي يلزم وصولها في موعد محدد."
+          }
+        ]
+      },
+      {
+        "id": "planning",
+        "heading": "كيف تخطّط لتفادي مفاجآت الشحن؟",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "حدّد مسارات الشحن البحري الأساسية ومسارات جوية للطوارئ، وضع معايير واضحة تحدد متى تنتقل من وسيلة إلى أخرى. بذلك لا تضطر إلى اتّخاذ قرارات مرتجلة ومكلفة عند انخفاض المخزون."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  },
+  "tsinghua-vs-peking": {
+    "title": "مقارنة جامعة تسينغهوا وجامعة بكين | المقارنات",
+    "heading": "مقارنة جامعة تسينغهوا وجامعة بكين",
+    "description": "قارن جامعة تسينغهوا وجامعة بكين من حيث التخصصات التي تتميّز بها كل جامعة ومدى ملاءمة برامجها لأهداف الطلاب الدوليين ومؤهلاتهم.",
+    "summary": "غالبًا ما تكون تسينغهوا الخيار المفضّل للهندسة والتقنية، بينما تُفضَّل جامعة بكين للعلوم الإنسانية والسياسات وتنوّع مسارات العلوم الاجتماعية فيها. المنافسة على القبول قوية في الجامعتين؛ لذا اختر بحسب تخصصك وبيّن في طلبك لماذا يناسبك البرنامج، فالحديث العام عن التصنيفات أقل أهمية.",
+    "lede": "قارن جامعة تسينغهوا وجامعة بكين من حيث التخصصات التي تتميّز بها كل جامعة ومدى ملاءمة برامجها لأهداف الطلاب الدوليين ومؤهلاتهم.",
+    "updated": "آخر تحديث: 2026-12-07",
+    "tocHeading": "في هذه الصفحة",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "جدول المقارنة"
+      },
+      {
+        "id": "verdict",
+        "title": "اختر الجامعة الأنسب لتخصصك"
+      },
+      {
+        "id": "scholarship",
+        "title": "هل يمكن التقديم لمنحة CSC في الجامعتين؟"
+      },
+      {
+        "id": "application",
+        "title": "كيف تخطّط للتقديم إلى الجامعتين؟"
+      }
+    ],
+    "faqs": {
+      "heading": "أسئلة عن مقارنة جامعة تسينغهوا وجامعة بكين",
+      "items": [
+        {
+          "question": "هل القبول في إحدى الجامعتين أسهل دائمًا للطلاب الدوليين؟",
+          "answer": "لا، ليس بوجه عام. تختلف الانتقائية كثيرًا بحسب البرنامج والدرجة العلمية، والمنافسة قوية في الجامعتين."
+        },
+        {
+          "question": "هل أقدّم إلى الجامعتين أم أختار واحدة؟",
+          "answer": "قدّم بحسب مدى ملاءمة البرنامج لتخصصك. يتقدّم كثيرون إلى الجامعتين، ويوضحون في كل طلب أسباب اختيارهم للبرنامج الذي يناسب تخصصهم."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "خطوات ذات صلة",
+      "items": [
+        {
+          "href": "/universities/tsinghua-university",
+          "title": "اطّلع على تفاصيل جامعة تسينغهوا",
+          "text": "تعرّف على برامج تسينغهوا وما ينبغي مراعاته قبل إدراجها في قائمتك المختصرة."
+        },
+        {
+          "href": "/universities/peking-university",
+          "title": "اطّلع على تفاصيل جامعة بكين",
+          "text": "تعرّف على مدى ملاءمة جامعة بكين لأهدافك وما ينبغي مراعاته عند التخطيط للتقديم."
+        },
+        {
+          "href": "/tools/scholarship-eligibility",
+          "title": "تحقّق من أهليتك لمسار المنحة الدراسية",
+          "text": "احصل على تقييم أولي لمدى ملاءمة مسار المنحة لك قبل تقديم الطلب."
+        },
+        {
+          "href": "/study-in-china",
+          "title": "ابنِ قائمة مختصرة مع قسم التعليم",
+          "text": "حوّل هذه المقارنة إلى قرار بشأن ملاءمة البرنامج ودفعة القبول."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "أي خيار يناسب حالتك؟",
+      "body": "شارك Route to Abroad هدفك والوقت المتاح لك، لنساعدك في اختيار المسار وتحديد الخطوة التالية.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%82%D8%B3%D9%85%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D9%81%D9%8A%20RouteToAbroad%D8%8C%20%D9%82%D8%B1%D8%A3%D8%AA%20%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9%20%C2%AB%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%AA%D8%B3%D9%8A%D9%86%D8%BA%D9%87%D9%88%D8%A7%20%D9%88%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%83%D9%8A%D9%86%C2%BB%20%D9%88%D8%A3%D9%88%D8%AF%20%D9%85%D8%B4%D9%88%D8%B1%D8%AA%D9%83%D9%85%20%D9%81%D9%8A%20%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%20%D8%A7%D9%84%D8%A3%D9%86%D8%B3%D8%A8.",
+          "label": "راسل قسم التعليم عبر واتساب"
+        }
+      ]
+    },
+    "table": {
+      "heading": "تسينغهوا أم جامعة بكين: أيهما أنسب لتخصصك؟",
+      "headers": [
+        "المعيار",
+        "جامعة تسينغهوا",
+        "جامعة بكين"
+      ],
+      "rows": [
+        [
+          "Identity",
+          "Engineering and technology.",
+          "Humanities, sciences, and policy."
+        ],
+        [
+          "How rankings are usually read",
+          "Often placed among the global top 25, and higher in engineering. Rankings move.",
+          "Often placed among the global top 15 overall. Rankings move."
+        ],
+        [
+          "International flagships",
+          "Computer science, AI, engineering, and management programmes including Schwarzman.",
+          "Economics, international relations, Chinese studies, and Yenching."
+        ],
+        [
+          "Campus",
+          "Haidian. Labs and a collegiate engineering campus.",
+          "Haidian. Gardens and Weiming Lake, across the district."
+        ],
+        [
+          "Who thrives",
+          "Builders and researchers in STEM.",
+          "Analysts in policy, humanities, and many sciences."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "اختر الجامعة الأنسب لتخصصك",
+      "body": "الجامعتان من الخيارات المرموقة. اختر الجامعة التي تتوافق نقاط قوة قسمها وخيارات الإشراف فيها مع المجال الذي تنوي دراسته. وادعم طلبك بأمثلة واضحة على مدى ملاءمة البرنامج لك، ولا تكتفِ بذكر سمعة الجامعة."
+    },
+    "sections": [
+      {
+        "id": "scholarship",
+        "heading": "هل يمكن التقديم لمنحة CSC في الجامعتين؟",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "نعم، يمكنك النظر في الجامعتين عند التخطيط للتقديم للمنح، والمنافسة قوية في كلتيهما. يعتمد الحصول على المنحة على قوة ملفك ومدى ملاءمة البرنامج لك، لا على اسم الجامعة وحده."
+          }
+        ]
+      },
+      {
+        "id": "application",
+        "heading": "كيف تخطّط للتقديم إلى الجامعتين؟",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "اكتب بيان الغرض من الدراسة بما يناسب كل برنامج، وحدّد بدائل واقعية، وتواصل مبكرًا مع المشرف المحتمل إذا كانت إرشادات البرنامج تتوقع ذلك."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  }
+}

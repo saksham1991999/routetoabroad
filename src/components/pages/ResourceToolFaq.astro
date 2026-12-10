@@ -1,0 +1,21 @@
+---
+import FaqAccordion from '../FaqAccordion.astro';
+interface Props {
+  faq: { heading: string; items: { question: string; answer: string }[] } | null;
+}
+const { faq } = Astro.props;
+---
+{faq?.items.length ? <section class="section resource-tool-faq" aria-labelledby="resource-tool-faq-h">
+  <div class="wrap">
+    <h2 id="resource-tool-faq-h" class="h-section">{faq.heading}</h2>
+    <FaqAccordion faqs={faq.items} />
+  </div>
+</section> : null}
+<style>
+  .resource-tool-faq { border-block-start: 1px solid var(--color-line); }
+  .resource-tool-faq .wrap { display: grid; gap: 1.5rem; }
+  .resource-tool-faq h2 { max-inline-size: 16ch; }
+  @media (min-width: 60rem) {
+    .resource-tool-faq .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 2rem; }
+  }
+</style>

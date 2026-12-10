@@ -5,6 +5,10 @@
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CtaBand from '../CtaBand.astro';
+import ResourceToolFaq from './ResourceToolFaq.astro';
+import pages from '../../data/preview-resources/tools.json';
+import { faqSchema } from '../../lib/schema';
+import { uiFor } from '../../i18n/ui';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { TOOLS_INDEX_STRINGS } from '../../i18n/tools/index';
 
@@ -13,8 +17,9 @@ interface Props {
 }
 const { locale = DEFAULT_LOCALE } = Astro.props;
 const t = TOOLS_INDEX_STRINGS[locale];
+const p = pages[locale];
+const ui = uiFor(locale);
 
-const HREFS = ['/tools/fit-check', '/tools/scholarship-eligibility', '/tools/cost-calculator', '/tools/document-checklist', '/tools/timeline-planner', '/tools/trade-cost-calculator'] as const;
 const ICONS = [
   ['M5 19.5c0-4 3-6 7-6s7-2 7-6', 'M5 19.5a1.5 1.5 0 1 0 0 .01', 'M19 4.5l0 3'],
   ['M2.5 9.5 12 5l9.5 4.5L12 14 2.5 9.5Z', 'M6.5 11.5v4.2c0 1.6 2.5 3.3 5.5 3.3s5.5-1.7 5.5-3.3v-4.2', 'M21.5 9.5v5.5'],
@@ -23,30 +28,29 @@ const ICONS = [
   ['M5 5.5h14A1.5 1.5 0 0 1 20.5 7v11.5A1.5 1.5 0 0 1 19 20H5a1.5 1.5 0 0 1-1.5-1.5V7A1.5 1.5 0 0 1 5 5.5Z', 'M3.5 10h17', 'M8 3.5v4', 'M16 3.5v4', 'M8 14h2', 'M14 14h2'],
   ['M3 15.5h18l-2.2 4H5.2L3 15.5Z', 'M5.5 15.5v-4h13v4', 'M8.5 11.5v-3h7v3', 'M12 8.5V4.5'],
 ] as const;
-const tools = t.tools.map((tool, i) => ({ ...tool, href: translatePath(HREFS[i]!, locale), icon: ICONS[i]! }));
+const tools = p.cards.map((tool, i) => ({ name: tool.copy[0], desc: tool.copy[1], href: translatePath(tool.path, locale), icon: ICONS[i]! }));
 const crumb = [{ name: t.crumb, url: translatePath('/tools', locale) }];
 ---
 
-<BaseLayout title={t.title} description={t.description} path="/tools" locale={locale} crumbs={crumb}>
-  <main id="main">
+<BaseLayout title={p.title} description={p.description} path="/tools" locale={locale} crumbs={crumb} jsonLd={p.faq ? [faqSchema(p.faq.items)] : []}>
+  <div>
     <section class="section tools-hero">
       <div class="wrap">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href={translatePath('/', locale)}>Home</a>
+        <nav class="breadcrumb" aria-label={ui.breadcrumbsAria}>
+          <a href={translatePath('/', locale)}>{ui.breadcrumbsHome}</a>
           <span aria-hidden="true">/</span>
           <span aria-current="page">{t.crumb}</span>
         </nav>
-        <p class="eyebrow">{t.hero.eyebrow}</p>
-        <h1 class="h-display">{t.hero.title}</h1>
-        <p class="lead">{t.hero.lede}</p>
-        <p class="tools-answer">{t.note.bold} {t.note.before} <a href={translatePath('/contact', locale)}>{t.note.link}</a> {t.note.after}</p>
+        <h1 class="h-display">{p.heading}</h1>
+        <p class="lead">{p.paragraphs[0]}</p>
+        <p class="tools-answer">{p.paragraphs[1]}</p>
       </div>
     </section>
 
     <section class="section tools-grid-section" aria-labelledby="tool-grid-h">
       <div class="wrap">
         <div class="tools-grid-head">
-          <h2 id="tool-grid-h" class="h-section">{t.hero.title}</h2>
+          <h2 id="tool-grid-h" class="h-section">{p.bodyHeading}</h2>
         </div>
         <div class="tools-grid">
           {tools.map((tool, i) => (
@@ -58,17 +62,14 @@ const crumb = [{ name: t.crumb, url: translatePath('/tools', locale) }];
               </span>
               <h3 class="h-card">{tool.name}</h3>
               <p class="tool-desc">{tool.desc}</p>
-              <span class="tool-foot">
-                <span class="micro tnum">{tool.time}</span>
-                <span class="link-arrow">{t.open}</span>
-              </span>
             </a>
           ))}
         </div>
       </div>
     </section>
+    <ResourceToolFaq faq={p.faq} />
     <CtaBand locale={locale} />
-  </main>
+  </div>
 </BaseLayout>
 
 <style>

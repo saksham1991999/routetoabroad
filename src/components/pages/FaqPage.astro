@@ -8,7 +8,7 @@
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import FaqAccordion from '../FaqAccordion.astro';
-import { EDUCATION_FAQS, TOURISM_FAQS, TRADE_FAQS, GENERAL_FAQS } from '../../data/faqs';
+import faqPages from '../../data/preview-resources/faq.json';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { faqSchema } from '../../lib/schema';
 import { uiFor } from '../../i18n/ui';
@@ -21,20 +21,16 @@ const { locale = DEFAULT_LOCALE } = Astro.props;
 const t = FAQ[locale];
 const ui = uiFor(locale);
 
-const groups = [
-  { id: 'study', label: t.groups.education.eyebrow, heading: t.groups.education.heading, faqs: EDUCATION_FAQS[locale], link: translatePath('/study-in-china/faq', locale), linkLabel: t.groups.education.link },
-  { id: 'travel', label: t.groups.tourism.eyebrow, heading: t.groups.tourism.heading, faqs: TOURISM_FAQS[locale], link: translatePath('/china-travel/faq', locale), linkLabel: t.groups.tourism.link },
-  { id: 'sourcing', label: t.groups.trade.eyebrow, heading: t.groups.trade.heading, faqs: TRADE_FAQS[locale], link: translatePath('/china-sourcing/faq', locale), linkLabel: t.groups.trade.link },
-  { id: 'company', label: t.groups.general.heading, heading: t.groups.general.heading, faqs: GENERAL_FAQS[locale] },
-];
-
+const p = faqPages[locale];
+const groups = p.groups.map((g) => ({ ...g, label: g.kicker }));
 const all = groups.flatMap((g) => g.faqs);
-const cta = ui.cta.perPage.faqHub;
+const cta = p.cta;
+
 ---
 
 <BaseLayout
-  title={t.meta.title}
-  description={t.meta.description}
+  title={p.title}
+  description={p.description}
   path="/faq"
   locale={locale}
   crumbs={[{ name: t.crumb, url: translatePath('/faq', locale) }]}
@@ -47,8 +43,8 @@ const cta = ui.cta.perPage.faqHub;
         <span aria-hidden="true">/</span>
         <span aria-current="page">{t.crumb}</span>
       </nav>
-      <h1 class="h-display">{t.hero.title}</h1>
-      <p class="lead hero-lede">{t.hero.lede}</p>
+      <h1 class="h-display">{p.heading}</h1>
+      <p class="lead hero-lede">{p.paragraphs[0]}</p>
     </div>
   </section>
 
@@ -58,7 +54,7 @@ const cta = ui.cta.perPage.faqHub;
         <div class="sticky">
           <details class="card toc-mobile">
             <summary>
-              {t.toc.title}
+              {p.tocHeading}
               <span class="plus" aria-hidden="true">+</span>
             </summary>
             <ul>
@@ -73,7 +69,7 @@ const cta = ui.cta.perPage.faqHub;
           </ul>
 
           <nav class="card toc" aria-label={t.toc.aria}>
-            <p class="toc-title">{t.toc.title}</p>
+            <p class="toc-title">{p.tocHeading}</p>
             <ul>
               {groups.map((g) => <li><a href={`#${g.id}`}>{g.heading}</a></li>)}
             </ul>
@@ -89,9 +85,7 @@ const cta = ui.cta.perPage.faqHub;
             <div class="group-faqs">
               <FaqAccordion faqs={g.faqs} />
             </div>
-            {g.link && (
-              <a href={g.link} class="link group-link">{g.linkLabel}</a>
-            )}
+
           </section>
         ))}
       </div>
@@ -101,10 +95,10 @@ const cta = ui.cta.perPage.faqHub;
   <section class="pb-cta">
     <div class="wrap">
       <div class="sky-cta">
-        <h2>{cta.title}</h2>
-        <p>{cta.text}</p>
-        <a href={translatePath('/contact', locale)} class="btn btn-primary">
-          {ui.cta.talkToAdvisor} <span class="arrow" aria-hidden="true">→</span>
+        <h2>{cta.heading}</h2>
+        <p>{cta.body}</p>
+        <a href={cta.href} class="btn btn-primary">
+          {cta.label} <span class="arrow" aria-hidden="true">→</span>
         </a>
       </div>
     </div>

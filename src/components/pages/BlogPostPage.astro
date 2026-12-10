@@ -53,7 +53,7 @@ const relatedAll = [...related, ...relatedFallback];
 
 <BaseLayout
   locale={locale}
-  title={data.title}
+  title={`${data.title} | ${t.crumb}`}
   description={data.description}
   path={`/blog/${slug}`}
   type="article"

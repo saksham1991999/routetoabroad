@@ -1,0 +1,860 @@
+{
+  "csc-type-a-vs-type-b-scholarship": {
+    "title": "CSC टाइप A बनाम टाइप B — तुलना",
+    "heading": "CSC टाइप A बनाम टाइप B",
+    "description": "CSC टाइप A और टाइप B छात्रवृत्ति की तुलना: आवेदन किस चैनल से जाता है, डेडलाइन कब है, कंट्रोल किसके पास है, और कौन-सा रास्ता आपकी प्रोफ़ाइल पर बैठता है।",
+    "summary": "टाइप B उन पोस्टग्रेजुएट आवेदकों को ज़्यादा सीधा कंट्रोल देता है जो एक विश्वविद्यालय टारगेट करते हैं। टाइप A अपने देश के नॉमिनेशन चैनल और कोटा पर टिका होता है। दोनों से CSC छात्रवृत्ति मिल सकती है, पर आवेदन किसके हाथ में है यह अलग है, इसलिए फ़ैसला सिर्फ़ फंडिंग की हेडलाइन से न करें।",
+    "lede": "CSC टाइप A और टाइप B छात्रवृत्ति की तुलना: आवेदन किस चैनल से जाता है, डेडलाइन कब है, कंट्रोल किसके पास है, और कौन-सा रास्ता आपकी प्रोफ़ाइल पर बैठता है।",
+    "updated": "आखिरी अपडेट: 2026-12-07",
+    "tocHeading": "इस पेज पर",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "तुलना तालिका"
+      },
+      {
+        "id": "verdict",
+        "title": "सीधे पोस्टग्रेजुएट प्लान में अक्सर टाइप B फिट बैठता है"
+      },
+      {
+        "id": "eligibility",
+        "title": "CSC छात्रवृत्ति की पात्रता टाइप A और टाइप B में कैसे अलग है?"
+      },
+      {
+        "id": "timing",
+        "title": "दोनों रास्तों की तैयारी कब शुरू करें?"
+      }
+    ],
+    "faqs": {
+      "heading": "CSC टाइप A बनाम टाइप B के बारे में पूछा गया",
+      "items": [
+        {
+          "question": "क्या एक ही चक्र में टाइप A और टाइप B दोनों में आवेदन हो सकता है?",
+          "answer": "हाँ, कई आवेदक ऐसा करते हैं। दोनों चैनल चला सकते हैं, पर आखिरी छात्रवृत्ति एक ही रख सकते हैं।"
+        },
+        {
+          "question": "क्या टाइप B में छात्रवृत्ति का मौका ज़रूर बेहतर होता है?",
+          "answer": "कोई रास्ता छात्रवृत्ति की गारंटी नहीं देता। टाइप B फिट और कंट्रोल बेहतर कर सकता है, पर नतीजा प्रतिस्पर्धी ही रहता है।"
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "आगे के कदम",
+      "items": [
+        {
+          "href": "/guides/csc-scholarship",
+          "title": "पूरी CSC आवेदन गाइड पढ़ें",
+          "text": "टाइमलाइन, दस्तावेज़ के मानक और रूट प्लानिंग की डिटेल यहाँ मिलेगी।"
+        },
+        {
+          "href": "/tools/scholarship-eligibility",
+          "title": "छात्रवृत्ति रूट का फिट जाँचें",
+          "text": "पूरी फ़ाइल बनाने से पहले छोटा रूट चेक चलाएँ।"
+        },
+        {
+          "href": "/study-in-china",
+          "title": "एजुकेशन डेस्क के साथ छात्रवृत्ति का रास्ता प्लान करें",
+          "text": "शॉर्टलिस्ट, फंडिंग की रणनीति और वीज़ा का समय एक योजना में जोड़ें।"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "अपने केस के लिए रास्ते की सिफ़ारिश चाहिए?",
+      "body": "टाइमलाइन और लक्ष्य भेजें। Route to Abroad व्यावहारिक रास्ता और अगला कदम चुनने में मदद करेगा।",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20RouteToAbroad%2C%20%E0%A4%8F%E0%A4%9C%E0%A5%81%E0%A4%95%E0%A5%87%E0%A4%B6%E0%A4%A8%20%E0%A4%A1%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%A4%20%22CSC%20%E0%A4%9F%E0%A4%BE%E0%A4%87%E0%A4%AA%20A%20%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%AE%20%E0%A4%9F%E0%A4%BE%E0%A4%87%E0%A4%AA%20B%22%20%E0%A4%A4%E0%A5%81%E0%A4%B2%E0%A4%A8%E0%A4%BE%20%E0%A4%AA%E0%A4%A2%E0%A4%BC%20%E0%A4%B2%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4%20%E0%A4%B0%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E0%A4%9A%E0%A5%81%E0%A4%A8%E0%A4%A8%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AE%E0%A4%A6%E0%A4%A6%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4",
+          "label": "एजुकेशन डेस्क को WhatsApp करें"
+        }
+      ]
+    },
+    "table": {
+      "heading": "CSC टाइप A बनाम टाइप B: आपको कौन-सा रास्ता चुनना चाहिए?",
+      "headers": [
+        "बिंदु",
+        "टाइप A (सरकारी चैनल)",
+        "टाइप B (विश्वविद्यालय चैनल)"
+      ],
+      "rows": [
+        [
+          "Application channel",
+          "Home-country embassy or education ministry.",
+          "The Chinese university's own portal."
+        ],
+        [
+          "Degrees it usually funds",
+          "Bachelor's, master's, PhD, and some visiting scholars.",
+          "Mainly master's and PhD, plus selected bachelor's tracks."
+        ],
+        [
+          "Agency number",
+          "The embassy or dispatching authority code.",
+          "The university's own agency code."
+        ],
+        [
+          "University choices",
+          "Up to three preferences. None is guaranteed.",
+          "One primary university per Type B application."
+        ],
+        [
+          "Typical deadline",
+          "Often January to February, set by the home embassy.",
+          "Often December to March, set by each university."
+        ],
+        [
+          "Pre-admission letter",
+          "Helpful, and still subject to the national quota.",
+          "Often decisive. Supervisor backing carries the file."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "सीधे पोस्टग्रेजुएट प्लान में अक्सर टाइप B फिट बैठता है",
+      "body": "कई मास्टर और PhD आवेदकों के लिए टाइप B व्यावहारिक पहला चुनाव है, क्योंकि डिपार्टमेंट फिट और सुपरवाइज़र से जल्दी तालमेल यहाँ काम आता है। टाइप A तब भी काम का है जब दूतावास या मंत्रालय का चैनल आपकी प्रोफ़ाइल के लिए ठीक बैठता हो।"
+    },
+    "sections": [
+      {
+        "id": "eligibility",
+        "heading": "CSC छात्रवृत्ति की पात्रता टाइप A और टाइप B में कैसे अलग है?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "छात्रवृत्ति की गुणवत्ता के संकेत एक जैसे रहते हैं: पढ़ाई की मजबूती, साफ़ अध्ययन मकसद और पूरे दस्तावेज़। बड़ा फ़र्क यह है कि आवेदन पहले कौन जाँचता है और आगे भेजता है।"
+          },
+          {
+            "kind": "p",
+            "text": "अगर प्रोफ़ाइल किसी खास लैब या सुपरवाइज़र से जुड़ने पर सबसे मज़बूत लगती है, तो सीधे विश्वविद्यालय वाला रास्ता प्रोफ़ाइल को उस लैब से जोड़े रखता है।"
+          }
+        ]
+      },
+      {
+        "id": "timing",
+        "heading": "दोनों रास्तों की तैयारी कब शुरू करें?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "आवेदन की विंडो खुलने से पहले तैयारी शुरू करें, ताकि सिफ़ारिश पत्र और स्टेटमेंट जल्दीबाज़ी में न लिखने पड़ें। देर से जमा फ़ाइलें अक्सर योग्यता से ज़्यादा अधूरे काग़ज़ों की वजह से पिछड़ती हैं।"
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-16",
+    "dateModified": "2026-12-07"
+  },
+  "lcl-vs-fcl-china-shipping": {
+    "title": "LCL बनाम FCL शिपिंग — तुलना",
+    "heading": "LCL बनाम FCL शिपिंग",
+    "description": "चीन से LCL और FCL शिपिंग की तुलना करें: कौन-सा वॉल्यूम फिट है, हैंडलिंग में नुकसान का जोखिम कहाँ बढ़ता है, और कुल लैंडेड कॉस्ट कब फुल कंटेनर की तरफ झुकती है।",
+    "summary": "छोटे ट्रायल वॉल्यूम पर LCL अक्सर व्यावहारिक रहता है, और जब कार्गो पूरा कंटेनर भरने लायक हो तब FCL मज़बूत होता है। असली ब्रेक पॉइंट सिर्फ़ फ्रेट रेट नहीं है, क्योंकि गंतव्य हैंडलिंग और नुकसान का जोखिम भी जुड़ते हैं। फ़ैसला एक कोटेड लाइन से नहीं, पूरी लैंडेड कॉस्ट और भरोसे से करें।",
+    "lede": "चीन से LCL और FCL शिपिंग की तुलना करें: कौन-सा वॉल्यूम फिट है, हैंडलिंग में नुकसान का जोखिम कहाँ बढ़ता है, और कुल लैंडेड कॉस्ट कब फुल कंटेनर की तरफ झुकती है।",
+    "updated": "आखिरी अपडेट: 2026-12-07",
+    "tocHeading": "इस पेज पर",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "तुलना तालिका"
+      },
+      {
+        "id": "verdict",
+        "title": "परख के लिए LCL, स्केल के लिए FCL"
+      },
+      {
+        "id": "cost-model",
+        "title": "LCL और FCL की लैंडेड कॉस्ट की तुलना कैसे करें?"
+      },
+      {
+        "id": "risk-choice",
+        "title": "LCL और FCL में ऑपरेशन का जोखिम कैसे अलग है?"
+      }
+    ],
+    "faqs": {
+      "heading": "LCL बनाम FCL शिपिंग के बारे में पूछा गया",
+      "items": [
+        {
+          "question": "क्या पहला शिपमेंट हमेशा LCL में सस्ता होता है?",
+          "answer": "हमेशा नहीं। शुरू में LCL सस्ता दिख सकता है, पर गंतव्य हैंडलिंग कुल लैंडेड कॉस्ट बदल देती है। पूरे इनवॉइस का ढाँचा तुलना करें।"
+        },
+        {
+          "question": "क्या कई सप्लायर एक FCL शिपमेंट शेयर कर सकते हैं?",
+          "answer": "हाँ। प्लान के साथ माल इकट्ठा हो तो कई सप्लायर का लोड एक कंटेनर में जा सकता है।"
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "आगे के कदम",
+      "items": [
+        {
+          "href": "/compare/sea-vs-air-freight",
+          "title": "सी और एयर फ्रेट की तुलना देखें",
+          "text": "स्पीड और खर्च के बीच से ट्रांसपोर्ट मोड चुनें।"
+        },
+        {
+          "href": "/tools/trade-cost-calculator",
+          "title": "अपनी लैंडेड कॉस्ट की रेंज निकालें",
+          "text": "शिपिंग मोड पक्का करने से पहले कॉस्ट का ढाँचा निकालें।"
+        },
+        {
+          "href": "/china-sourcing",
+          "title": "ट्रेड डेस्क से शिपिंग योजना लें",
+          "text": "सही लेन का मिश्रण चुनने के लिए प्रोडक्ट वॉल्यूम और गंतव्य भेजें।"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "अपने केस के लिए रास्ते की सिफ़ारिश चाहिए?",
+      "body": "टाइमलाइन और लक्ष्य भेजें। Route to Abroad व्यावहारिक रास्ता और अगला कदम चुनने में मदद करेगा।",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20RouteToAbroad%2C%20%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A1%20%E0%A4%A1%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%A4%20%22LCL%20%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%AE%20FCL%20%E0%A4%B6%E0%A4%BF%E0%A4%AA%E0%A4%BF%E0%A4%82%E0%A4%97%22%20%E0%A4%A4%E0%A5%81%E0%A4%B2%E0%A4%A8%E0%A4%BE%20%E0%A4%AA%E0%A4%A2%E0%A4%BC%20%E0%A4%B2%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4%20%E0%A4%B8%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%97%20%E0%A4%95%E0%A4%BE%20%E0%A4%B0%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E0%A4%9A%E0%A5%81%E0%A4%A8%E0%A4%A8%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AE%E0%A4%A6%E0%A4%A6%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4",
+          "label": "ट्रेड डेस्क को WhatsApp करें"
+        }
+      ]
+    },
+    "table": {
+      "heading": "चीन से LCL बनाम FCL: व्यावहारिक ब्रेक पॉइंट कहाँ है?",
+      "headers": [
+        "बिंदु",
+        "LCL",
+        "FCL"
+      ],
+      "rows": [
+        [
+          "Useful shipment size",
+          "About 1 to 13 cubic metres.",
+          "About 14 to 28 cubic metres in a 20-foot box. Larger volumes suit a 40-foot box."
+        ],
+        [
+          "How you are charged",
+          "Per cubic metre or tonne, plus destination warehouse fees.",
+          "A flatter rate per container."
+        ],
+        [
+          "Door-to-door time",
+          "Often a few extra days for consolidation and unpacking.",
+          "Faster port handling once the box is sealed."
+        ],
+        [
+          "Damage and loss",
+          "Higher. More hands at the shared warehouse.",
+          "Lower. Sealed at the factory or the consolidation point."
+        ],
+        [
+          "Destination charges",
+          "Easy to underquote. Per-cubic-metre fees surprise people.",
+          "More predictable terminal and clearance charges per box."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "परख के लिए LCL, स्केल के लिए FCL",
+      "body": "प्रोडक्ट और माँग छोटे वॉल्यूम पर परखने के लिए LCL रखें। जब बार-बार की माँग और शिपमेंट साइज़ कंटेनर की लागत और भरोसे को अनुमान के लायक बना दें, FCL पर जाएँ।"
+    },
+    "sections": [
+      {
+        "id": "cost-model",
+        "heading": "LCL और FCL की लैंडेड कॉस्ट की तुलना कैसे करें?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "शुरुआती चार्ज, फ्रेट, गंतव्य हैंडलिंग, कस्टम क्लीयरेंस और अंदरूनी डिलीवरी एक मॉडल में रखें। सिर्फ़ समुद्री फ्रेट का बड़ा आंकड़ा LCL के गंतव्य वाले अतिरिक्त खर्च को छिपा सकता है।"
+          },
+          {
+            "kind": "p",
+            "text": "बार-बार के ऑर्डर पर एक शिपमेंट नहीं, तिमाही का माल-फ्लो और नुकसान घटाकर प्रति नग लागत देखें।"
+          }
+        ]
+      },
+      {
+        "id": "risk-choice",
+        "heading": "LCL और FCL में ऑपरेशन का जोखिम कैसे अलग है?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "कम वॉल्यूम में लचीलेपन के लिए LCL बढ़िया हो सकता है, पर हैंडलिंग के पड़ाव ज़्यादा होते हैं। शिपमेंट नियमित और वॉल्यूम स्थिर हो तो FCL कंट्रोल बेहतर करता है।"
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
+  },
+  "mbbs-china-vs-india": {
+    "title": "MBBS: चीन बनाम भारत — तुलना",
+    "heading": "MBBS: चीन बनाम भारत",
+    "description": "चीन और भारत में MBBS की तुलना: खर्च का ढाँचा, मान्यता की प्लानिंग, क्लिनिक की भाषा और रूट का जोखिम, ताकि परिवार फीस की हेडलाइन से पहले क्वालिटी देखें।",
+    "summary": "व्यावहारिक तुलना अक्सर चीन बनाम भारत की उपलब्ध प्राइवेट सीट से होती है, टॉप सरकारी सीट से नहीं। कई परिवारों के लिए चीन कुल डिग्री खर्च घटा सकता है, पर नतीजा विश्वविद्यालय चयन, भाषा की डिसिप्लिन और लाइसेंस की तैयारी पर टिका है। फीस की हेडलाइन से पहले रूट की क्वालिटी चुनें।",
+    "lede": "चीन और भारत में MBBS की तुलना: खर्च का ढाँचा, मान्यता की प्लानिंग, क्लिनिक की भाषा और रूट का जोखिम, ताकि परिवार फीस की हेडलाइन से पहले क्वालिटी देखें।",
+    "updated": "आखिरी अपडेट: 2026-12-07",
+    "tocHeading": "इस पेज पर",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "तुलना तालिका"
+      },
+      {
+        "id": "verdict",
+        "title": "हेडलाइन से ज़्यादा रूट की क्वालिटी देखें"
+      },
+      {
+        "id": "fees",
+        "title": "चीन में MBBS की फीस को भारत के विकल्पों के सामने कैसे पढ़ें?"
+      },
+      {
+        "id": "recognition",
+        "title": "इस तुलना में कौन-सी मान्यता जाँच मायने रखती है?"
+      }
+    ],
+    "faqs": {
+      "heading": "MBBS: चीन बनाम भारत के बारे में पूछा गया",
+      "items": [
+        {
+          "question": "Is a Chinese MBBS better than a private MBBS in India?",
+          "answer": "On cost, an MOE-listed Chinese course is often much lower than a private Indian seat. On clinical familiarity, the Indian college wins. On recognition for India practice, China requires FMGE or NExT. Neither route is automatic."
+        },
+        {
+          "question": "Can I practise in India after MBBS from China?",
+          "answer": "Yes, if the university and your admission year meet NMC rules and you pass FMGE or NExT, then complete the required internship registration. Preparation during the degree matters."
+        },
+        {
+          "question": "Which route is cheaper overall?",
+          "answer": "A Chinese MBBS in a less expensive city can land near about US$35,000 to US$45,000 all-in on a planning estimate. Indian private seats are commonly quoted from about 60 lakh rupees in tuition alone. Government Indian seats are cheaper than both and scarce."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "आगे के कदम",
+      "items": [
+        {
+          "href": "/guides/mbbs-in-china",
+          "title": "चीन में MBBS की पूरी गाइड पढ़ें",
+          "text": "मान्यता, फीस, भाषा और टाइमलाइन प्लानिंग देखें।"
+        },
+        {
+          "href": "/tools/cost-calculator",
+          "title": "अपना MBBS बजट रेंज अनुमानित करें",
+          "text": "फाइनल शॉर्टलिस्ट से पहले कॉस्ट का ढाँचा बनाएँ।"
+        },
+        {
+          "href": "/study-in-china",
+          "title": "एजुकेशन डेस्क के साथ MBBS रास्ते पर बात करें",
+          "text": "बजट और लाइसेंस प्लानिंग के हिसाब से यथार्थ शॉर्टलिस्ट पाएँ।"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "अपने केस के लिए रास्ते की सिफ़ारिश चाहिए?",
+      "body": "टाइमलाइन और लक्ष्य भेजें। Route to Abroad व्यावहारिक रास्ता और अगला कदम चुनने में मदद करेगा।",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20RouteToAbroad%2C%20%E0%A4%8F%E0%A4%9C%E0%A5%81%E0%A4%95%E0%A5%87%E0%A4%B6%E0%A4%A8%20%E0%A4%A1%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%A4%20%22MBBS%3A%20%E0%A4%9A%E0%A5%80%E0%A4%A8%20%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%AE%20%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%22%20%E0%A4%A4%E0%A5%81%E0%A4%B2%E0%A4%A8%E0%A4%BE%20%E0%A4%AA%E0%A4%A2%E0%A4%BC%20%E0%A4%B2%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4%20%E0%A4%B0%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E0%A4%9A%E0%A5%81%E0%A4%A8%E0%A4%A8%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AE%E0%A4%A6%E0%A4%A6%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4",
+          "label": "एजुकेशन डेस्क को WhatsApp करें"
+        }
+      ]
+    },
+    "table": {
+      "heading": "MBBS चीन बनाम भारत: परिवार फ़ैसला कैसे करें?",
+      "headers": [
+        "बिंदु",
+        "चीन में MBBS",
+        "भारत में MBBS"
+      ],
+      "rows": [
+        [
+          "Tuition per year",
+          "Often US$3,500 to US$8,000 at MOE-listed schools. Planning estimate.",
+          "Government seats are far cheaper. Private seats are often several lakh rupees a year."
+        ],
+        [
+          "Full course cost",
+          "Often about US$38,500 to US$83,000 over roughly 5.5 years, before flights. Planning estimate.",
+          "Government seats stay comparatively low. Private seats are often quoted from about 60 lakh rupees upward."
+        ],
+        [
+          "Licence to practise in India",
+          "FMGE or NExT, plus NMC rules for your admission year, including NEET-UG.",
+          "NExT and university registration. FMGE does not apply to Indian graduates."
+        ],
+        [
+          "Language",
+          "English in class for many programmes. About HSK 4 before clinical work.",
+          "English or a regional language you already use in clinic."
+        ],
+        [
+          "Admission gate",
+          "NEET-UG qualification for the India licence path, plus Class 12 science.",
+          "NEET rank for government seats. NEET qualification for many private seats."
+        ],
+        [
+          "Living costs",
+          "Often about US$300 to US$850 a month by city. Planning estimate.",
+          "Varies widely by city. Price the city, not a national average."
+        ],
+        [
+          "Scholarships",
+          "CSC and university awards can cut tuition. They are competitive, not guaranteed.",
+          "Uncommon at private colleges. State quotas exist."
+        ],
+        [
+          "Main risk",
+          "An unlisted university, or ignoring Chinese until clinical year.",
+          "Seat scarcity, and the price of a private seat."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "हेडलाइन से ज़्यादा रूट की क्वालिटी देखें",
+      "body": "मज़बूत घरेलू सरकारी विकल्प मिले तो वह अब भी आकर्षक रहता है। जहाँ वह न मिले, जाँचा हुआ चीन रूट व्यावहारिक हो सकता है, बशर्ते मान्यता और लाइसेंस की प्लानिंग पहले दिन से योजना का हिस्सा हो।"
+    },
+    "sections": [
+      {
+        "id": "fees",
+        "heading": "चीन में MBBS की फीस को भारत के विकल्पों के सामने कैसे पढ़ें?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "एक ट्यूशन नंबर अकेले तुलना न करें। कुल डिग्री खर्च, रहने का संभावित खर्च और लाइसेंस की तैयारी एक साथ देखें।"
+          },
+          {
+            "kind": "p",
+            "text": "जाँचे हुए फीस लेटर और मौजूदा इंटेक शीट लें, फिर पक्का करने से पहले कम, बीच और ऊँची रेंज निकालें।"
+          }
+        ]
+      },
+      {
+        "id": "recognition",
+        "heading": "इस तुलना में कौन-सी मान्यता जाँच मायने रखती है?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "अंतरराष्ट्रीय रूट पर संस्थान की जाँच और गंतव्य पर लाइसेंस की तैयारी छूट नहीं सकती। घरेलू रूट पर परीक्षा की तैयारी और पढ़ाई को लगातार मज़बूत रखना उतना ही ज़रूरी है।"
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  },
+  "mbbs-china-vs-kyrgyzstan": {
+    "title": "MBBS: चीन बनाम किर्गिज़स्तान — तुलना",
+    "heading": "MBBS: चीन बनाम किर्गिज़स्तान",
+    "description": "चीन और किर्गिज़स्तान में MBBS: बजट, इंफ्रास्ट्रक्चर की गहराई, क्लिनिकल माहौल और लाइसेंस तैयारी का जोखिम, दोनों रूट में मान्यता जाँच के साथ।",
+    "summary": "ट्यूशन की हेडलाइन पर किर्गिज़स्तान अक्सर कम बैठता है, जबकि चीन के स्थापित विश्वविद्यालयों में बड़े कैंपस का इंफ्रास्ट्रक्चर और अस्पताल जुड़ाव ज़्यादा मज़बूत मिलता है। सही फ़ैसला बजट की ऊपरी सीमा पर है, और इस पर कि संस्थान की क्वालिटी में उतार-चढ़ाव आप कितना सह सकते हैं। दोनों रूट में मान्यता की जाँच और लाइसेंस की तैयारी ज़रूरी है।",
+    "lede": "चीन और किर्गिज़स्तान में MBBS: बजट, इंफ्रास्ट्रक्चर की गहराई, क्लिनिकल माहौल और लाइसेंस तैयारी का जोखिम, दोनों रूट में मान्यता जाँच के साथ।",
+    "updated": "आखिरी अपडेट: 2026-12-07",
+    "tocHeading": "इस पेज पर",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "तुलना तालिका"
+      },
+      {
+        "id": "verdict",
+        "title": "बजट पहले, या स्थिरता पहले"
+      },
+      {
+        "id": "selection",
+        "title": "दोनों जगह परिवार सुरक्षित शॉर्टलिस्ट कैसे बनाएँ?"
+      },
+      {
+        "id": "licensing",
+        "title": "एडमिशन से पहले लाइसेंस प्लानिंग क्या हो?"
+      }
+    ],
+    "faqs": {
+      "heading": "MBBS: चीन बनाम किर्गिज़स्तान के बारे में पूछा गया",
+      "items": [
+        {
+          "question": "क्या सस्ता MBBS रूट लंबे समय में हमेशा बेहतर है?",
+          "answer": "हमेशा नहीं। कम ट्यूशन बाद में कमज़ोर संस्थागत सपोर्ट या अतिरिक्त तैयारी के बोझ से भारी पड़ सकता है।"
+        },
+        {
+          "question": "क्या सही प्लानिंग से दोनों देश चल सकते हैं?",
+          "answer": "हाँ। फ़ैसला संस्थान चुनने की सख्ती और लाइसेंस की लगातार तैयारी पर टिकता है।"
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "आगे के कदम",
+      "items": [
+        {
+          "href": "/guides/mbbs-in-china",
+          "title": "चीन में MBBS प्लानिंग के ज़रूरी बिंदु देखें",
+          "text": "मान्यता, फीस, भाषा और टाइमलाइन की गाइड विस्तार से देखें।"
+        },
+        {
+          "href": "/tools/fit-check",
+          "title": "रूट फिट चेक चलाएँ",
+          "text": "देश पक्का करने से पहले शुरुआती रूट संकेत लें।"
+        },
+        {
+          "href": "/study-in-china",
+          "title": "अंतिम गंतव्य चुनने से पहले एजुकेशन डेस्क से बात करें",
+          "text": "मान्यता और इंटेक की रणनीति एक जवाबदेह टीम के साथ तुलना करें।"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "अपने केस के लिए रास्ते की सिफ़ारिश चाहिए?",
+      "body": "टाइमलाइन और लक्ष्य भेजें। Route to Abroad व्यावहारिक रास्ता और अगला कदम चुनने में मदद करेगा।",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20RouteToAbroad%2C%20%E0%A4%8F%E0%A4%9C%E0%A5%81%E0%A4%95%E0%A5%87%E0%A4%B6%E0%A4%A8%20%E0%A4%A1%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%A4%20%22MBBS%3A%20%E0%A4%9A%E0%A5%80%E0%A4%A8%20%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%AE%20%E0%A4%95%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%BF%E0%A4%9C%E0%A4%BC%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%A8%22%20%E0%A4%A4%E0%A5%81%E0%A4%B2%E0%A4%A8%E0%A4%BE%20%E0%A4%AA%E0%A4%A2%E0%A4%BC%20%E0%A4%B2%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4%20%E0%A4%B0%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E0%A4%9A%E0%A5%81%E0%A4%A8%E0%A4%A8%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AE%E0%A4%A6%E0%A4%A6%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4",
+          "label": "एजुकेशन डेस्क को WhatsApp करें"
+        }
+      ]
+    },
+    "table": {
+      "heading": "MBBS चीन बनाम किर्गिज़स्तान: कौन-सा रूट ज़्यादा स्थिर है?",
+      "headers": [
+        "बिंदु",
+        "चीन में MBBS",
+        "किर्गिज़स्तान में MBBS"
+      ],
+      "rows": [
+        [
+          "Full course cost",
+          "Often about US$38,500 to US$65,000 at MOE-listed public schools. Planning estimate.",
+          "Often about US$22,000 to US$32,000 at private academies. Planning estimate."
+        ],
+        [
+          "Licensing exam record",
+          "Stronger at established MOE-listed public schools. Still not guaranteed.",
+          "Uneven across newer private campuses. Check the campus, not the country."
+        ],
+        [
+          "Language in the ward",
+          "English in class for many programmes, plus about HSK 4 for patients.",
+          "English in class, plus Russian or Kyrgyz for many ward interactions."
+        ],
+        [
+          "Campus and hospitals",
+          "Large public universities and affiliated hospitals built for international intake.",
+          "Varies by city. Intake is concentrated in smaller private academies."
+        ],
+        [
+          "Scholarships",
+          "CSC and some provincial or university awards. Competitive.",
+          "Limited. Most students are self-funded."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "बजट पहले, या स्थिरता पहले",
+      "body": "बजट की ऊपरी सीमा सख्त हो तो किर्गिज़स्तान दायरे में रह सकता है। संस्थागत गहराई और चौड़े विश्वविद्यालय विकल्पों के लिए खर्च बढ़ा सकें, तो चीन के रूट पर अकादमिक इंफ्रास्ट्रक्चर अक्सर ज़्यादा भरोसे के लायक होता है।"
+    },
+    "sections": [
+      {
+        "id": "selection",
+        "heading": "दोनों जगह परिवार सुरक्षित शॉर्टलिस्ट कैसे बनाएँ?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "शॉर्टलिस्ट के सख्त फ़्रेम पर चलें: मान्यता की स्थिति, दस्तावेज़ में दर्ज पढ़ाई का ढाँचा, क्लिनिकल अभ्यास का संदर्भ और छात्र सपोर्ट।"
+          },
+          {
+            "kind": "p",
+            "text": "संस्थान स्तर के जाँच-सबूत के बिना सिर्फ़ सलाहकार की कहानी न मानें।"
+          }
+        ]
+      },
+      {
+        "id": "licensing",
+        "heading": "एडमिशन से पहले लाइसेंस प्लानिंग क्या हो?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "जहाँ प्रैक्टिस करनी है, उस देश की लाइसेंस शर्तें डिग्री रूट चुनने से पहले कन्फर्म करें। परीक्षा तैयारी की उम्मीद कई साल की प्लान में जोड़ें।"
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
+  },
+  "sea-vs-air-freight": {
+    "title": "सी फ्रेट बनाम एयर फ्रेट — तुलना",
+    "heading": "सी फ्रेट बनाम एयर फ्रेट",
+    "description": "चीन सोर्सिंग के लिए सी फ्रेट और एयर फ्रेट की तुलना: स्पीड, खर्च का दबाव, जोखिम की तस्वीर और इन्वेंटरी प्लानिंग, कब कौन-सा मोड रखें।",
+    "summary": "प्रति नग लागत पर आमतौर पर सी फ्रेट जीतता है, और स्पीड व अर्जेंसी पर एयर फ्रेट। जिस सोर्सिंग सेटअप का चलन जम चुका है, वह दोनों मोड चलाता है: अनुमानित वॉल्यूम सी से, और लॉन्च या कमी के अपवाद एयर से। सही चुनाव एक मोड की आदत नहीं, दोनों का मिश्रण है।",
+    "lede": "चीन सोर्सिंग के लिए सी फ्रेट और एयर फ्रेट की तुलना: स्पीड, खर्च का दबाव, जोखिम की तस्वीर और इन्वेंटरी प्लानिंग, कब कौन-सा मोड रखें।",
+    "updated": "आखिरी अपडेट: 2026-12-07",
+    "tocHeading": "इस पेज पर",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "तुलना तालिका"
+      },
+      {
+        "id": "verdict",
+        "title": "दोनों मोड की रणनीति रखें"
+      },
+      {
+        "id": "landed-cost",
+        "title": "सी और एयर पर लैंडेड कॉस्ट का हिसाब कैसे लगाएँ?"
+      },
+      {
+        "id": "planning",
+        "title": "कौन-सी प्लानिंग फ्रेट के अचानक उछाल घटाती है?"
+      }
+    ],
+    "faqs": {
+      "heading": "सी फ्रेट बनाम एयर फ्रेट के बारे में पूछा गया",
+      "items": [
+        {
+          "question": "When does air freight from China make sense?",
+          "answer": "When a launch date is fixed, when the goods are valuable enough that freight is a small share of the price, or when you are covering a stockout. Bulk replenishment is usually sea."
+        },
+        {
+          "question": "How much cheaper is sea freight?",
+          "answer": "On a China–India planning range, sea is often about 5 to 8 times cheaper per kilogram than air, before the cost of holding inventory. A full container is usually the only economical way to move bulk."
+        },
+        {
+          "question": "LCL or FCL for a first order?",
+          "answer": "LCL while the shipment is still a trial. Move to FCL when volume makes the all-in cost per unit win. See the LCL versus FCL comparison for the cube bands."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "आगे के कदम",
+      "items": [
+        {
+          "href": "/compare/lcl-vs-fcl-china-shipping",
+          "title": "सी शिपमेंट के लिए LCL या FCL चुनें",
+          "text": "मोड चुनने के बाद सी लेन की प्लानिंग निखारें।"
+        },
+        {
+          "href": "/tools/trade-cost-calculator",
+          "title": "फ्रेट सहित लैंडेड कॉस्ट अनुमानित करें",
+          "text": "शिपिंग मोड पक्का करने से पहले कॉस्ट रेंज निकालें।"
+        },
+        {
+          "href": "/china-sourcing",
+          "title": "ट्रेड डेस्क के साथ फ्रेट मोड तय करें",
+          "text": "जल्दी और बजट को भरोसेमंद मोड की रणनीति में बदलें।"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "अपने केस के लिए रास्ते की सिफ़ारिश चाहिए?",
+      "body": "टाइमलाइन और लक्ष्य भेजें। Route to Abroad व्यावहारिक रास्ता और अगला कदम चुनने में मदद करेगा।",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20RouteToAbroad%2C%20%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A1%20%E0%A4%A1%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%A4%20%22%E0%A4%B8%E0%A5%80%20%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9F%20%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%AE%20%E0%A4%8F%E0%A4%AF%E0%A4%B0%20%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9F%22%20%E0%A4%A4%E0%A5%81%E0%A4%B2%E0%A4%A8%E0%A4%BE%20%E0%A4%AA%E0%A4%A2%E0%A4%BC%20%E0%A4%B2%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4%20%E0%A4%B8%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%97%20%E0%A4%95%E0%A4%BE%20%E0%A4%B0%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E0%A4%9A%E0%A5%81%E0%A4%A8%E0%A4%A8%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AE%E0%A4%A6%E0%A4%A6%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4",
+          "label": "ट्रेड डेस्क को WhatsApp करें"
+        }
+      ]
+    },
+    "table": {
+      "heading": "चीन से सी बनाम एयर फ्रेट: कब कौन-सा इस्तेमाल करें?",
+      "headers": [
+        "बिंदु",
+        "सी फ्रेट",
+        "एयर फ्रेट"
+      ],
+      "rows": [
+        [
+          "Transit",
+          "Often 18 to 25 days port to port on a China–India lane, plus customs. Other destinations differ.",
+          "Often 3 to 7 days door to door, including clearance."
+        ],
+        [
+          "Relative cost",
+          "The baseline for bulk.",
+          "Often about 5 to 8 times sea per kilogram. A planning range, not a tariff."
+        ],
+        [
+          "Best cargo",
+          "Bulk, replenishment, and low value density.",
+          "Launches, samples, spares, and some electronics."
+        ],
+        [
+          "How it is booked",
+          "LCL for trials, FCL when the cube justifies a box.",
+          "Consolidation or a direct flight, charged on chargeable weight."
+        ],
+        [
+          "Main risk",
+          "Port congestion and blank sailings around holiday weeks.",
+          "Capacity prices spike around trade-fair season."
+        ],
+        [
+          "Cash flow",
+          "Slower inventory, lower freight.",
+          "Faster inventory, freight-heavy cost."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "दोनों मोड की रणनीति रखें",
+      "body": "ज़्यादातर सोर्सिंग में प्लान किया वॉल्यूम सी फ्रेट से जाए और एयर अर्जेंसी के लिए बचा रहे। दोनों लेन पहले से सेट करें, ताकि इमरजेंसी शिपमेंट योजना में हो, मौके पर जुगाड़ न करना पड़े।"
+    },
+    "sections": [
+      {
+        "id": "landed-cost",
+        "heading": "सी और एयर पर लैंडेड कॉस्ट का हिसाब कैसे लगाएँ?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "फ्रेट मोड को अकेले ट्रांसपोर्ट कोट की तरह नहीं, प्रति यूनिट लागत और बिक्री की रफ़्तार के साथ तुलना करें। ऊँचे मार्जिन या डेडलाइन वाले माल पर तेज़ मोड भी किफायती रह सकता है।"
+          }
+        ]
+      },
+      {
+        "id": "planning",
+        "heading": "कौन-सी प्लानिंग फ्रेट के अचानक उछाल घटाती है?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "डिफ़ॉल्ट सी लेन रखें, इमरजेंसी एयर लेन रिज़र्व करें, और वह सीमा तय करें जहाँ मोड बदले। स्टॉक के दबाव में बिना सोचे महँगा मोड नहीं चुनना पड़ता।"
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  },
+  "tsinghua-vs-peking": {
+    "title": "त्सिंगहुआ बनाम पेकिंग विश्वविद्यालय — तुलना",
+    "heading": "त्सिंगहुआ बनाम पेकिंग विश्वविद्यालय",
+    "description": "अंतरराष्ट्रीय छात्रों के लिए त्सिंगहुआ और पेकिंग विश्वविद्यालय: अकादमिक ताकत, प्रोग्राम फिट और आवेदक प्रोफ़ाइल, रैंकिंग के छोटे लेबल से आगे।",
+    "summary": "प्रतिष्ठा के छोटे लेबल से नहीं, विषय के फिट से चुनें: इंजीनियरिंग और टेक्नोलॉजी की गहराई के लिए अक्सर त्सिंगहुआ, मानविकी, पॉलिसी और सामाजिक विज्ञान के लिए अक्सर पेकिंग। दोनों में एडमिशन बहुत प्रतिस्पर्धी है। आम रैंकिंग के दावे से ज़्यादा साफ़ प्रोग्राम-फिट मायने रखता है।",
+    "lede": "अंतरराष्ट्रीय छात्रों के लिए त्सिंगहुआ और पेकिंग विश्वविद्यालय: अकादमिक ताकत, प्रोग्राम फिट और आवेदक प्रोफ़ाइल, रैंकिंग के छोटे लेबल से आगे।",
+    "updated": "आखिरी अपडेट: 2026-12-07",
+    "tocHeading": "इस पेज पर",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "तुलना तालिका"
+      },
+      {
+        "id": "verdict",
+        "title": "विषय का फिट फ़ैसले की अगुआई करे"
+      },
+      {
+        "id": "scholarship",
+        "title": "क्या दोनों विश्वविद्यालय CSC छात्रवृत्ति के रास्ते में आते हैं?"
+      },
+      {
+        "id": "application",
+        "title": "इन दो विश्वविद्यालयों के लिए आवेदन कैसे प्लान करें?"
+      }
+    ],
+    "faqs": {
+      "heading": "त्सिंगहुआ बनाम पेकिंग विश्वविद्यालय के बारे में पूछा गया",
+      "items": [
+        {
+          "question": "क्या अंतरराष्ट्रीय आवेदकों के लिए इनमें से एक हमेशा आसान है?",
+          "answer": "आम तौर पर नहीं। चयन प्रोग्राम और डिग्री स्तर पर बहुत निर्भर करता है, और दोनों बहुत प्रतिस्पर्धी हैं।"
+        },
+        {
+          "question": "क्या दोनों में आवेदन करें या एक चुनें?",
+          "answer": "प्रोग्राम-फिट के हिसाब से आवेदन करें। कई आवेदक दोनों में डालते हैं, पर विषय के हिसाब से बात साफ़ रखते हैं।"
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "आगे के कदम",
+      "items": [
+        {
+          "href": "/universities/tsinghua-university",
+          "title": "त्सिंगहुआ प्रोफ़ाइल की डिटेल पढ़ें",
+          "text": "त्सिंगहुआ का प्रोग्राम संदर्भ और शॉर्टलिस्ट गाइड देखें।"
+        },
+        {
+          "href": "/universities/peking-university",
+          "title": "पेकिंग प्रोफ़ाइल की डिटेल पढ़ें",
+          "text": "पेकिंग विश्वविद्यालय का फिट संदर्भ और प्लानिंग नोट्स देखें।"
+        },
+        {
+          "href": "/tools/scholarship-eligibility",
+          "title": "छात्रवृत्ति रूट की पात्रता जाँचें",
+          "text": "फाइल करने से पहले छात्रवृत्ति फिट का पहला संकेत लें।"
+        },
+        {
+          "href": "/study-in-china",
+          "title": "एजुकेशन डेस्क के साथ शॉर्टलिस्ट बनाएँ",
+          "text": "इस तुलना को प्रोग्राम फिट और इंटेक के फैसलों में बदलें।"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "अपने केस के लिए रास्ते की सिफ़ारिश चाहिए?",
+      "body": "टाइमलाइन और लक्ष्य भेजें। Route to Abroad व्यावहारिक रास्ता और अगला कदम चुनने में मदद करेगा।",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20RouteToAbroad%2C%20%E0%A4%8F%E0%A4%9C%E0%A5%81%E0%A4%95%E0%A5%87%E0%A4%B6%E0%A4%A8%20%E0%A4%A1%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%A4%20%22%E0%A4%A4%E0%A5%8D%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%B9%E0%A5%81%E0%A4%86%20%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%AE%20%E0%A4%AA%E0%A5%87%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97%20%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF%22%20%E0%A4%A4%E0%A5%81%E0%A4%B2%E0%A4%A8%E0%A4%BE%20%E0%A4%AA%E0%A4%A2%E0%A4%BC%20%E0%A4%B2%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4%20%E0%A4%B0%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%20%E0%A4%9A%E0%A5%81%E0%A4%A8%E0%A4%A8%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AE%E0%A4%A6%E0%A4%A6%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4",
+          "label": "एजुकेशन डेस्क को WhatsApp करें"
+        }
+      ]
+    },
+    "table": {
+      "heading": "त्सिंगहुआ बनाम पेकिंग: आपके प्रोग्राम लक्ष्य पर कौन फिट है?",
+      "headers": [
+        "बिंदु",
+        "त्सिंगहुआ विश्वविद्यालय",
+        "पेकिंग विश्वविद्यालय"
+      ],
+      "rows": [
+        [
+          "Identity",
+          "Engineering and technology.",
+          "Humanities, sciences, and policy."
+        ],
+        [
+          "How rankings are usually read",
+          "Often placed among the global top 25, and higher in engineering. Rankings move.",
+          "Often placed among the global top 15 overall. Rankings move."
+        ],
+        [
+          "International flagships",
+          "Computer science, AI, engineering, and management programmes including Schwarzman.",
+          "Economics, international relations, Chinese studies, and Yenching."
+        ],
+        [
+          "Campus",
+          "Haidian. Labs and a collegiate engineering campus.",
+          "Haidian. Gardens and Weiming Lake, across the district."
+        ],
+        [
+          "Who thrives",
+          "Builders and researchers in STEM.",
+          "Analysts in policy, humanities, and many sciences."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "विषय का फिट फ़ैसले की अगुआई करे",
+      "body": "दोनों शीर्ष विकल्प हैं; बेहतर वह है जिसके डिपार्टमेंट की ताकत और सुपरविज़न आपके विषय से मेल खाएँ। आवेदन प्रोग्राम के सबूत पर टिकाएँ, सिर्फ़ ब्रांड की बात पर नहीं।"
+    },
+    "sections": [
+      {
+        "id": "scholarship",
+        "heading": "क्या दोनों विश्वविद्यालय CSC छात्रवृत्ति के रास्ते में आते हैं?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "हाँ, दोनों छात्रवृत्ति प्लानिंग के रूट में आते हैं, और दोनों बहुत प्रतिस्पर्धी रहते हैं। छात्रवृत्ति का नतीजा संस्थान के नाम से नहीं, प्रोफ़ाइल की क्वालिटी और प्रोग्राम फिट से तय होता है।"
+          }
+        ]
+      },
+      {
+        "id": "application",
+        "heading": "इन दो विश्वविद्यालयों के लिए आवेदन कैसे प्लान करें?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "टारगेटेड स्टेटमेंट लिखें, यथार्थवादी बैकअप रखें, और जहाँ प्रोग्राम सुपरवाइज़र से तालमेल माँगे वहाँ जल्दी बात शुरू करें।"
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  }
+}

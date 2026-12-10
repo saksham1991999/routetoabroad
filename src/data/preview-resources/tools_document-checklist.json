@@ -1,0 +1,1118 @@
+{
+  "en": {
+    "title": "China Study Document Checklist Tool",
+    "description": "Build a custom checklist for China university applications based on level, programme, scholarship route, and country requirements.",
+    "heading": "China application document checklist",
+    "paragraphs": [
+      "Build a custom checklist for China university applications based on level, programme, scholarship route, and country requirements.",
+      "A strong China application usually fails on missing documents, not only on marks. This checklist combines your level, programme, scholarship path, and country-specific needs to show exactly what to prepare next."
+    ],
+    "bodyHeading": "China application document checklist",
+    "faq": {
+      "heading": "Document checklist FAQs",
+      "items": [
+        {
+          "question": "Does every student need every item in this checklist?",
+          "answer": "No. The tool adds conditional items only when your level, programme, scholarship route, or country profile requires them."
+        },
+        {
+          "question": "Why is NEET shown only in specific cases?",
+          "answer": "NEET is tied to India MBBS licensing pathways. It is included as a conditional example, not as a universal requirement for all countries."
+        },
+        {
+          "question": "Can this replace university instructions?",
+          "answer": "No. Always verify final requirements on each university portal. This tool is a planning baseline so you do not miss common high-impact documents."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Back",
+        "next": "Next",
+        "submit": "Show my result",
+        "step": "Step {step} of {total}"
+      },
+      "ready": {
+        "heading": "Answer the questions to get your result",
+        "body": "Your result appears here with a ready-to-send WhatsApp message."
+      },
+      "sub": "Build your personalized document list and send it to the team for file review.",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "Study level",
+          "values": [
+            {
+              "label": "Bachelor",
+              "value": null
+            },
+            {
+              "label": "Master",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Study level",
+          "values": [
+            {
+              "label": "Bachelor",
+              "value": null
+            },
+            {
+              "label": "Master",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Programme route",
+          "values": [
+            {
+              "label": "MBBS",
+              "value": null
+            },
+            {
+              "label": "Engineering",
+              "value": null
+            },
+            {
+              "label": "Business",
+              "value": null
+            },
+            {
+              "label": "Chinese language",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Funding route",
+          "values": [
+            {
+              "label": "CSC scholarship",
+              "value": null
+            },
+            {
+              "label": "University scholarship",
+              "value": null
+            },
+            {
+              "label": "Self-funded",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Country requirement profile",
+          "values": [
+            {
+              "label": "India profile (includes NEET check for MBBS)",
+              "value": null
+            },
+            {
+              "label": "Other country profile",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "ar": {
+    "title": "قائمة مستندات الدراسة في الصين",
+    "description": "أنشئ قائمة مستندات مخصصة للتقديم إلى الجامعات الصينية بحسب مستواك الدراسي والبرنامج ومسار التمويل والمتطلبات الخاصة ببلدك.",
+    "heading": "قائمة مستندات التقديم للدراسة في الصين",
+    "paragraphs": [
+      "أنشئ قائمة مستندات مخصصة للتقديم إلى الجامعات الصينية بحسب مستواك الدراسي والبرنامج ومسار التمويل والمتطلبات الخاصة ببلدك.",
+      "حتى مع درجات جيدة، قد يتعثر طلب الدراسة في الصين بسبب نقص المستندات. تحدّد لك هذه القائمة ما عليك تجهيزه بحسب مستواك الدراسي والبرنامج ومسار التمويل والمتطلبات الخاصة ببلدك."
+    ],
+    "bodyHeading": "قائمة مستندات التقديم للدراسة في الصين",
+    "faq": {
+      "heading": "أسئلة قائمة المستندات",
+      "items": [
+        {
+          "question": "هل يحتاج كل طالب إلى جميع المستندات الواردة في القائمة؟",
+          "answer": "لا. تضيف الأداة المستندات المشروطة فقط إذا اقتضاها المستوى الدراسي أو البرنامج أو مسار التمويل أو المتطلبات الخاصة ببلدك."
+        },
+        {
+          "question": "لماذا يظهر اختبار NEET في حالات محدّدة فقط؟",
+          "answer": "يرتبط اختبار NEET بمسارات الترخيص المهني لخريجي برامج الطب (MBBS) في الهند. لذا يظهر عند انطباق هذا الشرط، ولا يُعدّ متطلبًا عامًا لجميع البلدان."
+        },
+        {
+          "question": "هل تغني القائمة عن تعليمات الجامعة؟",
+          "answer": "لا. تحقّق دائمًا من المتطلبات النهائية على بوابة كل جامعة. هذه القائمة نقطة بداية للتخطيط حتى لا يفوتك أيٌّ من المستندات الأساسية الشائعة."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "رجوع",
+        "next": "التالي",
+        "submit": "اعرض نتيجتي",
+        "step": "الخطوة {step} من {total}"
+      },
+      "ready": {
+        "heading": "أجب عن الأسئلة لتحصل على نتيجتك",
+        "body": "تظهر نتيجتك هنا، مع رسالة جاهزة للإرسال عبر واتساب."
+      },
+      "sub": "أنشئ قائمة مستنداتك المخصصة وأرسلها إلى الفريق لمراجعة الملف.",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "المستوى الدراسي",
+          "values": [
+            {
+              "label": "البكالوريوس",
+              "value": null
+            },
+            {
+              "label": "الماجستير",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "المستوى الدراسي",
+          "values": [
+            {
+              "label": "البكالوريوس",
+              "value": null
+            },
+            {
+              "label": "الماجستير",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "نوع البرنامج",
+          "values": [
+            {
+              "label": "الطب (MBBS)",
+              "value": null
+            },
+            {
+              "label": "الهندسة",
+              "value": null
+            },
+            {
+              "label": "إدارة الأعمال",
+              "value": null
+            },
+            {
+              "label": "اللغة الصينية",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "مسار التمويل",
+          "values": [
+            {
+              "label": "منحة الحكومة الصينية (CSC)",
+              "value": null
+            },
+            {
+              "label": "منحة جامعية",
+              "value": null
+            },
+            {
+              "label": "تمويل ذاتي",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "المتطلبات بحسب البلد",
+          "values": [
+            {
+              "label": "الهند (تشمل التحقق من اختبار NEET لبرنامج MBBS)",
+              "value": null
+            },
+            {
+              "label": "بلد آخر",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "de": {
+    "title": "Unterlagenliste für die China-Bewerbung",
+    "description": "Liste für Hochschulbewerbungen in China nach Abschluss, Studiengang, Stipendium und Länderanforderungen.",
+    "heading": "Unterlagenliste für die China-Bewerbung",
+    "paragraphs": [
+      "Liste für Hochschulbewerbungen in China nach Abschluss, Studiengang, Stipendium und Länderanforderungen.",
+      "Eine China-Bewerbung scheitert oft an fehlenden Unterlagen, nicht nur an den Noten. Diese Liste verbindet Abschluss, Studiengang, Stipendienweg und Länderprofil und zeigt, was Sie als Nächstes vorbereiten."
+    ],
+    "bodyHeading": "Unterlagenliste für die China-Bewerbung",
+    "faq": {
+      "heading": "Fragen zur Unterlagenliste",
+      "items": [
+        {
+          "question": "Braucht jede Bewerbung jeden Punkt auf dieser Liste?",
+          "answer": "Nein. Die Planungshilfe fügt Punkte nur hinzu, wenn Abschluss, Studiengang, Stipendienweg oder Länderprofil sie verlangen."
+        },
+        {
+          "question": "Warum erscheint NEET nur in bestimmten Fällen?",
+          "answer": "NEET gehört zum MBBS-Berufsweg aus Indien. Es ist ein bedingter Hinweis, keine allgemeine Pflicht für alle Länder."
+        },
+        {
+          "question": "Ersetzt die Liste die Vorgaben der Hochschule?",
+          "answer": "Nein. Prüfen Sie die endgültigen Anforderungen im Portal jeder Hochschule. Die Liste ist eine Planungsgrundlage, damit häufig entscheidende Unterlagen nicht fehlen."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Zurück",
+        "next": "Weiter",
+        "submit": "Mein Ergebnis anzeigen",
+        "step": "Schritt {step} von {total}"
+      },
+      "ready": {
+        "heading": "Beantworten Sie die Fragen, um Ihr Ergebnis zu sehen",
+        "body": "Hier erscheint Ihr Ergebnis mit einer fertigen WhatsApp-Nachricht."
+      },
+      "sub": "Stellen Sie Ihre persönliche Unterlagenliste zusammen und senden Sie sie dem Team zur Prüfung der Akte.",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "Abschluss",
+          "values": [
+            {
+              "label": "Bachelor",
+              "value": null
+            },
+            {
+              "label": "Master",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Abschluss",
+          "values": [
+            {
+              "label": "Bachelor",
+              "value": null
+            },
+            {
+              "label": "Master",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Studienweg",
+          "values": [
+            {
+              "label": "MBBS",
+              "value": null
+            },
+            {
+              "label": "Ingenieurwesen",
+              "value": null
+            },
+            {
+              "label": "Wirtschaft",
+              "value": null
+            },
+            {
+              "label": "Chinesisch",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Finanzierung",
+          "values": [
+            {
+              "label": "CSC-Stipendium",
+              "value": null
+            },
+            {
+              "label": "Hochschulstipendium",
+              "value": null
+            },
+            {
+              "label": "Selbstzahler",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Länderprofil",
+          "values": [
+            {
+              "label": "Profil Indien (mit NEET-Prüfung für MBBS)",
+              "value": null
+            },
+            {
+              "label": "Anderes Länderprofil",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "es": {
+    "title": "Lista de documentos para estudiar en China",
+    "description": "Genere una lista de documentos para postular a una universidad en China según el nivel, el programa, el tipo de beca y los requisitos de su país.",
+    "heading": "Documentos para solicitar admisión en China",
+    "paragraphs": [
+      "Genere una lista de documentos para postular a una universidad en China según el nivel, el programa, el tipo de beca y los requisitos de su país.",
+      "Una solicitud con buenas calificaciones puede quedar fuera si faltan documentos. Esta lista le indica qué preparar según su nivel de estudios, el programa, el tipo de financiamiento y los requisitos de su país."
+    ],
+    "bodyHeading": "Documentos para solicitar admisión en China",
+    "faq": {
+      "heading": "Preguntas sobre la lista de documentos",
+      "items": [
+        {
+          "question": "¿Todos los estudiantes necesitan todos estos documentos?",
+          "answer": "No. La herramienta solo añade los documentos adicionales que correspondan a su nivel, programa, tipo de financiamiento o país."
+        },
+        {
+          "question": "¿Por qué el NEET solo aparece en algunos casos?",
+          "answer": "El NEET está relacionado con los requisitos para ejercer en India con un título MBBS. No es un requisito general para todos los países."
+        },
+        {
+          "question": "¿Esta lista sustituye las instrucciones de la universidad?",
+          "answer": "No. Consulte siempre los requisitos definitivos en el portal de cada universidad. Esta lista es orientativa y le ayuda a no olvidar los documentos más importantes."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Atrás",
+        "next": "Siguiente",
+        "submit": "Ver mi resultado",
+        "step": "Paso {step} de {total}"
+      },
+      "ready": {
+        "heading": "Responda las preguntas para ver su resultado",
+        "body": "El resultado aparece aquí, con un mensaje de WhatsApp listo para enviar."
+      },
+      "sub": "Arme su lista de documentos y envíela al equipo para que revise el expediente.",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "Nivel de estudios",
+          "values": [
+            {
+              "label": "Pregrado",
+              "value": null
+            },
+            {
+              "label": "Maestría",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Nivel de estudios",
+          "values": [
+            {
+              "label": "Pregrado",
+              "value": null
+            },
+            {
+              "label": "Maestría",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Programa de estudios",
+          "values": [
+            {
+              "label": "MBBS",
+              "value": null
+            },
+            {
+              "label": "Ingeniería",
+              "value": null
+            },
+            {
+              "label": "Negocios",
+              "value": null
+            },
+            {
+              "label": "Idioma chino",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Tipo de financiamiento",
+          "values": [
+            {
+              "label": "Beca CSC",
+              "value": null
+            },
+            {
+              "label": "Beca universitaria",
+              "value": null
+            },
+            {
+              "label": "Fondos propios",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Requisitos según el país",
+          "values": [
+            {
+              "label": "India (incluye la comprobación del NEET para MBBS)",
+              "value": null
+            },
+            {
+              "label": "Otro país",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "fr": {
+    "title": "Liste des documents pour étudier en Chine",
+    "description": "Obtenez la liste personnalisée des pièces à préparer pour une université chinoise, selon votre niveau, votre cursus, votre financement et votre pays.",
+    "heading": "Études en Chine : les documents à préparer",
+    "paragraphs": [
+      "Obtenez la liste personnalisée des pièces à préparer pour une université chinoise, selon votre niveau, votre cursus, votre financement et votre pays.",
+      "Même avec de bonnes notes, un dossier de candidature peut être écarté s’il manque des pièces. Cette liste vous indique quoi préparer selon votre niveau, votre cursus, le financement envisagé et les exigences propres à votre pays."
+    ],
+    "bodyHeading": "Études en Chine : les documents à préparer",
+    "faq": {
+      "heading": "Questions sur la liste de documents",
+      "items": [
+        {
+          "question": "Tous les étudiants doivent-ils fournir toutes ces pièces ?",
+          "answer": "Non. L’outil ajoute certaines pièces uniquement si votre niveau, votre cursus, votre mode de financement ou les règles propres à votre pays l’exigent."
+        },
+        {
+          "question": "Pourquoi le NEET n’apparaît-il que dans certains cas ?",
+          "answer": "Le NEET concerne l’autorisation d’exercer la médecine en Inde après un MBBS. Il figure donc dans la liste uniquement dans les cas concernés et n’est pas exigé pour tous les pays."
+        },
+        {
+          "question": "Cette liste remplace-t-elle les consignes des universités ?",
+          "answer": "Non. Vérifiez toujours les exigences définitives sur le portail de chaque université. Cette liste vous aide à préparer les pièces importantes qui sont souvent demandées."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Retour",
+        "next": "Suivant",
+        "submit": "Afficher mon résultat",
+        "step": "Étape {step} sur {total}"
+      },
+      "ready": {
+        "heading": "Répondez aux questions pour obtenir votre résultat",
+        "body": "Votre résultat s’affiche ici, avec un message WhatsApp prêt à envoyer."
+      },
+      "sub": "Constituez votre liste de documents, puis envoyez-la à l’équipe pour une relecture du dossier.",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "Niveau d’études",
+          "values": [
+            {
+              "label": "Licence",
+              "value": null
+            },
+            {
+              "label": "Master",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Niveau d’études",
+          "values": [
+            {
+              "label": "Licence",
+              "value": null
+            },
+            {
+              "label": "Master",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Cursus",
+          "values": [
+            {
+              "label": "MBBS (médecine)",
+              "value": null
+            },
+            {
+              "label": "Ingénierie",
+              "value": null
+            },
+            {
+              "label": "Commerce",
+              "value": null
+            },
+            {
+              "label": "Langue chinoise",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Mode de financement",
+          "values": [
+            {
+              "label": "Bourse CSC",
+              "value": null
+            },
+            {
+              "label": "Bourse universitaire",
+              "value": null
+            },
+            {
+              "label": "Financement personnel",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Exigences selon le pays",
+          "values": [
+            {
+              "label": "Inde (avec vérification du NEET pour le MBBS)",
+              "value": null
+            },
+            {
+              "label": "Autre pays",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "hi": {
+    "title": "चीन पढ़ाई दस्तावेज़ चेकलिस्ट",
+    "description": "लेवल, प्रोग्राम, छात्रवृत्ति रास्ता और देश की ज़रूरत से चीन के विश्वविद्यालय आवेदन की अपनी दस्तावेज़ चेकलिस्ट बनाएँ।",
+    "heading": "चीन आवेदन दस्तावेज़ चेकलिस्ट",
+    "paragraphs": [
+      "लेवल, प्रोग्राम, छात्रवृत्ति रास्ता और देश की ज़रूरत से चीन के विश्वविद्यालय आवेदन की अपनी दस्तावेज़ चेकलिस्ट बनाएँ।",
+      "चीन का मज़बूत आवेदन अक्सर अंकों से नहीं, छूटे दस्तावेज़ों से रुकता है। यह चेकलिस्ट लेवल, प्रोग्राम, छात्रवृत्ति रास्ता और देश की ज़रूरत मिलाकर बताती है कि आगे क्या तैयार करना है।"
+    ],
+    "bodyHeading": "चीन आवेदन दस्तावेज़ चेकलिस्ट",
+    "faq": {
+      "heading": "दस्तावेज़ चेकलिस्ट के सामान्य प्रश्न",
+      "items": [
+        {
+          "question": "क्या हर विद्यार्थी को इस चेकलिस्ट की हर चीज़ चाहिए?",
+          "answer": "नहीं। टूल शर्त वाली चीज़ें सिर्फ़ तब जोड़ता है जब लेवल, प्रोग्राम, छात्रवृत्ति रास्ता या देश की प्रोफ़ाइल उन्हें माँगे।"
+        },
+        {
+          "question": "NEET सिर्फ़ कुछ मामलों में क्यों दिखता है?",
+          "answer": "NEET भारत के MBBS लाइसेंस रास्तों से जुड़ा है। यह एक शर्त वाला उदाहरण है, हर देश की सार्वभौमिक ज़रूरत नहीं।"
+        },
+        {
+          "question": "क्या यह विश्वविद्यालय के निर्देशों की जगह ले सकता है?",
+          "answer": "नहीं। अंतिम ज़रूरत हर विश्वविद्यालय के पोर्टल पर जाँचें। यह टूल योजना की आधार रेखा है, ताकि आम और असरदार दस्तावेज़ छूटें नहीं।"
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "पीछे",
+        "next": "आगे",
+        "submit": "मेरा नतीजा दिखाएँ",
+        "step": "चरण {step} / {total}"
+      },
+      "ready": {
+        "heading": "नतीजा पाने के लिए सवालों के जवाब दें",
+        "body": "नतीजा यहाँ दिखेगा, साथ में भेजने के लिए तैयार WhatsApp संदेश।"
+      },
+      "sub": "अपनी दस्तावेज़ सूची बनाएँ और फ़ाइल समीक्षा के लिए टीम को भेजें।",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "पढ़ाई का लेवल",
+          "values": [
+            {
+              "label": "बैचलर",
+              "value": null
+            },
+            {
+              "label": "मास्टर",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "पढ़ाई का लेवल",
+          "values": [
+            {
+              "label": "बैचलर",
+              "value": null
+            },
+            {
+              "label": "मास्टर",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "प्रोग्राम रास्ता",
+          "values": [
+            {
+              "label": "MBBS",
+              "value": null
+            },
+            {
+              "label": "इंजीनियरिंग",
+              "value": null
+            },
+            {
+              "label": "बिज़नेस",
+              "value": null
+            },
+            {
+              "label": "चीनी भाषा",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "फंडिंग रास्ता",
+          "values": [
+            {
+              "label": "CSC छात्रवृत्ति",
+              "value": null
+            },
+            {
+              "label": "विश्वविद्यालय छात्रवृत्ति",
+              "value": null
+            },
+            {
+              "label": "स्व-वित्त",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "देश की ज़रूरत प्रोफ़ाइल",
+          "values": [
+            {
+              "label": "भारत प्रोफ़ाइल (MBBS के लिए NEET जाँच शामिल)",
+              "value": null
+            },
+            {
+              "label": "अन्य देश की प्रोफ़ाइल",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "ja": {
+    "title": "中国留学の出願書類チェックリスト",
+    "description": "課程、プログラム、奨学金の経路、国の要件から、中国の大学出願用のチェックリストを作ります。漏れやすい書類を次に揃える順で出し、大学の最終要件は別途確認します。",
+    "heading": "中国留学の書類チェックリスト",
+    "paragraphs": [
+      "課程、プログラム、奨学金の経路、国の要件から、中国の大学出願用のチェックリストを作ります。漏れやすい書類を次に揃える順で出し、大学の最終要件は別途確認します。",
+      "中国への出願が止まる原因は、成績だけでなく書類の不足であることが多いです。このリストは課程、プログラム、奨学金、国ごとの要件を重ね、次に何を準備するかを具体的に出します。"
+    ],
+    "bodyHeading": "中国留学の書類チェックリスト",
+    "faq": {
+      "heading": "書類チェックリストのよくある質問",
+      "items": [
+        {
+          "question": "このリストのすべてが、全員に必要ですか？",
+          "answer": "いいえ。課程、プログラム、奨学金、国の要件で必要なものだけを、条件付きで足します。"
+        },
+        {
+          "question": "NEETは、なぜ一部の場合だけですか？",
+          "answer": "NEETはインドのMBBS免許経路に紐づきます。すべての国の共通要件ではなく、条件付きの例として出します。"
+        },
+        {
+          "question": "大学の指示の代わりになりますか？",
+          "answer": "いいえ。最終要件は各大学のポータルで確認してください。このツールは、影響の大きい一般的な書類を落とさないための計画の基準です。"
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "戻る",
+        "next": "次へ",
+        "submit": "結果を見る",
+        "step": "ステップ {step} / {total}"
+      },
+      "ready": {
+        "heading": "質問に答えると結果が出ます",
+        "body": "結果はここに表示され、そのまま送れるWhatsApp文面も用意されます。"
+      },
+      "sub": "自分用の書類リストを作り、ファイル確認のためチームに送れます。",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "課程",
+          "values": [
+            {
+              "label": "学士",
+              "value": null
+            },
+            {
+              "label": "修士",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "課程",
+          "values": [
+            {
+              "label": "学士",
+              "value": null
+            },
+            {
+              "label": "修士",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "プログラム",
+          "values": [
+            {
+              "label": "MBBS",
+              "value": null
+            },
+            {
+              "label": "工学",
+              "value": null
+            },
+            {
+              "label": "ビジネス",
+              "value": null
+            },
+            {
+              "label": "中国語",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "費用の経路",
+          "values": [
+            {
+              "label": "CSC奨学金",
+              "value": null
+            },
+            {
+              "label": "大学奨学金",
+              "value": null
+            },
+            {
+              "label": "自己資金",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "国の要件",
+          "values": [
+            {
+              "label": "インド（MBBSはNEETの確認を含む）",
+              "value": null
+            },
+            {
+              "label": "その他の国",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "pt": {
+    "title": "Lista de documentos para estudar na China",
+    "description": "Monte a lista de documentos para a candidatura na China, pelo nível, programa, rota de bolsa e exigências do país.",
+    "heading": "Lista de documentos da candidatura",
+    "paragraphs": [
+      "Monte a lista de documentos para a candidatura na China, pelo nível, programa, rota de bolsa e exigências do país.",
+      "Uma candidatura forte à China costuma falhar por documento faltando, não só por nota. Esta lista cruza nível, programa, bolsa e país e mostra o que preparar em seguida."
+    ],
+    "bodyHeading": "Lista de documentos da candidatura",
+    "faq": {
+      "heading": "Dúvidas da lista de documentos",
+      "items": [
+        {
+          "question": "Todo estudante precisa de cada item desta lista?",
+          "answer": "Não. A ferramenta só inclui o item condicional quando o nível, o programa, a bolsa ou o perfil do país exigem."
+        },
+        {
+          "question": "Por que o NEET só aparece em alguns casos?",
+          "answer": "O NEET está ligado ao percurso de habilitação do MBBS na Índia. Entra como exemplo condicional, não como exigência universal."
+        },
+        {
+          "question": "Esta lista substitui as instruções da universidade?",
+          "answer": "Não. Confirme sempre o edital no portal de cada universidade. A ferramenta é uma base para não deixar passar os documentos que mais pesam."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Voltar",
+        "next": "Próximo",
+        "submit": "Ver meu resultado",
+        "step": "Passo {step} de {total}"
+      },
+      "ready": {
+        "heading": "Responda às perguntas para ver o resultado",
+        "body": "O resultado aparece aqui, com a mensagem pronta para o WhatsApp."
+      },
+      "sub": "Monte a sua lista de documentos e envie à equipe para revisão do dossiê.",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "Nível de estudos",
+          "values": [
+            {
+              "label": "Graduação",
+              "value": null
+            },
+            {
+              "label": "Mestrado",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Nível de estudos",
+          "values": [
+            {
+              "label": "Graduação",
+              "value": null
+            },
+            {
+              "label": "Mestrado",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Rota do programa",
+          "values": [
+            {
+              "label": "MBBS",
+              "value": null
+            },
+            {
+              "label": "Engenharia",
+              "value": null
+            },
+            {
+              "label": "Negócios",
+              "value": null
+            },
+            {
+              "label": "Língua chinesa",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Rota de financiamento",
+          "values": [
+            {
+              "label": "Bolsa CSC",
+              "value": null
+            },
+            {
+              "label": "Bolsa da universidade",
+              "value": null
+            },
+            {
+              "label": "Por conta própria",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Perfil de exigências do país",
+          "values": [
+            {
+              "label": "Perfil Índia (inclui checagem do NEET para MBBS)",
+              "value": null
+            },
+            {
+              "label": "Perfil de outro país",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "zh": {
+    "title": "来华留学申请材料清单",
+    "description": "按申请层次、专业方向、资助方式和所在国家的相关要求，生成适合您的来华留学申请材料清单。查看需准备的证件、成绩单和奖学金材料，并通过 WhatsApp 把清单发给顾问核对。",
+    "heading": "来华留学申请材料清单",
+    "paragraphs": [
+      "按申请层次、专业方向、资助方式和所在国家的相关要求，生成适合您的来华留学申请材料清单。查看需准备的证件、成绩单和奖学金材料，并通过 WhatsApp 把清单发给顾问核对。",
+      "申请来华留学，除了成绩，材料是否齐全也很重要。即使成绩不错，漏交材料也可能让申请受阻。这份清单会根据您的申请层次、专业方向、资助方式及所在国家的具体要求，列出接下来要准备的材料。"
+    ],
+    "bodyHeading": "来华留学申请材料清单",
+    "faq": {
+      "heading": "申请材料清单常见问题",
+      "items": [
+        {
+          "question": "每位学生都要准备清单上的所有材料吗？",
+          "answer": "不用。工具只会在申请层次、专业方向、资助方式或所在国家的相关要求适用时，才把对应材料加入清单。"
+        },
+        {
+          "question": "为什么只有部分申请人会看到 NEET 要求？",
+          "answer": "NEET 涉及印度临床医学（MBBS）执业资格。清单只在适用的情况下列出这一要求，它不是所有国家的通用要求。"
+        },
+        {
+          "question": "这份清单能代替院校的申请须知吗？",
+          "answer": "不能。请务必在各院校的申请系统核对最终要求。这份清单只是准备材料的参考，帮您避免遗漏常见的关键材料。"
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "上一步",
+        "next": "下一步",
+        "submit": "查看我的结果",
+        "step": "第 {step} 步，共 {total} 步"
+      },
+      "ready": {
+        "heading": "回答问题后即可看到结果",
+        "body": "结果会显示在这里，并附上可直接发送的 WhatsApp 消息。"
+      },
+      "sub": "生成一份适合您的材料清单，发给团队核对。",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "申请层次",
+          "values": [
+            {
+              "label": "本科",
+              "value": null
+            },
+            {
+              "label": "硕士",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "申请层次",
+          "values": [
+            {
+              "label": "本科",
+              "value": null
+            },
+            {
+              "label": "硕士",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "专业方向",
+          "values": [
+            {
+              "label": "临床医学（MBBS）",
+              "value": null
+            },
+            {
+              "label": "工科",
+              "value": null
+            },
+            {
+              "label": "商科",
+              "value": null
+            },
+            {
+              "label": "汉语进修",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "资助方式",
+          "values": [
+            {
+              "label": "中国政府奖学金（CSC）",
+              "value": null
+            },
+            {
+              "label": "院校奖学金",
+              "value": null
+            },
+            {
+              "label": "自费",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "适用哪个国家的要求",
+          "values": [
+            {
+              "label": "印度：临床医学（MBBS）需核对 NEET 要求",
+              "value": null
+            },
+            {
+              "label": "其他国家",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

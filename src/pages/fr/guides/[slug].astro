@@ -1,13 +1,12 @@
 ---
-// Route shell — markup in the shared GuideDetailPage component, slugs in src/lib/static-paths.ts.
-import GuideDetailPage from '../../../components/pages/GuideDetailPage.astro';
-import { guidePaths } from '../../../lib/static-paths';
+import ResourceDetailPage from '../../../components/pages/ResourceDetailPage.astro';
+import { resourceDetails } from '../../../data/preview-resources/details';
 
-export async function getStaticPaths() {
-  return guidePaths('fr');
+export function getStaticPaths() {
+  return Object.keys(resourceDetails('guides', 'fr')).map((slug) => ({ params: { slug } }));
 }
-
-const { guide } = Astro.props;
+const { slug } = Astro.params;
+if (!slug) throw new Error('Resource detail requires a slug');
 ---
 
-<GuideDetailPage locale="fr" guide={guide} />
+<ResourceDetailPage locale="fr" kind="guides" slug={slug} />

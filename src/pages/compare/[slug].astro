@@ -1,13 +1,12 @@
 ---
-// Route shell — markup in the shared CompareDetailPage component, slugs in src/lib/static-paths.ts.
-import CompareDetailPage from '../../components/pages/CompareDetailPage.astro';
-import { comparePaths } from '../../lib/static-paths';
+import ResourceDetailPage from '../../components/pages/ResourceDetailPage.astro';
+import { resourceDetails } from '../../data/preview-resources/details';
 
-export async function getStaticPaths() {
-  return comparePaths();
+export function getStaticPaths() {
+  return Object.keys(resourceDetails('compare', 'en')).map((slug) => ({ params: { slug } }));
 }
-
-const { c } = Astro.props;
+const { slug } = Astro.params;
+if (!slug) throw new Error('Resource detail requires a slug');
 ---
 
-<CompareDetailPage locale="en" c={c} />
+<ResourceDetailPage locale="en" kind="compare" slug={slug} />

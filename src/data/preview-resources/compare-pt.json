@@ -1,0 +1,860 @@
+{
+  "csc-type-a-vs-type-b-scholarship": {
+    "title": "Bolsa CSC: tipo A ou tipo B | Comparar",
+    "heading": "Bolsa CSC: tipo A ou tipo B",
+    "description": "Compare a bolsa CSC tipo A e tipo B pelo canal, pelo prazo, pelo controle da universidade e pelo perfil do candidato.",
+    "summary": "O tipo B costuma dar mais controle a quem mira uma universidade no pós-graduação. O tipo A depende de nomeação nacional e de cota. Os dois podem chegar à bolsa CSC, mas o dono do processo é outro. Escolha pelo seu contexto, não só pela expectativa de financiamento.",
+    "lede": "Compare a bolsa CSC tipo A e tipo B pelo canal, pelo prazo, pelo controle da universidade e pelo perfil do candidato.",
+    "updated": "Atualizado em: 2026-12-07",
+    "tocHeading": "Nesta página",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "Tabela de comparação"
+      },
+      {
+        "id": "verdict",
+        "title": "O tipo B costuma servir à estratégia direta de pós"
+      },
+      {
+        "id": "eligibility",
+        "title": "Como a elegibilidade da bolsa CSC muda entre o tipo A e o tipo B?"
+      },
+      {
+        "id": "timing",
+        "title": "Quando começar a preparar qualquer uma das rotas?"
+      }
+    ],
+    "faqs": {
+      "heading": "Perguntas sobre Bolsa CSC: tipo A ou tipo B",
+      "items": [
+        {
+          "question": "Posso me candidatar ao tipo A e ao tipo B no mesmo ciclo?",
+          "answer": "Sim, muita gente faz isso. Dá para seguir os dois canais, mas só se pode ficar com um prêmio final."
+        },
+        {
+          "question": "O tipo B garante mais chance de bolsa?",
+          "answer": "Nenhuma rota garante o prêmio. O tipo B pode melhorar encaixe e controle, mas o resultado continua concorrido."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "Próximos passos relacionados",
+      "items": [
+        {
+          "href": "/guides/csc-scholarship",
+          "title": "Leia o guia completo da bolsa CSC",
+          "text": "Prazos, padrão de documentos e o planejamento da rota."
+        },
+        {
+          "href": "/tools/scholarship-eligibility",
+          "title": "Teste o encaixe da rota de bolsa",
+          "text": "Uma checagem rápida antes de montar o dossiê completo."
+        },
+        {
+          "href": "/study-in-china",
+          "title": "Planeje a rota de bolsa com a mesa de estudos",
+          "text": "Junte a lista curta, o financiamento e o prazo do visto num plano só."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Precisa de uma recomendação de rota para o seu caso?",
+      "body": "Conte o prazo e o alvo. A Route to Abroad ajuda a escolher a rota prática e a próxima ação.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Ol%C3%A1%2C%20RouteToAbroad%2C%20mesa%20de%20estudos.%20Li%20a%20compara%C3%A7%C3%A3o%20%22Bolsa%20CSC%3A%20tipo%20A%20ou%20tipo%20B%22%20e%20quero%20ajuda%20para%20escolher%20a%20rota.",
+          "label": "WhatsApp da mesa de estudos"
+        }
+      ]
+    },
+    "table": {
+      "heading": "CSC tipo A ou tipo B: qual rota escolher?",
+      "headers": [
+        "Fator",
+        "Tipo A (canal do governo)",
+        "Tipo B (canal da universidade)"
+      ],
+      "rows": [
+        [
+          "Application channel",
+          "Home-country embassy or education ministry.",
+          "The Chinese university's own portal."
+        ],
+        [
+          "Degrees it usually funds",
+          "Bachelor's, master's, PhD, and some visiting scholars.",
+          "Mainly master's and PhD, plus selected bachelor's tracks."
+        ],
+        [
+          "Agency number",
+          "The embassy or dispatching authority code.",
+          "The university's own agency code."
+        ],
+        [
+          "University choices",
+          "Up to three preferences. None is guaranteed.",
+          "One primary university per Type B application."
+        ],
+        [
+          "Typical deadline",
+          "Often January to February, set by the home embassy.",
+          "Often December to March, set by each university."
+        ],
+        [
+          "Pre-admission letter",
+          "Helpful, and still subject to the national quota.",
+          "Often decisive. Supervisor backing carries the file."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "O tipo B costuma servir à estratégia direta de pós",
+      "body": "Para muitos candidatos a mestrado e doutorado, o tipo B é o caminho prático: premia o encaixe no departamento e o contato cedo com o orientador. O tipo A continua valioso quando a embaixada ou o ministério organizam bem o seu perfil."
+    },
+    "sections": [
+      {
+        "id": "eligibility",
+        "heading": "Como a elegibilidade da bolsa CSC muda entre o tipo A e o tipo B?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Os sinais de qualidade são parecidos: força acadêmica, objetivo claro e dossiê completo. A diferença grande é quem avalia e encaminha a candidatura primeiro."
+          },
+          {
+            "kind": "p",
+            "text": "Se o seu perfil fica mais forte ligado a um laboratório ou a um orientador, a rota direta da universidade costuma contar uma história mais coerente."
+          }
+        ]
+      },
+      {
+        "id": "timing",
+        "heading": "Quando começar a preparar qualquer uma das rotas?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Comece antes de a janela abrir, para carta de recomendação e texto não saírem corridos. O atraso perde mais por dossiê incompleto do que por mérito."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-16",
+    "dateModified": "2026-12-07"
+  },
+  "lcl-vs-fcl-china-shipping": {
+    "title": "Frete LCL ou FCL da China | Comparar",
+    "heading": "Frete LCL ou FCL da China",
+    "description": "Compare contêiner compartilhado e contêiner cheio da China: volume, risco de manuseio e o comportamento do custo landed.",
+    "summary": "O LCL costuma servir a volumes menores de teste. O FCL fica mais forte quando a carga justifica a economia de um contêiner cheio. A virada não é só o frete: entram o manuseio no destino e o risco de avaria. Decida pelo custo landed inteiro e pela confiabilidade, não por uma linha da cotação.",
+    "lede": "Compare contêiner compartilhado e contêiner cheio da China: volume, risco de manuseio e o comportamento do custo landed.",
+    "updated": "Atualizado em: 2026-12-07",
+    "tocHeading": "Nesta página",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "Tabela de comparação"
+      },
+      {
+        "id": "verdict",
+        "title": "LCL para testar, FCL para escalar"
+      },
+      {
+        "id": "cost-model",
+        "title": "Como comparar o custo landed de LCL e FCL?"
+      },
+      {
+        "id": "risk-choice",
+        "title": "Que riscos operacionais mudam entre LCL e FCL?"
+      }
+    ],
+    "faqs": {
+      "heading": "Perguntas sobre Frete LCL ou FCL da China",
+      "items": [
+        {
+          "question": "O LCL é sempre mais barato no primeiro embarque?",
+          "answer": "Nem sempre. Pode parecer mais barato na frente, mas o manuseio no destino muda o custo landed. Compare a estrutura inteira da fatura."
+        },
+        {
+          "question": "Vários fornecedores podem dividir um FCL?",
+          "answer": "Sim. Com consolidação planejada, cargas de mais de um fornecedor seguem no mesmo contêiner."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "Próximos passos relacionados",
+      "items": [
+        {
+          "href": "/compare/sea-vs-air-freight",
+          "title": "Compare frete marítimo e aéreo",
+          "text": "Escolha o modal pelo equilíbrio de prazo e custo."
+        },
+        {
+          "href": "/tools/trade-cost-calculator",
+          "title": "Modele a faixa de custo landed",
+          "text": "Faça uma estimativa estruturada antes de fechar o modal."
+        },
+        {
+          "href": "/china-sourcing",
+          "title": "Peça um plano de frete à mesa de comércio",
+          "text": "Informe volume e destino para escolher a combinação de modal."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Precisa de uma recomendação de rota para o seu caso?",
+      "body": "Conte o prazo e o alvo. A Route to Abroad ajuda a escolher a rota prática e a próxima ação.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Ol%C3%A1%2C%20RouteToAbroad%2C%20mesa%20de%20com%C3%A9rcio.%20Li%20a%20compara%C3%A7%C3%A3o%20%22Frete%20LCL%20ou%20FCL%20da%20China%22%20e%20quero%20ajuda%20para%20escolher%20a%20rota%20de%20sourcing.",
+          "label": "WhatsApp da mesa de comércio"
+        }
+      ]
+    },
+    "table": {
+      "heading": "LCL ou FCL da China: onde está o ponto de virada?",
+      "headers": [
+        "Fator",
+        "LCL",
+        "FCL"
+      ],
+      "rows": [
+        [
+          "Useful shipment size",
+          "About 1 to 13 cubic metres.",
+          "About 14 to 28 cubic metres in a 20-foot box. Larger volumes suit a 40-foot box."
+        ],
+        [
+          "How you are charged",
+          "Per cubic metre or tonne, plus destination warehouse fees.",
+          "A flatter rate per container."
+        ],
+        [
+          "Door-to-door time",
+          "Often a few extra days for consolidation and unpacking.",
+          "Faster port handling once the box is sealed."
+        ],
+        [
+          "Damage and loss",
+          "Higher. More hands at the shared warehouse.",
+          "Lower. Sealed at the factory or the consolidation point."
+        ],
+        [
+          "Destination charges",
+          "Easy to underquote. Per-cubic-metre fees surprise people.",
+          "More predictable terminal and clearance charges per box."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "LCL para testar, FCL para escalar",
+      "body": "Use LCL para validar produto e demanda em volume menor. Passe ao FCL quando o pedido recorrente e o tamanho da carga tornarem a economia e a confiabilidade do contêiner mais previsíveis."
+    },
+    "sections": [
+      {
+        "id": "cost-model",
+        "heading": "Como comparar o custo landed de LCL e FCL?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Inclua origem, frete, manuseio no destino, desembaraço e entrega interna no mesmo modelo. O frete marítimo de capa esconde o custo de destino do LCL."
+          },
+          {
+            "kind": "p",
+            "text": "Em pedido recorrente, olhe não só um embarque, mas o fluxo do trimestre e o custo unitário já ajustado por avaria."
+          }
+        ]
+      },
+      {
+        "id": "risk-choice",
+        "heading": "Que riscos operacionais mudam entre LCL e FCL?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "O LCL é bom para flexibilidade em volume baixo, mas passa por mais transições de manuseio. O FCL melhora o controle quando o embarque é regular e o volume está estável."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
+  },
+  "mbbs-china-vs-india": {
+    "title": "MBBS na China ou na Índia | Comparar",
+    "heading": "MBBS na China ou na Índia",
+    "description": "Compare o MBBS na China e na Índia: estrutura de custo, reconhecimento, idioma e o risco de cada rota.",
+    "summary": "A comparação prática costuma ser a China contra as vagas privadas disponíveis na Índia, não contra a vaga pública de topo. A China pode reduzir o custo total do diploma para muitas famílias, mas o resultado depende da universidade, da disciplina de idioma e da preparação para a habilitação. Escolha a qualidade da rota antes da manchete de preço.",
+    "lede": "Compare o MBBS na China e na Índia: estrutura de custo, reconhecimento, idioma e o risco de cada rota.",
+    "updated": "Atualizado em: 2026-12-07",
+    "tocHeading": "Nesta página",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "Tabela de comparação"
+      },
+      {
+        "id": "verdict",
+        "title": "A qualidade da rota pesa mais do que a manchete"
+      },
+      {
+        "id": "fees",
+        "title": "Como ler as taxas de MBBS na China diante das opções na Índia?"
+      },
+      {
+        "id": "recognition",
+        "title": "Que checagens de reconhecimento importam nesta comparação?"
+      }
+    ],
+    "faqs": {
+      "heading": "Perguntas sobre MBBS na China ou na Índia",
+      "items": [
+        {
+          "question": "Is a Chinese MBBS better than a private MBBS in India?",
+          "answer": "On cost, an MOE-listed Chinese course is often much lower than a private Indian seat. On clinical familiarity, the Indian college wins. On recognition for India practice, China requires FMGE or NExT. Neither route is automatic."
+        },
+        {
+          "question": "Can I practise in India after MBBS from China?",
+          "answer": "Yes, if the university and your admission year meet NMC rules and you pass FMGE or NExT, then complete the required internship registration. Preparation during the degree matters."
+        },
+        {
+          "question": "Which route is cheaper overall?",
+          "answer": "A Chinese MBBS in a less expensive city can land near about US$35,000 to US$45,000 all-in on a planning estimate. Indian private seats are commonly quoted from about 60 lakh rupees in tuition alone. Government Indian seats are cheaper than both and scarce."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "Próximos passos relacionados",
+      "items": [
+        {
+          "href": "/guides/mbbs-in-china",
+          "title": "Leia o guia de MBBS na China",
+          "text": "Reconhecimento, taxas, idioma e o cronograma."
+        },
+        {
+          "href": "/tools/cost-calculator",
+          "title": "Estime a faixa de orçamento do MBBS",
+          "text": "Monte um modelo de custo antes de fechar a lista."
+        },
+        {
+          "href": "/study-in-china",
+          "title": "Fale de rotas de MBBS com a mesa de estudos",
+          "text": "Uma lista curta realista, alinhada ao orçamento e à habilitação."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Precisa de uma recomendação de rota para o seu caso?",
+      "body": "Conte o prazo e o alvo. A Route to Abroad ajuda a escolher a rota prática e a próxima ação.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Ol%C3%A1%2C%20RouteToAbroad%2C%20mesa%20de%20estudos.%20Li%20a%20compara%C3%A7%C3%A3o%20%22MBBS%20na%20China%20ou%20na%20%C3%8Dndia%22%20e%20quero%20ajuda%20para%20escolher%20a%20rota.",
+          "label": "WhatsApp da mesa de estudos"
+        }
+      ]
+    },
+    "table": {
+      "heading": "MBBS na China ou na Índia: como a família decide?",
+      "headers": [
+        "Fator",
+        "MBBS na China",
+        "MBBS na Índia"
+      ],
+      "rows": [
+        [
+          "Tuition per year",
+          "Often US$3,500 to US$8,000 at MOE-listed schools. Planning estimate.",
+          "Government seats are far cheaper. Private seats are often several lakh rupees a year."
+        ],
+        [
+          "Full course cost",
+          "Often about US$38,500 to US$83,000 over roughly 5.5 years, before flights. Planning estimate.",
+          "Government seats stay comparatively low. Private seats are often quoted from about 60 lakh rupees upward."
+        ],
+        [
+          "Licence to practise in India",
+          "FMGE or NExT, plus NMC rules for your admission year, including NEET-UG.",
+          "NExT and university registration. FMGE does not apply to Indian graduates."
+        ],
+        [
+          "Language",
+          "English in class for many programmes. About HSK 4 before clinical work.",
+          "English or a regional language you already use in clinic."
+        ],
+        [
+          "Admission gate",
+          "NEET-UG qualification for the India licence path, plus Class 12 science.",
+          "NEET rank for government seats. NEET qualification for many private seats."
+        ],
+        [
+          "Living costs",
+          "Often about US$300 to US$850 a month by city. Planning estimate.",
+          "Varies widely by city. Price the city, not a national average."
+        ],
+        [
+          "Scholarships",
+          "CSC and university awards can cut tuition. They are competitive, not guaranteed.",
+          "Uncommon at private colleges. State quotas exist."
+        ],
+        [
+          "Main risk",
+          "An unlisted university, or ignoring Chinese until clinical year.",
+          "Seat scarcity, and the price of a private seat."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "A qualidade da rota pesa mais do que a manchete",
+      "body": "Se houver uma boa opção pública no país, ela continua forte. Quando não houver, uma rota verificada na China pode ser prática, desde que reconhecimento e habilitação entrem no plano desde o primeiro dia."
+    },
+    "sections": [
+      {
+        "id": "fees",
+        "heading": "Como ler as taxas de MBBS na China diante das opções na Índia?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Não compare um número de mensalidade isolado. Compare o custo total do diploma, o gasto provável de vida e a preparação para a habilitação, juntos."
+          },
+          {
+            "kind": "p",
+            "text": "Use cartas de taxa verificadas e a tabela do ingresso vigente, e monte faixas baixa, média e alta antes de se comprometer."
+          }
+        ]
+      },
+      {
+        "id": "recognition",
+        "heading": "Que checagens de reconhecimento importam nesta comparação?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Na rota internacional, verificar a instituição e a via de habilitação no país de destino não é negociável. Na rota doméstica, o preparo para a prova e a consistência acadêmica pesam tanto quanto."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  },
+  "mbbs-china-vs-kyrgyzstan": {
+    "title": "MBBS na China ou no Quirguistão | Comparar",
+    "heading": "MBBS na China ou no Quirguistão",
+    "description": "Compare MBBS na China e no Quirguistão: orçamento, infraestrutura, ambiente clínico e o risco da habilitação.",
+    "summary": "O Quirguistão pode ter uma mensalidade de capa mais baixa. As universidades consolidadas da China costumam oferecer campus maior e integração hospitalar mais forte. A decisão depende do teto de orçamento e da tolerância à variação de qualidade. Nos dois destinos, reconhecimento e preparação para a habilitação são obrigatórios.",
+    "lede": "Compare MBBS na China e no Quirguistão: orçamento, infraestrutura, ambiente clínico e o risco da habilitação.",
+    "updated": "Atualizado em: 2026-12-07",
+    "tocHeading": "Nesta página",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "Tabela de comparação"
+      },
+      {
+        "id": "verdict",
+        "title": "Decisão de orçamento ou de estabilidade"
+      },
+      {
+        "id": "selection",
+        "title": "Como a família monta uma lista segura em qualquer destino?"
+      },
+      {
+        "id": "licensing",
+        "title": "Que planejamento de habilitação fazer antes da matrícula?"
+      }
+    ],
+    "faqs": {
+      "heading": "Perguntas sobre MBBS na China ou no Quirguistão",
+      "items": [
+        {
+          "question": "A rota de MBBS mais barata é sempre melhor no longo prazo?",
+          "answer": "Nem sempre. A mensalidade menor pode ser superada por apoio institucional mais fraco ou por mais preparo depois."
+        },
+        {
+          "question": "Os dois destinos funcionam com planejamento sério?",
+          "answer": "Sim. O que decide é a seleção disciplinada da instituição e a preparação constante para a habilitação."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "Próximos passos relacionados",
+      "items": [
+        {
+          "href": "/guides/mbbs-in-china",
+          "title": "Revise o essencial do MBBS na China",
+          "text": "Reconhecimento, taxas, idioma e cronograma em detalhe."
+        },
+        {
+          "href": "/tools/fit-check",
+          "title": "Faça o teste de compatibilidade da rota",
+          "text": "Um primeiro sinal da rota antes de fechar o destino."
+        },
+        {
+          "href": "/study-in-china",
+          "title": "Fale com a mesa de estudos antes de fechar o destino",
+          "text": "Compare reconhecimento e ingresso com uma equipe responsável."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Precisa de uma recomendação de rota para o seu caso?",
+      "body": "Conte o prazo e o alvo. A Route to Abroad ajuda a escolher a rota prática e a próxima ação.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Ol%C3%A1%2C%20RouteToAbroad%2C%20mesa%20de%20estudos.%20Li%20a%20compara%C3%A7%C3%A3o%20%22MBBS%20na%20China%20ou%20no%20Quirguist%C3%A3o%22%20e%20quero%20ajuda%20para%20escolher%20a%20rota.",
+          "label": "WhatsApp da mesa de estudos"
+        }
+      ]
+    },
+    "table": {
+      "heading": "MBBS na China ou no Quirguistão: qual rota é mais estável?",
+      "headers": [
+        "Fator",
+        "MBBS na China",
+        "MBBS no Quirguistão"
+      ],
+      "rows": [
+        [
+          "Full course cost",
+          "Often about US$38,500 to US$65,000 at MOE-listed public schools. Planning estimate.",
+          "Often about US$22,000 to US$32,000 at private academies. Planning estimate."
+        ],
+        [
+          "Licensing exam record",
+          "Stronger at established MOE-listed public schools. Still not guaranteed.",
+          "Uneven across newer private campuses. Check the campus, not the country."
+        ],
+        [
+          "Language in the ward",
+          "English in class for many programmes, plus about HSK 4 for patients.",
+          "English in class, plus Russian or Kyrgyz for many ward interactions."
+        ],
+        [
+          "Campus and hospitals",
+          "Large public universities and affiliated hospitals built for international intake.",
+          "Varies by city. Intake is concentrated in smaller private academies."
+        ],
+        [
+          "Scholarships",
+          "CSC and some provincial or university awards. Competitive.",
+          "Limited. Most students are self-funded."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "Decisão de orçamento ou de estabilidade",
+      "body": "Se o teto de orçamento for rígido, o Quirguistão pode continuar no mapa. Se der para esticar por mais profundidade institucional e mais opções de universidade, as rotas da China costumam oferecer infraestrutura acadêmica mais previsível."
+    },
+    "sections": [
+      {
+        "id": "selection",
+        "heading": "Como a família monta uma lista segura em qualquer destino?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Use um filtro duro: reconhecimento, estrutura de ensino documentada, contexto de prática clínica e sistema de apoio ao estudante."
+          },
+          {
+            "kind": "p",
+            "text": "Evite narrativa só da agência, sem evidência de verificação na instituição."
+          }
+        ]
+      },
+      {
+        "id": "licensing",
+        "heading": "Que planejamento de habilitação fazer antes da matrícula?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Confirme as exigências de habilitação do país onde pretende exercer, antes de escolher o diploma. Coloque a expectativa de prova no plano de vários anos."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
+  },
+  "sea-vs-air-freight": {
+    "title": "Frete marítimo ou aéreo da China | Comparar",
+    "heading": "Frete marítimo ou aéreo da China",
+    "description": "Compare frete marítimo e aéreo no sourcing da China: prazo, pressão de custo, risco e planejamento de estoque.",
+    "summary": "O marítimo costuma ganhar no custo por unidade. O aéreo ganha em prazo e urgência. Operações maduras de sourcing usam os dois: mar para o volume previsível e ar para lançamento ou falta. A escolha certa é a mistura de modais, não a lealdade a um só.",
+    "lede": "Compare frete marítimo e aéreo no sourcing da China: prazo, pressão de custo, risco e planejamento de estoque.",
+    "updated": "Atualizado em: 2026-12-07",
+    "tocHeading": "Nesta página",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "Tabela de comparação"
+      },
+      {
+        "id": "verdict",
+        "title": "Use uma estratégia com os dois modais"
+      },
+      {
+        "id": "landed-cost",
+        "title": "Como modelar o custo landed no marítimo e no aéreo?"
+      },
+      {
+        "id": "planning",
+        "title": "Que modelo de planejamento reduz surpresa de frete?"
+      }
+    ],
+    "faqs": {
+      "heading": "Perguntas sobre Frete marítimo ou aéreo da China",
+      "items": [
+        {
+          "question": "When does air freight from China make sense?",
+          "answer": "When a launch date is fixed, when the goods are valuable enough that freight is a small share of the price, or when you are covering a stockout. Bulk replenishment is usually sea."
+        },
+        {
+          "question": "How much cheaper is sea freight?",
+          "answer": "On a China–India planning range, sea is often about 5 to 8 times cheaper per kilogram than air, before the cost of holding inventory. A full container is usually the only economical way to move bulk."
+        },
+        {
+          "question": "LCL or FCL for a first order?",
+          "answer": "LCL while the shipment is still a trial. Move to FCL when volume makes the all-in cost per unit win. See the LCL versus FCL comparison for the cube bands."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "Próximos passos relacionados",
+      "items": [
+        {
+          "href": "/compare/lcl-vs-fcl-china-shipping",
+          "title": "Escolha LCL ou FCL no marítimo",
+          "text": "Afine a via marítima depois de escolher o modal."
+        },
+        {
+          "href": "/tools/trade-cost-calculator",
+          "title": "Estime o custo landed com o frete",
+          "text": "Rode as faixas antes de se comprometer com o modal."
+        },
+        {
+          "href": "/china-sourcing",
+          "title": "Defina o modal com a mesa de comércio",
+          "text": "Transforme urgência e orçamento numa escolha de frete confiável."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Precisa de uma recomendação de rota para o seu caso?",
+      "body": "Conte o prazo e o alvo. A Route to Abroad ajuda a escolher a rota prática e a próxima ação.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Ol%C3%A1%2C%20RouteToAbroad%2C%20mesa%20de%20com%C3%A9rcio.%20Li%20a%20compara%C3%A7%C3%A3o%20%22Frete%20mar%C3%ADtimo%20ou%20a%C3%A9reo%20da%20China%22%20e%20quero%20ajuda%20para%20escolher%20a%20rota%20de%20sourcing.",
+          "label": "WhatsApp da mesa de comércio"
+        }
+      ]
+    },
+    "table": {
+      "heading": "Frete marítimo ou aéreo da China: quando usar cada um?",
+      "headers": [
+        "Fator",
+        "Frete marítimo",
+        "Frete aéreo"
+      ],
+      "rows": [
+        [
+          "Transit",
+          "Often 18 to 25 days port to port on a China–India lane, plus customs. Other destinations differ.",
+          "Often 3 to 7 days door to door, including clearance."
+        ],
+        [
+          "Relative cost",
+          "The baseline for bulk.",
+          "Often about 5 to 8 times sea per kilogram. A planning range, not a tariff."
+        ],
+        [
+          "Best cargo",
+          "Bulk, replenishment, and low value density.",
+          "Launches, samples, spares, and some electronics."
+        ],
+        [
+          "How it is booked",
+          "LCL for trials, FCL when the cube justifies a box.",
+          "Consolidation or a direct flight, charged on chargeable weight."
+        ],
+        [
+          "Main risk",
+          "Port congestion and blank sailings around holiday weeks.",
+          "Capacity prices spike around trade-fair season."
+        ],
+        [
+          "Cash flow",
+          "Slower inventory, lower freight.",
+          "Faster inventory, freight-heavy cost."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "Use uma estratégia com os dois modais",
+      "body": "Na maior parte do sourcing, o marítimo leva o volume planejado e o aéreo fica reservado à urgência. Monte as duas vias antes, para a emergência ser plano, não improviso."
+    },
+    "sections": [
+      {
+        "id": "landed-cost",
+        "heading": "Como modelar o custo landed no marítimo e no aéreo?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Compare o modal dentro da economia da unidade e da premissa de venda, não como cotação isolada de transporte. O modal mais rápido ainda pode compensar em bem de margem alta ou com prazo apertado."
+          }
+        ]
+      },
+      {
+        "id": "planning",
+        "heading": "Que modelo de planejamento reduz surpresa de frete?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Defina a via marítima padrão, reserve a via aérea de emergência e marque o gatilho que troca o modal. Isso evita decisão premium no improviso, quando o estoque aperta."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  },
+  "tsinghua-vs-peking": {
+    "title": "Tsinghua ou Universidade de Pequim | Comparar",
+    "heading": "Tsinghua ou Universidade de Pequim",
+    "description": "Compare Tsinghua e a Universidade de Pequim pela força acadêmica, pelo encaixe do programa e pelo perfil do candidato internacional.",
+    "summary": "Escolha pelo encaixe da área, não pelo atalho de prestígio. A Tsinghua costuma ser preferida em engenharia e tecnologia. A Universidade de Pequim costuma ser preferida em humanidades, políticas públicas e ciências sociais. As duas são muito concorridas. Uma narrativa clara de encaixe pesa mais do que ranking genérico.",
+    "lede": "Compare Tsinghua e a Universidade de Pequim pela força acadêmica, pelo encaixe do programa e pelo perfil do candidato internacional.",
+    "updated": "Atualizado em: 2026-12-07",
+    "tocHeading": "Nesta página",
+    "toc": [
+      {
+        "id": "comparison-table",
+        "title": "Tabela de comparação"
+      },
+      {
+        "id": "verdict",
+        "title": "O encaixe da área deve liderar a decisão"
+      },
+      {
+        "id": "scholarship",
+        "title": "As duas universidades entram na rota da bolsa CSC?"
+      },
+      {
+        "id": "application",
+        "title": "Como planejar a candidatura a estas duas universidades?"
+      }
+    ],
+    "faqs": {
+      "heading": "Perguntas sobre Tsinghua ou Universidade de Pequim",
+      "items": [
+        {
+          "question": "Uma delas é sempre mais fácil para o candidato internacional?",
+          "answer": "Em geral, não. A seletividade depende muito do programa e do nível, e as duas são muito concorridas."
+        },
+        {
+          "question": "Devo me candidatar às duas ou escolher uma?",
+          "answer": "Candidate-se pela lógica de encaixe do programa. Muita gente inclui as duas, com posicionamento claro por área."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "Próximos passos relacionados",
+      "items": [
+        {
+          "href": "/universities/tsinghua-university",
+          "title": "Leia o perfil da Tsinghua",
+          "text": "Contexto de programa e orientação de lista para a Tsinghua."
+        },
+        {
+          "href": "/universities/peking-university",
+          "title": "Leia o perfil da Universidade de Pequim",
+          "text": "Encaixe e notas de planejamento da Universidade de Pequim."
+        },
+        {
+          "href": "/tools/scholarship-eligibility",
+          "title": "Confira a elegibilidade da rota de bolsa",
+          "text": "Um primeiro sinal de encaixe de bolsa antes de protocolar."
+        },
+        {
+          "href": "/study-in-china",
+          "title": "Monte a lista curta com a mesa de estudos",
+          "text": "Leve esta comparação para o encaixe do programa e o ingresso."
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Precisa de uma recomendação de rota para o seu caso?",
+      "body": "Conte o prazo e o alvo. A Route to Abroad ajuda a escolher a rota prática e a próxima ação.",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Ol%C3%A1%2C%20RouteToAbroad%2C%20mesa%20de%20estudos.%20Li%20a%20compara%C3%A7%C3%A3o%20%22Tsinghua%20ou%20Universidade%20de%20Pequim%22%20e%20quero%20ajuda%20para%20escolher%20a%20rota.",
+          "label": "WhatsApp da mesa de estudos"
+        }
+      ]
+    },
+    "table": {
+      "heading": "Tsinghua ou Pequim: qual encaixa no seu programa?",
+      "headers": [
+        "Fator",
+        "Universidade Tsinghua",
+        "Universidade de Pequim"
+      ],
+      "rows": [
+        [
+          "Identity",
+          "Engineering and technology.",
+          "Humanities, sciences, and policy."
+        ],
+        [
+          "How rankings are usually read",
+          "Often placed among the global top 25, and higher in engineering. Rankings move.",
+          "Often placed among the global top 15 overall. Rankings move."
+        ],
+        [
+          "International flagships",
+          "Computer science, AI, engineering, and management programmes including Schwarzman.",
+          "Economics, international relations, Chinese studies, and Yenching."
+        ],
+        [
+          "Campus",
+          "Haidian. Labs and a collegiate engineering campus.",
+          "Haidian. Gardens and Weiming Lake, across the district."
+        ],
+        [
+          "Who thrives",
+          "Builders and researchers in STEM.",
+          "Analysts in policy, humanities, and many sciences."
+        ]
+      ]
+    },
+    "verdict": {
+      "heading": "O encaixe da área deve liderar a decisão",
+      "body": "As duas são escolhas de elite. A melhor é aquela cujo departamento e contexto de orientação batem com a sua área. Construa a candidatura em evidência do programa, não só na marca."
+    },
+    "sections": [
+      {
+        "id": "scholarship",
+        "heading": "As duas universidades entram na rota da bolsa CSC?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Sim. As duas entram no planejamento de bolsa e as duas continuam muito concorridas. O resultado depende da qualidade do perfil e do encaixe do programa, não só do nome da instituição."
+          }
+        ]
+      },
+      {
+        "id": "application",
+        "heading": "Como planejar a candidatura a estas duas universidades?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Use textos dirigidos, opções de reserva realistas e contato cedo quando o programa espera alinhamento com o orientador."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-07"
+  }
+}

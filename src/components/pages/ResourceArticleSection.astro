@@ -1,0 +1,43 @@
+---
+import type { ResourceSection } from '../../data/preview-resources/details';
+interface Props { section: ResourceSection; trustedBody?: string; trustedHeading?: string }
+const { section, trustedBody, trustedHeading } = Astro.props;
+---
+<section class="resource-answer" id={section.id}>
+  <h2 class="desktop"> {trustedHeading != null ? <Fragment set:html={trustedHeading} /> : section.heading} </h2>
+  <div class="desktop">
+    {trustedBody != null ? <Fragment set:html={trustedBody} /> : section.blocks.map((block) => block.kind === 'ol' ? <ol>{block.items.map((item) => <li>{item}</li>)}</ol> :
+      block.kind === 'ul' ? <ul>{block.items.map((item) => <li>{item}</li>)}</ul> :
+      'text' in block ? <p class:list={[block.kind === 'note' && 'inline-note']}>{block.text}</p> : null
+    )}
+  </div>
+  <details class="mobile">
+    <summary><h2>{trustedHeading != null ? <Fragment set:html={trustedHeading} /> : section.heading}</h2><span aria-hidden="true">+</span></summary>
+    {trustedBody != null ? <Fragment set:html={trustedBody} /> : section.blocks.map((block) => block.kind === 'ol' ? <ol>{block.items.map((item) => <li>{item}</li>)}</ol> :
+      block.kind === 'ul' ? <ul>{block.items.map((item) => <li>{item}</li>)}</ul> :
+      'text' in block ? <p class:list={[block.kind === 'note' && 'inline-note']}>{block.text}</p> : null
+    )}
+  </details>
+</section>
+
+<style>
+  .resource-answer { scroll-margin-block-start: 7rem; border-block-end: 1px solid var(--color-line); }
+  .desktop { display: none; }
+  .mobile { padding-block: .8rem; }
+  summary { min-block-size: 3rem; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary span { flex-shrink: 0; display: grid; place-content: center; inline-size: 2.25rem; block-size: 2.25rem; border-radius: 50%; background: var(--color-paper-2); color: var(--color-blue); }
+  details[open] summary span { transform: rotate(45deg); }
+  h2 { font-size: clamp(1.2rem, 2.5vw, 1.95rem); line-height: 1.2; }
+  .resource-answer :global(p), .resource-answer :global(ol), .resource-answer :global(ul) { margin-block-start: 1rem; line-height: 1.65; color: var(--color-ink-2); }
+  .resource-answer :global(table) { border-collapse: collapse; display: block; max-inline-size: 100%; overflow-x: auto; margin-block-start: 1rem; }
+  .resource-answer :global(td), .resource-answer :global(th) { padding: .55rem; border-block-end: 1px solid var(--color-line); text-align: start; }
+
+  li + li { margin-block-start: .4rem; }
+  .inline-note { background: color-mix(in srgb, var(--color-sky) 45%, transparent); border-radius: .8rem; padding: .8rem 1rem; }
+  @media (min-width: 48rem) {
+    .resource-answer { padding-block: 2rem; }
+    .desktop { display: block; }
+    .mobile { display: none; }
+  }
+</style>

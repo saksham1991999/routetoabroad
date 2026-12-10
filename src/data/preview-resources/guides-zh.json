@@ -1,0 +1,2350 @@
+{
+  "china-sourcing-guide": {
+    "title": "中国采购指南：供应商核验、验厂、验货与发运｜Route to Abroad",
+    "heading": "中国采购指南：供应商核验、验厂、验货与发运",
+    "description": "第一次从中国采购，可按供应商初选、验厂、定规格与封样、分阶段验货、付款和发运的顺序推进。了解如何约定 AQL 抽检标准、用验货及发运凭证控制尾款，并比较拼箱和整箱的到岸总成本。",
+    "summary": "从中国采购，先核验供应商再议价，确认规格并封样后再安排生产。生产初期和接近完工时分阶段验货，尾款与可核实的验货结果和发运凭证挂钩。只比单价，不核验工厂、不盯验货和清关，省下的货款可能抵不过质量问题或延误造成的损失。",
+    "lede": "第一次从中国采购，可按供应商初选、验厂、定规格与封样、分阶段验货、付款和发运的顺序推进。了解如何约定 AQL 抽检标准、用验货及发运凭证控制尾款，并比较拼箱和整箱的到岸总成本。",
+    "updated": "最近更新: 2026-12-07",
+    "tocHeading": "本页目录",
+    "toc": [
+      {
+        "id": "candidate-list",
+        "title": "How do you build a supplier shortlist that is more than a directory listing?"
+      },
+      {
+        "id": "supplier-check",
+        "title": "How do you audit a factory in China before you negotiate price?"
+      },
+      {
+        "id": "specs-and-samples",
+        "title": "How should a golden sample be locked before production starts?"
+      },
+      {
+        "id": "quality-gates",
+        "title": "When should quality checks happen during production?"
+      },
+      {
+        "id": "payment-and-shipping",
+        "title": "What payment structure is practical for a first China order?"
+      },
+      {
+        "id": "destination-compliance",
+        "title": "What compliance should be ready before the ship sails?"
+      },
+      {
+        "id": "logistics-choice",
+        "title": "How do you choose LCL, FCL, or air for the first shipments?"
+      },
+      {
+        "id": "trade-desk",
+        "title": "What does the trade desk do on a sourcing route?"
+      }
+    ],
+    "faqs": {
+      "heading": "咨询事项：中国采购指南：供应商核验、验厂、验货与发运",
+      "items": [
+        {
+          "question": "How do I verify a Chinese supplier?",
+          "answer": "Check the business licence against the factory address, the export scope for your HS code, and years in operation. The decisive step is a physical factory audit. Trading companies posing as factories are the most common trap."
+        },
+        {
+          "question": "What payment terms should I accept for a first order?",
+          "answer": "Do not pay 100 percent in advance. A common pattern is a deposit by telegraphic transfer and the balance against a copy of the bill of lading, with escrow on a first engagement. A letter of credit at sight becomes practical for larger repeat orders."
+        },
+        {
+          "question": "Do I need an on-site audit if the price is already good?",
+          "answer": "Yes. Price without verification is not a saving. The audit confirms who manufactures, what capacity exists, and whether quality control matches the specification."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "接下来可以做什么",
+      "items": [
+        {
+          "href": "/china-sourcing",
+          "title": "请贸易服务台规划中国采购流程",
+          "text": "提供产品、采购量和目的地，明确下一步怎么走。"
+        },
+        {
+          "href": "/tools/trade-cost-calculator",
+          "title": "估算到岸总成本区间",
+          "text": "先测算货款、运费和进口费用的大致范围。"
+        },
+        {
+          "href": "/compare/lcl-vs-fcl-china-shipping",
+          "title": "按货量比较拼箱和整箱",
+          "text": "看看货量达到什么水平时，拼箱不再划算。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "",
+      "body": "把您的需求发给 Route to Abroad，我们将在一个工作日内回复。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E8%B4%B8%E6%98%93%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E5%AE%8C%E4%BA%86%E3%80%8A%E4%B8%AD%E5%9B%BD%E9%87%87%E8%B4%AD%E6%8C%87%E5%8D%97%EF%BC%9A%E4%BE%9B%E5%BA%94%E5%95%86%E6%A0%B8%E9%AA%8C%E3%80%81%E9%AA%8C%E5%8E%82%E3%80%81%E9%AA%8C%E8%B4%A7%E4%B8%8E%E5%8F%91%E8%BF%90%E3%80%8B%EF%BC%8C%E6%83%B3%E8%AF%B7%E6%95%99%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%AF%A5%E6%80%8E%E4%B9%88%E6%8E%A8%E8%BF%9B%E9%87%87%E8%B4%AD%E3%80%82",
+          "label": "用 WhatsApp 咨询贸易服务台"
+        },
+        {
+          "href": "https://wa.me/8618802329491",
+          "label": "中国 +86 188 0232 9491"
+        },
+        {
+          "href": "https://wa.me/919633061109",
+          "label": "印度 +91 96330 61109"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "candidate-list",
+        "heading": "How do you build a supplier shortlist that is more than a directory listing?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Directory contacts and trade-fair cards are candidates, not suppliers. Filter for manufacturer versus trading company, a licence scope that matches the product, and real export history into your destination market. Aim for five to eight candidates, then narrow to two or three for sampling."
+          },
+          {
+            "kind": "p",
+            "text": "Shortlists can draw on a network of 200+ vetted factories. The trade desk still checks the plant you will actually use before any commitment."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "Read the business licence scope: manufacturer or trading company.",
+              "Match the product category to what the factory actually runs.",
+              "Ask for export history into your destination, not a generic claim."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "supplier-check",
+        "heading": "How do you audit a factory in China before you negotiate price?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "A one-day factory audit answers what a certificate cannot: whether the registered address matches the plant, what the real capacity is, whose machines are on the floor, and how quality is handled today. That check is usually cheaper than one failed container."
+          },
+          {
+            "kind": "p",
+            "text": "The common trap is a trading company presented as a factory, adding a margin you never see. Route to Abroad LLC is registered in Wyoming, and the China office is in Chongqing. Audits happen at the plant. Guangzhou is a sourcing and port city, not an office."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "Match the licence name, registered address, and operating address.",
+              "Confirm export scope for your product family and HS code.",
+              "Require a current photo and video report before final negotiation."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "specs-and-samples",
+        "heading": "How should a golden sample be locked before production starts?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Treat sample approval as a contract. Date, sign, and seal a golden sample in three copies: factory, buyer, and inspector. Later disputes are resolved against that sample plus a bilingual specification."
+          },
+          {
+            "kind": "p",
+            "text": "The specification should name materials, tolerances, colours, packaging, markings, and the test standard. Verbal approval is how batches drift."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "Issue one final specification version before the deposit.",
+              "Tie approved sample photos to each purchase-order line.",
+              "Write packaging, barcode, and carton expectations into the spec."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quality-gates",
+        "heading": "When should quality checks happen during production?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Do not wait for finished cartons. A practical pattern is an early line check near 20 percent of production and an AQL sample near 80 percent, then loading supervision before the container is sealed."
+          },
+          {
+            "kind": "p",
+            "text": "AQL only works when defect classes and acceptance numbers are agreed before the inspector arrives. Each gate should produce a report before more money moves."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "Early gate: materials and first-piece match the approved spec.",
+              "Late gate: AQL sampling against that same spec.",
+              "Pre-shipment: right goods, right count, right seal."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "payment-and-shipping",
+        "heading": "What payment structure is practical for a first China order?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Never pay 100 percent in advance. A common first-order pattern is about 30 percent deposit to cover materials, then about 70 percent against a copy of the bill of lading, once inspection evidence is in hand. These splits are a planning pattern, not a quote."
+          },
+          {
+            "kind": "p",
+            "text": "A letter of credit at sight can suit larger repeat orders. Escrow can suit a first engagement. Pay suppliers only into a corporate account, never a personal one."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "Order confirmation: deposit covers materials, not the full invoice.",
+              "Pre-shipment inspection pass: evidence before the balance is prepared.",
+              "Against the bill of lading copy: the balance moves when goods are on the water."
+            ]
+          },
+          {
+            "kind": "note",
+            "text": "Payment splits vary by order size and relationship. Ask the trade desk for the structure that fits this shipment."
+          }
+        ]
+      },
+      {
+        "id": "destination-compliance",
+        "heading": "What compliance should be ready before the ship sails?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Classify the HS code before production ends. It drives duty, restrictions, and whether a product standard applies in the destination country. Paperwork built during production clears in days. Paperwork built after arrival costs demurrage."
+          },
+          {
+            "kind": "p",
+            "text": "Importers into India should also read the India corridor guide for BIS, wireless approvals, and food or device rules. Other destinations have their own standards. Confirm the exact code against the current notified list. Do not assume a certificate from a previous product still applies."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "HS classification, invoice, packing list, bill of lading, and certificate of origin.",
+              "Destination product standards and test reports required for that code.",
+              "Customs valuation documents agreed before the vessel departs."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "logistics-choice",
+        "heading": "How do you choose LCL, FCL, or air for the first shipments?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Less-than-container load suits trial volumes. A full container becomes the practical choice once the cargo fills enough space that destination handling on a shared box wipes out the saving. Compare total landed cost, not the ocean-freight line alone."
+          },
+          {
+            "kind": "p",
+            "text": "Air is much faster than sea and commonly several times the cost. Use it for launches, spares, and high-value density goods. Sea remains the default for bulk replenishment."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "LCL for early trials while volume is still small.",
+              "FCL once volume and repeat orders justify a sealed container.",
+              "Air only when speed changes the sell-through, not as the default."
+            ]
+          },
+          {
+            "kind": "note",
+            "text": "Mode choice depends on cube, weight, and destination. Model the range before you book."
+          }
+        ]
+      },
+      {
+        "id": "trade-desk",
+        "heading": "What does the trade desk do on a sourcing route?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "The standard path is shortlist, audit, sampling, inspection gates, customs documents, and freight. The trade desk is paid when the goods ship: a success-fee model, not a fee for an introduction."
+          },
+          {
+            "kind": "p",
+            "text": "Bring a product and a target price. The desk comes back with a landed-cost picture you can compare before you commit."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-10-15",
+    "dateModified": "2026-12-07"
+  },
+  "china-student-visa": {
+    "title": "中国学生签证指南：JW202、X1／X2 与居留许可｜Route to Abroad",
+    "heading": "中国学生签证指南：JW202、X1／X2 与居留许可",
+    "description": "办理中国学生签证前，先核对录取通知书、护照及 JW202 或 JW201 表，按学习期限选择 X1 或 X2。了解递交材料的顺序、怎样给预约和补件留出时间，以及持 X1 入境后如何办理居留许可。",
+    "summary": "来华读学位通常先取得录取通知书及 JW202 或 JW201 表，再申请 X1 学生签证，入境后按规定期限办理居留许可。学习不超过 180 天的短期项目通常走 X2。姓名、日期和护照号码要逐项核对，给预约和补件留出时间，避免错过入学批次。",
+    "lede": "办理中国学生签证前，先核对录取通知书、护照及 JW202 或 JW201 表，按学习期限选择 X1 或 X2。了解递交材料的顺序、怎样给预约和补件留出时间，以及持 X1 入境后如何办理居留许可。",
+    "updated": "最近更新: 2026-12-07",
+    "tocHeading": "本页目录",
+    "toc": [
+      {
+        "id": "document-chain",
+        "title": "Which documents must exist before you apply for a China student visa?"
+      },
+      {
+        "id": "offer-to-visa",
+        "title": "What are the steps from an offer letter to a visa in your passport?"
+      },
+      {
+        "id": "x1-vs-x2",
+        "title": "What is the difference between an X1 and an X2 visa?"
+      },
+      {
+        "id": "pitfalls",
+        "title": "Which mistakes actually delay or cancel a student visa?"
+      },
+      {
+        "id": "after-arrival",
+        "title": "What happens in the first 30 days after you land?"
+      }
+    ],
+    "faqs": {
+      "heading": "咨询事项：中国学生签证指南：JW202、X1／X2 与居留许可",
+      "items": [
+        {
+          "question": "What is the difference between an X1 and an X2 visa?",
+          "answer": "X1 is for programmes longer than 180 days and must become a residence permit within 30 days of arrival. X2 is for courses of 180 days or less and is not converted into residence."
+        },
+        {
+          "question": "How long does the China student visa take?",
+          "answer": "Once you hold the Admission Notice and the JW form, embassy processing is often about four to eight weeks including appointment waits. July and August are slower. The JW form, not the visa counter, is usually the long pole."
+        },
+        {
+          "question": "Can I travel outside China on an X1 before the residence permit?",
+          "answer": "No. The X1 is single-entry and ends if you exit before conversion. Finish the residence permit first."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "接下来可以做什么",
+      "items": [
+        {
+          "href": "/study-in-china",
+          "title": "规划来华留学全流程",
+          "text": "把申请、奖学金、学生签证和入境后的安排放进同一份计划。"
+        },
+        {
+          "href": "/tools/document-checklist",
+          "title": "生成学生签证材料清单",
+          "text": "按个人情况列好材料，再去预约递交。"
+        },
+        {
+          "href": "/guides/china-visa-types",
+          "title": "比较中国旅游、商务和学生签证",
+          "text": "了解来华目的不同，签证类别有什么区别。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "",
+      "body": "把您的需求发给 Route to Abroad，我们将在一个工作日内回复。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E7%95%99%E5%AD%A6%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E5%AE%8C%E4%BA%86%E3%80%8A%E4%B8%AD%E5%9B%BD%E5%AD%A6%E7%94%9F%E7%AD%BE%E8%AF%81%E6%8C%87%E5%8D%97%EF%BC%9AJW202%E3%80%81X1%EF%BC%8FX2%20%E4%B8%8E%E5%B1%85%E7%95%99%E8%AE%B8%E5%8F%AF%E3%80%8B%EF%BC%8C%E5%87%86%E5%A4%87%E5%BC%80%E5%A7%8B%E7%94%B3%E8%AF%B7%EF%BC%8C%E6%83%B3%E8%AF%B7%E6%95%99%E4%B8%8B%E4%B8%80%E6%AD%A5%E8%AF%A5%E6%80%8E%E4%B9%88%E5%81%9A%E3%80%82",
+          "label": "用 WhatsApp 咨询留学服务台"
+        },
+        {
+          "href": "https://wa.me/8618802329491",
+          "label": "中国 +86 188 0232 9491"
+        },
+        {
+          "href": "https://wa.me/919633061109",
+          "label": "印度 +91 96330 61109"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "document-chain",
+        "heading": "Which documents must exist before you apply for a China student visa?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "The chain has a fixed order. The university issues an Admission Notice that states the programme and dates. The provincial education channel then issues the study form: JW202 for most self-funded and university-route students, including many Type B scholarship awards, and JW201 for the Type A government channel. The embassy stamps an X1 using those two documents plus your passport, application form, photo, and physical examination record."
+          },
+          {
+            "kind": "p",
+            "text": "No JW form, no visa. Universities that issue the form late are what wreck a September intake. Chase it early, or ask the study desk to chase it."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "Admission Notice: formal offer with programme and dates.",
+              "JW202 or JW201: the study form that matches your route.",
+              "Passport, visa form, photo, and a complete physical examination record."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "offer-to-visa",
+        "heading": "What are the steps from an offer letter to a visa in your passport?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Check the Admission Notice and JW form against the passport before you book anything. Names, passport number, and dates must match exactly. A mismatch means a re-issue, not a small correction at the counter."
+          },
+          {
+            "kind": "p",
+            "text": "Complete the physical examination on the official form at an accepted clinic. Every field must be filled, stamped, and sealed with the photo attached. Incomplete forms are the most common avoidable rejection. Then book the embassy, consulate, or visa-centre appointment for your passport, attend, and pay the visa fee. Processing is often about four to seven working days, with slower queues in July and August. Fees vary by post. Confirm the current fee before you file."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "Match every name and number to the passport before filing.",
+              "Use a complete, sealed physical examination, not an old incomplete copy.",
+              "File early in peak season. Do not book a one-way flight before the visa is granted."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "x1-vs-x2",
+        "heading": "What is the difference between an X1 and an X2 visa?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "X1 covers programmes longer than 180 days, which is the degree route. It is single-entry. You must convert it to a residence permit within 30 days of arrival at the local exit-entry administration. The university international office usually coordinates this in registration week, often with another physical and the university's registration papers."
+          },
+          {
+            "kind": "p",
+            "text": "X2 covers short courses of 180 days or less, such as a summer school or a one-semester exchange. There is no residence permit, and the visa is generally not extended into a longer stay. Plan any travel outside China after the course, not during it."
+          }
+        ]
+      },
+      {
+        "id": "pitfalls",
+        "heading": "Which mistakes actually delay or cancel a student visa?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Most failures are document hygiene, not eligibility. The X1 dies if you leave China before the residence permit is issued. An L visa is not a way to 'sort the student visa later'."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "Name or passport mismatches between the Admission Notice and the JW form.",
+              "A physical exam older than six months, or missing the official seal.",
+              "Entering on the wrong visa category, or exiting before the residence permit.",
+              "Buying a one-way ticket before the visa is in the passport. Airlines check."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "after-arrival",
+        "heading": "What happens in the first 30 days after you land?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Enter on the X1 and stay in China until the residence permit is issued. Registration week usually covers the university paperwork, the permit fee, and the appointment at exit-entry. Keep the Admission Notice, JW form, and passport together."
+          },
+          {
+            "kind": "p",
+            "text": "The study desk tracks the JW form from the university side, pre-checks the file, and walks through the residence-permit step in the first week. The document checklist tool builds a personalised list before you book the appointment."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-10-18",
+    "dateModified": "2026-12-07"
+  },
+  "china-travel-guide": {
+    "title": "首次中国旅行攻略：北京、西安、上海 10 至 12 天｜Route to Abroad",
+    "heading": "首次中国旅行攻略：北京、西安、上海 10 至 12 天",
+    "description": "第一次来中国旅行，可参考北京、西安、上海的 10 至 12 天路线。了解如何安排城市顺序、提前开通扫码支付、选择高铁或国内航班，以及怎样按季节、酒店和交通方式估算预算并安排签证。",
+    "summary": "第一次来中国旅行，北京、西安、上海串成 10 至 12 天的行程，既能看历史古迹，也能体验现代都市，城际交通也好安排。出发前准备好扫码支付，并按距离和时间在高铁和国内航班之间选择。尤其是旺季，尽早确认签证安排，再落实车票和住宿。",
+    "lede": "第一次来中国旅行，可参考北京、西安、上海的 10 至 12 天路线。了解如何安排城市顺序、提前开通扫码支付、选择高铁或国内航班，以及怎样按季节、酒店和交通方式估算预算并安排签证。",
+    "updated": "最近更新: 2026-12-07",
+    "tocHeading": "本页目录",
+    "toc": [
+      {
+        "id": "route-plan",
+        "title": "What route works for a first visit to China?"
+      },
+      {
+        "id": "payments",
+        "title": "How do you pay for daily expenses in China?"
+      },
+      {
+        "id": "transport",
+        "title": "When is high-speed rail a better choice than a flight?"
+      },
+      {
+        "id": "budget-and-visa",
+        "title": "What should a mid-range day in China cost, and when should you go?"
+      },
+      {
+        "id": "travel-desk",
+        "title": "What does the travel desk arrange on this route?"
+      }
+    ],
+    "faqs": {
+      "heading": "咨询事项：首次中国旅行攻略：北京、西安、上海 10 至 12 天",
+      "items": [
+        {
+          "question": "How many days are enough for a first China trip?",
+          "answer": "Ten to twelve days covers Beijing, Xi'an, and Shanghai at a manageable pace. Add Guilin and Yangshuo, or Chengdu, if you want another three or four days."
+        },
+        {
+          "question": "How much does a China trip cost per day?",
+          "answer": "A mid-range planning band is about US$90 to US$150 per person per day for hotel, food, local transport, and entries, excluding international flights. Group travel is usually lower. Private travel is higher."
+        },
+        {
+          "question": "Do I need a visa for tourism in China?",
+          "answer": "It depends on your passport. Many visitors need an L visa with an itinerary and bookings. Some passports qualify for visa-free entry or transit that changes by policy. Check the current rule before you book."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "接下来可以做什么",
+      "items": [
+        {
+          "href": "/china-travel",
+          "title": "规划你的中国旅行路线",
+          "text": "用旅行服务台的规划工具选择行程类型、出行月份和同行人数。"
+        },
+        {
+          "href": "/guides/china-visa-types",
+          "title": "选择适合行程的中国签证",
+          "text": "按观光或商务等实际活动选择签证类别。"
+        },
+        {
+          "href": "/cities",
+          "title": "查看中国各城市指南",
+          "text": "按预算、季节和出行目的挑选城市组合。"
+        },
+        {
+          "href": "/tools/timeline-planner",
+          "title": "整理一份旅行时间清单",
+          "text": "把签证递交、预订窗口和城市顺序放进同一份计划。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "",
+      "body": "把您的需求发给 Route to Abroad，我们将在一个工作日内回复。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E6%97%85%E8%A1%8C%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E5%AE%8C%E4%BA%86%E3%80%8A%E9%A6%96%E6%AC%A1%E4%B8%AD%E5%9B%BD%E6%97%85%E8%A1%8C%E6%94%BB%E7%95%A5%EF%BC%9A%E5%8C%97%E4%BA%AC%E3%80%81%E8%A5%BF%E5%AE%89%E3%80%81%E4%B8%8A%E6%B5%B7%2010%20%E8%87%B3%2012%20%E5%A4%A9%E3%80%8B%EF%BC%8C%E6%83%B3%E8%AF%B7%E6%95%99%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%AF%A5%E6%80%8E%E4%B9%88%E5%AE%89%E6%8E%92%E8%A1%8C%E7%A8%8B%E3%80%82",
+          "label": "用 WhatsApp 咨询旅行服务台"
+        },
+        {
+          "href": "https://wa.me/8618802329491",
+          "label": "中国 +86 188 0232 9491"
+        },
+        {
+          "href": "https://wa.me/919633061109",
+          "label": "印度 +91 96330 61109"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "route-plan",
+        "heading": "What route works for a first visit to China?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Days 1 to 4 in Beijing cover the Forbidden City, the Great Wall at Mutianyu, the Temple of Heaven, a hutong walk, and Peking duck. Days 5 to 6 in Xi'an cover the Terracotta Army, the city wall by bicycle, and the Muslim Quarter. Days 7 to 9 in Shanghai cover the Bund, Pudong, Yu Garden, a water town such as Zhujiajiao, and the former French Concession."
+          },
+          {
+            "kind": "p",
+            "text": "Optional days 10 to 12 add Guilin and Yangshuo for the Li River, or Chengdu for food and a slower city. Ten to twelve days is enough for the core three cities. Add three or four days if you want the extra leg."
+          }
+        ]
+      },
+      {
+        "id": "payments",
+        "heading": "How do you pay for daily expenses in China?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Daily life runs on QR codes, mainly Alipay and WeChat Pay. Both can link many foreign cards. Set that up before you fly. Cash works, but change is awkward, and foreign cards rarely tap directly in small shops."
+          },
+          {
+            "kind": "p",
+            "text": "The same apps are how many visitors hail a car and buy train tickets. Test a small payment on arrival day before you depend on it."
+          }
+        ]
+      },
+      {
+        "id": "transport",
+        "heading": "When is high-speed rail a better choice than a flight?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "High-speed rail, often above 300 kilometres an hour, usually beats flying under about 1,200 kilometres once you count airport time. Beijing to Xi'an is often about 4.5 to 6 hours. Xi'an to Shanghai is often about 6 to 7 hours. Beijing to Shanghai is often about 4.5 to 5.5 hours. Times vary by train."
+          },
+          {
+            "kind": "p",
+            "text": "Book with your passport number on the official rail channel or a major booking site. Golden Week and lunar new year trains sell out. Buy when sales open, not the week you travel."
+          }
+        ]
+      },
+      {
+        "id": "budget-and-visa",
+        "heading": "What should a mid-range day in China cost, and when should you go?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "These are planning estimates per person, mid-range, excluding international flights. A 4-star hotel or a good guesthouse is often about US$45 to US$90. Food is often about US$15 to US$35. Local transport is often about US$5 to US$15. Entries and a guide are often about US$10 to US$25. Group tours bring the daily figure down. Private tours go up. Ask the travel desk for a current quote."
+          },
+          {
+            "kind": "p",
+            "text": "April to May and September to October are the mild months. Avoid the national holiday week around 1 to 7 October and lunar new year if you dislike crowds and peak prices. November to March is colder and quieter, and often cheaper. Many passports need an L visa filed several weeks ahead, with an itinerary and bookings. Visa-free and transit rules change often. Verify the current rule for your passport and entry port before you plan around it."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "Best weather for most visitors: April to May and September to October.",
+              "Crowds and peak prices: the October holiday week and lunar new year.",
+              "Start the visa file four to six weeks before the flight."
+            ]
+          },
+          {
+            "kind": "note",
+            "text": "Daily figures are planning estimates, not a package price. City and season move them."
+          }
+        ]
+      },
+      {
+        "id": "travel-desk",
+        "heading": "What does the travel desk arrange on this route?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "The travel desk designs private and group itineraries, books rail and internal flights, and can brief bilingual guides and restaurants, including vegetarian and halal meals. Support during the trip is on WhatsApp."
+          },
+          {
+            "kind": "p",
+            "text": "Send dates, group size, and the cities you care about. The desk drafts a day plan before you pay for hotels."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-10-21",
+    "dateModified": "2026-12-07"
+  },
+  "china-visa-types": {
+    "title": "中国签证类型：L 旅游、M 商务与 X1／X2 学生签证｜Route to Abroad",
+    "heading": "中国签证类型：L 旅游、M 商务与 X1／X2 学生签证",
+    "description": "来中国观光、拜访供应商或入学，所需签证类别和材料各不相同。对照 L 旅游、M 商务和 X1、X2 学生签证的用途，确认哪些手续要在订票前完成、哪些要在入境后办理，避免选错类别。",
+    "summary": "中国签证按实际来华目的选择：观光通常申请 L 字签证，商务洽谈或拜访供应商通常申请 M 字签证，正式学习则按学习期限选择 X1 或 X2 学生签证。各类签证的材料不同，出发前先确认适用类别和办理时间。签证类别与实际活动不符，可能耽误行程或影响入境。",
+    "lede": "来中国观光、拜访供应商或入学，所需签证类别和材料各不相同。对照 L 旅游、M 商务和 X1、X2 学生签证的用途，确认哪些手续要在订票前完成、哪些要在入境后办理，避免选错类别。",
+    "updated": "最近更新: 2026-12-07",
+    "tocHeading": "本页目录",
+    "toc": [
+      {
+        "id": "category-overview",
+        "title": "Which China visa category matches each purpose?"
+      },
+      {
+        "id": "tourist-visa",
+        "title": "What do you need for an L tourist visa?"
+      },
+      {
+        "id": "business-visa",
+        "title": "When do you need an M visa instead of a tourist visa?"
+      },
+      {
+        "id": "student-link",
+        "title": "Where do F, X1, and X2 sit for study and short programmes?"
+      },
+      {
+        "id": "transit-and-mistakes",
+        "title": "What are the two mistakes that cause the most visa trouble?"
+      }
+    ],
+    "faqs": {
+      "heading": "咨询事项：中国签证类型：L 旅游、M 商务与 X1／X2 学生签证",
+      "items": [
+        {
+          "question": "Which China visa do I need for tourism?",
+          "answer": "The L visa covers tourism, family visits, and other private purposes when your passport requires a visa. Typical grants are often 30 to 60 days per entry. Some passports qualify for visa-free entry. Check the current rule."
+        },
+        {
+          "question": "Can I do business on a tourist visa?",
+          "answer": "No. Meetings, trade fairs, and negotiations need an M visa, usually with an invitation from a Chinese company. Employment needs a Z visa."
+        },
+        {
+          "question": "Who issues a business invitation letter?",
+          "answer": "The Chinese company you are visiting issues it. The trade desk helps prepare and check the file."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "接下来可以做什么",
+      "items": [
+        {
+          "href": "/guides/china-student-visa",
+          "title": "查看中国学生签证办理全流程",
+          "text": "了解 JW202、JW201、X1、X2 以及入境后的居留许可手续。"
+        },
+        {
+          "href": "/china-travel",
+          "title": "按签证进度规划中国旅行",
+          "text": "先确定日期和出行目的，再安排正式预订。"
+        },
+        {
+          "href": "/contact",
+          "title": "咨询适合你行程的签证类别",
+          "text": "告诉我们你的来华目的和时间安排，一起理清材料。"
+        },
+        {
+          "href": "/tools/document-checklist",
+          "title": "准备签证材料清单",
+          "text": "递交使领馆前，先生成一份与你的行程匹配的材料清单。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "",
+      "body": "把您的需求发给 Route to Abroad，我们将在一个工作日内回复。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E6%97%85%E8%A1%8C%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E5%AE%8C%E4%BA%86%E3%80%8A%E4%B8%AD%E5%9B%BD%E7%AD%BE%E8%AF%81%E7%B1%BB%E5%9E%8B%EF%BC%9AL%20%E6%97%85%E6%B8%B8%E3%80%81M%20%E5%95%86%E5%8A%A1%E4%B8%8E%20X1%EF%BC%8FX2%20%E5%AD%A6%E7%94%9F%E7%AD%BE%E8%AF%81%E3%80%8B%EF%BC%8C%E6%83%B3%E8%AF%B7%E6%95%99%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%AF%A5%E6%80%8E%E4%B9%88%E5%AE%89%E6%8E%92%E8%A1%8C%E7%A8%8B%E3%80%82",
+          "label": "用 WhatsApp 咨询旅行服务台"
+        },
+        {
+          "href": "https://wa.me/8618802329491",
+          "label": "中国 +86 188 0232 9491"
+        },
+        {
+          "href": "https://wa.me/919633061109",
+          "label": "印度 +91 96330 61109"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "category-overview",
+        "heading": "Which China visa category matches each purpose?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "The alphabet is dense, but the categories that matter for study, travel, and sourcing are stable. Grants and fees change by passport and by post. Treat the durations below as typical patterns, not a promise for your nationality."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "L: tourism and family visits. Often 30 to 60 days per entry. Itinerary and bookings.",
+              "M: business, trade fairs, and negotiations. Often 30 to 90 days. Invitation from a Chinese company.",
+              "F: exchanges, study tours, and short non-degree visits. Invitation from a Chinese organisation.",
+              "X1: study longer than 180 days. Admission Notice plus JW202 or JW201.",
+              "X2: study of 180 days or less. Admission Notice plus the study form. Generally not extendable into residence.",
+              "Z: employment. Work permit notification before the visa.",
+              "G: transit. Short stay with an onward ticket. Rules change by port."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tourist-visa",
+        "heading": "What do you need for an L tourist visa?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "The usual file is a passport, the form, a photo, a day-by-day itinerary, hotel bookings, and proof of onward travel. File through the Chinese embassy, consulate, or visa centre designated for your passport. Standard processing is often about four working days plus queue time, and it slows before holidays."
+          },
+          {
+            "kind": "p",
+            "text": "Multi-entry versions exist for frequent visitors, but they are not automatic. Confirm what your post is issuing this season."
+          }
+        ]
+      },
+      {
+        "id": "business-visa",
+        "heading": "When do you need an M visa instead of a tourist visa?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Sourcing trips, trade fairs, factory visits, and contract meetings belong on an M visa. The hinge document is an invitation letter from the Chinese company you are visiting. That company issues it. The trade desk, with the China office in Chongqing, helps you prepare the file and check that the invitation matches the trip."
+          },
+          {
+            "kind": "p",
+            "text": "Employment is not allowed on an M visa. Paid work needs Z."
+          }
+        ]
+      },
+      {
+        "id": "student-link",
+        "heading": "Where do F, X1, and X2 sit for study and short programmes?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "F covers cultural exchange, a study tour, or a short academic visit invited by a recognised Chinese organisation. If the 'short course' awards credits toward a degree, ask whether X2 is the safer category before you file."
+          },
+          {
+            "kind": "p",
+            "text": "X1 and X2 are covered in the student visa guide. X1 holders must convert to a residence permit within 30 days, and the X1 ends if you exit China before that conversion."
+          }
+        ]
+      },
+      {
+        "id": "transit-and-mistakes",
+        "heading": "What are the two mistakes that cause the most visa trouble?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "China has expanded visa-free transit and short visa-free entry for some passports, provinces, and ports. Those rules change often. Treat any older article as out of date until you verify the current policy for your passport and the airport you will use."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "Activity mismatch: supplier visits on an L visa can mean fines and trouble at exit.",
+              "Last-minute filing: holiday weeks and trade-fair season double queue times."
+            ]
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-10-23",
+    "dateModified": "2026-12-07"
+  },
+  "csc-scholarship": {
+    "title": "中国政府奖学金（CSC）申请指南：A 类与 B 类｜Route to Abroad",
+    "heading": "中国政府奖学金（CSC）申请指南：A 类与 B 类",
+    "description": "申请中国政府奖学金（CSC），先弄清 A 类和 B 类分别通过什么渠道递交。了解影响评审的条件、全额与部分资助可能涵盖的费用，以及如何按目标院校和入学批次倒排材料、推荐信与申请时间。",
+    "summary": "中国政府奖学金（CSC）A 类通常走所在国的使领馆或主管部门推荐渠道，B 类直接通过参与项目的高校申请。评审不只看成绩，也看学习或研究计划、推荐信和申请方向是否契合。最好在截止前几个月开始准备，并按当期招生通知核实申请条件和资助范围。",
+    "lede": "申请中国政府奖学金（CSC），先弄清 A 类和 B 类分别通过什么渠道递交。了解影响评审的条件、全额与部分资助可能涵盖的费用，以及如何按目标院校和入学批次倒排材料、推荐信与申请时间。",
+    "updated": "最近更新: 2026-12-07",
+    "tocHeading": "本页目录",
+    "toc": [
+      {
+        "id": "type-choice",
+        "title": "Should you apply for CSC Type A or Type B?"
+      },
+      {
+        "id": "university-mix",
+        "title": "How many universities can you name on a CSC application?"
+      },
+      {
+        "id": "funding",
+        "title": "What does a full CSC award pay, and what does a partial award pay?"
+      },
+      {
+        "id": "odds",
+        "title": "How competitive is a full CSC award?"
+      },
+      {
+        "id": "documents",
+        "title": "Which documents decide a CSC file?"
+      },
+      {
+        "id": "timeline",
+        "title": "What timeline keeps a September intake eligible?"
+      },
+      {
+        "id": "honesty",
+        "title": "Can anyone guarantee a CSC scholarship?"
+      }
+    ],
+    "faqs": {
+      "heading": "咨询事项：中国政府奖学金（CSC）申请指南：A 类与 B 类",
+      "items": [
+        {
+          "question": "Is the CSC scholarship fully funded?",
+          "answer": "A full award can cover tuition, an on-campus room, medical insurance, and a monthly stipend, often about 2,500 to 3,500 yuan depending on degree level. That range is indicative. Partial awards that cover tuition only are more common. Do not plan your life on a full award until the letter arrives."
+        },
+        {
+          "question": "What marks do I need for CSC?",
+          "answer": "There is no official cutoff. Competitive full-award files are often around 80 percent or a CGPA near 3.3, and research applicants are helped by a specific proposal. Treat that as a planning benchmark, not a rule."
+        },
+        {
+          "question": "Can I apply to Type A and Type B in the same year?",
+          "answer": "Yes. You may file Type A through the home channel and Type B through a university. You can accept only one final CSC award."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "接下来可以做什么",
+      "items": [
+        {
+          "href": "/compare/csc-type-a-vs-type-b-scholarship",
+          "title": "对比 CSC A 类与 B 类奖学金",
+          "text": "选渠道前，先逐项比较两类申请的区别。"
+        },
+        {
+          "href": "/tools/scholarship-eligibility",
+          "title": "初步测评奖学金申请条件",
+          "text": "准备全套材料前，先判断哪些申请渠道适合你。"
+        },
+        {
+          "href": "/study-in-china",
+          "title": "一起规划院校申请与奖学金",
+          "text": "把院校初选、奖学金申请和签证时间放在同一份计划里。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "",
+      "body": "把您的需求发给 Route to Abroad，我们将在一个工作日内回复。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E7%95%99%E5%AD%A6%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E5%AE%8C%E4%BA%86%E3%80%8A%E4%B8%AD%E5%9B%BD%E6%94%BF%E5%BA%9C%E5%A5%96%E5%AD%A6%E9%87%91%EF%BC%88CSC%EF%BC%89%E7%94%B3%E8%AF%B7%E6%8C%87%E5%8D%97%EF%BC%9AA%20%E7%B1%BB%E4%B8%8E%20B%20%E7%B1%BB%E3%80%8B%EF%BC%8C%E5%87%86%E5%A4%87%E5%BC%80%E5%A7%8B%E7%94%B3%E8%AF%B7%EF%BC%8C%E6%83%B3%E8%AF%B7%E6%95%99%E4%B8%8B%E4%B8%80%E6%AD%A5%E8%AF%A5%E6%80%8E%E4%B9%88%E5%81%9A%E3%80%82",
+          "label": "用 WhatsApp 咨询留学服务台"
+        },
+        {
+          "href": "https://wa.me/8618802329491",
+          "label": "中国 +86 188 0232 9491"
+        },
+        {
+          "href": "https://wa.me/919633061109",
+          "label": "印度 +91 96330 61109"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "type-choice",
+        "heading": "Should you apply for CSC Type A or Type B?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Type A goes through a home-country embassy or ministry. Quotas are small and often tied to bilateral agreements. Find your country's designated receiving agency early, because that office sets the real deadline."
+          },
+          {
+            "kind": "p",
+            "text": "Type B goes to CSC-designated Chinese universities. Most self-applied students use Type B: you submit to the university and, if they want you, they forward the file with a university recommendation. You can pursue both channels in one cycle. You can hold only one final award."
+          }
+        ]
+      },
+      {
+        "id": "university-mix",
+        "heading": "How many universities can you name on a CSC application?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "The CSC portal allows up to three university preferences. Use them as one reach, one target, and one safer option. Confirm that each university accepts CSC applicants for your exact programme. Not every programme at a designated university is CSC-eligible."
+          },
+          {
+            "kind": "p",
+            "text": "For Type B, a pre-admission letter and a supervisor who has already read your proposal carry more weight than a long list of famous names. Email supervisors early on research degrees."
+          }
+        ]
+      },
+      {
+        "id": "funding",
+        "heading": "What does a full CSC award pay, and what does a partial award pay?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "These figures are indicative planning ranges, not the current stipend table. Confirm the schedule on the CSC portal for your intake year before you budget around them."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "Tuition: often covered in full on a full award. A partial award may waive part or all of tuition.",
+              "Campus dorm: often free on a full award. Partial awards may discount it or leave it self-paid.",
+              "Monthly stipend: often about 2,500 to 3,500 yuan on a full award, by degree level. Partial awards often have no stipend.",
+              "Medical insurance: often included on a full award, and only sometimes on a partial award."
+            ]
+          },
+          {
+            "kind": "note",
+            "text": "Stipend and coverage change by intake. Check campuschina.org for the year you will enter."
+          }
+        ]
+      },
+      {
+        "id": "odds",
+        "heading": "How competitive is a full CSC award?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Full awards at the most selective universities are highly competitive for international applicants. Provincial universities and programmes that receive fewer files have better odds. There is no published acceptance rate you should plan around."
+          },
+          {
+            "kind": "p",
+            "text": "A sensible file pairs one ambitious university with one realistic target and one safer option. Marks matter. At postgraduate level, a specific study plan matters as much as the transcript."
+          }
+        ]
+      },
+      {
+        "id": "documents",
+        "heading": "Which documents decide a CSC file?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Build the file before the portal opens. A missing seal or a generic study plan is what committees drop first."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "CSC online application from the official portal.",
+              "Notarised highest degree and transcripts.",
+              "Study plan for a bachelor's application, or a research proposal for master's and PhD. Write at least 800 words, and make it specific.",
+              "Two recommendation letters on letterhead.",
+              "Physical examination on the official form.",
+              "Passport copy with validity well beyond the programme end.",
+              "Language proof: an English-medium certificate, IELTS or TOEFL, or HSK for Chinese-taught tracks.",
+              "Police clearance for postgraduate applicants.",
+              "A supervisor acceptance letter for research degrees."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "timeline",
+        "heading": "What timeline keeps a September intake eligible?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Deadlines move by university and by embassy. Do not assume mid-April is safe. Where hard copies are required, courier them early. Late files are usually disqualified with no review."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "October to December: shortlist universities and professors. Draft the study plan.",
+              "January: the portal often opens. Notarise documents.",
+              "February to mid-April: submit. Keep a three-week buffer. Each university sets its own date.",
+              "May to July: results. Pair the award with the Admission Notice and the correct JW form. JW202 covers most Type B and self-funded routes. JW201 belongs to Type A. Use the form the university issues.",
+              "July to August: X1 visa, arrival, residence permit."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "honesty",
+        "heading": "Can anyone guarantee a CSC scholarship?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "No consultancy, including Route to Abroad, can guarantee a CSC award. Committees decide. What a careful file does is remove avoidable defects: the right mix of universities, a study plan that reads like the applicant wrote it, and documents that match."
+          },
+          {
+            "kind": "p",
+            "text": "Run the scholarship eligibility check for a first read on the route. Talk to the study desk if that read is promising. Do not pay for a 'guaranteed letter'."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-10-25",
+    "dateModified": "2026-12-07"
+  },
+  "hsk-exam-preparation": {
+    "title": "汉语水平考试（HSK）备考指南：来华留学考几级｜Route to Abroad",
+    "heading": "汉语水平考试（HSK）备考指南：来华留学考几级",
+    "description": "准备来华留学，先按授课语言和学习阶段确认汉语水平考试（HSK）的目标等级。了解英语授课和中文授课项目的不同要求，怎样安排听读写训练、模拟考试与报名，以及哪些项目还需要 HSKK 口语成绩。",
+    "summary": "备考汉语水平考试（HSK），先查目标项目的最低等级要求，再按基础和每周可投入的时间安排。部分英语授课项目入学时不要求 HSK，但临床实习等后续阶段仍需要中文沟通能力。把语言考试报名和模考放进留学申请日程，每周持续练习比临时突击更稳妥。",
+    "lede": "准备来华留学，先按授课语言和学习阶段确认汉语水平考试（HSK）的目标等级。了解英语授课和中文授课项目的不同要求，怎样安排听读写训练、模拟考试与报名，以及哪些项目还需要 HSKK 口语成绩。",
+    "updated": "最近更新: 2026-12-07",
+    "tocHeading": "本页目录",
+    "toc": [
+      {
+        "id": "level-targets",
+        "title": "What can you actually do at each HSK level?"
+      },
+      {
+        "id": "timeline",
+        "title": "How long does each HSK level take if you study every week?"
+      },
+      {
+        "id": "exam-mechanics",
+        "title": "How is the HSK exam structured and when do you register?"
+      },
+      {
+        "id": "study-support",
+        "title": "How should MBBS and degree students schedule HSK?"
+      }
+    ],
+    "faqs": {
+      "heading": "咨询事项：汉语水平考试（HSK）备考指南：来华留学考几级",
+      "items": [
+        {
+          "question": "What HSK level do I need to study in China?",
+          "answer": "English-taught programmes often need no HSK to enter. MBBS students should reach about HSK 4 before clinical rotations. Chinese-taught degrees commonly require HSK 5, and some require HSK 6."
+        },
+        {
+          "question": "How long does it take to pass HSK 4?",
+          "answer": "From zero, plan on 12 to 18 months of steady study. Five or six hours a week from the first semester is a realistic path to HSK 4 before clinical years. That is a planning range, not a promise."
+        },
+        {
+          "question": "Is HSKK the same as HSK?",
+          "answer": "No. HSKK is the speaking exam. Some programmes require both. Check the department's current notice."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "接下来可以做什么",
+      "items": [
+        {
+          "href": "/tools/timeline-planner",
+          "title": "制定留学申请与语言考试时间表",
+          "text": "把 HSK 的关键日期与申请、签证节点放在一起。"
+        },
+        {
+          "href": "/guides/mbbs-in-china",
+          "title": "了解临床医学（MBBS）的中文要求",
+          "text": "看看中文沟通能力会怎样影响临床阶段的准备。"
+        },
+        {
+          "href": "/study-in-china",
+          "title": "规划来华留学的完整流程",
+          "text": "统筹选项目、申请奖学金和学习中文。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "",
+      "body": "把您的需求发给 Route to Abroad，我们将在一个工作日内回复。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E7%95%99%E5%AD%A6%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E5%AE%8C%E4%BA%86%E3%80%8A%E6%B1%89%E8%AF%AD%E6%B0%B4%E5%B9%B3%E8%80%83%E8%AF%95%EF%BC%88HSK%EF%BC%89%E5%A4%87%E8%80%83%E6%8C%87%E5%8D%97%EF%BC%9A%E6%9D%A5%E5%8D%8E%E7%95%99%E5%AD%A6%E8%80%83%E5%87%A0%E7%BA%A7%E3%80%8B%EF%BC%8C%E5%87%86%E5%A4%87%E5%BC%80%E5%A7%8B%E7%94%B3%E8%AF%B7%EF%BC%8C%E6%83%B3%E8%AF%B7%E6%95%99%E4%B8%8B%E4%B8%80%E6%AD%A5%E8%AF%A5%E6%80%8E%E4%B9%88%E5%81%9A%E3%80%82",
+          "label": "用 WhatsApp 咨询留学服务台"
+        },
+        {
+          "href": "https://wa.me/8618802329491",
+          "label": "中国 +86 188 0232 9491"
+        },
+        {
+          "href": "https://wa.me/919633061109",
+          "label": "印度 +91 96330 61109"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "level-targets",
+        "heading": "What can you actually do at each HSK level?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "A revised standard, often called HSK 3.0, expands the bands. Many test centres still run the familiar six-level paper. Check which standard your centre and your university apply."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "HSK 1, about 150 words: greetings, numbers, survival phrases.",
+              "HSK 2, about 300 words: simple routines, shopping, directions.",
+              "HSK 3, about 600 words: campus life, short texts, casual talk.",
+              "HSK 4, about 1,200 words: familiar lectures, ward small talk, headlines.",
+              "HSK 5, about 2,500 words: Chinese-taught coursework, news, films.",
+              "HSK 6, about 5,000 words: professional reading and research-level texts."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "timeline",
+        "heading": "How long does each HSK level take if you study every week?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Thirty to forty-five minutes a day beats a single long session on Sunday. Use one character deck, one textbook, one listening habit, and a weekly conversation hour."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "HSK 2 to 3: often 3 to 6 months at about 5 hours a week.",
+              "HSK 4 from zero: often 12 to 18 months, or about 6 months from a solid HSK 3.",
+              "HSK 5 from zero: often 2 to 3 years. These are planning ranges, not guarantees."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "exam-mechanics",
+        "heading": "How is the HSK exam structured and when do you register?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "HSK runs on paper and on computer at centres worldwide, several times a year. Registration often closes about three weeks ahead. The paper tests listening, reading, and writing. HSK 4 adds paragraph writing. HSK 5 and 6 add a composition."
+          },
+          {
+            "kind": "p",
+            "text": "HSKK is a separate speaking exam. Some Chinese-taught programmes require it as well as HSK. Confirm the pair your department asks for, not a blog summary."
+          }
+        ]
+      },
+      {
+        "id": "study-support",
+        "heading": "How should MBBS and degree students schedule HSK?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "English-taught programmes often need no HSK for admission. MBBS students still need roughly HSK 4 before clinical rotations, because ward work is in Chinese. Chinese-taught degrees commonly ask for HSK 5, sometimes HSK 6."
+          },
+          {
+            "kind": "p",
+            "text": "The study desk starts with a placement read, then a level plan with exam dates inside the programme calendar. For medicine, HSK 4 should be finished before clinical years, not during them. Classes can be in a group or online. There is no separate language office in another city."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-10-27",
+    "dateModified": "2026-12-07"
+  },
+  "india-china-trade-corridor": {
+    "title": "从中国进口实务指南：海关合规、跨境付款与运输｜Route to Abroad",
+    "heading": "从中国进口实务指南：海关合规、跨境付款与运输",
+    "description": "面向从中国采购的全球进口商，按目的国要求核对产品认证、标签、HS 编码和清关单证，再根据订单规模约定分阶段付款。了解如何选择港口、比较海运和空运，并给节假日和拥堵留出交期余量。",
+    "summary": "从中国进口，无论货物发往哪个国家，都应先核验供应商、确定海关归类和目的国合规要求，再约定分阶段付款。订舱前核对发票、装箱单和运输信息，并按具体航线的时效与成本选择海运或空运。只压报价、不管清关和目的地操作费，容易超出原有预算。",
+    "lede": "面向从中国采购的全球进口商，按目的国要求核对产品认证、标签、HS 编码和清关单证，再根据订单规模约定分阶段付款。了解如何选择港口、比较海运和空运，并给节假日和拥堵留出交期余量。",
+    "updated": "最近更新: 2026-12-07",
+    "tocHeading": "本页目录",
+    "toc": [
+      {
+        "id": "corridor-flows",
+        "title": "What actually moves on the India–China goods corridor?"
+      },
+      {
+        "id": "compliance",
+        "title": "Which India rules changed, and which rules still let goods move?"
+      },
+      {
+        "id": "factory-check",
+        "title": "Why is a factory audit non-negotiable on this corridor?"
+      },
+      {
+        "id": "ports-and-logistics",
+        "title": "Which ports and modes do India importers actually use?"
+      },
+      {
+        "id": "payment-rails",
+        "title": "How do India–China orders usually get paid?"
+      },
+      {
+        "id": "risk-stack",
+        "title": "What risk stack holds up on a first India-bound shipment?"
+      },
+      {
+        "id": "outlook",
+        "title": "What should importers watch on this corridor now?"
+      }
+    ],
+    "faqs": {
+      "heading": "咨询事项：从中国进口实务指南：海关合规、跨境付款与运输",
+      "items": [
+        {
+          "question": "How large is India–China goods trade?",
+          "answer": "Official releases have put bilateral goods trade above US$100 billion in recent years, with China among India's largest goods partners. Cite the latest customs release if you need a figure for a board paper. Your shipment still depends on the HS code, not the headline."
+        },
+        {
+          "question": "Is it difficult to import from China to India now?",
+          "answer": "It is more scrutinised, not blocked. Land-border investment rules are not a ban on product imports. The practical friction is customs scrutiny, product standards, and a correct HS code."
+        },
+        {
+          "question": "What payment terms should a first India-bound order use?",
+          "answer": "Avoid 100 percent advance. A common pattern is a 30 percent deposit and 70 percent against the bill of lading, with escrow the first time. Confirm the split for your order size."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "接下来可以做什么",
+      "items": [
+        {
+          "href": "/china-sourcing",
+          "title": "请贸易服务台规划中国采购",
+          "text": "提供产品和目的地，按实际进口要求安排采购和运输。"
+        },
+        {
+          "href": "/compare/sea-vs-air-freight",
+          "title": "比较海运和空运",
+          "text": "从成本、时效和风险三个方面选运输方式。"
+        },
+        {
+          "href": "/guides/managing-supply-chain-risks-china",
+          "title": "查看中国采购供应链风险清单",
+          "text": "把关键风险整理成每张订单都能复用的核对清单。"
+        },
+        {
+          "href": "/tools/trade-cost-calculator",
+          "title": "估算这条线路的到岸总成本区间",
+          "text": "下单前，先测算运费、进口费用和操作费的大致范围。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "",
+      "body": "把您的需求发给 Route to Abroad，我们将在一个工作日内回复。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E8%B4%B8%E6%98%93%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E5%AE%8C%E4%BA%86%E3%80%8A%E4%BB%8E%E4%B8%AD%E5%9B%BD%E8%BF%9B%E5%8F%A3%E5%AE%9E%E5%8A%A1%E6%8C%87%E5%8D%97%EF%BC%9A%E6%B5%B7%E5%85%B3%E5%90%88%E8%A7%84%E3%80%81%E8%B7%A8%E5%A2%83%E4%BB%98%E6%AC%BE%E4%B8%8E%E8%BF%90%E8%BE%93%E3%80%8B%EF%BC%8C%E6%83%B3%E8%AF%B7%E6%95%99%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%AF%A5%E6%80%8E%E4%B9%88%E6%8E%A8%E8%BF%9B%E9%87%87%E8%B4%AD%E3%80%82",
+          "label": "用 WhatsApp 咨询贸易服务台"
+        },
+        {
+          "href": "https://wa.me/8618802329491",
+          "label": "中国 +86 188 0232 9491"
+        },
+        {
+          "href": "https://wa.me/919633061109",
+          "label": "印度 +91 96330 61109"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "corridor-flows",
+        "heading": "What actually moves on the India–China goods corridor?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "India commonly imports electronics and components, machinery, telecom equipment, chemicals and pharma intermediates, solar cells, automotive parts, consumer goods, and packaging. India commonly exports iron ore and minerals, marine products, spices, chemicals, cotton, and granite."
+          },
+          {
+            "kind": "p",
+            "text": "The goods relationship is asymmetric, and India runs a large deficit. That shapes how both customs authorities behave. Published bilateral goods trade has been reported above US$100 billion in recent years. Use the latest official trade release for a figure you will cite. Do not treat a headline as your shipment plan."
+          }
+        ]
+      },
+      {
+        "id": "compliance",
+        "heading": "Which India rules changed, and which rules still let goods move?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Land-border FDI rules require government approval for investment into India from certain neighbouring countries. That constrains investment. It does not, by itself, ban product imports. Import scrutiny is tighter, and some product categories face restrictions or extra licensing."
+          },
+          {
+            "kind": "p",
+            "text": "Electronics and machinery draw valuation queries. BIS registration and wireless approvals gate many notified electronics. Quality control orders keep expanding. Check whether your exact HS code carries an order before you place the purchase order."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "FDI approval rules affect investment, not ordinary product imports.",
+              "BIS and wireless approvals apply only when your HS code is on the current notified list.",
+              "Quality control orders: check the code before you order, not after the ship sails."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "factory-check",
+        "heading": "Why is a factory audit non-negotiable on this corridor?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "The common mistake is trusting a directory listing. Some 'factories' are trading companies adding a margin. Specifications also drift after a sample is approved if nobody inspects mid-production."
+          },
+          {
+            "kind": "p",
+            "text": "The trade desk audits the plant before a client commits. The China office is in Chongqing. Guangzhou, Shenzhen, Shanghai, and Ningbo are ports and sourcing cities, not offices."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "Business licence: registered address must match the plant.",
+              "Export scope must cover the HS family you will declare.",
+              "AQL inspection protocol agreed before production, not after a claim."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ports-and-logistics",
+        "heading": "Which ports and modes do India importers actually use?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Sea transit times vary by carrier and season. Do not publish a single day-count as a promise. South China ports such as Guangzhou and Shenzhen, and east China ports such as Shanghai and Ningbo, commonly serve Mundra and JNPT. Air from major Chinese gateways to Delhi or Mumbai is much faster and commonly about five to eight times the sea cost per kilogram. That multiple is a planning range."
+          },
+          {
+            "kind": "p",
+            "text": "Watch blank sailings around the October holiday and the pre-lunar-new-year rush, and capacity spikes around major trade fairs. LCL exists for trials. FCL is the bulk default. Air pays for high-value or time-critical goods."
+          }
+        ]
+      },
+      {
+        "id": "payment-rails",
+        "heading": "How do India–China orders usually get paid?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Settlement is usually in US dollars. A common pattern is telegraphic transfer at about 30 percent deposit and 70 percent against the bill of lading. A letter of credit at sight can suit a larger, established relationship. Escrow can suit a first supplier. Renminbi settlement exists for some large players and adds banking steps on the Indian side."
+          },
+          {
+            "kind": "p",
+            "text": "Never pay 100 percent in advance. Pay the supplier's corporate account only."
+          },
+          {
+            "kind": "note",
+            "text": "The 30/70 split is a common planning pattern, not a fee the trade desk charges. The desk is paid when goods ship."
+          }
+        ]
+      },
+      {
+        "id": "risk-stack",
+        "heading": "What risk stack holds up on a first India-bound shipment?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Distance, language, and classification errors amplify each other. Write critical tolerances in English and Chinese, with photos. One misunderstood email can produce a wrong production run."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "Factory audit before commitment.",
+              "Bilingual specification and a sealed golden sample.",
+              "Staged payment, with escrow on a first order.",
+              "AQL gates during production, not only at arrival.",
+              "HS, BIS, and wireless paperwork cleared before sailing.",
+              "Buffer stock around known congestion windows."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "outlook",
+        "heading": "What should importers watch on this corridor now?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Operators are watching tighter scrutiny on electronics, more quality-control orders, and 'China plus one' routing that often still depends on Chinese inputs. None of that is a reason to skip documentation. The corridor rewards people who treat compliance as part of the product."
+          },
+          {
+            "kind": "p",
+            "text": "If you are choosing suppliers now, the trade desk can audit the plant, classify the product, and manage a first shipment through to your warehouse."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-10-29",
+    "dateModified": "2026-12-07"
+  },
+  "mbbs-in-china": {
+    "title": "中国临床医学（MBBS）留学指南：学费、选校与执业｜Route to Abroad",
+    "heading": "中国临床医学（MBBS）留学指南：学费、选校与执业",
+    "description": "计划来华读临床医学（MBBS），先核对中国教育部名单、世界医学院名录和拟执业国家的要求，再估算学费、住宿及生活费。了解如何从第一学年准备临床中文，并把奖学金、签证和出行排进申请日程。",
+    "summary": "来华读英语授课的临床医学（MBBS），先查院校是否在中国教育部相关招生名单上、能否在世界医学院名录（WDOMS）查到，再核对拟执业国家对你入学年份适用的规定。确认这些条件后再比较费用，学费可先按每年 3,500 至 8,000 美元估算。从第一学年就开始准备临床中文和执业所需的学习安排。",
+    "lede": "计划来华读临床医学（MBBS），先核对中国教育部名单、世界医学院名录和拟执业国家的要求，再估算学费、住宿及生活费。了解如何从第一学年准备临床中文，并把奖学金、签证和出行排进申请日程。",
+    "updated": "最近更新: 2026-12-07",
+    "tocHeading": "本页目录",
+    "toc": [
+      {
+        "id": "recognition",
+        "title": "What is an MOE-listed MBBS, and which three checks matter?"
+      },
+      {
+        "id": "fees",
+        "title": "What does MBBS in China cost per year?"
+      },
+      {
+        "id": "language",
+        "title": "When does language become part of an MBBS in China?"
+      },
+      {
+        "id": "scholarship-and-visa",
+        "title": "How do CSC and the JW202 affect an MBBS timeline?"
+      },
+      {
+        "id": "timeline",
+        "title": "What is a practical calendar for a September MBBS intake?"
+      },
+      {
+        "id": "traps",
+        "title": "Which MBBS traps should you refuse before you pay?"
+      },
+      {
+        "id": "arrival",
+        "title": "What on-the-ground support is actually useful in week one?"
+      }
+    ],
+    "faqs": {
+      "heading": "咨询事项：中国临床医学（MBBS）留学指南：学费、选校与执业",
+      "items": [
+        {
+          "question": "Is MBBS from China valid in India?",
+          "answer": "It can be, if the university is on the MOE English-medium list and in the World Directory, and you pass FMGE or NExT. NMC rules for your admission year, including NEET-UG, decide whether that seat leads to registration. Confirm the university and the year before you pay."
+        },
+        {
+          "question": "How much does MBBS in China cost per year?",
+          "answer": "Planning estimates for MOE-listed English-medium schools are often US$3,500 to US$8,000 tuition and about US$800 to US$1,500 for a dorm, per year. Scholarships can offset tuition. They are not guaranteed. Request the current fee sheet."
+        },
+        {
+          "question": "Is NEET required for MBBS in China?",
+          "answer": "Indian students who want the FMGE or NExT route after graduation need to qualify NEET-UG. Most Chinese medical universities do not run a separate entrance exam. Other countries have their own rules."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "接下来可以做什么",
+      "items": [
+        {
+          "href": "/compare/mbbs-china-vs-india",
+          "title": "对比在中国和印度读临床医学（MBBS）",
+          "text": "并排比较两地的费用和毕业后执业要求。"
+        },
+        {
+          "href": "/tools/cost-calculator",
+          "title": "估算临床医学（MBBS）留学费用",
+          "text": "按预计学费和生活开销，计算留学预算区间。"
+        },
+        {
+          "href": "/guides/hsk-exam-preparation",
+          "title": "提前规划 HSK 备考",
+          "text": "在进入临床阶段前定好中文学习目标。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "",
+      "body": "把您的需求发给 Route to Abroad，我们将在一个工作日内回复。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E7%95%99%E5%AD%A6%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E5%AE%8C%E4%BA%86%E3%80%8A%E4%B8%AD%E5%9B%BD%E4%B8%B4%E5%BA%8A%E5%8C%BB%E5%AD%A6%EF%BC%88MBBS%EF%BC%89%E7%95%99%E5%AD%A6%E6%8C%87%E5%8D%97%EF%BC%9A%E5%AD%A6%E8%B4%B9%E3%80%81%E9%80%89%E6%A0%A1%E4%B8%8E%E6%89%A7%E4%B8%9A%E3%80%8B%EF%BC%8C%E5%87%86%E5%A4%87%E5%BC%80%E5%A7%8B%E7%94%B3%E8%AF%B7%EF%BC%8C%E6%83%B3%E8%AF%B7%E6%95%99%E4%B8%8B%E4%B8%80%E6%AD%A5%E8%AF%A5%E6%80%8E%E4%B9%88%E5%81%9A%E3%80%82",
+          "label": "用 WhatsApp 咨询留学服务台"
+        },
+        {
+          "href": "https://wa.me/8618802329491",
+          "label": "中国 +86 188 0232 9491"
+        },
+        {
+          "href": "https://wa.me/919633061109",
+          "label": "印度 +91 96330 61109"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "recognition",
+        "heading": "What is an MOE-listed MBBS, and which three checks matter?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "China's Ministry of Education publishes the universities allowed to teach MBBS in English to international students. If a school is not on that list, walk away from its English-medium medical seat. The course is often five to six years: pre-clinical years on campus, then clinical rotations in affiliated hospitals."
+          },
+          {
+            "kind": "p",
+            "text": "Three checks all matter. The MOE list says the university may teach international MBBS in English. The World Directory of Medical Schools says the school can be found for international recognition. Your own regulator decides whether that seat leads to a licence. For India, that means NMC rules for your admission year plus FMGE or NExT, and NEET-UG qualification. For the United States, an ECFMG pathway depends on the school's listing and is not guaranteed by the directory alone. Other countries have their own exams. Confirm the university and the year before you pay."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "MOE list for English-medium MBBS in the year you will enter.",
+              "World Directory of Medical Schools listing.",
+              "Home-country eligibility, including NEET-UG if you will need the India route later."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fees",
+        "heading": "What does MBBS in China cost per year?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "These are 2026-intake planning estimates for MOE-listed English-medium schools, not a fee letter. Tuition is often about US$3,500 to US$8,000 a year. A university dorm is often about US$800 to US$1,500 a year. Living costs are often about US$2,400 to US$5,000 a year, by city. Insurance and the residence permit are often about US$300 to US$600 a year."
+          },
+          {
+            "kind": "p",
+            "text": "Across about five and a half years, the items above often land between roughly US$38,500 and US$83,000 before flights, visa fees, and setup. That is still far below many private medical seats in India, which families often see quoted from about 60 lakh rupees upward. A CSC or university award can cut tuition for a strong file. It is not guaranteed. Ask for the current fee sheet before you pay a deposit, and pay the university account only."
+          },
+          {
+            "kind": "note",
+            "text": "Ranges are planning estimates. Cities and programmes move them. Request the current sheet."
+          }
+        ]
+      },
+      {
+        "id": "language",
+        "heading": "When does language become part of an MBBS in China?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Many programmes teach the early years in English. Clinical rotations are different. You speak to patients in Chinese, which means about HSK 4 before you enter a ward. Start Mandarin in year one, not year three."
+          },
+          {
+            "kind": "p",
+            "text": "The study desk can put HSK dates on the same calendar as admissions. Integrated language support is part of the study route, not a separate product sold at the last minute."
+          }
+        ]
+      },
+      {
+        "id": "scholarship-and-visa",
+        "heading": "How do CSC and the JW202 affect an MBBS timeline?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "CSC can cover tuition, accommodation, and a stipend on a full award. It is competitive, and partial university awards are the more common scholarship outcome. Strong marks help. Nobody can guarantee the letter."
+          },
+          {
+            "kind": "p",
+            "text": "The JW202, or JW201 on a government-channel award, arrives with the Admission Notice. From offer to visa often takes several weeks. Missing that window is a common and avoidable way to lose a September seat. Apply early."
+          }
+        ]
+      },
+      {
+        "id": "timeline",
+        "heading": "What is a practical calendar for a September MBBS intake?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Work backward from registration. The JW form and the visa sit in summer only if the university file was clean in spring."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "June to September of the previous year: shortlist MOE-listed schools. Indian applicants sit NEET-UG.",
+              "October to December: documents, statement, physical examination.",
+              "January to March: applications and scholarship windows.",
+              "April to June: offers and the JW form.",
+              "July to August: X1 visa, flight, arrival.",
+              "September: registration and the residence permit within 30 days."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "traps",
+        "heading": "Which MBBS traps should you refuse before you pay?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "The failure modes are predictable. An agent selling a seat at a university that is not on the MOE list, a promise of guaranteed licensing-exam clearance, and a full tuition payment to a personal account are all reasons to stop."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "Verify recognition in your home country for your admission year.",
+              "Keep transcripts, passport copies, and proof of funds ready even if you hope for a scholarship.",
+              "Register for HSK preparation in the first semester.",
+              "Ignore Chinese until clinical year, and you will scramble for HSK 4 under pressure."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "arrival",
+        "heading": "What on-the-ground support is actually useful in week one?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Airport pickup, dormitory registration, a SIM, and a bank account overwhelm students who arrive alone. The study desk structures that first week in the city where you are placed. The company offices are Route to Abroad LLC in Wyoming and the registered office in Chongqing."
+          },
+          {
+            "kind": "p",
+            "text": "The fit check takes a few questions and gives an honest read: proceed, wait, or not this intake. The study desk then matches marks and budget to MOE-listed options and runs the application, scholarship file, JW form, and visa."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-02",
+    "dateModified": "2026-12-07"
+  },
+  "study-in-china-from-india": {
+    "title": "印度学生来华留学指南：选校、预算、奖学金与签证｜Route to Abroad",
+    "heading": "印度学生来华留学指南：选校、预算、奖学金与签证",
+    "description": "从印度申请来华留学，先按成绩、预算和专业方向筛选院校，再倒排九月入学的申请、奖学金和学生签证。准备就读临床医学的学生，还应在入学前核实回印度执业适用的规定和考试要求。",
+    "summary": "印度学生申请来华留学，应先确定专业和预算，瞄准九月入学的可在年初就开始准备院校和奖学金申请。确认录取后再准备学生签证，并为材料认证和使领馆预约预留时间。计划学医的申请人应在选校阶段查清学历认可和毕业后在印度执业的要求。",
+    "lede": "从印度申请来华留学，先按成绩、预算和专业方向筛选院校，再倒排九月入学的申请、奖学金和学生签证。准备就读临床医学的学生，还应在入学前核实回印度执业适用的规定和考试要求。",
+    "updated": "最近更新: 2026-12-07",
+    "tocHeading": "本页目录",
+    "toc": [
+      {
+        "id": "route-fit",
+        "title": "Who is a study-in-China route from India actually for?"
+      },
+      {
+        "id": "costs",
+        "title": "What does it cost an Indian student to study in China?"
+      },
+      {
+        "id": "timeline",
+        "title": "What does a September intake look like month by month?"
+      },
+      {
+        "id": "five-decisions",
+        "title": "Which five decisions matter more than a ranking table?"
+      },
+      {
+        "id": "what-we-handle",
+        "title": "What does the study desk handle for Indian applicants?"
+      }
+    ],
+    "faqs": {
+      "heading": "咨询事项：印度学生来华留学指南：选校、预算、奖学金与签证",
+      "items": [
+        {
+          "question": "Is China a good study destination for Indian students?",
+          "answer": "For medicine, engineering, and business at accredited universities, tuition is often far below private Indian options, and the campuses are built for international intake. You still need a licensing plan for medicine and a language plan from day one."
+        },
+        {
+          "question": "Do Indian students get scholarships in China?",
+          "answer": "Yes. CSC awards can be full or partial, and provinces and universities add their own awards. Competitive files, often around 80 percent and above, have a realistic chance. Nothing is guaranteed."
+        },
+        {
+          "question": "Where is the office if I apply from India?",
+          "answer": "Route to Abroad LLC is registered in Wyoming. The China office is in Chongqing. You file the visa at the Chinese visa centre for your city. That centre is not our office."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "接下来可以做什么",
+      "items": [
+        {
+          "href": "/guides/csc-scholarship",
+          "title": "规划中国政府奖学金（CSC）申请",
+          "text": "比较 A 类和 B 类，按实际截止日期选渠道。"
+        },
+        {
+          "href": "/guides/china-student-visa",
+          "title": "查看中国学生签证材料清单",
+          "text": "依次准备材料、递交签证申请、办理入境后的手续。"
+        },
+        {
+          "href": "/tools/fit-check",
+          "title": "初步评估你的来华留学计划",
+          "text": "根据意向项目和时间安排了解有哪些选择。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "",
+      "body": "把您的需求发给 Route to Abroad，我们将在一个工作日内回复。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E7%95%99%E5%AD%A6%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E5%AE%8C%E4%BA%86%E3%80%8A%E5%8D%B0%E5%BA%A6%E5%AD%A6%E7%94%9F%E6%9D%A5%E5%8D%8E%E7%95%99%E5%AD%A6%E6%8C%87%E5%8D%97%EF%BC%9A%E9%80%89%E6%A0%A1%E3%80%81%E9%A2%84%E7%AE%97%E3%80%81%E5%A5%96%E5%AD%A6%E9%87%91%E4%B8%8E%E7%AD%BE%E8%AF%81%E3%80%8B%EF%BC%8C%E5%87%86%E5%A4%87%E5%BC%80%E5%A7%8B%E7%94%B3%E8%AF%B7%EF%BC%8C%E6%83%B3%E8%AF%B7%E6%95%99%E4%B8%8B%E4%B8%80%E6%AD%A5%E8%AF%A5%E6%80%8E%E4%B9%88%E5%81%9A%E3%80%82",
+          "label": "用 WhatsApp 咨询留学服务台"
+        },
+        {
+          "href": "https://wa.me/8618802329491",
+          "label": "中国 +86 188 0232 9491"
+        },
+        {
+          "href": "https://wa.me/919633061109",
+          "label": "印度 +91 96330 61109"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "route-fit",
+        "heading": "Who is a study-in-China route from India actually for?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "The route fits MBBS aspirants who did not get a government seat and are looking at high private-seat quotes, engineering students who want depth in areas such as manufacturing or computing, business applicants who want time in the China market, and master's or PhD applicants chasing a funded place."
+          },
+          {
+            "kind": "p",
+            "text": "It is a poor fit if you need a guarantee of admission or a guarantee of a scholarship. The study desk does not sell those."
+          }
+        ]
+      },
+      {
+        "id": "costs",
+        "heading": "What does it cost an Indian student to study in China?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Planning estimates per year, not a fee letter: engineering or business tuition is often about US$2,500 to US$6,000. MOE-listed MBBS tuition is often about US$3,500 to US$8,000. A dorm is often about US$800 to US$1,500. Living costs are often about US$4,200 to US$8,400, lower in many second-tier cities than in Beijing or Shanghai. Insurance, the residence permit, and small fees are often about US$400 to US$800."
+          },
+          {
+            "kind": "p",
+            "text": "A full CSC award can remove tuition, the dorm, and much of living cost. Partial awards are more common. The cost calculator builds a personalised range. Second-tier cities are often cheaper to live in. Treat any percentage you hear as a planning guess until you price the actual city."
+          },
+          {
+            "kind": "note",
+            "text": "Confirm the university fee sheet before you pay a deposit. Pay the university account only."
+          }
+        ]
+      },
+      {
+        "id": "timeline",
+        "heading": "What does a September intake look like month by month?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Indian applicants file the visa through the Chinese visa centre designated for their city. That is a filing channel, not a Route to Abroad office. The company offices are in Wyoming and Chongqing."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "June to September: shortlist programmes. Sit NEET-UG if the goal is MBBS. Take an English test if the programme asks.",
+              "October to December: documents, study plan, and supervisor emails for research degrees.",
+              "January to March: applications and CSC or provincial scholarship windows.",
+              "April to May: offers. Accept and pay a deposit only to the university.",
+              "May to June: JW202 or JW201, Admission Notice, physical examination.",
+              "June to July: X1 visa and flights.",
+              "August to September: arrival, registration, residence permit, SIM, and bank account."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "five-decisions",
+        "heading": "Which five decisions matter more than a ranking table?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Families lose time on league tables and under-prepare the file. These five choices decide whether the route is usable after graduation."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "Accreditation first: MOE list for English-medium MBBS, and the right recognition for other degrees.",
+              "City: second-tier cities usually cost less to live in than Beijing or Shanghai.",
+              "Scholarship: three careful applications beat one famous name.",
+              "Language: an HSK timetable from semester one.",
+              "Licensing: FMGE or NExT preparation beside the coursework if you will practise in India."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "what-we-handle",
+        "heading": "What does the study desk handle for Indian applicants?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Shortlisting, applications, scholarship files, visa paperwork, and a structured first week after arrival. Write to the study desk, or start with the fit check for an honest read on your profile."
+          },
+          {
+            "kind": "p",
+            "text": "Indian students do receive CSC awards, provincial awards, and university merit awards. Profiles around 80 percent and above often have a realistic shot at partial funding, and sometimes at a full award. That is a planning benchmark, not a quota."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-04",
+    "dateModified": "2026-12-07"
+  },
+  "food-guide-indian-students-china": {
+    "title": "印度学生在中国怎么吃：学校食堂、食材与点餐｜Route to Abroad",
+    "heading": "印度学生在中国怎么吃：学校食堂、食材与点餐",
+    "description": "印度学生初到中国，可从学校食堂入手，再找印度常用食材的本地和线上购买渠道。了解怎样提前安排素食或清真饮食、点餐时说明过敏和忌口，以及如何在开学头几周建立稳定的饮食习惯。",
+    "summary": "印度学生刚到中国，可先在学校食堂解决日常用餐，再通过同学和学长学姐找卖印度常用食材的商店。把素食、清真和忌口需求的中文表达存进手机，点餐时直接给店员看。头几周摸清常去的食堂窗口和补货渠道后，日常吃饭就容易安排多了。",
+    "lede": "印度学生初到中国，可从学校食堂入手，再找印度常用食材的本地和线上购买渠道。了解怎样提前安排素食或清真饮食、点餐时说明过敏和忌口，以及如何在开学头几周建立稳定的饮食习惯。",
+    "updated": "最近更新: 2026-12-07",
+    "tocHeading": "本页目录",
+    "toc": [
+      {
+        "id": "canteen-start",
+        "title": "Where should you eat in the first week on campus?"
+      },
+      {
+        "id": "grocery",
+        "title": "Where do Indian grocery shops exist in Chinese cities?"
+      },
+      {
+        "id": "restaurant-language",
+        "title": "Which five phrases make a restaurant meal manageable?"
+      },
+      {
+        "id": "dishes",
+        "title": "Which Chinese dishes do Indian students usually like first?"
+      }
+    ],
+    "faqs": {
+      "heading": "咨询事项：印度学生在中国怎么吃：学校食堂、食材与点餐",
+      "items": [
+        {
+          "question": "吃素的留学生在中国方便吗？",
+          "answer": "提前做好安排就可以。先找出有合适菜品的食堂窗口，再按需要买食材，并学几句说明饮食要求的中文。"
+        },
+        {
+          "question": "来中国留学，一般多久能适应饮食？",
+          "answer": "不少学生在头几周找到固定的用餐地点和常用食材的购买渠道后，就能逐渐适应。"
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "接下来可以做什么",
+      "items": [
+        {
+          "href": "/study-in-china",
+          "title": "规划从申请到在华生活的留学安排",
+          "text": "把学业、学生签证与日常生活准备放在一份计划里。"
+        },
+        {
+          "href": "/cities",
+          "title": "比较不同中国城市的留学生活",
+          "text": "对比各地餐饮、生活成本和校园环境。"
+        },
+        {
+          "href": "/contact",
+          "title": "向留学服务台咨询在华生活",
+          "text": "出发前了解目的地的生活安排。"
+        },
+        {
+          "href": "/tools/fit-check",
+          "title": "快速评估留学匹配度",
+          "text": "生成一份方案摘要，可通过 WhatsApp 发给留学服务台。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "",
+      "body": "把您的需求发给 Route to Abroad，我们将在一个工作日内回复。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E7%95%99%E5%AD%A6%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E5%AE%8C%E4%BA%86%E3%80%8A%E5%8D%B0%E5%BA%A6%E5%AD%A6%E7%94%9F%E5%9C%A8%E4%B8%AD%E5%9B%BD%E6%80%8E%E4%B9%88%E5%90%83%EF%BC%9A%E5%AD%A6%E6%A0%A1%E9%A3%9F%E5%A0%82%E3%80%81%E9%A3%9F%E6%9D%90%E4%B8%8E%E7%82%B9%E9%A4%90%E3%80%8B%EF%BC%8C%E5%87%86%E5%A4%87%E5%BC%80%E5%A7%8B%E7%94%B3%E8%AF%B7%EF%BC%8C%E6%83%B3%E8%AF%B7%E6%95%99%E4%B8%8B%E4%B8%80%E6%AD%A5%E8%AF%A5%E6%80%8E%E4%B9%88%E5%81%9A%E3%80%82",
+          "label": "用 WhatsApp 咨询留学服务台"
+        },
+        {
+          "href": "https://wa.me/8618802329491",
+          "label": "中国 +86 188 0232 9491"
+        },
+        {
+          "href": "https://wa.me/919633061109",
+          "label": "印度 +91 96330 61109"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "canteen-start",
+        "heading": "Where should you eat in the first week on campus?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Most large universities have an international student canteen. It is the fastest place to find rice, halal options, and sometimes Indian-inspired dishes. Find it in week one, before you start hunting the city."
+          },
+          {
+            "kind": "p",
+            "text": "Campus payment is often the student card, WeChat Pay, or Alipay. Set a payment app up before you rely on it for every meal."
+          }
+        ]
+      },
+      {
+        "id": "grocery",
+        "heading": "Where do Indian grocery shops exist in Chinese cities?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Beijing, Shanghai, Guangzhou, and Wuhan, among other large cities, have Indian or South Asian grocery shops. They stock masala, dal, atta, and sometimes vegetables. Guangzhou here is a city where shops exist, not an office."
+          },
+          {
+            "kind": "p",
+            "text": "The fastest way to find the current shop is the WeChat group for Indian students in that city. Shops move. Ask after you arrive rather than trusting an old address."
+          }
+        ]
+      },
+      {
+        "id": "restaurant-language",
+        "heading": "Which five phrases make a restaurant meal manageable?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "You do not need fluency to order safely. Point, and use a short phrase. Write them in your phone notes before the first week off campus."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "不辣 (bù là): not spicy.",
+              "素食 (sùshí): vegetarian.",
+              "不含猪肉 (bù hán zhūròu): no pork.",
+              "清真 (qīngzhēn): halal.",
+              "这个 (zhège): this one, while you point at the menu or a photo."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dishes",
+        "heading": "Which Chinese dishes do Indian students usually like first?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Adjustment takes about three to four weeks. After that, most students have a campus default and one restaurant they trust. Major cities also have Indian restaurants for the weeks homesickness is louder than curiosity."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "Mapo tofu: heat that feels familiar, if you can handle it.",
+              "Gongbao chicken: mild spice and peanuts.",
+              "Egg fried rice: the reliable staple.",
+              "Hot pot: you choose what goes in the pot.",
+              "Lanzhou beef noodles: rich, and often halal-friendly. Confirm before you order."
+            ]
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-08",
+    "dateModified": "2026-12-07"
+  },
+  "managing-supply-chain-risks-china": {
+    "title": "中国采购供应链风险：质量、清关、物流与交接清单｜Route to Abroad",
+    "heading": "中国采购供应链风险：质量、清关、物流与交接清单",
+    "description": "从中国采购，如何防止量产与封样不符、海关归类出错、港口拥堵导致交货延误？按质量、进口合规、运输和沟通四项逐一核查，把验货、单证、备用运输和责任人纳入每张订单的检查清单。",
+    "summary": "从中国采购，先固定产品规格和验收标准，生产过程中分阶段验货，发运前核实 HS 编码和单证。针对港口拥堵和节假日预留交期，并为紧急补货保留备用运输方案。让买家、供应商和物流团队共用一份审批记录，每个环节明确由谁确认，赶交期时也不要跳过检查。",
+    "lede": "从中国采购，如何防止量产与封样不符、海关归类出错、港口拥堵导致交货延误？按质量、进口合规、运输和沟通四项逐一核查，把验货、单证、备用运输和责任人纳入每张订单的检查清单。",
+    "updated": "最近更新: 2026-12-07",
+    "tocHeading": "本页目录",
+    "toc": [
+      {
+        "id": "quality-risk",
+        "title": "Why does quality slip after a perfect sample?"
+      },
+      {
+        "id": "supplier-stability",
+        "title": "How do you limit the damage if a supplier fails financially?"
+      },
+      {
+        "id": "classification-risk",
+        "title": "What happens if the HS code is wrong?"
+      },
+      {
+        "id": "logistics-risk",
+        "title": "How do you plan for port congestion and delay?"
+      },
+      {
+        "id": "communication-risk",
+        "title": "How do you stop a misunderstood email from becoming a production run?"
+      },
+      {
+        "id": "checklist",
+        "title": "What belongs on a standard risk checklist before you commit?"
+      }
+    ],
+    "faqs": {
+      "heading": "咨询事项：中国采购供应链风险：质量、清关、物流与交接清单",
+      "items": [
+        {
+          "question": "人手有限时，最该先做好哪一项风险管控？",
+          "answer": "先管好产品规格，再做好分阶段验货。很多本可避免的损失都出在这两个环节。"
+        },
+        {
+          "question": "小买家能用大型进口商的同一套检查流程吗？",
+          "answer": "能。检查深度可随订单规模调整，顺序不变：先核验供应商、确定规格、验货和核实海关归类，再发运。"
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "接下来可以做什么",
+      "items": [
+        {
+          "href": "/guides/china-sourcing-guide",
+          "title": "查看中国采购完整流程",
+          "text": "把风险检查落实到供应商筛选、量产验货和发运各环节。"
+        },
+        {
+          "href": "/compare/sea-vs-air-freight",
+          "title": "按交期和延误风险比较海运与空运",
+          "text": "权衡费用和速度，选适合订单的运输方式。"
+        },
+        {
+          "href": "/china-sourcing",
+          "title": "请贸易服务台协助梳理订单风险",
+          "text": "按你的实际订单，把核查项对应到每个环节。"
+        },
+        {
+          "href": "/tools/trade-cost-calculator",
+          "title": "发货前先测算贸易风险成本",
+          "text": "估算到岸总成本区间，并为质量和延误风险留出缓冲。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "",
+      "body": "把您的需求发给 Route to Abroad，我们将在一个工作日内回复。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E8%B4%B8%E6%98%93%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E5%AE%8C%E4%BA%86%E3%80%8A%E4%B8%AD%E5%9B%BD%E9%87%87%E8%B4%AD%E4%BE%9B%E5%BA%94%E9%93%BE%E9%A3%8E%E9%99%A9%EF%BC%9A%E8%B4%A8%E9%87%8F%E3%80%81%E6%B8%85%E5%85%B3%E3%80%81%E7%89%A9%E6%B5%81%E4%B8%8E%E4%BA%A4%E6%8E%A5%E6%B8%85%E5%8D%95%E3%80%8B%EF%BC%8C%E6%83%B3%E8%AF%B7%E6%95%99%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%AF%A5%E6%80%8E%E4%B9%88%E6%8E%A8%E8%BF%9B%E9%87%87%E8%B4%AD%E3%80%82",
+          "label": "用 WhatsApp 咨询贸易服务台"
+        },
+        {
+          "href": "https://wa.me/8618802329491",
+          "label": "中国 +86 188 0232 9491"
+        },
+        {
+          "href": "https://wa.me/919633061109",
+          "label": "印度 +91 96330 61109"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "quality-risk",
+        "heading": "Why does quality slip after a perfect sample?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "The sample is right and the bulk is not. That is the most common complaint, and the cause is almost always a missing mid-production inspection. Problems caught near 20 percent of production are corrections. Problems caught at your warehouse are losses."
+          },
+          {
+            "kind": "p",
+            "text": "Agree AQL defect classes before the inspector flies. Inspect again near 80 percent, then supervise loading."
+          }
+        ]
+      },
+      {
+        "id": "supplier-stability",
+        "heading": "How do you limit the damage if a supplier fails financially?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Smaller factories can stop suddenly. A 100 percent advance to a factory that never ships is the nightmare case. The mitigation is staged payment: a deposit, then the balance against a bill of lading copy, with escrow on a first order."
+          },
+          {
+            "kind": "p",
+            "text": "Pay a corporate account. A personal account is a reason to pause, not a convenience."
+          }
+        ]
+      },
+      {
+        "id": "classification-risk",
+        "heading": "What happens if the HS code is wrong?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "A wrong code can mean goods held, a new duty assessment, and days of storage. Electronics and machinery are where category boundaries are technical. Classify before the goods reach the port, and prepare the invoice, packing list, and test reports with that code."
+          },
+          {
+            "kind": "p",
+            "text": "The trade desk pre-classifies the product as part of the shipment file. The China office is in Chongqing. Ports such as Guangzhou and Shanghai are where congestion shows up. They are not offices."
+          }
+        ]
+      },
+      {
+        "id": "logistics-risk",
+        "heading": "How do you plan for port congestion and delay?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Congestion at major Chinese ports can add about a week or two. That is a planning range, not a schedule. Quote customers a lead time that includes a buffer, and watch port conditions instead of hoping a sailing holds."
+          },
+          {
+            "kind": "p",
+            "text": "Reroute only when the delay costs more than the new lane. Build buffer stock around the October holiday and the weeks before lunar new year."
+          }
+        ]
+      },
+      {
+        "id": "communication-risk",
+        "heading": "How do you stop a misunderstood email from becoming a production run?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Language, time zones, and a vague specification are a bad combination. Tolerances, materials, colours, and packaging belong in English and Chinese, with photographs. The golden sample sits beside that document."
+          },
+          {
+            "kind": "p",
+            "text": "One written specification beats a long chat thread. If it is not in the spec, it is not in the order."
+          }
+        ]
+      },
+      {
+        "id": "checklist",
+        "heading": "What belongs on a standard risk checklist before you commit?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Risk is manageable when the same gates run on every order. Experience without the gates is how the same mistake repeats."
+          },
+          {
+            "kind": "ul",
+            "items": [
+              "Factory audit before commitment.",
+              "Written specifications in English and Chinese, with photos.",
+              "Staged payment, not a full advance.",
+              "AQL inspection at production milestones.",
+              "A watch on port congestion and an alternate routing note.",
+              "Customs documents prepared before the vessel is booked."
+            ]
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-10",
+    "dateModified": "2026-12-07"
+  },
+  "top-5-historical-sites-beijing": {
+    "title": "北京五处历史文化景点：故宫、慕田峪长城与两三日路线｜Route to Abroad",
+    "heading": "北京五处历史文化景点：故宫、慕田峪长城与两三日路线",
+    "description": "第一次逛北京，如何用两到三天走访故宫、慕田峪长城、天坛、颐和园和 798 艺术区？按景点位置和游览节奏安排每天的行程，提前考虑入场时段、往返交通和展馆开放时间。",
+    "summary": "第一次来北京，可用两到三天游览故宫、慕田峪长城、天坛和颐和园，再留半天给 798 艺术区，看看北京当代文化的一面。先确定故宫入场时段和长城往返交通，再按体力和节奏决定天坛与颐和园同日游览还是分开安排。",
+    "lede": "第一次逛北京，如何用两到三天走访故宫、慕田峪长城、天坛、颐和园和 798 艺术区？按景点位置和游览节奏安排每天的行程，提前考虑入场时段、往返交通和展馆开放时间。",
+    "updated": "最近更新: 2026-12-07",
+    "tocHeading": "本页目录",
+    "toc": [
+      {
+        "id": "forbidden-city",
+        "title": "How do you visit the Forbidden City without losing the day to queues?"
+      },
+      {
+        "id": "great-wall",
+        "title": "Why do many first-time visitors choose Mutianyu over Badaling?"
+      },
+      {
+        "id": "temple-of-heaven",
+        "title": "When is the Temple of Heaven worth more than the ticket?"
+      },
+      {
+        "id": "summer-palace",
+        "title": "How should you pace the Summer Palace?"
+      },
+      {
+        "id": "district-798",
+        "title": "Why include 798 Art District on a historical route?"
+      },
+      {
+        "id": "pacing",
+        "title": "How many days do these five sites actually need?"
+      }
+    ],
+    "faqs": {
+      "heading": "咨询事项：北京五处历史文化景点：故宫、慕田峪长城与两三日路线",
+      "items": [
+        {
+          "question": "How many days should I keep for Beijing's main historical sites?",
+          "answer": "Two to three days covers the Forbidden City, Mutianyu, the Temple of Heaven, the Summer Palace, and 798 at a pace that is still pleasant."
+        },
+        {
+          "question": "Can this Beijing route sit inside a longer China trip?",
+          "answer": "Yes. A common first itinerary continues by high-speed rail to Xi'an and then Shanghai across about 10 to 12 days."
+        },
+        {
+          "question": "Do these sites need tickets in advance?",
+          "answer": "The Forbidden City does, especially in holiday weeks. Book online when the batch opens. Mutianyu and the Summer Palace are easier if you also plan the transfer the day before."
+        }
+      ],
+      "id": "faqs"
+    },
+    "related": {
+      "heading": "接下来可以做什么",
+      "items": [
+        {
+          "href": "/cities/beijing",
+          "title": "查看北京城市指南",
+          "text": "了解北京的开销、交通，以及来旅游或留学的安排。"
+        },
+        {
+          "href": "/guides/china-travel-guide",
+          "title": "规划北京、西安、上海多城旅行",
+          "text": "把北京与其他主要城市串成一条路线。"
+        },
+        {
+          "href": "/china-travel",
+          "title": "请旅行服务台拟定行程",
+          "text": "提供出行日期和同行人数，按天安排路线。"
+        },
+        {
+          "href": "/tools/timeline-planner",
+          "title": "先做一份以北京为起点的旅行时间表",
+          "text": "安排出行日期、签证准备窗口和预订节点。"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "",
+      "body": "把您的需求发给 Route to Abroad，我们将在一个工作日内回复。",
+      "links": [
+        {
+          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E6%97%85%E8%A1%8C%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E5%AE%8C%E4%BA%86%E3%80%8A%E5%8C%97%E4%BA%AC%E4%BA%94%E5%A4%84%E5%8E%86%E5%8F%B2%E6%96%87%E5%8C%96%E6%99%AF%E7%82%B9%EF%BC%9A%E6%95%85%E5%AE%AB%E3%80%81%E6%85%95%E7%94%B0%E5%B3%AA%E9%95%BF%E5%9F%8E%E4%B8%8E%E4%B8%A4%E4%B8%89%E6%97%A5%E8%B7%AF%E7%BA%BF%E3%80%8B%EF%BC%8C%E6%83%B3%E8%AF%B7%E6%95%99%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%AF%A5%E6%80%8E%E4%B9%88%E5%AE%89%E6%8E%92%E8%A1%8C%E7%A8%8B%E3%80%82",
+          "label": "用 WhatsApp 咨询旅行服务台"
+        },
+        {
+          "href": "https://wa.me/8618802329491",
+          "label": "中国 +86 188 0232 9491"
+        },
+        {
+          "href": "https://wa.me/919633061109",
+          "label": "印度 +91 96330 61109"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "forbidden-city",
+        "heading": "How do you visit the Forbidden City without losing the day to queues?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "The Forbidden City was the palace of Ming and Qing emperors. It is a vast complex. Give it at least half a day, and arrive early. Tickets are released online in batches and sell out, especially around the October holiday week."
+          },
+          {
+            "kind": "p",
+            "text": "Book weeks ahead in peak season. A morning entry beats arriving with the tour buses."
+          }
+        ]
+      },
+      {
+        "id": "great-wall",
+        "heading": "Why do many first-time visitors choose Mutianyu over Badaling?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Badaling is the famous section. Mutianyu is usually the better first visit: restored watchtowers, fewer crowds, and a toboggan many people use on the way down. It sits about 70 kilometres from the city, so the transfer is part of the day."
+          },
+          {
+            "kind": "p",
+            "text": "The travel desk can put a private transfer and an early start on a group or private itinerary. Go early. Midday in summer is a long walk in the sun."
+          }
+        ]
+      },
+      {
+        "id": "temple-of-heaven",
+        "heading": "When is the Temple of Heaven worth more than the ticket?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Emperors used this Ming complex for harvest rites. The design is the point, and so is the park around it. Morning is when the park fills with people practising tai chi, playing music, and playing games. That scene is part of the visit."
+          },
+          {
+            "kind": "p",
+            "text": "Go before late morning if you want the park at a human pace."
+          }
+        ]
+      },
+      {
+        "id": "summer-palace",
+        "heading": "How should you pace the Summer Palace?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "The Summer Palace is a UNESCO World Heritage site built around Kunming Lake. A morning boat, then a walk on the Long Corridor, which runs for several hundred metres, is the classic sequence. Do it before tour buses stack up around mid-morning."
+          },
+          {
+            "kind": "p",
+            "text": "It pairs well with a lighter afternoon. Do not stack it on the same morning as the Forbidden City."
+          }
+        ]
+      },
+      {
+        "id": "district-798",
+        "heading": "Why include 798 Art District on a historical route?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "798 is not ancient. Former factory buildings now hold galleries, studios, and cafés. It is the useful contrast after imperial sites, and it works as a half day when the group is tired of temples."
+          },
+          {
+            "kind": "p",
+            "text": "Check gallery hours. Use it as a bridge between heavier heritage days, not as a dawn start."
+          }
+        ]
+      },
+      {
+        "id": "pacing",
+        "heading": "How many days do these five sites actually need?",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Two to three days is a practical minimum if you keep Mutianyu as its own day and split the palace sites across the others. 798 can share an afternoon."
+          },
+          {
+            "kind": "p",
+            "text": "The travel desk can book bilingual guides and private transport so the day is the sites, not the tickets and the taxi queue. Send dates before Golden Week if that is when you want to travel."
+          }
+        ]
+      }
+    ],
+    "datePublished": "2026-11-12",
+    "dateModified": "2026-12-07"
+  }
+}

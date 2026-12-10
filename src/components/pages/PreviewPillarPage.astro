@@ -53,7 +53,7 @@ const icons = {
   trade: ['M3 7h18v14H3zM8 7V4h8v3','M4 20V8l5 3V8l6 3V5h5v15z','M4 12l5 5L20 6','M7 3h7l4 4v14H7zM10 11h5m-5 4h5','M2 8h13v10H2zm13 4h4l3 4v2h-7','M3 4h18v14H8l-5 3z'],
 };
 ---
-<BaseLayout locale={locale} mobileWhatsAppHref={t.cta.whatsapp.href} title={t.meta.title} description={t.meta.description} path={route} image={`/og/${d.image}.jpg`}
+<BaseLayout exactMetadata locale={locale} mobileWhatsAppHref={t.cta.whatsapp.href} title={t.meta.title} description={t.meta.description} path={route} image={`/og/${d.image}.jpg`}
   crumbs={[{ name: t.hero.crumb, url: translatePath(route, locale) }]}
   jsonLd={[serviceSchema({ name: t.hero.title, description: t.meta.description, url: translatePath(route, locale), serviceType: t.hero.title }), faqSchema(t.faq.items)]}>
   {study && <span id="apply" class="pp-legacy-anchor" aria-hidden="true"></span>}

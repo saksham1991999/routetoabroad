@@ -39,7 +39,7 @@ const initialRoute = `M${ix},${iy} C${ix + ixDelta / 4},${iy - 50} ${cx - ixDelt
     <circle data-map-origin-dot cx={INDIA_PT[0]} cy={INDIA_PT[1]} r="7.35" fill="#0B1533" />
     <text data-map-origin-label x={INDIA_PT[0]} y={INDIA_PT[1] + 35.3} text-anchor="middle" font-size="19.12" font-weight="600" fill="#0B1533" paint-order="stroke" stroke="#F4F2EC" stroke-width="4" stroke-linejoin="round">{indiaName}</text>
     <g data-map-plane transform={`translate(${(ix + cx) / 2} ${(iy + cy) / 2 - 37.5})`}>
-      <g transform="scale(0.32) rotate(24) translate(-410 -337)">
+      <g transform="scale(0.58) rotate(-18) translate(-410 -337)">
         <polygon fill="#2142E6" points="375.54,312.137 390.54,331.512 444.915,310.262" />
         <polygon fill="#2142E6" points="411.165,362.762 444.29,313.387 395.54,340.262" />
       </g>
@@ -60,5 +60,15 @@ const initialRoute = `M${ix},${iy} C${ix + ixDelta / 4},${iy - 50} ${cx - ixDelt
   @media (min-width: 768px) { .hero-map { margin-top: 32px; } }
   @media (min-width: 1024px) { .hero-map { margin-top: 40px; } }
   .hero-map-bg, .hero-map-route { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .hero-map-bg { object-fit: contain; }
+  .hero-map-bg { object-fit: contain; opacity: .68; }
+  .hero-map-route text { font-size: clamp(22px, 3rem, 30px); }
+  .hero-map-route [data-map-china-label] { fill: #505872; }
+  .hero-map-route [data-map-china-dot] { fill: #626fef; r: 12px; }
+  .hero-map-route [data-map-china-halo] { r: 18px; }
+  .hero-map-route [data-map-origin-dot] { r: 9px; }
+  .hero-map-route [data-map-solid] { stroke-width: 3; opacity: .85; }
+  @media (max-width: 767px) {
+    .hero-map-route text { font-size: 32px; }
+    .hero-map { margin-top: 16px; }
+  }
 </style>

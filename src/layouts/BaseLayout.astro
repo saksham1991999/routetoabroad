@@ -16,6 +16,7 @@ import { uiFor } from '../i18n/ui';
 
 interface Props {
   title: string;
+  exactMetadata?: boolean;
   description: string;
   path: string;
   image?: string;
@@ -39,6 +40,7 @@ interface Props {
 
 const {
   title,
+  exactMetadata = false,
   description,
   path,
   image,
@@ -115,7 +117,7 @@ const isContactPage =
       crossorigin
     />
 
-    <Seo {title} {description} {path} {image} {type} {noindex} {crumbs} {publishedTime} {modifiedTime} {jsonLd} locale={pageLocale}>
+    <Seo {exactMetadata} {title} {description} {path} {image} {type} {noindex} {crumbs} {publishedTime} {modifiedTime} {jsonLd} locale={pageLocale}>
       {Astro.slots.has('head-extra') && <slot name="head-extra" />}
     </Seo>
 

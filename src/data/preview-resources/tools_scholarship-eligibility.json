@@ -1,0 +1,1028 @@
+{
+  "en": {
+    "title": "CSC Scholarship Eligibility Checker",
+    "description": "Estimate your likely scholarship band for China study routes using level, marks range, and English readiness.",
+    "heading": "Scholarship eligibility checker",
+    "paragraphs": [
+      "Estimate your likely scholarship band for China study routes using level, marks range, and English readiness.",
+      "You can estimate scholarship competitiveness by combining your level, marks range, and English readiness. This checker gives a realistic band first, then the steps to strengthen your file before applying for CSC or university funding."
+    ],
+    "bodyHeading": "Scholarship eligibility checker",
+    "faq": {
+      "heading": "Scholarship eligibility FAQs",
+      "items": [
+        {
+          "question": "Does this tool guarantee CSC scholarship approval?",
+          "answer": "No. It gives a competitiveness estimate only. Scholarship outcomes depend on university selection, proposal quality, and final committee decisions."
+        },
+        {
+          "question": "Why are marks shown in bands and not exact percentages?",
+          "answer": "Banding avoids false precision and reflects how admissions and scholarship committees review profiles in ranges, not single-point predictions."
+        },
+        {
+          "question": "Can lower bands still win funding?",
+          "answer": "Yes, especially with strong documents and realistic targeting, but the probability is lower and mixed-funding plans are safer."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Back",
+        "next": "Next",
+        "submit": "Show my result",
+        "step": "Step {step} of {total}"
+      },
+      "ready": {
+        "heading": "Answer the questions to get your result",
+        "body": "Your result appears here with a ready-to-send WhatsApp message."
+      },
+      "sub": "Check your likely scholarship competitiveness band, then send it directly for advisor review.",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "Target level",
+          "values": [
+            {
+              "label": "Bachelor",
+              "value": null
+            },
+            {
+              "label": "Master",
+              "value": null
+            },
+            {
+              "label": "PhD",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Target level",
+          "values": [
+            {
+              "label": "Bachelor",
+              "value": null
+            },
+            {
+              "label": "Master",
+              "value": null
+            },
+            {
+              "label": "PhD",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Recent marks range",
+          "values": [
+            {
+              "label": "90% and above",
+              "value": null
+            },
+            {
+              "label": "80% to 89%",
+              "value": null
+            },
+            {
+              "label": "70% to 79%",
+              "value": null
+            },
+            {
+              "label": "Below 70%",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "English readiness",
+          "values": [
+            {
+              "label": "Yes, I have English proof or can provide it",
+              "value": null
+            },
+            {
+              "label": "Not yet, I still need to prepare English proof",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "ar": {
+    "title": "فحص أهلية منحة CSC للدراسة في الصين",
+    "description": "قدّر فرصك في الحصول على منحة دراسية في الصين بناءً على المستوى الدراسي المستهدف ونطاق درجاتك وقدرتك على إثبات إتقان الإنجليزية.",
+    "heading": "فحص أهلية المنح الدراسية في الصين",
+    "paragraphs": [
+      "قدّر فرصك في الحصول على منحة دراسية في الصين بناءً على المستوى الدراسي المستهدف ونطاق درجاتك وقدرتك على إثبات إتقان الإنجليزية.",
+      "يعتمد تقدير فرصك في الحصول على منحة دراسية على المستوى الذي تتقدّم إليه ونطاق درجاتك وقدرتك على إثبات إتقان الإنجليزية. تُبيّن لك الأداة الفئة الأقرب إلى ملفك وتقترح خطوات تقوّيه قبل التقديم لمنح الحكومة الصينية (CSC) أو منح الجامعات."
+    ],
+    "bodyHeading": "فحص أهلية المنح الدراسية في الصين",
+    "faq": {
+      "heading": "أسئلة أهلية المنح الدراسية",
+      "items": [
+        {
+          "question": "هل تضمن هذه الأداة الحصول على منحة CSC؟",
+          "answer": "لا. تقدّم الأداة تقديرًا لفرص المنافسة فقط. وتعتمد نتيجة طلب المنحة على اختيار الجامعات، وجودة المقترح البحثي، والقرار النهائي للجنة."
+        },
+        {
+          "question": "لماذا نختار نطاق الدرجات بدلًا من إدخال النسبة الدقيقة؟",
+          "answer": "استخدام النطاقات يتجنّب الإيحاء بدقة غير واقعية ويعكس طريقة تقييم لجان القبول والمنح للملفات. فنسبة واحدة لا تكفي للتنبؤ بالنتيجة."
+        },
+        {
+          "question": "هل يمكن الحصول على تمويل ضمن الفئات الأقل؟",
+          "answer": "نعم، خصوصًا إذا كانت مستنداتك قوية واخترت جامعات تناسب مؤهلاتك. لكن فرص التمويل أقل، والأحوط أن تخطّط للجمع بين أكثر من مصدر للتمويل."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "رجوع",
+        "next": "التالي",
+        "submit": "اعرض نتيجتي",
+        "step": "الخطوة {step} من {total}"
+      },
+      "ready": {
+        "heading": "أجب عن الأسئلة لتحصل على نتيجتك",
+        "body": "تظهر نتيجتك هنا، مع رسالة جاهزة للإرسال عبر واتساب."
+      },
+      "sub": "تحقّق من فئة المنافسة المحتملة على المنحة، ثم أرسلها مباشرة ليراجعها المستشار.",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "المستوى الدراسي المستهدف",
+          "values": [
+            {
+              "label": "البكالوريوس",
+              "value": null
+            },
+            {
+              "label": "الماجستير",
+              "value": null
+            },
+            {
+              "label": "الدكتوراه (PhD)",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "المستوى الدراسي المستهدف",
+          "values": [
+            {
+              "label": "البكالوريوس",
+              "value": null
+            },
+            {
+              "label": "الماجستير",
+              "value": null
+            },
+            {
+              "label": "الدكتوراه (PhD)",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "نطاق أحدث درجاتك الدراسية",
+          "values": [
+            {
+              "label": "90% فأعلى",
+              "value": null
+            },
+            {
+              "label": "من 80% إلى 89%",
+              "value": null
+            },
+            {
+              "label": "من 70% إلى 79%",
+              "value": null
+            },
+            {
+              "label": "أقل من 70%",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "هل يمكنك إثبات إتقان الإنجليزية؟",
+          "values": [
+            {
+              "label": "نعم، لديّ ما يثبت إتقاني للإنجليزية أو يمكنني تقديمه",
+              "value": null
+            },
+            {
+              "label": "ليس بعد، ما زلت بحاجة إلى تجهيز إثبات إتقان الإنجليزية",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "de": {
+    "title": "CSC-Stipendium: Voraussetzungen prüfen",
+    "description": "Schätzen Sie Ihre Stipendienstufe für China nach Abschluss, Notenspanne und Englischnachweis. CSC und Hochschulstipendium.",
+    "heading": "Stipendienprüfung für das Studium in China",
+    "paragraphs": [
+      "Schätzen Sie Ihre Stipendienstufe für China nach Abschluss, Notenspanne und Englischnachweis. CSC und Hochschulstipendium.",
+      "Die Wettbewerbsfähigkeit für ein Stipendium lässt sich aus Abschluss, Notenspanne und Englischnachweis grob einordnen. Die Prüfung nennt zuerst eine realistische Stufe und danach, wie Sie die Akte vor einer CSC- oder Hochschulbewerbung stärken."
+    ],
+    "bodyHeading": "Stipendienprüfung für das Studium in China",
+    "faq": {
+      "heading": "Fragen zur Stipendienprüfung",
+      "items": [
+        {
+          "question": "Garantiert diese Prüfung ein CSC-Stipendium?",
+          "answer": "Nein. Sie schätzt nur die Wettbewerbsfähigkeit. Das Ergebnis hängt von der Hochschulauswahl, der Qualität des Vorhabens und der Entscheidung der Kommission ab."
+        },
+        {
+          "question": "Warum Notenspannen statt einer genauen Prozentzahl?",
+          "answer": "Spannen vermeiden eine Scheingenauigkeit. Zulassungs- und Stipendienkommissionen lesen Profile in Bereichen, nicht als Punktvorhersage."
+        },
+        {
+          "question": "Kann auch ein niedrigeres Band noch eine Förderung erhalten?",
+          "answer": "Ja, besonders mit starken Unterlagen und einer realistischen Auswahl. Die Wahrscheinlichkeit ist geringer, und ein Plan mit gemischter Finanzierung ist sicherer."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Zurück",
+        "next": "Weiter",
+        "submit": "Mein Ergebnis anzeigen",
+        "step": "Schritt {step} von {total}"
+      },
+      "ready": {
+        "heading": "Beantworten Sie die Fragen, um Ihr Ergebnis zu sehen",
+        "body": "Hier erscheint Ihr Ergebnis mit einer fertigen WhatsApp-Nachricht."
+      },
+      "sub": "Sehen Sie Ihre voraussichtliche Stipendienstufe und senden Sie sie direkt zur Prüfung an die Beratung.",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "Angestrebter Abschluss",
+          "values": [
+            {
+              "label": "Bachelor",
+              "value": null
+            },
+            {
+              "label": "Master",
+              "value": null
+            },
+            {
+              "label": "Promotion",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Angestrebter Abschluss",
+          "values": [
+            {
+              "label": "Bachelor",
+              "value": null
+            },
+            {
+              "label": "Master",
+              "value": null
+            },
+            {
+              "label": "Promotion",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Aktuelle Notenspanne",
+          "values": [
+            {
+              "label": "90 % und mehr",
+              "value": null
+            },
+            {
+              "label": "80 % bis 89 %",
+              "value": null
+            },
+            {
+              "label": "70 % bis 79 %",
+              "value": null
+            },
+            {
+              "label": "Unter 70 %",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Englischnachweis",
+          "values": [
+            {
+              "label": "Ja, ich habe einen Nachweis oder kann ihn vorlegen",
+              "value": null
+            },
+            {
+              "label": "Noch nicht, ich muss den Englischnachweis erst vorbereiten",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "es": {
+    "title": "Requisitos de la beca CSC en China",
+    "description": "Estime sus opciones de beca en China según el nivel de estudios, sus calificaciones y si puede acreditar su dominio del inglés.",
+    "heading": "Becas en China: requisitos y opciones",
+    "paragraphs": [
+      "Estime sus opciones de beca en China según el nivel de estudios, sus calificaciones y si puede acreditar su dominio del inglés.",
+      "El nivel de estudios, sus calificaciones y la acreditación de su dominio del inglés ayudan a estimar sus opciones de beca. Obtendrá una valoración orientativa y sugerencias para reforzar su solicitud antes de postular a una beca CSC o universitaria."
+    ],
+    "bodyHeading": "Becas en China: requisitos y opciones",
+    "faq": {
+      "heading": "Preguntas sobre los requisitos de beca",
+      "items": [
+        {
+          "question": "¿Esta herramienta garantiza una beca CSC?",
+          "answer": "No. Solo ofrece una estimación orientativa. El resultado depende de las universidades que elija, la calidad de su propuesta y la decisión final del comité."
+        },
+        {
+          "question": "¿Por qué se usan rangos en vez de porcentajes exactos?",
+          "answer": "Los rangos evitan dar una falsa impresión de precisión y reflejan cómo evalúan los perfiles los comités de admisión y de becas."
+        },
+        {
+          "question": "¿Puedo conseguir una beca si mi resultado es bajo?",
+          "answer": "Sí, sobre todo con buenos documentos y una selección realista. Aun así, es menos probable y conviene prever otras fuentes de financiamiento."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Atrás",
+        "next": "Siguiente",
+        "submit": "Ver mi resultado",
+        "step": "Paso {step} de {total}"
+      },
+      "ready": {
+        "heading": "Responda las preguntas para ver su resultado",
+        "body": "El resultado aparece aquí, con un mensaje de WhatsApp listo para enviar."
+      },
+      "sub": "Vea en qué rango de competitividad queda su perfil para una beca y envíelo para que lo revise un asesor.",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "Nivel de estudios",
+          "values": [
+            {
+              "label": "Pregrado",
+              "value": null
+            },
+            {
+              "label": "Maestría",
+              "value": null
+            },
+            {
+              "label": "Doctorado",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Nivel de estudios",
+          "values": [
+            {
+              "label": "Pregrado",
+              "value": null
+            },
+            {
+              "label": "Maestría",
+              "value": null
+            },
+            {
+              "label": "Doctorado",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Rango de calificaciones recientes",
+          "values": [
+            {
+              "label": "90 % o más",
+              "value": null
+            },
+            {
+              "label": "Del 80 % al 89 %",
+              "value": null
+            },
+            {
+              "label": "Del 70 % al 79 %",
+              "value": null
+            },
+            {
+              "label": "Menos del 70 %",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Acreditación de inglés",
+          "values": [
+            {
+              "label": "Sí, tengo un comprobante o puedo presentarlo",
+              "value": null
+            },
+            {
+              "label": "Todavía no, necesito preparar la acreditación",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "fr": {
+    "title": "Bourse CSC : vérifier votre éligibilité",
+    "description": "Estimez vos chances d’obtenir une bourse d’études en Chine selon le niveau visé, votre fourchette de notes et votre justificatif d’anglais.",
+    "heading": "Bourses d’études en Chine : éligibilité",
+    "paragraphs": [
+      "Estimez vos chances d’obtenir une bourse d’études en Chine selon le niveau visé, votre fourchette de notes et votre justificatif d’anglais.",
+      "Le niveau d’études visé, vos notes et votre justificatif d’anglais donnent une première idée de vos chances d’obtenir une bourse. Cet outil situe votre dossier et vous indique comment le renforcer avant de demander une bourse CSC ou une bourse universitaire."
+    ],
+    "bodyHeading": "Bourses d’études en Chine : éligibilité",
+    "faq": {
+      "heading": "Questions sur l’éligibilité aux bourses",
+      "items": [
+        {
+          "question": "Cet outil garantit-il l’obtention d’une bourse CSC ?",
+          "answer": "Non. Il estime seulement vos chances. L’attribution d’une bourse dépend de la sélection par les universités, de la qualité de votre projet et de la décision finale du comité."
+        },
+        {
+          "question": "Pourquoi utiliser des fourchettes de notes plutôt que des pourcentages exacts ?",
+          "answer": "Les fourchettes évitent de donner une fausse impression de précision. Elles reflètent la façon dont les jurys d’admission et les comités de bourse évaluent les dossiers sans tirer de conclusion d’une seule note."
+        },
+        {
+          "question": "Peut-on encore obtenir un financement dans une catégorie moins favorable ?",
+          "answer": "Oui, surtout avec un dossier solide et un choix réaliste d’universités. Les chances sont toutefois plus faibles, et il est plus prudent de prévoir plusieurs sources de financement."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Retour",
+        "next": "Suivant",
+        "submit": "Afficher mon résultat",
+        "step": "Étape {step} sur {total}"
+      },
+      "ready": {
+        "heading": "Répondez aux questions pour obtenir votre résultat",
+        "body": "Votre résultat s’affiche ici, avec un message WhatsApp prêt à envoyer."
+      },
+      "sub": "Estimez votre niveau de compétitivité pour une bourse, puis envoyez le résultat à un conseiller.",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "Niveau d’études visé",
+          "values": [
+            {
+              "label": "Licence",
+              "value": null
+            },
+            {
+              "label": "Master",
+              "value": null
+            },
+            {
+              "label": "Doctorat",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Niveau d’études visé",
+          "values": [
+            {
+              "label": "Licence",
+              "value": null
+            },
+            {
+              "label": "Master",
+              "value": null
+            },
+            {
+              "label": "Doctorat",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Fourchette de vos notes récentes",
+          "values": [
+            {
+              "label": "90 % ou plus",
+              "value": null
+            },
+            {
+              "label": "De 80 % à 89 %",
+              "value": null
+            },
+            {
+              "label": "De 70 % à 79 %",
+              "value": null
+            },
+            {
+              "label": "Moins de 70 %",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Justificatif de votre niveau d’anglais",
+          "values": [
+            {
+              "label": "Oui, je dispose d’un justificatif ou je peux en fournir un",
+              "value": null
+            },
+            {
+              "label": "Pas encore, je dois préparer mon justificatif",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "hi": {
+    "title": "CSC छात्रवृत्ति योग्यता चेकर",
+    "description": "लेवल, अंक की रेंज और अंग्रेज़ी तैयारी से चीन में पढ़ाई की छात्रवृत्ति प्रतिस्पर्धा का बैंड देखें। यह मंज़ूरी का वादा नहीं।",
+    "heading": "छात्रवृत्ति योग्यता चेकर",
+    "paragraphs": [
+      "लेवल, अंक की रेंज और अंग्रेज़ी तैयारी से चीन में पढ़ाई की छात्रवृत्ति प्रतिस्पर्धा का बैंड देखें। यह मंज़ूरी का वादा नहीं।",
+      "लेवल, अंक की रेंज और अंग्रेज़ी तैयारी मिलाकर छात्रवृत्ति की प्रतिस्पर्धा का अनुमान लगाया जा सकता है। यह चेकर पहले एक यथार्थ बैंड देता है, फिर CSC या विश्वविद्यालय फंडिंग से पहले फ़ाइल मज़बूत करने के कदम बताता है।"
+    ],
+    "bodyHeading": "छात्रवृत्ति योग्यता चेकर",
+    "faq": {
+      "heading": "छात्रवृत्ति योग्यता के सामान्य प्रश्न",
+      "items": [
+        {
+          "question": "क्या यह टूल CSC छात्रवृत्ति की मंज़ूरी की गारंटी देता है?",
+          "answer": "नहीं। यह सिर्फ़ प्रतिस्पर्धा का अनुमान है। नतीजा विश्वविद्यालय चयन, प्रस्ताव की गुणवत्ता और अंतिम समिति के फ़ैसले पर निर्भर करता है।"
+        },
+        {
+          "question": "अंक बैंड में क्यों हैं, सटीक प्रतिशत में क्यों नहीं?",
+          "answer": "बैंड झूठी सटीकता से बचाता है। एडमिशन और छात्रवृत्ति समितियाँ प्रोफ़ाइल रेंज में देखती हैं, एक अंक के अनुमान में नहीं।"
+        },
+        {
+          "question": "क्या निचले बैंड में भी फंडिंग मिल सकती है?",
+          "answer": "हाँ, खासकर मज़बूत दस्तावेज़ और यथार्थ टारगेट से, पर संभावना कम होती है और मिश्रित फंडिंग की योजना ज़्यादा सुरक्षित रहती है।"
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "पीछे",
+        "next": "आगे",
+        "submit": "मेरा नतीजा दिखाएँ",
+        "step": "चरण {step} / {total}"
+      },
+      "ready": {
+        "heading": "नतीजा पाने के लिए सवालों के जवाब दें",
+        "body": "नतीजा यहाँ दिखेगा, साथ में भेजने के लिए तैयार WhatsApp संदेश।"
+      },
+      "sub": "संभावित छात्रवृत्ति प्रतिस्पर्धा बैंड देखें, फिर सलाहकार की समीक्षा के लिए सीधे भेजें।",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "लक्ष्य लेवल",
+          "values": [
+            {
+              "label": "बैचलर",
+              "value": null
+            },
+            {
+              "label": "मास्टर",
+              "value": null
+            },
+            {
+              "label": "PhD",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "लक्ष्य लेवल",
+          "values": [
+            {
+              "label": "बैचलर",
+              "value": null
+            },
+            {
+              "label": "मास्टर",
+              "value": null
+            },
+            {
+              "label": "PhD",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "हाल के अंकों की रेंज",
+          "values": [
+            {
+              "label": "90% और ऊपर",
+              "value": null
+            },
+            {
+              "label": "80% से 89%",
+              "value": null
+            },
+            {
+              "label": "70% से 79%",
+              "value": null
+            },
+            {
+              "label": "70% से नीचे",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "अंग्रेज़ी तैयारी",
+          "values": [
+            {
+              "label": "हाँ, अंग्रेज़ी का प्रमाण है या दिया जा सकता है",
+              "value": null
+            },
+            {
+              "label": "अभी नहीं, अंग्रेज़ी का प्रमाण अभी तैयार करना है",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "ja": {
+    "title": "CSC奨学金の適合チェック",
+    "description": "課程、成績の幅、英語の準備から、中国留学の奨学金の見込み帯を試算します。CSCや大学の支給に出す前に書類を強くする手順まで出し、結果は保証しません。",
+    "heading": "奨学金の適合チェック",
+    "paragraphs": [
+      "課程、成績の幅、英語の準備から、中国留学の奨学金の見込み帯を試算します。CSCや大学の支給に出す前に書類を強くする手順まで出し、結果は保証しません。",
+      "奨学金の競争力は、課程、成績の幅、英語の準備を重ねると見積もれます。このチェックは先に現実的な帯を出し、そのあとCSCまたは大学の支給に出す前に、書類を強くする手順を示します。"
+    ],
+    "bodyHeading": "奨学金の適合チェック",
+    "faq": {
+      "heading": "奨学金適合チェックのよくある質問",
+      "items": [
+        {
+          "question": "このツールはCSC奨学金の承認を保証しますか？",
+          "answer": "保証しません。競争力の試算だけです。結果は、大学の選定、計画書の質、最終の委員会の判断によります。"
+        },
+        {
+          "question": "成績を正確な百分率ではなく、幅で出すのはなぜですか？",
+          "answer": "一点の精度は見かけ倒しになるからです。入学と奨学金の委員会は、一点の予測ではなく幅でプロフィールを見ます。"
+        },
+        {
+          "question": "低い帯でも支給は取れますか？",
+          "answer": "取れます。書類が強く、狙いが現実的な場合は特にです。ただし確率は下がり、混合資金の計画のほうが安全です。"
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "戻る",
+        "next": "次へ",
+        "submit": "結果を見る",
+        "step": "ステップ {step} / {total}"
+      },
+      "ready": {
+        "heading": "質問に答えると結果が出ます",
+        "body": "結果はここに表示され、そのまま送れるWhatsApp文面も用意されます。"
+      },
+      "sub": "奨学金の競争力の見込み帯を確認し、そのままアドバイザー確認に送れます。",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "目標の課程",
+          "values": [
+            {
+              "label": "学士",
+              "value": null
+            },
+            {
+              "label": "修士",
+              "value": null
+            },
+            {
+              "label": "博士",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "目標の課程",
+          "values": [
+            {
+              "label": "学士",
+              "value": null
+            },
+            {
+              "label": "修士",
+              "value": null
+            },
+            {
+              "label": "博士",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "最近の成績の幅",
+          "values": [
+            {
+              "label": "90%以上",
+              "value": null
+            },
+            {
+              "label": "80%〜89%",
+              "value": null
+            },
+            {
+              "label": "70%〜79%",
+              "value": null
+            },
+            {
+              "label": "70%未満",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "英語の準備",
+          "values": [
+            {
+              "label": "はい。英語の証明がある、または出せる",
+              "value": null
+            },
+            {
+              "label": "まだない。英語の証明を準備する必要がある",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "pt": {
+    "title": "Elegibilidade da bolsa CSC na China",
+    "description": "Estime a faixa provável de bolsa para estudar na China, pelo nível, pela faixa de notas e pelo preparo em inglês.",
+    "heading": "Elegibilidade para bolsa",
+    "paragraphs": [
+      "Estime a faixa provável de bolsa para estudar na China, pelo nível, pela faixa de notas e pelo preparo em inglês.",
+      "Dá para estimar a competitividade da bolsa cruzando nível, notas e inglês. O teste mostra a faixa realista e o que fortalecer no dossiê antes da bolsa CSC ou da bolsa da universidade."
+    ],
+    "bodyHeading": "Elegibilidade para bolsa",
+    "faq": {
+      "heading": "Dúvidas da elegibilidade para bolsa",
+      "items": [
+        {
+          "question": "Esta ferramenta garante a bolsa CSC?",
+          "answer": "Não. Ela só estima a competitividade. O resultado depende da universidade, da qualidade da proposta e da decisão da banca."
+        },
+        {
+          "question": "Por que as notas aparecem em faixas, e não no percentual exato?",
+          "answer": "A faixa evita uma precisão falsa. Bancas de admissão e de bolsa leem perfis em intervalos, não como uma previsão de um número só."
+        },
+        {
+          "question": "Faixas mais baixas ainda conseguem financiamento?",
+          "answer": "Sim, sobretudo com documentos fortes e mira realista. A probabilidade é menor, e um plano de financiamento misto é mais seguro."
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "Voltar",
+        "next": "Próximo",
+        "submit": "Ver meu resultado",
+        "step": "Passo {step} de {total}"
+      },
+      "ready": {
+        "heading": "Responda às perguntas para ver o resultado",
+        "body": "O resultado aparece aqui, com a mensagem pronta para o WhatsApp."
+      },
+      "sub": "Veja a faixa provável de competitividade da bolsa e envie direto para um consultor revisar.",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "Nível pretendido",
+          "values": [
+            {
+              "label": "Graduação",
+              "value": null
+            },
+            {
+              "label": "Mestrado",
+              "value": null
+            },
+            {
+              "label": "Doutorado",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Nível pretendido",
+          "values": [
+            {
+              "label": "Graduação",
+              "value": null
+            },
+            {
+              "label": "Mestrado",
+              "value": null
+            },
+            {
+              "label": "Doutorado",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Faixa de notas recente",
+          "values": [
+            {
+              "label": "90% ou mais",
+              "value": null
+            },
+            {
+              "label": "80% a 89%",
+              "value": null
+            },
+            {
+              "label": "70% a 79%",
+              "value": null
+            },
+            {
+              "label": "Abaixo de 70%",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "Preparo em inglês",
+          "values": [
+            {
+              "label": "Sim, já tenho comprovante ou consigo providenciar",
+              "value": null
+            },
+            {
+              "label": "Ainda não. Preciso preparar o comprovante de inglês",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "zh": {
+    "title": "中国政府奖学金（CSC）资格评估",
+    "description": "根据您计划申请的学历层次、近期成绩区间和英语证明准备情况，初步评估来华留学奖学金的竞争力。查看适合考虑的资助档位，了解申请中国政府奖学金（CSC）或院校奖学金前可以怎样完善材料。",
+    "heading": "来华留学奖学金资格评估",
+    "paragraphs": [
+      "根据您计划申请的学历层次、近期成绩区间和英语证明准备情况，初步评估来华留学奖学金的竞争力。查看适合考虑的资助档位，了解申请中国政府奖学金（CSC）或院校奖学金前可以怎样完善材料。",
+      "申请层次、成绩区间和英语证明的准备情况，可以帮您初步判断自己申请奖学金的竞争力。工具会给出一个参考档位，并告诉您在申请中国政府奖学金（CSC）或院校资助前，可以怎样完善材料。"
+    ],
+    "bodyHeading": "来华留学奖学金资格评估",
+    "faq": {
+      "heading": "奖学金资格评估常见问题",
+      "items": [
+        {
+          "question": "这个工具能保证拿到中国政府奖学金（CSC）吗？",
+          "answer": "不能。工具只用于估算申请竞争力。最终结果取决于院校选择、研究计划的质量，以及评审委员会的最终决定。"
+        },
+        {
+          "question": "为什么按成绩区间评估，不用精确到某个百分比？",
+          "answer": "按区间评估可以避免给人结果很精确的错觉，也更贴近招生和奖学金评审委员会的做法：他们会结合成绩区间看整体条件，不会凭一个具体分数预测结果。"
+        },
+        {
+          "question": "评估档位较低，还有机会获得资助吗？",
+          "answer": "有。材料有说服力、院校选得合适，仍有机会，但成功的可能性较低，同时考虑多种资助来源更稳妥。"
+        }
+      ]
+    },
+    "panel": {
+      "navigation": {
+        "back": "上一步",
+        "next": "下一步",
+        "submit": "查看我的结果",
+        "step": "第 {step} 步，共 {total} 步"
+      },
+      "ready": {
+        "heading": "回答问题后即可看到结果",
+        "body": "结果会显示在这里，并附上可直接发送的 WhatsApp 消息。"
+      },
+      "sub": "先看奖学金竞争力大致在哪一档，再把结果发给顾问核对。",
+      "content": [
+        {
+          "kind": "fieldset",
+          "label": "计划申请的学历层次",
+          "values": [
+            {
+              "label": "本科",
+              "value": null
+            },
+            {
+              "label": "硕士",
+              "value": null
+            },
+            {
+              "label": "博士",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "计划申请的学历层次",
+          "values": [
+            {
+              "label": "本科",
+              "value": null
+            },
+            {
+              "label": "硕士",
+              "value": null
+            },
+            {
+              "label": "博士",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "近期成绩区间",
+          "values": [
+            {
+              "label": "90% 及以上",
+              "value": null
+            },
+            {
+              "label": "80% 至 89%",
+              "value": null
+            },
+            {
+              "label": "70% 至 79%",
+              "value": null
+            },
+            {
+              "label": "低于 70%",
+              "value": null
+            }
+          ]
+        },
+        {
+          "kind": "fieldset",
+          "label": "英语证明准备情况",
+          "values": [
+            {
+              "label": "已备好英语证明，或能够提供",
+              "value": null
+            },
+            {
+              "label": "还没有，需要准备英语证明",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+---
+import { uiFor } from '../../i18n/ui';
+import type { Locale } from '../../lib/i18n';
+interface Props { label: string; locale: Locale }
+const { label, locale } = Astro.props;
+const ui = uiFor(locale);
+---
+<a class="btn btn-primary resource-share" data-resource-share data-tool-label={label}
+  data-intro={ui.chat.whatsappPrefill} hidden>{ui.cta.whatsapp}</a>
+
+<script>
+  function setup() {
+    document.querySelectorAll<HTMLAnchorElement>('[data-resource-share]:not([data-ready])').forEach((link) => {
+      const card = link.closest<HTMLElement>('.tool-result-card');
+      if (!card) return;
+      // Only calculation output is used; no form fields, storage contents,
+      // cookies, or page URL are read or sent. Opening the draft is opt-in.
+      const results = Array.from(card.querySelectorAll<HTMLElement>(':scope > :is(.calc-result,.cl-result,.tl-summary,.tl-list)'));
+      const update = () => {
+        const visible = results.filter((result) => !result.hidden);
+        if (!visible.length) {
+          link.hidden = true;
+          link.removeAttribute('href');
+          return;
+        }
+        const content = visible.map((result) =>
+          (result.innerText || result.textContent || '').replace(/\n{3,}/g, '\n\n').trim()
+        ).join('\n\n').slice(0, 1400);
+        const draft = [link.dataset.intro, link.dataset.toolLabel, content].filter(Boolean).join('\n\n');
+        const target = new URL('https://wa.me/8618802329491');
+        target.searchParams.set('text', draft);
+        if (link.href !== target.href) link.href = target.href;
+        link.hidden = false;
+      };
+      const observer = new MutationObserver(update);
+      for (const result of results) observer.observe(result, { childList: true, subtree: true, characterData: true, attributeFilter: ['hidden'] });
+      link.dataset.ready = 'true';
+      update();
+    });
+  }
+  setup();
+  document.addEventListener('astro:page-load', setup);
+</script>
+<style>
+  .resource-share { margin: 1rem; width: fit-content; }
+  .resource-share[hidden] { display: none; }
+  @media print { .resource-share { display: none; } }
+</style>

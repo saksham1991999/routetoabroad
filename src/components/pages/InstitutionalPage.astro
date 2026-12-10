@@ -1,0 +1,61 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
+import '../../styles/institutional.css';
+import { isInstitutionalHref, renderInstitutional, type ContentNode } from '../../lib/institutional';
+import vocabulary from '../../data/institutional/vocabulary.json';
+
+interface Props {
+  locale?: Locale;
+  path: string;
+}
+interface PageData {
+  title: string;
+  description: string;
+  bar?: string;
+  sections: ContentNode[];
+  text: string[];
+}
+const { locale = DEFAULT_LOCALE, path } = Astro.props;
+const source = import.meta.glob<Record<string, PageData>>('../../data/institutional/*.json', {
+  eager: true,
+  import: 'default',
+});
+const page = source[`../../data/institutional/${locale}--${path.split("/")[1]}.json`]?.[path];
+if (!page) throw new Error(`Missing institutional page: ${locale} ${path}`);
+const body = renderInstitutional(page.sections, vocabulary as unknown as Record<string, string>[], page.text);
+const mobileWhatsAppHref = page.bar && isInstitutionalHref(page.bar) ? page.bar : undefined;
+---
+<BaseLayout exactMetadata locale={locale} title={page.title} description={page.description} path={path} mobileWhatsAppHref={mobileWhatsAppHref}>
+  <div class="institutional-content" set:html={body} />
+</BaseLayout>
+
+<script>
+  function openInstitutionalHash(scroll: boolean) {
+    let id: string;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+    if (!id) return;
+    // Keep previously published legal deep links working on both layouts.
+    const legacyId = id.replace(/-mobile$/, '');
+    const mobileSuffix = id.endsWith('-mobile') ? '-mobile' : '';
+    if (legacyId === 'contact-office') id = 'contact' + mobileSuffix;
+    if (legacyId === 'forms') id = 'processors' + mobileSuffix;
+    const candidates = [id, id.endsWith('-mobile') ? id.slice(0, -7) : `${id}-mobile`];
+    for (const candidate of candidates) {
+      const target = document.getElementById(candidate);
+      if (!target?.closest('.institutional-content') || !target.getClientRects().length) continue;
+      for (let node: HTMLElement | null = target; node; node = node.parentElement) {
+        if (node instanceof HTMLDetailsElement) node.open = true;
+        if (node.classList.contains('institutional-content')) break;
+      }
+      if (scroll) target.scrollIntoView({ block: 'start' });
+      return;
+    }
+  }
+  openInstitutionalHash(true);
+  window.addEventListener('hashchange', () => openInstitutionalHash(true));
+  document.querySelector('.institutional-content')?.addEventListener('click', (event) => {
+    const clicked = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>('a[href^="#"]') : null;
+    if (clicked?.hash === location.hash) openInstitutionalHash(true);
+  });
+</script>

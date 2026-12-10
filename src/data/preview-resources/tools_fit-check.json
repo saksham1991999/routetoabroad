@@ -1,0 +1,245 @@
+{
+  "en": {
+    "title": "China Fit Check: Plan Your Route",
+    "description": "Use the Route to Abroad planner as a standalone fit check for Study, Travel, or Sourcing routes to China.",
+    "heading": "China route fit check",
+    "paragraphs": [
+      "Use the Route to Abroad planner as a standalone fit check for Study, Travel, or Sourcing routes to China.",
+      "The fastest fit check is to map your route by origin, goal, and timing. This planner gives a practical route outline first, then lets you send that exact result to an advisor on WhatsApp for confirmation."
+    ],
+    "bodyHeading": "Fit check questions",
+    "faq": {
+      "heading": "Fit check questions",
+      "items": [
+        {
+          "question": "Is this only for students?",
+          "answer": "No. The fit check supports all three desks: Study in China, China Travel, and China Sourcing."
+        },
+        {
+          "question": "Does this replace a call with an advisor?",
+          "answer": "No. It shortens the first call by sending your route details in a structured format before you speak."
+        },
+        {
+          "question": "Can I update answers after seeing the result?",
+          "answer": "Yes. You can tap any answer pill in the result card to edit quickly and regenerate your route."
+        }
+      ]
+    }
+  },
+  "ar": {
+    "title": "فحص ملاءمة المسار إلى الصين",
+    "description": "استخدم مخطط Route to Abroad لتقييم مدى ملاءمة مسارك، سواء كان هدفك الدراسة في الصين أو السفر إليها أو التوريد منها.",
+    "heading": "فحص ملاءمة المسار إلى الصين",
+    "paragraphs": [
+      "استخدم مخطط Route to Abroad لتقييم مدى ملاءمة مسارك، سواء كان هدفك الدراسة في الصين أو السفر إليها أو التوريد منها.",
+      "أسرع طريقة لتحديد المسار المناسب لك هي البدء ببلد الانطلاق والهدف والتوقيت. يقدّم لك المخطط تصورًا أوليًا عمليًا لمسارك، ويمكنك إرسال النتيجة نفسها إلى مستشار على واتساب للتأكد من ملاءمتها."
+    ],
+    "bodyHeading": "أسئلة فحص ملاءمة المسار",
+    "faq": {
+      "heading": "أسئلة فحص ملاءمة المسار",
+      "items": [
+        {
+          "question": "هل هذا الفحص مخصص للطلاب فقط؟",
+          "answer": "لا. يشمل الفحص خدمات الأقسام الثلاثة: قسم التعليم للدراسة في الصين، وقسم السفر للرحلات إلى الصين، وقسم التجارة للتوريد من الصين."
+        },
+        {
+          "question": "هل يغني هذا الفحص عن مكالمة مع مستشار؟",
+          "answer": "لا. يساعد على اختصار المكالمة الأولى بإرسال تفاصيل مسارك بصورة منظّمة إلى المستشار قبل التحدث إليه."
+        },
+        {
+          "question": "هل يمكنني تعديل إجاباتي بعد ظهور النتيجة؟",
+          "answer": "نعم. اضغط على أي إجابة في بطاقة النتيجة لتعديلها بسرعة وإعادة تحديد مسارك."
+        }
+      ]
+    }
+  },
+  "de": {
+    "title": "Passungscheck: Studium, Reise, Beschaffung",
+    "description": "Der China-Planer als eigener Passungscheck für Studium, Reise oder Beschaffung. Ergebnis direkt per WhatsApp senden.",
+    "heading": "Passungscheck für Ihren Weg nach China",
+    "paragraphs": [
+      "Der China-Planer als eigener Passungscheck für Studium, Reise oder Beschaffung. Ergebnis direkt per WhatsApp senden.",
+      "Der schnellste Passungscheck ordnet Ausgangsland, Ziel und Zeitpunkt. Sie erhalten zuerst einen konkreten Plan und senden genau dieses Ergebnis per WhatsApp an unser Beratungsteam."
+    ],
+    "bodyHeading": "Fragen zum Passungscheck",
+    "faq": {
+      "heading": "Fragen zum Passungscheck",
+      "items": [
+        {
+          "question": "Ist das nur für Studierende?",
+          "answer": "Nein. Der Passungscheck gilt für alle drei Bereiche: Studium in China, China-Reisen und Beschaffung in China."
+        },
+        {
+          "question": "Ersetzt das ein Gespräch mit dem Beratungsteam?",
+          "answer": "Nein. Es verkürzt das erste Gespräch, weil Ihre Angaben schon geordnet vorliegen, bevor Sie sprechen."
+        },
+        {
+          "question": "Kann ich Antworten nach dem Ergebnis ändern?",
+          "answer": "Ja. Tippen Sie im Ergebnis auf eine Angabe, ändern Sie sie und der Plan wird neu erstellt."
+        }
+      ]
+    }
+  },
+  "es": {
+    "title": "Planificador para China: prepare su ruta",
+    "description": "Descubra qué pasos seguir para estudiar, viajar o buscar proveedores en China según su país de origen, su objetivo y las fechas que tiene previstas.",
+    "heading": "Planificador para China: estudios, viajes e importación",
+    "paragraphs": [
+      "Descubra qué pasos seguir para estudiar, viajar o buscar proveedores en China según su país de origen, su objetivo y las fechas que tiene previstas.",
+      "Indique su país de origen, su objetivo y cuándo quiere empezar para obtener un plan orientativo. Puede enviar ese mismo plan por WhatsApp para que lo revise un asesor."
+    ],
+    "bodyHeading": "Preguntas sobre el planificador",
+    "faq": {
+      "heading": "Preguntas sobre el planificador",
+      "items": [
+        {
+          "question": "¿Es solo para estudiantes?",
+          "answer": "No. Puede usar el planificador para los tres equipos: educación, viajes y comercio."
+        },
+        {
+          "question": "¿Sustituye una llamada con un asesor?",
+          "answer": "No. Si envía su plan con antelación, el asesor ya tendrá los datos principales y podrán aprovechar mejor la primera llamada."
+        },
+        {
+          "question": "¿Puedo cambiar mis respuestas después de ver el resultado?",
+          "answer": "Sí. Seleccione cualquier respuesta en la tarjeta de resultados para editarla y actualizar su plan."
+        }
+      ]
+    }
+  },
+  "fr": {
+    "title": "Test de compatibilité pour un projet en Chine",
+    "description": "Avec le test de Route to Abroad, trouvez par où commencer pour étudier, voyager ou chercher des fournisseurs en Chine, selon votre situation.",
+    "heading": "Projet en Chine : test de compatibilité",
+    "paragraphs": [
+      "Avec le test de Route to Abroad, trouvez par où commencer pour étudier, voyager ou chercher des fournisseurs en Chine, selon votre situation.",
+      "Pour savoir quel parcours vous convient, partez de votre pays de départ, de votre objectif et de vos dates. Le test vous propose les grandes étapes de votre projet. Vous pouvez ensuite envoyer ce même résultat à un conseiller sur WhatsApp pour qu’il le vérifie."
+    ],
+    "bodyHeading": "Questions sur le test de compatibilité",
+    "faq": {
+      "heading": "Questions sur le test de compatibilité",
+      "items": [
+        {
+          "question": "Ce test est-il réservé aux étudiants ?",
+          "answer": "Non. Il couvre les trois pôles : le pôle éducation pour les études en Chine, le pôle voyage et le pôle commerce pour le sourcing."
+        },
+        {
+          "question": "Ce test remplace-t-il un appel avec un conseiller ?",
+          "answer": "Non. Il permet de gagner du temps au téléphone, car le conseiller reçoit un résumé structuré de votre projet avant l’appel."
+        },
+        {
+          "question": "Puis-je modifier mes réponses après avoir vu le résultat ?",
+          "answer": "Oui. Dans le résultat, sélectionnez la réponse à modifier pour actualiser votre parcours."
+        }
+      ]
+    }
+  },
+  "hi": {
+    "title": "चीन फ़िट चेक: रास्ता प्लान करें",
+    "description": "चीन में पढ़ाई, यात्रा या सोर्सिंग के लिए Route to Abroad प्लानर को अकेले फ़िट चेक की तरह इस्तेमाल करें।",
+    "heading": "चीन रूट फ़िट चेक",
+    "paragraphs": [
+      "चीन में पढ़ाई, यात्रा या सोर्सिंग के लिए Route to Abroad प्लानर को अकेले फ़िट चेक की तरह इस्तेमाल करें।",
+      "सबसे तेज़ फ़िट चेक यह है कि मूल देश, लक्ष्य और समय से अपना रास्ता निकालें। यह प्लानर पहले व्यावहारिक रूपरेखा देता है, फिर वही नतीजा पुष्टि के लिए WhatsApp पर सलाहकार के पास भेजा जा सकता है।"
+    ],
+    "bodyHeading": "फ़िट चेक के सवाल",
+    "faq": {
+      "heading": "फ़िट चेक के सवाल",
+      "items": [
+        {
+          "question": "क्या यह सिर्फ़ विद्यार्थियों के लिए है?",
+          "answer": "नहीं। फ़िट चेक तीनों डेस्क संभालता है: चीन में पढ़ाई, चीन यात्रा और चीन सोर्सिंग।"
+        },
+        {
+          "question": "क्या यह सलाहकार से कॉल की जगह लेता है?",
+          "answer": "नहीं। बात से पहले रास्ते का विवरण एक साफ़ फ़ॉर्मैट में चला जाता है, इसलिए पहली कॉल छोटी हो जाती है।"
+        },
+        {
+          "question": "नतीजा देखने के बाद जवाब बदले जा सकते हैं?",
+          "answer": "हाँ। नतीजे के कार्ड में किसी भी जवाब पिल पर टैप करें, जल्दी बदलें, और रास्ता दोबारा बनवाएँ।"
+        }
+      ]
+    }
+  },
+  "ja": {
+    "title": "適合チェック｜中国留学・旅行・調達",
+    "description": "留学、旅行、調達のどれでも、Route to Abroadのプランナーを単体の適合チェックとして使えます。出発地、目的、時期からルートの輪郭が出ます。",
+    "heading": "中国ルートの適合チェック",
+    "paragraphs": [
+      "留学、旅行、調達のどれでも、Route to Abroadのプランナーを単体の適合チェックとして使えます。出発地、目的、時期からルートの輪郭が出ます。",
+      "いちばん速い適合チェックは、出発地、目的、時期でルートを描くことです。このプランナーは先に実務的な輪郭を出し、その結果をそのままWhatsAppでアドバイザーに送って確認できます。"
+    ],
+    "bodyHeading": "適合チェックについてよくある質問",
+    "faq": {
+      "heading": "適合チェックについてよくある質問",
+      "items": [
+        {
+          "question": "学生専用ですか？",
+          "answer": "いいえ。適合チェックは3つのデスク、中国留学、中国旅行、中国調達のすべてに対応します。"
+        },
+        {
+          "question": "アドバイザーとの通話の代わりになりますか？",
+          "answer": "いいえ。話す前にルートの内容を決まった形で送るので、最初の通話が短くなります。"
+        },
+        {
+          "question": "結果を見たあと、回答は直せますか？",
+          "answer": "はい。結果カードの回答をタップすると、すぐ直してルートを作り直せます。"
+        }
+      ]
+    }
+  },
+  "pt": {
+    "title": "Teste de compatibilidade da rota à China",
+    "description": "Use o planejador da Route to Abroad para testar a rota de estudos, viagem ou sourcing na China.",
+    "heading": "Teste de compatibilidade da rota",
+    "paragraphs": [
+      "Use o planejador da Route to Abroad para testar a rota de estudos, viagem ou sourcing na China.",
+      "O teste mais rápido é cruzar origem, objetivo e prazo. O planejador mostra o contorno da rota e deixa você enviar esse resultado a um consultor no WhatsApp."
+    ],
+    "bodyHeading": "Dúvidas do teste de compatibilidade",
+    "faq": {
+      "heading": "Dúvidas do teste de compatibilidade",
+      "items": [
+        {
+          "question": "Isto é só para estudantes?",
+          "answer": "Não. O teste cobre as três mesas: Estudar na China, Viagens à China e Sourcing na China."
+        },
+        {
+          "question": "Isto substitui a conversa com um consultor?",
+          "answer": "Não. Encurta a primeira conversa, porque os dados da rota já chegam organizados."
+        },
+        {
+          "question": "Posso mudar as respostas depois de ver o resultado?",
+          "answer": "Sim. Toque em qualquer resposta no cartão do resultado, ajuste e gere a rota de novo."
+        }
+      ]
+    }
+  },
+  "zh": {
+    "title": "来华方案初步评估：留学、旅行与采购",
+    "description": "用 Route to Abroad 的在线规划工具，按您的出发地、目标和时间安排，初步评估来华留学、赴华旅行或从中国采购的方案。回答对应服务台的几个问题，即可查看方案概要，并通过 WhatsApp 发给顾问确认。",
+    "heading": "来华留学、旅行与采购方案初步评估",
+    "paragraphs": [
+      "用 Route to Abroad 的在线规划工具，按您的出发地、目标和时间安排，初步评估来华留学、赴华旅行或从中国采购的方案。回答对应服务台的几个问题，即可查看方案概要，并通过 WhatsApp 发给顾问确认。",
+      "想快速了解哪种方案适合您？先告诉我们您从哪个国家出发、想做什么、打算何时行动。工具会先给出一份可供参考的方案概要，您可以原样通过 WhatsApp 发给顾问确认。"
+    ],
+    "bodyHeading": "方案初步评估常见问题",
+    "faq": {
+      "heading": "方案初步评估常见问题",
+      "items": [
+        {
+          "question": "这个工具只适合学生吗？",
+          "answer": "不是。这个工具涵盖三个服务台：留学服务台、旅行服务台和贸易服务台。"
+        },
+        {
+          "question": "用了这个工具，还需要和顾问通话吗？",
+          "answer": "工具不能代替通话，但您可以提前把整理好的方案信息发给顾问，缩短首次沟通的时间。"
+        },
+        {
+          "question": "看到结果后，还能修改答案吗？",
+          "answer": "可以。点击结果卡片上的任一答案标签即可修改，工具会重新生成方案。"
+        }
+      ]
+    }
+  }
+}

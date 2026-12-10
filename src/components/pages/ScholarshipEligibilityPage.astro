@@ -6,6 +6,11 @@
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CtaBand from '../CtaBand.astro';
+import ResourceToolFaq from './ResourceToolFaq.astro';
+import ResourceToolWizard from './ResourceToolWizard.astro';
+import ResourceToolShare from './ResourceToolShare.astro';
+import previewPages from '../../data/preview-resources/tools_scholarship-eligibility.json';
+import { faqSchema } from '../../lib/schema';
 import '../../styles/tools.css';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { SCHOLARSHIP_STRINGS } from '../../i18n/tools/scholarship-eligibility';
@@ -15,19 +20,26 @@ interface Props {
 }
 const { locale = DEFAULT_LOCALE } = Astro.props;
 const t = SCHOLARSHIP_STRINGS[locale];
+const preview = previewPages[locale];
+const panel = preview.panel;
+const fields = panel.content.slice(1);
+const keys_english = ["yes", "no"];
+const keys_marks = ["90", "80", "70", "60"];
+const keys_level = ["bachelor", "master", "phd"];
 ---
 
 <BaseLayout
-  title={t.title}
-  description={t.description}
+  title={preview.title}
+  description={preview.description}
   path="/tools/scholarship-eligibility"
   locale={locale}
+  jsonLd={preview.faq ? [faqSchema(preview.faq.items)] : []}
   crumbs={[
     { name: t.toolsCrumb, url: translatePath('/tools', locale) },
     { name: t.crumb, url: translatePath('/tools/scholarship-eligibility', locale) },
   ]}
 >
-  <main id="main" class="tool-page">
+  <div class="tool-page">
     <section class="section tool-hero">
       <div class="wrap">
         <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -37,9 +49,10 @@ const t = SCHOLARSHIP_STRINGS[locale];
           <span aria-hidden="true">/</span>
           <span aria-current="page">{t.crumb}</span>
         </nav>
-        <p class="eyebrow">{t.hero.eyebrow}</p>
-        <h1 class="h-display">{t.hero.title}</h1>
-        <p class="lead">{t.hero.lede}</p>
+
+        <h1 class="h-display">{preview.heading}</h1>
+        <p class="lead">{preview.paragraphs[0]}</p>
+        <p class="tool-preview-note">{preview.paragraphs[1]}</p>
       </div>
     </section>
 
@@ -47,45 +60,51 @@ const t = SCHOLARSHIP_STRINGS[locale];
     <div class="wrap">
       <div class="tool-layout">
       <div class="card tool-form-card" id="sch-root" data-i18n={JSON.stringify(t.script)}>
-        <h2 class="h-card">{t.hero.title}</h2>
-        <p class="tool-form-sub">{t.hero.lede}</p>
+        <h2 class="h-card">{preview.bodyHeading}</h2>
+        <p class="tool-form-sub">{panel.sub}</p>
         <div class="calc-form" id="sch-form">
           <div class="field">
-            <label for="sch-level">{t.labels.level}</label>
-            <select id="sch-level">
-              <option value="">{t.select}</option>
-              <option value="bachelor">{t.levels.bachelor}</option>
-              <option value="master">{t.levels.master}</option>
-              <option value="phd">{t.levels.phd}</option>
-            </select>
+            <label for="sch-level">{fields[0]?.label}</label>
+            <select id="sch-level" data-resource-chips>
+                <option value="">{t.select}</option>
+                {fields[0]?.values.map((option, index) => (
+                  <option value={keys_level[index]}>{option.label}</option>
+                ))}
+              </select>
           </div>
           <div class="field">
-            <label for="sch-marks">{t.labels.marks}</label>
-            <select id="sch-marks">
-              <option value="">{t.select}</option>
-              <option value="90">{t.marks.m90}</option>
-              <option value="80">{t.marks.m80}</option>
-              <option value="70">{t.marks.m70}</option>
-              <option value="60">{t.marks.m60}</option>
-            </select>
+            <label for="sch-marks">{fields[1]?.label}</label>
+            <select id="sch-marks" data-resource-chips>
+                <option value="">{t.select}</option>
+                {fields[1]?.values.map((option, index) => (
+                  <option value={keys_marks[index]}>{option.label}</option>
+                ))}
+              </select>
           </div>
           <div class="field">
-            <label for="sch-english">{t.labels.english}</label>
-            <select id="sch-english">
-              <option value="">{t.select}</option>
-              <option value="yes">{t.english.yes}</option>
-              <option value="no">{t.english.no}</option>
-            </select>
+            <label for="sch-english">{fields[2]?.label}</label>
+            <select id="sch-english" data-resource-chips>
+                <option value="">{t.select}</option>
+                {fields[2]?.values.map((option, index) => (
+                  <option value={keys_english[index]}>{option.label}</option>
+                ))}
+              </select>
           </div>
           <p class="field-error" id="sch-error" role="alert" hidden>
             {t.error}
           </p>
-          <button type="button" class="btn btn-primary" id="sch-go">{t.go}</button>
+          <button type="button" class="btn btn-primary" id="sch-go" data-resource-submit>{panel.navigation.submit}</button>
+          <ResourceToolWizard {...panel.navigation} />
         </div>
       </div>
 
       <div class="card tool-result-card">
+        <div class="tool-empty-result">
+          <h2 class="h-card">{panel.ready.heading}</h2>
+          <p>{panel.ready.body}</p>
+        </div>
         <div class="calc-result" id="sch-result" hidden aria-live="polite"></div>
+        <ResourceToolShare label={preview.heading} locale={locale} />
       </div>
       </div>
 
@@ -99,8 +118,9 @@ const t = SCHOLARSHIP_STRINGS[locale];
       </div>
     </div>
     </section>
+    <ResourceToolFaq faq={preview.faq} />
     <CtaBand locale={locale} />
-  </main>
+  </div>
 </BaseLayout>
 
 

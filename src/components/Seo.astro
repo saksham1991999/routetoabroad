@@ -6,6 +6,7 @@ import { LOCALES, LOCALE_META, DEFAULT_LOCALE, stripLocalePrefix, translatePath,
 
 interface Props {
   title: string;
+  exactMetadata?: boolean;
   description: string;
   /**
    * Path beginning with /, e.g. /study-in-china. For a localized page, pass
@@ -28,6 +29,7 @@ interface Props {
 
 const {
   title,
+  exactMetadata = false,
   description,
   path,
   image = '/og/default.jpg',
@@ -49,7 +51,7 @@ const englishPath = stripLocalePrefix(path);
 // stays reachable via the hreflang links emitted below.
 const canonical = new URL(translatePath(englishPath, locale), SITE.url).href;
 const ogImage = new URL(image, SITE.url).href;
-const fullTitle = englishPath === '/' ? title : `${title} | ${SITE.name}`;
+const fullTitle = exactMetadata || englishPath === '/' ? title : `${title} | ${SITE.name}`;
 const pageLocale = LOCALE_META[locale].code;
 // og:locale wants language_TERRITORY (en_IN, zh_CN, fr_FR, ar_AE, es_ES,
 // de_DE, ja_JP, pt_BR, hi_IN). English is en_IN: the consultancy is
@@ -76,7 +78,7 @@ function trimDesc(d: string): string {
   if (d.length <= 158) return d;
   return d.slice(0, 155).replace(/\s+\S*$/, '') + '…';
 }
-const descMeta = trimDesc(description);
+const descMeta = exactMetadata ? description : trimDesc(description);
 ---
 
 <title>{fullTitle}</title>

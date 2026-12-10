@@ -1,0 +1,956 @@
+{
+  "en": {
+    "title": "China FAQ: Study, Travel, Sourcing | Route to Abroad",
+    "description": "Direct answers about studying in China, China travel planning, and China sourcing support from Route to Abroad.",
+    "heading": "Frequently Asked Questions",
+    "paragraphs": [
+      "Yes. Route to Abroad supports study, travel, and sourcing routes to China with one accountable team and one contact line. This FAQ gives direct answers first, then the details you need before you start your plan."
+    ],
+    "bodyHeading": "Can I study MBBS in China in English and apply for scholarships?",
+    "groups": [
+      {
+        "id": "study",
+        "kicker": "Study",
+        "heading": "Can I study MBBS in China in English and apply for scholarships?",
+        "faqs": [
+          {
+            "question": "Are the programmes taught in English?",
+            "answer": "Yes. We place international students in English-taught programmes across medicine, engineering, business, and postgraduate routes. Chinese language pathways are also available when that is your goal."
+          },
+          {
+            "question": "Is an MBBS degree from China recognised?",
+            "answer": "Recognition depends on your home country's licensing rules. We shortlist only universities listed by China's Ministry of Education, and we advise students to verify current licensing requirements with their own medical council before accepting an offer."
+          },
+          {
+            "question": "Can I get a CSC scholarship?",
+            "answer": "You can apply for CSC and university scholarships, and we prepare the application set with you. Scholarships are merit-based and competitive, so no one can guarantee a funded seat."
+          },
+          {
+            "question": "How does the China student visa process work (JW202 and X1)?",
+            "answer": "After admission, the university issues your admission notice and JW202 form. You use those documents for the X1 visa application, then complete residence permit steps after arrival in China with local support."
+          }
+        ]
+      },
+      {
+        "id": "travel",
+        "kicker": "Travel",
+        "heading": "How do China tour packages and visa support work?",
+        "faqs": [
+          {
+            "question": "Do you help with China tourist and business visa files?",
+            "answer": "Yes. We prepare your visa document pack, itinerary, and appointment checklist for the relevant visa category. Final visa decisions are made by the embassy or visa center."
+          },
+          {
+            "question": "Can you arrange educational tours and business delegations?",
+            "answer": "Yes. We plan both formats, including route design, schedules, and local coordination. Business delegations can include factory visits and meeting-day structure."
+          },
+          {
+            "question": "Can you handle vegetarian, halal, or other food preferences?",
+            "answer": "Yes. Dietary requirements are captured before the itinerary is finalized so meals, stops, and hotel arrangements stay practical for your group."
+          },
+          {
+            "question": "How does support work while we are in China?",
+            "answer": "You get one active WhatsApp desk for updates and issue handling during your travel window, so your group does not have to coordinate across multiple contacts."
+          }
+        ]
+      },
+      {
+        "id": "sourcing",
+        "kicker": "Sourcing",
+        "heading": "How can I find a sourcing agent in China with quality control?",
+        "faqs": [
+          {
+            "question": "How do you shortlist suppliers in China?",
+            "answer": "We match supplier options to your product, quantity, and quality requirements using a vetted network that includes 200+ factories, then screen options before you commit."
+          },
+          {
+            "question": "When do you charge your trade fee?",
+            "answer": "Trade work follows a success-fee model. We are paid when goods ship, while agreed audit or inspection costs are quoted clearly before those checks are run."
+          },
+          {
+            "question": "How do you reduce quality risk before shipment?",
+            "answer": "We combine on-site factory audits with production-stage and pre-shipment quality checks so decisions are based on documented evidence before goods move."
+          },
+          {
+            "question": "Do you support shipping and customs documentation?",
+            "answer": "Yes. We support shipment planning and documentation readiness, including practical coordination on classification and paperwork with your destination-side process."
+          }
+        ]
+      },
+      {
+        "id": "company",
+        "kicker": "Company",
+        "heading": "Who is Route to Abroad and where is the company registered?",
+        "faqs": [
+          {
+            "question": "What does Route to Abroad do?",
+            "answer": "We run three desks focused on China: Study in China, China Travel, and China Sourcing. You get one accountable team across those routes."
+          },
+          {
+            "question": "Do you guarantee admission, scholarship, or visa approval?",
+            "answer": "No. Universities decide admissions, scholarship bodies decide funding, and embassies decide visas. We guarantee honest assessment, proper documentation, and accountable follow-through."
+          },
+          {
+            "question": "How quickly can we expect a response?",
+            "answer": "We reply within one working day. You can reach us at China +86 188 0232 9491 or India +91 96330 61109, or info@routetoabroad.com."
+          }
+        ]
+      }
+    ],
+    "tocHeading": "On this page",
+    "cta": {
+      "heading": "Still need a direct answer?",
+      "body": "Send your question on WhatsApp and we will reply within one working day.",
+      "label": "Ask on WhatsApp",
+      "href": "https://wa.me/8618802329491?text=Hello%20RouteToAbroad%2C%20I%20have%20a%20question%20from%20the%20FAQ%20page."
+    }
+  },
+  "ar": {
+    "title": "أسئلة الدراسة والسفر والتوريد | Route to Abroad",
+    "description": "إجابات مباشرة من Route to Abroad عن الدراسة في الصين والمنح الدراسية والتأشيرات، وتخطيط الرحلات إلى الصين، وخدمات التوريد منها.",
+    "heading": "الأسئلة الشائعة",
+    "paragraphs": [
+      "تساعدك Route to Abroad في الدراسة في الصين أو السفر إليها أو التوريد منها، عبر فريق واحد مسؤول وقناة تواصل واحدة. ستجد هنا إجابات مباشرة، ثم التفاصيل التي تحتاجها قبل البدء بالتخطيط."
+    ],
+    "bodyHeading": "هل يمكنني دراسة الطب (MBBS) في الصين بالإنجليزية والتقديم على منح دراسية؟",
+    "groups": [
+      {
+        "id": "study",
+        "kicker": "الدراسة",
+        "heading": "هل يمكنني دراسة الطب (MBBS) في الصين بالإنجليزية والتقديم على منح دراسية؟",
+        "faqs": [
+          {
+            "question": "هل تُدرّس البرامج باللغة الإنجليزية؟",
+            "answer": "نعم. نساعد الطلاب الدوليين على الالتحاق ببرامج تُدرّس بالإنجليزية في الطب والهندسة وإدارة الأعمال والدراسات العليا. وتتوفر أيضًا مسارات لدراسة اللغة الصينية إذا كان ذلك هدفك."
+          },
+          {
+            "question": "هل شهادة الطب (MBBS) من الصين معترف بها؟",
+            "answer": "يعتمد الاعتراف على قواعد الترخيص في بلدك. لا نرشّح إلا الجامعات المدرجة لدى وزارة التعليم الصينية، وننصح الطلاب بالتحقق من متطلبات الترخيص الحالية لدى المجلس الطبي في بلدهم قبل قبول أي عرض."
+          },
+          {
+            "question": "هل يمكنني الحصول على منحة دراسية من CSC؟",
+            "answer": "يمكنك التقديم على منح الحكومة الصينية (CSC) ومنح الجامعات، ونعدّ معك ملف التقديم. تُمنح هذه المنح على أساس الجدارة وفي إطار تنافسي، لذلك لا يمكن لأحد أن يضمن لك مقعدًا ممولًا."
+          },
+          {
+            "question": "ما إجراءات تأشيرة الطالب للصين (JW202 وX1)؟",
+            "answer": "بعد القبول، تصدر الجامعة خطاب القبول ونموذج JW202. تستخدم هاتين الوثيقتين للتقديم على تأشيرة X1، ثم تستكمل إجراءات تصريح الإقامة بعد الوصول إلى الصين بمساندة فريقنا المحلي."
+          }
+        ]
+      },
+      {
+        "id": "travel",
+        "kicker": "السفر",
+        "heading": "كيف تُنظَّم باقات الرحلات إلى الصين، وما الدعم المتاح لإجراءات التأشيرة؟",
+        "faqs": [
+          {
+            "question": "هل تساعدون في إعداد ملفات التأشيرات السياحية وتأشيرات الأعمال للصين؟",
+            "answer": "نعم. نعدّ ملف المستندات وبرنامج الرحلة وقائمة متطلبات الموعد بحسب فئة التأشيرة المناسبة. ويبقى القرار النهائي بشأن التأشيرة للسفارة أو مركز التأشيرات."
+          },
+          {
+            "question": "هل تنظّمون جولات تعليمية وزيارات لوفود الأعمال؟",
+            "answer": "نعم. نخطّط للنوعين، بما يشمل تحديد المسار وإعداد الجداول والتنسيق المحلي. ويمكن أن يتضمن برنامج وفد الأعمال زيارات للمصانع وتنظيم جدول الاجتماعات."
+          },
+          {
+            "question": "هل يمكنكم ترتيب وجبات نباتية أو حلال أو مراعاة تفضيلات غذائية أخرى؟",
+            "answer": "نعم. نسجّل متطلباتكم الغذائية قبل اعتماد برنامج الرحلة، حتى تكون الوجبات وأماكن التوقف وترتيبات الإقامة مناسبة لمجموعتكم."
+          },
+          {
+            "question": "كيف نحصل على الدعم أثناء وجودنا في الصين؟",
+            "answer": "يكون لديكم مكتب واتساب واحد طوال الرحلة لمتابعة المستجدات ومعالجة أي مشكلات، من دون الحاجة إلى التنسيق مع جهات اتصال متعددة."
+          }
+        ]
+      },
+      {
+        "id": "sourcing",
+        "kicker": "التوريد",
+        "heading": "كيف أجد وكيل توريد في الصين يتولى مراقبة الجودة؟",
+        "faqs": [
+          {
+            "question": "كيف ترشّحون الموردين في الصين؟",
+            "answer": "نرشّح لك موردين من شبكة تضم 200+ مصنع خضع للتدقيق، وفق المنتج والكمية ومتطلبات الجودة. ثم نراجع الخيارات معك قبل الالتزام بأي منها."
+          },
+          {
+            "question": "متى تتقاضون أتعاب خدمات التوريد؟",
+            "answer": "تُستحق أتعابنا عند النجاح، أي عند شحن البضاعة. أما تكاليف التدقيق أو الفحص المتفق عليهما، فنوضحها في عرض السعر قبل إجراء أيّ منهما."
+          },
+          {
+            "question": "كيف تحدّون من مخاطر الجودة قبل الشحن؟",
+            "answer": "نجمع بين تدقيق المصنع ميدانيًا وفحوصات الجودة أثناء الإنتاج وقبل الشحن، حتى تستند قراراتكم إلى نتائج موثّقة قبل تحريك البضاعة."
+          },
+          {
+            "question": "هل تساعدون في الشحن والمستندات الجمركية؟",
+            "answer": "نعم. نساعد في تخطيط الشحنة وتجهيز المستندات، وننسّق بشأن التصنيف الجمركي والأوراق المطلوبة بما يتوافق مع إجراءاتكم في بلد الوجهة."
+          }
+        ]
+      },
+      {
+        "id": "company",
+        "kicker": "الشركة",
+        "heading": "من هي Route to Abroad وأين سُجّلت الشركة؟",
+        "faqs": [
+          {
+            "question": "ما الخدمات التي تقدّمها Route to Abroad؟",
+            "answer": "لدينا ثلاثة أقسام متخصصة في خدمات الصين: قسم التعليم للدراسة في الصين، وقسم السفر للرحلات إليها، وقسم التجارة للتوريد من الصين. ويتولّى فريق واحد مسؤولية المتابعة في جميع هذه الخدمات."
+          },
+          {
+            "question": "هل تضمنون القبول أو الحصول على منحة دراسية أو الموافقة على التأشيرة؟",
+            "answer": "لا. الجامعات تقرّر القبول، والجهات المانحة تقرّر التمويل، والسفارات تبتّ في طلبات التأشيرة. ما نضمنه هو تقييم صريح، وإعداد المستندات على الوجه الصحيح، وتحمّل مسؤولية المتابعة."
+          },
+          {
+            "question": "متى يمكننا توقّع الرد؟",
+            "answer": "نردّ خلال يوم عمل واحد. يمكنكم التواصل معنا على الرقم الصين ⁦+86 188 0232 9491⁩ و الهند ⁦+91 96330 61109⁩ أو عبر info@routetoabroad.com."
+          }
+        ]
+      }
+    ],
+    "tocHeading": "في هذه الصفحة",
+    "cta": {
+      "heading": "هل بقي لديك سؤال؟",
+      "body": "أرسل سؤالك عبر واتساب وسنردّ خلال يوم عمل واحد.",
+      "label": "اسأل عبر واتساب",
+      "href": "https://wa.me/8618802329491?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20RouteToAbroad%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D9%85%D9%86%20%D8%B5%D9%81%D8%AD%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A6%D9%84%D8%A9%20%D8%A7%D9%84%D8%B4%D8%A7%D8%A6%D8%B9%D8%A9."
+    }
+  },
+  "de": {
+    "title": "FAQ China: Studium, Reise, Beschaffung",
+    "description": "Klare Antworten zu Studium, Reiseplanung und Beschaffung in China: Visum, Stipendium, MBBS und Lieferanten.",
+    "heading": "Häufige Fragen zu China",
+    "paragraphs": [
+      "Ja. Route to Abroad begleitet Studium, Reisen und Beschaffung in China mit einem verantwortlichen Team und einer Kontaktlinie. Hier stehen die direkten Antworten zuerst, danach die Punkte, die Sie vor dem Start klären sollten."
+    ],
+    "bodyHeading": "Kann ich MBBS in China auf Englisch studieren und ein Stipendium beantragen?",
+    "groups": [
+      {
+        "id": "study",
+        "kicker": "Studium",
+        "heading": "Kann ich MBBS in China auf Englisch studieren und ein Stipendium beantragen?",
+        "faqs": [
+          {
+            "question": "Werden die Studiengänge auf Englisch unterrichtet?",
+            "answer": "Ja. Wir vermitteln internationale Studierende in englischsprachige Studiengänge in Medizin, Ingenieurwesen, Wirtschaft und auf Master- oder Promotionsniveau. Chinesischkurse gibt es, wenn das Ihr Ziel ist."
+          },
+          {
+            "question": "Ist ein MBBS-Abschluss aus China anerkannt?",
+            "answer": "Die Anerkennung hängt von den Zulassungsregeln in Ihrem Land ab. Wir schlagen nur Hochschulen vor, die das chinesische Bildungsministerium führt. Vor der Annahme eines Angebots sollten Sie die aktuellen Regeln Ihrer Ärztekammer prüfen."
+          },
+          {
+            "question": "Kann ich ein CSC-Stipendium erhalten?",
+            "answer": "Sie können sich für das chinesische Regierungsstipendium (CSC) und für Hochschulstipendien bewerben. Wir stellen die Unterlagen mit Ihnen zusammen. Die Vergabe richtet sich nach Leistung und ist umkämpft. Einen finanzierten Platz kann niemand garantieren."
+          },
+          {
+            "question": "Wie läuft das Studierendenvisum ab (JW202 und X1)?",
+            "answer": "Nach der Zulassung stellt die Hochschule den Zulassungsbescheid und das Formular JW202 aus. Damit beantragen Sie das Visum X1. Nach der Ankunft in China folgen die Schritte zur Aufenthaltserlaubnis, mit Unterstützung vor Ort."
+          }
+        ]
+      },
+      {
+        "id": "travel",
+        "kicker": "Reisen",
+        "heading": "Wie funktionieren China-Reisen und die Visumunterlagen?",
+        "faqs": [
+          {
+            "question": "Helfen Sie bei Touristen- und Geschäftsvisa für China?",
+            "answer": "Ja. Wir stellen das Unterlagenpaket, den Reiseverlauf und die Terminliste für die passende Visumkategorie zusammen. Über das Visum entscheidet die Botschaft oder die Visastelle."
+          },
+          {
+            "question": "Organisieren Sie Bildungsreisen und Geschäftsdelegationen?",
+            "answer": "Ja. Wir planen beide Formen, einschließlich Route, Zeitplan und Betreuung vor Ort. Geschäftsdelegationen können Werksbesuche und einen festen Ablauf für Gesprächstermine umfassen."
+          },
+          {
+            "question": "Können Sie vegetarische, Halal- oder andere Verpflegungswünsche berücksichtigen?",
+            "answer": "Ja. Ernährungswünsche nehmen wir auf, bevor der Ablauf feststeht, damit Mahlzeiten, Stopps und Hotels zur Gruppe passen."
+          },
+          {
+            "question": "Wie erreichen wir Sie während des Aufenthalts in China?",
+            "answer": "Sie haben eine WhatsApp-Anlaufstelle für den gesamten Reisezeitraum. Ihre Gruppe muss sich nicht über mehrere Kontakte abstimmen."
+          }
+        ]
+      },
+      {
+        "id": "sourcing",
+        "kicker": "Beschaffung",
+        "heading": "Wie finde ich eine Handelsberatung in China mit Qualitätskontrolle?",
+        "faqs": [
+          {
+            "question": "Wie wählen Sie Lieferanten in China aus?",
+            "answer": "Wir gleichen Lieferanten mit Produkt, Menge und Qualitätsanforderungen ab. Das Netz umfasst 200+ geprüfte Fabriken. Wir sichten die Optionen, bevor Sie sich verpflichten."
+          },
+          {
+            "question": "Wann wird Ihr Handelserfolgshonorar fällig?",
+            "answer": "Wir arbeiten mit einem Erfolgshonorar, das beim Versand der Ware fällig wird. Vereinbarte Kosten für Werksprüfung oder Qualitätskontrolle nennen wir, bevor diese Prüfungen stattfinden."
+          },
+          {
+            "question": "Wie senken Sie das Qualitätsrisiko vor dem Versand?",
+            "answer": "Wir verbinden die Werksprüfung vor Ort mit Kontrollen während der Fertigung und vor dem Versand. Entscheidungen stützen sich auf dokumentierte Ergebnisse, bevor die Ware das Werk verlässt."
+          },
+          {
+            "question": "Unterstützen Sie bei Versand und Zolldokumenten?",
+            "answer": "Ja. Wir helfen bei der Versandplanung und bei den Unterlagen, einschließlich Einreihung und Abstimmung mit dem Ablauf in Ihrem Zielland."
+          }
+        ]
+      },
+      {
+        "id": "company",
+        "kicker": "Unternehmen",
+        "heading": "Wer ist Route to Abroad und wo ist das Unternehmen registriert?",
+        "faqs": [
+          {
+            "question": "Was macht Route to Abroad?",
+            "answer": "Wir führen drei Beratungsbereiche für China: Studium in China, China-Reisen und Beschaffung in China. Sie haben ein verantwortliches Team für alle drei Wege."
+          },
+          {
+            "question": "Garantieren Sie Zulassung, Stipendium oder Visum?",
+            "answer": "Nein. Hochschulen entscheiden über die Zulassung, Stipendiengeber über die Förderung, Botschaften über das Visum. Wir stehen für eine ehrliche Einschätzung, ordnungsgemäße Unterlagen und verlässliche Nachverfolgung."
+          },
+          {
+            "question": "Wie schnell antworten Sie?",
+            "answer": "Wir antworten innerhalb eines Werktags. Sie erreichen uns unter China +86 188 0232 9491 oder Indien +91 96330 61109 oder info@routetoabroad.com."
+          }
+        ]
+      }
+    ],
+    "tocHeading": "Auf dieser Seite",
+    "cta": {
+      "heading": "Sie brauchen eine direkte Antwort?",
+      "body": "Senden Sie Ihre Frage per WhatsApp. Wir antworten innerhalb eines Werktags.",
+      "label": "Per WhatsApp fragen",
+      "href": "https://wa.me/8618802329491?text=Guten%20Tag%2C%20Route%20to%20Abroad.%20Ich%20habe%20eine%20Frage%20von%20der%20Seite%20mit%20den%20h%C3%A4ufigen%20Fragen."
+    }
+  },
+  "es": {
+    "title": "Preguntas sobre China: estudios, viajes e importación",
+    "description": "Resuelva sus dudas sobre estudiar en China, los visados para viajar y la búsqueda de proveedores chinos. Consulte también cómo trabaja Route to Abroad.",
+    "heading": "Preguntas frecuentes sobre China",
+    "paragraphs": [
+      "Route to Abroad le ayuda a estudiar en China, organizar un viaje al país o encontrar proveedores chinos. Para cualquiera de estos servicios, cuenta con un equipo responsable y una sola vía de contacto. Aquí encontrará respuestas directas y los detalles para empezar a preparar su plan."
+    ],
+    "bodyHeading": "¿Puedo estudiar medicina (MBBS) en inglés en China y solicitar una beca?",
+    "groups": [
+      {
+        "id": "study",
+        "kicker": "Estudios",
+        "heading": "¿Puedo estudiar medicina (MBBS) en inglés en China y solicitar una beca?",
+        "faqs": [
+          {
+            "question": "¿Los programas se imparten en inglés?",
+            "answer": "Sí. Ayudamos a estudiantes internacionales a ingresar en programas en inglés de medicina, ingeniería y negocios, así como en posgrados. También hay programas de chino si su objetivo es aprender el idioma."
+          },
+          {
+            "question": "¿Se reconoce un título de medicina (MBBS) obtenido en China?",
+            "answer": "Depende de los requisitos para ejercer en su país de origen. Solo seleccionamos universidades incluidas en la lista del Ministerio de Educación de China. Antes de aceptar una oferta, recomendamos verificar los requisitos vigentes con el organismo que regula el ejercicio de la medicina en su país."
+          },
+          {
+            "question": "¿Puedo obtener una beca del CSC?",
+            "answer": "Puede solicitar becas del CSC y de las universidades. Le ayudamos a preparar la documentación. Las becas se conceden por mérito y son competitivas, por lo que nadie puede garantizar que obtenga una plaza con beca."
+          },
+          {
+            "question": "¿Cómo se tramita el visado de estudiante para China (JW202 y X1)?",
+            "answer": "Una vez que se confirma su admisión, la universidad emite la carta de admisión y el formulario JW202. Con esos documentos puede solicitar el visado X1. Al llegar a China, completará los trámites del permiso de residencia con apoyo local."
+          }
+        ]
+      },
+      {
+        "id": "travel",
+        "kicker": "Viajes",
+        "heading": "¿Cómo funcionan los paquetes de viaje a China y la ayuda con el visado?",
+        "faqs": [
+          {
+            "question": "¿Ayudan a preparar los documentos para un visado de turismo o de negocios para China?",
+            "answer": "Sí. Preparamos la documentación, el itinerario y una lista de lo que necesitará para la cita según la categoría del visado. La decisión final corresponde a la embajada o al centro de visados."
+          },
+          {
+            "question": "¿Pueden organizar viajes educativos y delegaciones empresariales?",
+            "answer": "Sí. En ambos casos diseñamos el itinerario, programamos las actividades y nos encargamos de la coordinación local. Para las delegaciones empresariales, podemos incluir visitas a fábricas y organizar la agenda de reuniones."
+          },
+          {
+            "question": "¿Pueden atender las necesidades de alimentación vegetariana, halal o de otro tipo?",
+            "answer": "Sí. Antes de cerrar el itinerario, anotamos las preferencias y los requisitos alimentarios del grupo para adaptar las comidas, las paradas y el alojamiento."
+          },
+          {
+            "question": "¿Cómo nos asisten durante el viaje a China?",
+            "answer": "Durante el viaje, dispondrá de un solo canal de atención por WhatsApp para recibir novedades y resolver imprevistos sin tener que coordinarse con varias personas."
+          }
+        ]
+      },
+      {
+        "id": "sourcing",
+        "kicker": "Importación",
+        "heading": "¿Cómo encontrar un agente en China que busque proveedores y controle la calidad?",
+        "faqs": [
+          {
+            "question": "¿Cómo seleccionan proveedores en China?",
+            "answer": "Buscamos opciones que se ajusten al producto, el volumen y los requisitos de calidad dentro de una red de proveedores evaluados que incluye más de 200 fábricas. Revisamos las opciones antes de que asuma un compromiso."
+          },
+          {
+            "question": "¿Cuándo cobran sus honorarios por la búsqueda de proveedores?",
+            "answer": "Trabajamos con honorarios por éxito: cobramos cuando se envía la mercancía. Si se acuerdan auditorías o inspecciones, le indicamos su costo antes de realizarlas."
+          },
+          {
+            "question": "¿Cómo reducen el riesgo de problemas de calidad antes del envío?",
+            "answer": "Auditamos las fábricas en persona y realizamos controles de calidad durante la producción y antes del envío. Así puede tomar decisiones con base en los resultados documentados antes de que salga la mercancía."
+          },
+          {
+            "question": "¿Ofrecen ayuda con el envío y la documentación aduanera?",
+            "answer": "Sí. Le ayudamos a planificar el envío y a preparar la documentación. También apoyamos la coordinación de la clasificación arancelaria y los trámites en el país de destino."
+          }
+        ]
+      },
+      {
+        "id": "company",
+        "kicker": "Empresa",
+        "heading": "¿Quién es Route to Abroad y dónde está registrada la empresa?",
+        "faqs": [
+          {
+            "question": "¿A qué se dedica Route to Abroad?",
+            "answer": "Tenemos tres equipos especializados en China: el equipo de educación, el equipo de viajes y el equipo de comercio. Para cualquiera de estos servicios, cuenta con un solo equipo responsable."
+          },
+          {
+            "question": "¿Garantizan la admisión, la beca o la aprobación del visado?",
+            "answer": "No. Las universidades deciden a quién admiten, los organismos de becas deciden a quién financian y las embajadas deciden si aprueban el visado. Lo que sí garantizamos es una evaluación honesta, la preparación correcta de los documentos y un seguimiento responsable."
+          },
+          {
+            "question": "¿Cuánto tardan en responder?",
+            "answer": "Respondemos en un día hábil. Puede comunicarse con nosotros en el China +86 188 0232 9491 o India +91 96330 61109 o escribirnos a info@routetoabroad.com."
+          }
+        ]
+      }
+    ],
+    "tocHeading": "En esta página",
+    "cta": {
+      "heading": "¿Le queda alguna duda?",
+      "body": "Envíenos su pregunta por WhatsApp y le responderemos en un día hábil.",
+      "label": "Consultar por WhatsApp",
+      "href": "https://wa.me/8618802329491?text=Hola%2C%20equipo%20de%20Route%20to%20Abroad.%20Le%C3%AD%20las%20preguntas%20frecuentes%20y%20tengo%20una%20consulta."
+    }
+  },
+  "fr": {
+    "title": "FAQ Chine : études, voyage, sourcing | Route to Abroad",
+    "description": "Comment obtenir un visa étudiant, organiser un séjour en Chine ou vérifier un fournisseur ? Retrouvez les réponses de l’équipe Route to Abroad.",
+    "heading": "Chine : questions sur les études, le voyage et le sourcing",
+    "paragraphs": [
+      "Route to Abroad vous accompagne pour étudier, voyager ou trouver des fournisseurs en Chine. Pour les trois projets, vous passez par la même équipe et le même numéro. Retrouvez ici les démarches à prévoir avant de nous contacter."
+    ],
+    "bodyHeading": "Peut-on étudier la médecine en anglais en Chine et demander une bourse ?",
+    "groups": [
+      {
+        "id": "study",
+        "kicker": "Études",
+        "heading": "Peut-on étudier la médecine en anglais en Chine et demander une bourse ?",
+        "faqs": [
+          {
+            "question": "Les cours sont-ils dispensés en anglais ?",
+            "answer": "Oui, les étudiants internationaux peuvent suivre en anglais des cursus de médecine, d’ingénierie ou de gestion, ainsi que des masters et doctorats. Si votre objectif est d’apprendre le chinois, il existe aussi des cursus de langue."
+          },
+          {
+            "question": "Un diplôme MBBS obtenu en Chine est-il reconnu ?",
+            "answer": "Cela dépend des conditions d’exercice dans votre pays. Nous sélectionnons uniquement des établissements reconnus par le ministère chinois de l’Éducation. Avant d’accepter une offre, vérifiez les règles en vigueur auprès de l’ordre des médecins ou de l’autorité compétente dans le pays où vous souhaitez exercer."
+          },
+          {
+            "question": "Puis-je obtenir une bourse CSC ?",
+            "answer": "Vous pouvez demander une bourse CSC ou une bourse universitaire. Nous préparons le dossier avec vous. Ces bourses sont attribuées au mérite sur sélection : aucune place financée ne peut être garantie."
+          },
+          {
+            "question": "Comment obtenir un visa étudiant X1 pour la Chine avec le formulaire JW202 ?",
+            "answer": "Après l’admission, l’université vous remet la lettre d’admission et le formulaire JW202. Ils servent à déposer la demande de visa X1. Une fois sur place, nous vous aidons à effectuer les démarches pour le titre de séjour."
+          }
+        ]
+      },
+      {
+        "id": "travel",
+        "kicker": "Voyage",
+        "heading": "Que comprend un voyage organisé en Chine et qui prépare le visa ?",
+        "faqs": [
+          {
+            "question": "Aidez-vous à préparer un visa touristique ou d’affaires pour la Chine ?",
+            "answer": "Oui. Nous vous aidons à réunir les pièces, à préparer l’itinéraire et à vérifier ce qu’il faut apporter au rendez-vous pour la catégorie de visa concernée. La décision finale revient à l’ambassade ou au centre de visas."
+          },
+          {
+            "question": "Organisez-vous des séjours éducatifs et des délégations d’affaires ?",
+            "answer": "Oui. Nous préparons l’itinéraire et le programme des deux types de séjour, puis coordonnons les activités sur place. Une délégation d’affaires peut inclure des visites d’usines et des journées de rendez-vous."
+          },
+          {
+            "question": "Peut-on prévoir des repas végétariens, halal ou adaptés à un autre régime ?",
+            "answer": "Oui. Nous vous demandons de préciser les besoins alimentaires avant de finaliser l’itinéraire afin d’adapter les repas, les étapes et les réservations d’hôtel à votre groupe."
+          },
+          {
+            "question": "Qui contacter pendant notre séjour en Chine ?",
+            "answer": "Vous avez un seul contact WhatsApp pour recevoir les informations et régler les imprévus pendant le séjour. Votre groupe n’a pas à jongler entre plusieurs interlocuteurs."
+          }
+        ]
+      },
+      {
+        "id": "sourcing",
+        "kicker": "Sourcing",
+        "heading": "Comment trouver un agent de sourcing en Chine qui contrôle la qualité ?",
+        "faqs": [
+          {
+            "question": "Comment sélectionnez-vous les fournisseurs en Chine ?",
+            "answer": "Nous cherchons dans un réseau de plus de 200 usines vérifiées selon votre produit, vos quantités et vos exigences de qualité. Nous examinons les options avant que vous vous engagiez."
+          },
+          {
+            "question": "Quand faut-il régler les honoraires de sourcing ?",
+            "answer": "Les honoraires au succès sont dus à l’expédition des marchandises. Les audits ou inspections convenus font l’objet d’un devis avant leur réalisation."
+          },
+          {
+            "question": "Comment limitez-vous les risques de défauts avant l’expédition ?",
+            "answer": "Nous combinons audits d’usine sur place, contrôles en cours de production et inspections avant expédition. Vous pouvez ainsi décider à partir de constats documentés avant le départ des marchandises."
+          },
+          {
+            "question": "Aidez-vous à préparer le transport et les documents douaniers ?",
+            "answer": "Oui. Nous vous aidons à organiser l’expédition, à préparer les documents nécessaires et à coordonner le classement douanier et les formalités avec vos interlocuteurs dans le pays de livraison."
+          }
+        ]
+      },
+      {
+        "id": "company",
+        "kicker": "L’entreprise",
+        "heading": "Qui est Route to Abroad et où l’entreprise est-elle immatriculée ?",
+        "faqs": [
+          {
+            "question": "Que fait Route to Abroad ?",
+            "answer": "Notre équipe réunit trois pôles spécialisés en Chine : éducation, voyage et commerce. Qu’il s’agisse d’étudier, de voyager ou de trouver des fournisseurs, la même équipe répond de votre dossier."
+          },
+          {
+            "question": "Garantissez-vous l’admission, une bourse ou l’obtention d’un visa ?",
+            "answer": "Non. L’université décide de l’admission, l’organisme de bourse du financement, et l’ambassade du visa. Nous nous engageons à évaluer votre situation avec franchise, à préparer correctement vos documents et à suivre votre dossier."
+          },
+          {
+            "question": "Sous quel délai répondez-vous ?",
+            "answer": "Nous répondons sous un jour ouvré. Vous pouvez nous joindre au Chine +86 188 0232 9491 ou Inde +91 96330 61109 ou à info@routetoabroad.com."
+          }
+        ]
+      }
+    ],
+    "tocHeading": "Sur cette page",
+    "cta": {
+      "heading": "Votre question reste sans réponse ?",
+      "body": "Écrivez-nous sur WhatsApp. Nous répondons sous un jour ouvré.",
+      "label": "Poser ma question sur WhatsApp",
+      "href": "https://wa.me/8618802329491?text=Bonjour%20Route%20to%20Abroad%2C%20j%E2%80%99ai%20consult%C3%A9%20vos%20questions%20fr%C3%A9quentes%20et%20j%E2%80%99aimerais%20un%20compl%C3%A9ment%20d%E2%80%99information."
+    }
+  },
+  "hi": {
+    "title": "चीन के सवाल: पढ़ाई, यात्रा, सोर्सिंग | Route to Abroad",
+    "description": "चीन में पढ़ाई, चीन यात्रा की योजना और चीन सोर्सिंग पर Route to Abroad के सीधे जवाब। एडमिशन, वीज़ा, छात्रवृत्ति और ऑडिट।",
+    "heading": "अक्सर पूछे जाने वाले सवाल",
+    "paragraphs": [
+      "हाँ। Route to Abroad चीन में पढ़ाई, यात्रा और सोर्सिंग के रास्ते एक जवाबदेह टीम और एक संपर्क से संभालता है। इस पेज पर पहले सीधा जवाब है, फिर वो बातें जो योजना शुरू करने से पहले ज़रूरी हैं।"
+    ],
+    "bodyHeading": "क्या चीन में MBBS अंग्रेज़ी में पढ़ा जा सकता है, और छात्रवृत्ति के लिए आवेदन हो सकता है?",
+    "groups": [
+      {
+        "id": "study",
+        "kicker": "पढ़ाई",
+        "heading": "क्या चीन में MBBS अंग्रेज़ी में पढ़ा जा सकता है, और छात्रवृत्ति के लिए आवेदन हो सकता है?",
+        "faqs": [
+          {
+            "question": "क्या प्रोग्राम अंग्रेज़ी में पढ़ाए जाते हैं?",
+            "answer": "हाँ। हम अंतरराष्ट्रीय विद्यार्थियों को मेडिसिन, इंजीनियरिंग, बिज़नेस और पोस्टग्रेजुएट के अंग्रेज़ी-माध्यम प्रोग्राम में जगह दिलाते हैं। लक्ष्य चीनी भाषा हो तो वह रास्ता भी उपलब्ध है।"
+          },
+          {
+            "question": "क्या चीन की MBBS डिग्री मान्य है?",
+            "answer": "मान्यता आपके देश के लाइसेंस नियमों पर निर्भर करती है। हम सिर्फ़ उन विश्वविद्यालयों की शॉर्टलिस्ट बनाते हैं जो चीन के शिक्षा मंत्रालय की सूची में हैं। ऑफ़र स्वीकार करने से पहले अपने मेडिकल काउंसिल से मौजूदा लाइसेंस शर्तें जाँच लें।"
+          },
+          {
+            "question": "क्या CSC छात्रवृत्ति मिल सकती है?",
+            "answer": "CSC और विश्वविद्यालय छात्रवृत्ति के लिए आवेदन किया जा सकता है, और हम आवेदन का सेट साथ में तैयार करते हैं। छात्रवृत्ति मेरिट पर और प्रतिस्पर्धी होती है, इसलिए कोई फंडेड सीट की गारंटी नहीं दे सकता।"
+          },
+          {
+            "question": "चीन का स्टूडेंट वीज़ा कैसे चलता है (JW202 और X1)?",
+            "answer": "एडमिशन के बाद विश्वविद्यालय एडमिशन नोटिस और JW202 फ़ॉर्म जारी करता है। इन्हीं दस्तावेज़ों से X1 वीज़ा का आवेदन होता है। चीन पहुँचने के बाद रेज़िडेंस परमिट के कदम स्थानीय मदद के साथ पूरे होते हैं।"
+          }
+        ]
+      },
+      {
+        "id": "travel",
+        "kicker": "यात्रा",
+        "heading": "चीन के टूर पैकेज और वीज़ा मदद कैसे काम करते हैं?",
+        "faqs": [
+          {
+            "question": "क्या टूरिस्ट और बिज़नेस वीज़ा फ़ाइल में मदद मिलती है?",
+            "answer": "हाँ। हम सही वीज़ा कैटेगरी के हिसाब से दस्तावेज़ पैक, यात्रा कार्यक्रम और अपॉइंटमेंट चेकलिस्ट तैयार करते हैं। अंतिम फ़ैसला दूतावास या वीज़ा सेंटर करता है।"
+          },
+          {
+            "question": "क्या एजुकेशनल टूर और बिज़नेस डेलिगेशन बन सकते हैं?",
+            "answer": "हाँ। दोनों की योजना बनती है — रूट, शेड्यूल और स्थानीय तालमेल। बिज़नेस डेलिगेशन में फ़ैक्टरी विज़िट और मीटिंग के दिन का ढाँचा भी जुड़ सकता है।"
+          },
+          {
+            "question": "क्या शाकाहारी, हलाल या खाने की दूसरी पसंद संभली जाती है?",
+            "answer": "हाँ। यात्रा कार्यक्रम फाइनल होने से पहले खाने की ज़रूरत लिख ली जाती है, ताकि भोजन, पड़ाव और होटल आपके ग्रुप के लिए व्यावहारिक रहें।"
+          },
+          {
+            "question": "चीन में रहते हुए मदद कैसे मिलती है?",
+            "answer": "यात्रा की अवधि में अपडेट और समस्या के लिए एक सक्रिय WhatsApp डेस्क रहता है। ग्रुप को कई संपर्कों के बीच तालमेल नहीं बैठाना पड़ता।"
+          }
+        ]
+      },
+      {
+        "id": "sourcing",
+        "kicker": "सोर्सिंग",
+        "heading": "क्वालिटी कंट्रोल के साथ चीन में सोर्सिंग एजेंट कैसे मिले?",
+        "faqs": [
+          {
+            "question": "चीन में सप्लायर शॉर्टलिस्ट कैसे बनती है?",
+            "answer": "हम प्रोडक्ट, मात्रा और क्वालिटी के हिसाब से विकल्प मिलाते हैं। नेटवर्क में 200+ फ़ैक्टरी हैं। आप तय करने से पहले विकल्प छाने जाते हैं।"
+          },
+          {
+            "question": "ट्रेड फीस कब लगती है?",
+            "answer": "ट्रेड का काम सक्सेस फीस मॉडल पर चलता है। भुगतान तब होता है जब माल शिप हो। तय ऑडिट या इंस्पेक्शन की लागत जाँच से पहले साफ़ बताई जाती है।"
+          },
+          {
+            "question": "शिपमेंट से पहले क्वालिटी का जोखिम कैसे घटता है?",
+            "answer": "हम फ़ैक्टरी ऑडिट को प्रोडक्शन के दौरान और शिपमेंट से पहले क्वालिटी कंट्रोल से जोड़ते हैं। माल हिले, उससे पहले फ़ैसला लिखे हुए सबूत पर होता है।"
+          },
+          {
+            "question": "क्या शिपिंग और कस्टम दस्तावेज़ में मदद मिलती है?",
+            "answer": "हाँ। शिपमेंट की योजना और दस्तावेज़ तैयारी में मदद मिलती है, जिसमें वर्गीकरण और कागज़ात का व्यावहारिक तालमेल आपके गंतव्य की प्रक्रिया के साथ होता है।"
+          }
+        ]
+      },
+      {
+        "id": "company",
+        "kicker": "कंपनी",
+        "heading": "Route to Abroad कौन है, और कंपनी कहाँ रजिस्टर्ड है?",
+        "faqs": [
+          {
+            "question": "Route to Abroad क्या करता है?",
+            "answer": "हम चीन पर तीन डेस्क चलाते हैं: चीन में पढ़ाई, चीन यात्रा और चीन सोर्सिंग। इन रास्तों पर एक जवाबदेह टीम मिलती है।"
+          },
+          {
+            "question": "क्या एडमिशन, छात्रवृत्ति या वीज़ा की गारंटी है?",
+            "answer": "नहीं। एडमिशन विश्वविद्यालय तय करते हैं, फंडिंग छात्रवृत्ति संस्थाएँ, और वीज़ा दूतावास। हम ईमानदार आकलन, सही दस्तावेज़ और जवाबदेह फ़ॉलो-थ्रू देते हैं।"
+          },
+          {
+            "question": "जवाब कितनी जल्दी मिलता है?",
+            "answer": "हम एक कार्य दिवस में जवाब देते हैं। संपर्क चीन +86 188 0232 9491 या भारत +91 96330 61109 या info@routetoabroad.com पर है।"
+          }
+        ]
+      }
+    ],
+    "tocHeading": "इस पेज पर",
+    "cta": {
+      "heading": "अब भी सीधा जवाब चाहिए?",
+      "body": "सवाल WhatsApp पर भेजें। हम एक कार्य दिवस में जवाब देते हैं।",
+      "label": "WhatsApp पर पूछें",
+      "href": "https://wa.me/8618802329491?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20RouteToAbroad%2C%20%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%B2-%E0%A4%9C%E0%A4%B5%E0%A4%BE%E0%A4%AC%20%E0%A4%AA%E0%A5%87%E0%A4%9C%20%E0%A4%B8%E0%A5%87%20%E0%A4%8F%E0%A4%95%20%E0%A4%AA%E0%A5%82%E0%A4%9B%E0%A4%A4%E0%A4%BE%E0%A4%9B%20%E0%A4%B9%E0%A5%88%E0%A5%A4"
+    }
+  },
+  "ja": {
+    "title": "よくある質問｜留学・旅行・調達｜Route to Abroad",
+    "description": "中国留学、中国旅行の計画、中国からの調達について、Route to Abroadが先に結論を置いた質問集です。保証しないことも含めて、短く答えています。",
+    "heading": "よくある質問｜中国留学・旅行・調達",
+    "paragraphs": [
+      "はい。Route to Abroadは、中国への留学、旅行、調達を、責任を持つ一つのチームと一つの連絡線で支えます。このページは結論を先に置き、計画を始める前に必要な中身をそのあとで書きます。"
+    ],
+    "bodyHeading": "中国のMBBSは英語で学べて、奨学金も申請できますか？",
+    "groups": [
+      {
+        "id": "study",
+        "kicker": "留学",
+        "heading": "中国のMBBSは英語で学べて、奨学金も申請できますか？",
+        "faqs": [
+          {
+            "question": "授業は英語ですか？",
+            "answer": "はい。医学、工学、ビジネス、大学院の英語プログラムへ留学生を案内します。目標が中国語なら、中国語の課程もあります。"
+          },
+          {
+            "question": "中国のMBBSの学位は認められますか？",
+            "answer": "認定は、帰国後に免許を取る国の規則によります。候補は中国教育部のリストに載る大学だけです。合格を受ける前に、自国の医師会などで現行の免許要件を確認するよう案内します。"
+          },
+          {
+            "question": "CSC奨学金は申請できますか？",
+            "answer": "CSCと大学奨学金は申請でき、書類一式を一緒に準備します。奨学金は成績と選考による競争なので、支給枠を保証できる人はいません。"
+          },
+          {
+            "question": "中国の学生ビザ（JW202とX1）はどう進みますか？",
+            "answer": "合格後、大学が入学許可とJW202を出します。その書類でX1ビザを申請し、中国到着後は現地の支援とともに居留許可の手続きをします。"
+          }
+        ]
+      },
+      {
+        "id": "travel",
+        "kicker": "旅行",
+        "heading": "中国旅行のパッケージとビザ支援はどうなりますか？",
+        "faqs": [
+          {
+            "question": "中国の観光ビザとビジネスビザの書類は作れますか？",
+            "answer": "はい。該当するビザ区分の書類一式、日程、予約の確認リストを準備します。ビザの最終判断は、大使館またはビザセンターが行います。"
+          },
+          {
+            "question": "教育ツアーとビジネス視察団は組めますか？",
+            "answer": "はい。どちらも、ルート、日程、現地の調整を計画します。ビジネス視察団には、工場訪問と会議の日の組み立てを含められます。"
+          },
+          {
+            "question": "ベジタリアン、ハラール、その他の食事は対応できますか？",
+            "answer": "はい。食事の条件は日程を固める前に伺い、食事、立ち寄り、ホテルが団体に合うようにします。"
+          },
+          {
+            "question": "中国にいる間のサポートはどうなりますか？",
+            "answer": "旅行期間中の連絡とトラブル対応は、一つのWhatsAppデスクです。複数の窓口を団体側でつなぐ必要はありません。"
+          }
+        ]
+      },
+      {
+        "id": "sourcing",
+        "kicker": "調達",
+        "heading": "品質検査まで頼める中国の調達代行はありますか？",
+        "faqs": [
+          {
+            "question": "中国のサプライヤーはどう絞りますか？",
+            "answer": "製品、数量、品質の条件に、審査済み工場200以上を含むネットワークから候補を合わせ、約束の前に篩います。"
+          },
+          {
+            "question": "貿易の報酬はいつですか？",
+            "answer": "貿易は成功報酬です。商品が出荷されたときに報酬をいただきます。合意した監査や検査の費用は、実施前に明確に見積もります。"
+          },
+          {
+            "question": "出荷前の品質リスクはどう下げますか？",
+            "answer": "現地の工場監査と、生産中および出荷前の品質検査を組み合わせ、貨物が動く前に記録された根拠で判断します。"
+          },
+          {
+            "question": "輸送と通関書類も支援しますか？",
+            "answer": "はい。出荷計画と書類の準備を支援し、分類と書類を仕向地側の手続きと合わせて調整します。"
+          }
+        ]
+      },
+      {
+        "id": "company",
+        "kicker": "会社",
+        "heading": "Route to Abroadは誰で、どこに登記されていますか？",
+        "faqs": [
+          {
+            "question": "Route to Abroadは何をしていますか？",
+            "answer": "中国に絞った3つのデスクです。中国留学、中国旅行、中国調達。ルートが違っても、責任を持つチームは一つです。"
+          },
+          {
+            "question": "入学、奨学金、ビザの承認は保証されますか？",
+            "answer": "保証しません。入学は大学、支給は奨学金の機関、ビザは大使館が決めます。当社が約束するのは、正直な評価、正しい書類、最後まで追う担当です。"
+          },
+          {
+            "question": "返信はどのくらいで来ますか？",
+            "answer": "1営業日以内です。連絡先は 中国 +86 188 0232 9491 または インド +91 96330 61109、または info@routetoabroad.com です。"
+          }
+        ]
+      }
+    ],
+    "tocHeading": "このページの内容",
+    "cta": {
+      "heading": "まだ、直接の答えが要りますか？",
+      "body": "質問をWhatsAppで送ってください。1営業日以内に返信します。",
+      "label": "WhatsAppで聞く",
+      "href": "https://wa.me/8618802329491?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81RouteToAbroad%E3%81%A7%E3%81%99%E3%80%82%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%8B%E3%82%89%E8%B3%AA%E5%95%8F%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82"
+    }
+  },
+  "pt": {
+    "title": "Dúvidas da China: estudos, viagem e sourcing",
+    "description": "Respostas diretas sobre estudar na China, visto de estudante, viagens e sourcing, com a equipe da Route to Abroad.",
+    "heading": "Perguntas frequentes",
+    "paragraphs": [
+      "Sim. A Route to Abroad conduz estudos, viagens e sourcing para a China com uma equipe responsável e um único contato. Estas respostas vão direto ao ponto, com o que você precisa saber antes de montar o plano."
+    ],
+    "bodyHeading": "Dá para fazer MBBS na China em inglês e pedir bolsa?",
+    "groups": [
+      {
+        "id": "study",
+        "kicker": "Estudos",
+        "heading": "Dá para fazer MBBS na China em inglês e pedir bolsa?",
+        "faqs": [
+          {
+            "question": "Os programas são em inglês?",
+            "answer": "Sim. Colocamos estudantes internacionais em programas em inglês de medicina, engenharia, negócios e pós-graduação. Também há percursos de língua chinesa, se esse for o seu objetivo."
+          },
+          {
+            "question": "O diploma de MBBS da China é reconhecido?",
+            "answer": "O reconhecimento depende das regras de habilitação do seu país. Só indicamos universidades listadas pelo Ministério da Educação da China, e pedimos que você confirme as exigências atuais do conselho de medicina antes de aceitar a oferta."
+          },
+          {
+            "question": "Consigo uma bolsa CSC?",
+            "answer": "Você pode se candidatar à bolsa CSC e às bolsas da universidade, e preparamos o dossiê com você. A seleção é por mérito e concorrida. Ninguém pode garantir a vaga financiada."
+          },
+          {
+            "question": "Como funciona o visto de estudante da China (JW202 e X1)?",
+            "answer": "Depois da admissão, a universidade emite a carta de admissão e o formulário JW202. Com esses documentos você pede o visto X1 e, já na China, converte o status em permissão de residência, com apoio local."
+          }
+        ]
+      },
+      {
+        "id": "travel",
+        "kicker": "Viagens",
+        "heading": "Como funcionam pacotes de viagem à China e o apoio de visto?",
+        "faqs": [
+          {
+            "question": "Vocês ajudam com o visto de turismo e de negócios para a China?",
+            "answer": "Sim. Preparamos o pacote de documentos, o roteiro e a lista do agendamento para a categoria certa. A decisão final é da embaixada ou do centro de vistos."
+          },
+          {
+            "question": "Dá para organizar tour educacional e delegação de negócios?",
+            "answer": "Sim. Planejamos os dois formatos, com roteiro, agenda e coordenação local. A delegação pode incluir visita a fábricas e um dia estruturado de reuniões."
+          },
+          {
+            "question": "Dá para prever comida vegetariana, halal ou outra preferência?",
+            "answer": "Sim. Registramos a restrição antes de fechar o roteiro, para refeições, paradas e hotéis funcionarem para o grupo."
+          },
+          {
+            "question": "Como funciona o apoio enquanto estamos na China?",
+            "answer": "Você tem uma mesa no WhatsApp para atualizações e imprevistos durante a viagem. O grupo não precisa coordenar vários contatos."
+          }
+        ]
+      },
+      {
+        "id": "sourcing",
+        "kicker": "Sourcing",
+        "heading": "Como achar um agente de sourcing na China com controle de qualidade?",
+        "faqs": [
+          {
+            "question": "Como vocês selecionam fornecedores na China?",
+            "answer": "Cruzamos o produto, a quantidade e a exigência de qualidade com uma rede verificada de mais de 200 fábricas, e filtramos as opções antes de você se comprometer."
+          },
+          {
+            "question": "Quando a mesa de comércio cobra a taxa?",
+            "answer": "O trabalho segue a taxa de sucesso: recebemos quando a mercadoria embarca. Auditoria ou inspeção combinadas são orçadas com clareza antes de serem feitas."
+          },
+          {
+            "question": "Como vocês reduzem o risco de qualidade antes do embarque?",
+            "answer": "Combinamos auditoria de fábrica no local com checagens na produção e antes do embarque. A decisão se apoia em evidência documentada, antes da carga sair."
+          },
+          {
+            "question": "Vocês apoiam o frete e a documentação aduaneira?",
+            "answer": "Sim. Ajudamos no planejamento do embarque e na documentação, inclusive na classificação e nos papéis, em coordenação com o processo no destino."
+          }
+        ]
+      },
+      {
+        "id": "company",
+        "kicker": "Empresa",
+        "heading": "Quem é a Route to Abroad e onde a empresa está registrada?",
+        "faqs": [
+          {
+            "question": "O que a Route to Abroad faz?",
+            "answer": "Operamos três mesas focadas na China: Estudar na China, Viagens à China e Sourcing na China. Você trata com uma equipe responsável nos três caminhos."
+          },
+          {
+            "question": "Vocês garantem admissão, bolsa ou visto?",
+            "answer": "Não. A universidade decide a admissão, o órgão da bolsa decide o financiamento e a embaixada decide o visto. Garantimos avaliação honesta, documentação correta e acompanhamento responsável."
+          },
+          {
+            "question": "Em quanto tempo vocês respondem?",
+            "answer": "Respondemos em até um dia útil. O contato é China +86 188 0232 9491 ou Índia +91 96330 61109 ou info@routetoabroad.com."
+          }
+        ]
+      }
+    ],
+    "tocHeading": "Nesta página",
+    "cta": {
+      "heading": "Ainda precisa de uma resposta direta?",
+      "body": "Mande a pergunta no WhatsApp. Respondemos em até um dia útil.",
+      "label": "Perguntar no WhatsApp",
+      "href": "https://wa.me/8618802329491?text=Ol%C3%A1%2C%20RouteToAbroad%2C%20tenho%20uma%20pergunta%20da%20p%C3%A1gina%20de%20d%C3%BAvidas."
+    }
+  },
+  "zh": {
+    "title": "来华留学、旅行与采购常见问题",
+    "description": "了解来华留学能否用英语读临床医学（MBBS）、如何申请 CSC 奖学金和 X1 学生签证，以及中国定制旅行、供应商筛选、质检与运输怎样办理。",
+    "heading": "来华留学、旅行与采购常见问题",
+    "paragraphs": [
+      "来华留学、定制旅行和从中国采购，都可以由 Route to Abroad 的同一支团队对接。开始前，您可以先查阅录取和签证由谁决定、旅行包含哪些安排，以及采购服务何时收费。"
+    ],
+    "bodyHeading": "可以在中国用英语读 MBBS、申请奖学金吗？",
+    "groups": [
+      {
+        "id": "study",
+        "kicker": "留学",
+        "heading": "可以在中国用英语读 MBBS、申请奖学金吗？",
+        "faqs": [
+          {
+            "question": "来华留学有哪些英语授课项目？",
+            "answer": "我们协助国际学生申请医学、工科、商科及硕博阶段的英语授课项目。以学习汉语为目标的学生也可申请汉语项目。"
+          },
+          {
+            "question": "在中国获得的 MBBS 学位在国外受认可吗？",
+            "answer": "能否执业取决于您所在国家的规定。我们只推荐列于中国教育部相关名录的院校，并建议您在接受录取前向当地医学监管机构核实最新执业要求。"
+          },
+          {
+            "question": "可以申请 CSC 奖学金吗？",
+            "answer": "可以申请中国政府奖学金（CSC）及高校奖学金，我们会协助备齐材料。奖学金择优评审，不能保证获得资助。"
+          },
+          {
+            "question": "如何用 JW202 办理 X1 学生签证？",
+            "answer": "录取后，学校会签发录取通知书及 JW202。用这些材料提交 X1 签证申请；抵达中国后，我们可协助完成居留许可手续。"
+          }
+        ]
+      },
+      {
+        "id": "travel",
+        "kicker": "旅行",
+        "heading": "中国定制旅行包含哪些服务？可以协助办签证吗？",
+        "faqs": [
+          {
+            "question": "可以协助准备中国旅游签证和商务签证材料吗？",
+            "answer": "可以。我们按签证类别协助整理申请材料、行程单及预约所需清单。签证是否获批以使领馆或签证中心的通知为准。"
+          },
+          {
+            "question": "可以安排研学团和商务代表团吗？",
+            "answer": "可以。我们为两类团组规划路线、安排日程并协调当地接待；商务代表团还可安排参观工厂和供应商会谈。"
+          },
+          {
+            "question": "可以安排素食、清真或其他特殊餐饮吗？",
+            "answer": "可以。我们会在确定行程前了解团组的餐饮要求，方便安排用餐、停留地点和酒店。"
+          },
+          {
+            "question": "在中国旅行途中遇到问题，怎么联系你们？",
+            "answer": "出行期间，由同一个 WhatsApp 服务台同步进度和协助处理问题，团组无须联系多个对接人。"
+          }
+        ]
+      },
+      {
+        "id": "sourcing",
+        "kicker": "采购",
+        "heading": "怎么找能验厂、做质检的中国采购代理？",
+        "faqs": [
+          {
+            "question": "你们怎样筛选中国供应商？",
+            "answer": "我们从 200+ 家经过审核的工厂中，按产品、数量和质量要求筛选合适的供应商，在您作出采购承诺前先核查。"
+          },
+          {
+            "question": "采购服务费什么时候收？",
+            "answer": "货物发运后才收取服务费；双方约定的验厂或质检费用会提前报价。"
+          },
+          {
+            "question": "怎样降低出货前的质量风险？",
+            "answer": "我们将实地验厂、生产过程抽检与出货前质检结合起来，让您在发货前有记录可查、有依据可判断。"
+          },
+          {
+            "question": "你们可以协助安排运输和报关材料吗？",
+            "answer": "可以。我们协助规划运输并备齐资料，配合目的国的进口流程核对商品归类和单证。"
+          }
+        ]
+      },
+      {
+        "id": "company",
+        "kicker": "公司",
+        "heading": "Route to Abroad 是什么公司？在哪里注册？",
+        "faqs": [
+          {
+            "question": "Route to Abroad 提供哪些服务？",
+            "answer": "我们专注中国，提供来华留学、中国旅行和中国采购三类服务，均由同一支团队负责对接。"
+          },
+          {
+            "question": "能保证录取、奖学金或签证获批吗？",
+            "answer": "不能。录取由学校决定，奖学金由评审机构决定，签证由使领馆审理。我们负责如实评估、规范准备材料并跟进办理。"
+          },
+          {
+            "question": "发出咨询多久能收到回复？",
+            "answer": "我们将在一个工作日内回复。您可致电 中国 +86 188 0232 9491 或 印度 +91 96330 61109 或发邮件至 info@routetoabroad.com。"
+          }
+        ]
+      }
+    ],
+    "tocHeading": "本页目录",
+    "cta": {
+      "heading": "还有具体问题？",
+      "body": "通过 WhatsApp 把问题发给我们，我们将在一个工作日内回复。",
+      "label": "通过 WhatsApp 提问",
+      "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E7%9C%8B%E4%BA%86%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%EF%BC%8C%E8%BF%98%E6%9C%89%E4%B8%80%E4%BB%B6%E4%BA%8B%E6%83%B3%E5%92%A8%E8%AF%A2%E3%80%82"
+    }
+  }
+}
