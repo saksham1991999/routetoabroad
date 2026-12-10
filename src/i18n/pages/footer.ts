@@ -1,5 +1,8 @@
 /** Visible localized footer labels for the approved design. */
 import type { Locale } from '../../lib/i18n';
+import type { FOOTER_EXPLORE_PATHS, FOOTER_LEGAL_PATHS } from '../../lib/contact-links';
+
+type LabelsFor<T extends readonly string[]> = { [Index in keyof T]: string };
 
 export const FOOTER = {
   "en": {
@@ -344,4 +347,4 @@ export const FOOTER = {
       "शर्तें"
     ]
   }
-} satisfies Record<Locale, { tagline: string; pillars: string; headings: string[]; regions: string[]; call: string; copy: string; socialLabels: string[]; nav: string[]; legal: string[] }>;
+} satisfies Record<Locale, { tagline: string; pillars: string; headings: string[]; regions: string[]; call: string; copy: string; socialLabels: string[]; nav: LabelsFor<typeof FOOTER_EXPLORE_PATHS>; legal: LabelsFor<typeof FOOTER_LEGAL_PATHS> }>;

@@ -1,5 +1,6 @@
 ---
-import { SITE, CURRENT_YEAR, REGISTRATION, whatsappHref, whatsappMessageFor } from '../lib/site';
+import { SITE, CURRENT_YEAR, REGISTRATION } from '../lib/site';
+import { contactChannels, FOOTER_EXPLORE_PATHS, FOOTER_LEGAL_PATHS } from '../lib/contact-links';
 import { DEFAULT_LOCALE, translatePath, type Locale } from '../lib/i18n';
 import { uiFor } from '../i18n/ui';
 import { CONTACT } from '../i18n/pages/contact';
@@ -10,12 +11,10 @@ const ui = uiFor(locale);
 const chrome = ui.chrome!;
 const t = FOOTER[locale];
 const contact = CONTACT[locale];
-const explore = ['/study-in-china', '/china-travel', '/china-sourcing', '/universities',
-  '/cities', '/guides', '/compare', '/glossary', '/tools', '/about', '/contact', '/for-agents', '/faq'];
-const whatsapp = [
-  { href: whatsappHref('china', whatsappMessageFor(locale)), label: t.regions[0], number: SITE.whatsappChinaDisplay },
-  { href: whatsappHref('india', whatsappMessageFor(locale)), label: t.regions[1], number: SITE.phoneIndia },
-];
+const channels = contactChannels(locale);
+const whatsapp = channels.slice(0, 2).map(({ href, value }, index) => ({
+  href, label: t.regions[index], number: value,
+}));
 const social = [
   { href: SITE.socials.facebook, label: t.socialLabels[0], icon: 'facebook' },
   { href: SITE.socials.instagram, label: t.socialLabels[1], icon: 'instagram' },
@@ -56,13 +55,13 @@ const chinaOffice = SITE.offices.find((o) => o.country === 'CN') ?? SITE.offices
               </a></li>
             ))}
             <li>
-              <a href={SITE.phoneIndiaHref}>
+              <a href={channels[2].href}>
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="icon-blue"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"></path></svg>
                 {t.call}
               </a>
             </li>
             <li class="email-row">
-              <a href={`mailto:${SITE.email}`}>
+              <a href={channels[3].href}>
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="icon-blue"><rect x="2.5" y="4.5" width="19" height="15" rx="2"></rect><path d="m3 6 9 6 9-6"></path></svg>
                 {SITE.email}
               </a>
@@ -122,7 +121,7 @@ const chinaOffice = SITE.offices.find((o) => o.country === 'CN') ?? SITE.offices
         </summary>
         <div class="footer-acc-body">
           <ul class="explore-list">
-            {explore.map((path, i) => (
+            {FOOTER_EXPLORE_PATHS.map((path, i) => (
               <li><a href={translatePath(path, locale)}>{t.nav[i]}</a></li>
             ))}
           </ul>
@@ -140,13 +139,13 @@ const chinaOffice = SITE.offices.find((o) => o.country === 'CN') ?? SITE.offices
             </a></li>
           ))}
           <li>
-            <a href={SITE.phoneIndiaHref}>
+            <a href={channels[2].href}>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="icon-blue"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"></path></svg>
               {t.call}
             </a>
           </li>
           <li class="email-row">
-            <a href={`mailto:${SITE.email}`}>
+            <a href={channels[3].href}>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="icon-blue"><rect x="2.5" y="4.5" width="19" height="15" rx="2"></rect><path d="m3 6 9 6 9-6"></path></svg>
               {SITE.email}
             </a>
@@ -194,7 +193,7 @@ const chinaOffice = SITE.offices.find((o) => o.country === 'CN') ?? SITE.offices
       <div class="footer-col footer-col--explore">
         <h2>{t.headings[2]}</h2>
         <ul class="explore-list">
-          {explore.map((path, i) => (
+          {FOOTER_EXPLORE_PATHS.map((path, i) => (
             <li><a href={translatePath(path, locale)}>{t.nav[i]}</a></li>
           ))}
         </ul>
@@ -206,9 +205,9 @@ const chinaOffice = SITE.offices.find((o) => o.country === 'CN') ?? SITE.offices
         {SITE.legalName} · Wyoming, USA · Entity ID {REGISTRATION.wyomingEntityId} · China USCC {REGISTRATION.chinaUscc}
       </p>
       <div class="legal-links">
-        <a href={translatePath('/privacy', locale)}>{t.legal[0]}</a>
+        <a href={translatePath(FOOTER_LEGAL_PATHS[0], locale)}>{t.legal[0]}</a>
         <span aria-hidden="true">·</span>
-        <a href={translatePath('/terms', locale)}>{t.legal[1]}</a>
+        <a href={translatePath(FOOTER_LEGAL_PATHS[1], locale)}>{t.legal[1]}</a>
         <span aria-hidden="true" class="legal-dot">·</span>
         <p>© {CURRENT_YEAR} {SITE.legalName}. {ui.footer.allRights}</p>
       </div>

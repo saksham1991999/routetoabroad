@@ -8,6 +8,7 @@ export interface PlannerDetails {
   tripHints: string[];
   tradeCategories: string[];
   quantityHints: string[];
+  invalidReach: string;
   programmeDescriptions: string[];
   tripDescriptions: string[];
   travelTitles: string[];
@@ -42,10 +43,11 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
       "Something else"
     ],
     quantityHints: ["Test before you order", "LCL sea or air freight", "FCL", "Regular orders"],
+    invalidReach: "Please enter a valid email address or phone number.",
     programmeDescriptions: [
-      "English-medium medical degrees at universities listed by China's Ministry of Education and in the World Directory of Medical Schools.",
+      "",
       "Computer science, AI, robotics, civil, mechanical and electrical engineering.",
-      "English-taught BBA, MBA and finance programmes with internship access.",
+      "Explore English-taught business and finance programmes, including BBA and MBA options.",
       "Economics, international business, design and more.",
       "Research placements, supervisor matching and scholarship-funded study.",
       "HSK 1–6 pathway programmes, with exam registration handled."
@@ -111,7 +113,7 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
         "University matching and applications",
         "Chinese Government (CSC) and university scholarships",
         "Document preparation, translation and attestation",
-        "Admission letter, JW202 and student visa",
+        "Admission letter and applicable student visa paperwork",
         "Airport pickup, accommodation and residence permit",
         "Support after arrival on campus"
       ]
@@ -151,7 +153,8 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     tripHints: ["中小学及高校团组", "参观工厂、会见供应商、逛广交会", "家庭、朋友或企业团组"],
     tradeCategories: ["电子产品", "机械设备及零部件", "纺织品及服装", "家具及家居用品", "建筑材料", "其他产品"],
     quantityHints: ["测试合格后再下单", "海运拼箱或空运", "海运整箱", "长期或定期采购"],
-    programmeDescriptions: ["在中国教育部认可、并列入世界医学院校名录的院校就读英语授课医学学位。", "", "", "", "", ""],
+    invalidReach: "请输入有效的电子邮箱地址或电话号码。",
+    programmeDescriptions: ["", "", "", "", "", ""],
     tripDescriptions: ["", "", "家庭、企业团组及中国各地定制行程。"],
     travelTitles: ["", "", "{origin}出发：私人或团体旅行来华行程"],
     message: [
@@ -201,7 +204,7 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
       ],
       stepsTitle: "留学申请五步",
       listTitle: "我们可以为您办理",
-      list: ["院校匹配与申请", "中国政府奖学金（CSC）及高校奖学金", "文件准备、翻译与认证", "录取通知书、JW202 及学生签证", "接机、住宿与居留许可办理", "抵达后的校园支持"]
+      list: ["院校匹配与申请", "中国政府奖学金（CSC）及高校奖学金", "文件准备、翻译与认证", "录取通知书和适用的学生签证材料", "接机、住宿与居留许可办理", "抵达后的校园支持"]
     },
     travel: {
       metrics: [
@@ -241,8 +244,9 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
       "Autres produits"
     ],
     quantityHints: ["Tester avant de commander", "Fret maritime LCL ou fret aérien", "FCL", "Commandes régulières"],
+    invalidReach: "Saisissez une adresse e-mail ou un numéro de téléphone valide.",
     programmeDescriptions: [
-      "Médecine en anglais, dans des universités reconnues par le ministère chinois de l’Éducation et inscrites au World Directory of Medical Schools.",
+      "",
       "",
       "",
       "",
@@ -306,7 +310,7 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
         "Choix des universités et candidatures",
         "Bourses du gouvernement chinois (CSC) et des universités",
         "Préparation, traduction et légalisation des documents",
-        "Lettre d’admission, JW202 et visa étudiant",
+        "Lettre d’admission et pièces requises pour le visa étudiant",
         "Accueil à l’aéroport, logement et titre de séjour",
         "Suivi après l’arrivée sur le campus"
       ]
@@ -346,8 +350,9 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     tripHints: ["للمدارس والجامعات", "المصانع والموردون ومعرض كانتون", "للعائلات والأصدقاء والشركات"],
     tradeCategories: ["إلكترونيات", "آلات وقطع غيار", "منسوجات وملابس", "أثاث ومستلزمات منزلية", "مواد بناء", "منتجات أخرى"],
     quantityHints: ["جرّب المنتج قبل الطلب", "شحن بحري مجمّع (LCL) أو شحن جوي", "FCL", "طلبيات منتظمة"],
+    invalidReach: "أدخل عنوان بريد إلكتروني أو رقم هاتف صالحًا.",
     programmeDescriptions: [
-      "شهادات طب بالإنجليزية في جامعات مدرجة لدى وزارة التعليم الصينية وفي الدليل العالمي لكليات الطب.",
+      "",
       "",
       "",
       "",
@@ -411,7 +416,7 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
         "اختيار الجامعة المناسبة والتقديم",
         "منح الحكومة الصينية (CSC) ومنح الجامعات",
         "إعداد المستندات وترجمتها وتصديقها",
-        "خطاب القبول ونموذج JW202 وتأشيرة الطالب",
+        "خطاب القبول ومستندات تأشيرة الطالب المطلوبة",
         "الاستقبال في المطار والسكن وتصريح الإقامة",
         "دعم بعد الوصول إلى الحرم الجامعي"
       ]
@@ -458,8 +463,9 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
       "Otros productos"
     ],
     quantityHints: ["Evalúe el producto antes de pedirlo", "Carga marítima LCL o envío aéreo", "FCL", "Pedidos periódicos"],
+    invalidReach: "Introduzca una dirección de correo electrónico o un número de teléfono válido.",
     programmeDescriptions: [
-      "Programas de medicina en inglés en universidades que figuran en el registro del Ministerio de Educación de China y en el World Directory of Medical Schools.",
+      "",
       "",
       "",
       "",
@@ -523,7 +529,7 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
         "Selección de universidades y solicitudes de admisión",
         "Becas del Gobierno chino (CSC) y de las universidades",
         "Preparación, traducción y certificación de documentos",
-        "Carta de admisión, JW202 y visado de estudiante",
+        "Carta de admisión y documentación aplicable al visado de estudiante",
         "Traslado desde el aeropuerto, alojamiento y permiso de residencia",
         "Asistencia en el campus después de la llegada"
       ]
@@ -570,8 +576,9 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
       "Sonstige Produkte"
     ],
     quantityHints: ["Vor der Bestellung prüfen", "Seefracht (LCL) oder Luftfracht", "FCL", "Regelmäßige Bestellungen"],
+    invalidReach: "Geben Sie eine gültige E-Mail-Adresse oder Telefonnummer ein.",
     programmeDescriptions: [
-      "Englischsprachiges Medizinstudium an Hochschulen, die beim chinesischen Bildungsministerium und im World Directory of Medical Schools verzeichnet sind.",
+      "",
       "",
       "",
       "",
@@ -635,7 +642,7 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
         "Hochschulauswahl und Bewerbung",
         "Chinesisches Regierungsstipendium (CSC) und Hochschulstipendien",
         "Unterlagen zusammenstellen, übersetzen und beglaubigen lassen",
-        "Zulassungsbescheid, JW202 und Studierendenvisum",
+        "Zulassungsbescheid und erforderliche Unterlagen für das Studierendenvisum",
         "Flughafenabholung, Unterkunft und Aufenthaltserlaubnis",
         "Betreuung nach der Ankunft auf dem Campus"
       ]
@@ -675,7 +682,8 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     tripHints: ["学校・大学の団体", "工場、サプライヤー、広州交易会", "家族、友人、企業"],
     tradeCategories: ["電子機器", "機械と部品", "繊維とアパレル", "家具と家庭用品", "建材", "その他"],
     quantityHints: ["発注前に確認", "LCLの海上、または航空", "FCL（貸切）", "継続発注"],
-    programmeDescriptions: ["中国教育部のリストと世界医学大学名鑑に掲載された大学の、英語による医学学位。", "", "", "", "", ""],
+    invalidReach: "有効なメールアドレスまたは電話番号を入力してください。",
+    programmeDescriptions: ["", "", "", "", "", ""],
     tripDescriptions: ["", "", "家族、企業グループ、中国各地のオーダーメイド。"],
     travelTitles: ["", "", "個人とグループ、{origin}から中国へ"],
     message: [
@@ -725,7 +733,7 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
       ],
       stepsTitle: "5つのステップ",
       listTitle: "当社が担当すること",
-      list: ["大学の選定と出願", "中国政府奨学金（CSC）と大学奨学金", "書類の準備、翻訳、認証", "入学許可書、JW202、学生ビザ", "空港出迎え、住居、居留許可", "キャンパス到着後のサポート"]
+      list: ["大学の選定と出願", "中国政府奨学金（CSC）と大学奨学金", "書類の準備、翻訳、認証", "入学許可書と必要な学生ビザ書類", "空港出迎え、住居、居留許可", "キャンパス到着後のサポート"]
     },
     travel: {
       metrics: [
@@ -758,8 +766,9 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     tripHints: ["Escolas e universidades", "Fábricas, fornecedores, Feira de Cantão", "Famílias, amigos, empresas"],
     tradeCategories: ["Eletrônicos", "Máquinas e peças", "Têxteis e vestuário", "Móveis e casa", "Materiais de construção", "Outra coisa"],
     quantityHints: ["Teste antes de pedir", "Marítimo LCL ou frete aéreo", "FCL", "Pedidos recorrentes"],
+    invalidReach: "Informe um endereço de e-mail ou número de telefone válido.",
     programmeDescriptions: [
-      "Graduação médica em inglês, em universidades listadas pelo Ministério da Educação da China e no World Directory of Medical Schools.",
+      "",
       "",
       "",
       "",
@@ -823,7 +832,7 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
         "Escolha de universidade e candidatura",
         "Bolsa do governo chinês (CSC) e bolsa da universidade",
         "Preparação, tradução e autenticação de documentos",
-        "Carta de admissão, JW202 e visto de estudante",
+        "Carta de admissão e documentação aplicável ao visto de estudante",
         "Recepção no aeroporto, moradia e permissão de residência",
         "Apoio depois da chegada ao campus"
       ]
@@ -863,8 +872,9 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
     tripHints: ["स्कूल और विश्वविद्यालय", "फ़ैक्टरी, सप्लायर, कैंटन फेयर", "परिवार, दोस्त, कंपनियाँ"],
     tradeCategories: ["इलेक्ट्रॉनिक्स", "मशीनरी और पार्ट्स", "टेक्सटाइल और कपड़े", "फ़र्नीचर और होम गुड्स", "बिल्डिंग मटीरियल", "कुछ और"],
     quantityHints: ["ऑर्डर से पहले जाँचें", "LCL सी या एयर फ्रेट", "FCL", "नियमित ऑर्डर"],
+    invalidReach: "कृपया मान्य ईमेल पता या फ़ोन नंबर दर्ज करें।",
     programmeDescriptions: [
-      "अंग्रेज़ी माध्यम मेडिकल डिग्री, उन विश्वविद्यालयों में जो चीन के शिक्षा मंत्रालय और World Directory of Medical Schools में सूचीबद्ध हैं।",
+      "",
       "",
       "",
       "",
@@ -924,7 +934,7 @@ export const PLANNER_DETAILS: Record<Locale, PlannerDetails> = {
         "विश्वविद्यालय मैचिंग और आवेदन",
         "चीनी सरकार (CSC) और विश्वविद्यालय छात्रवृत्ति",
         "दस्तावेज़ तैयारी, अनुवाद और अटेस्टेशन",
-        "एडमिशन लेटर, JW202 और स्टूडेंट वीज़ा",
+        "प्रवेश पत्र और लागू छात्र वीज़ा दस्तावेज़",
         "एयरपोर्ट पिकअप, आवास और रेज़िडेंस परमिट",
         "कैंपस पहुँचने के बाद सपोर्ट"
       ]

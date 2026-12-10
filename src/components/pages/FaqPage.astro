@@ -8,7 +8,7 @@
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import FaqAccordion from '../FaqAccordion.astro';
-import faqPages from '../../data/preview-resources/faq.json';
+import { previewFaqPage } from '../../data/faqs';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { faqSchema } from '../../lib/schema';
 import { uiFor } from '../../i18n/ui';
@@ -21,7 +21,7 @@ const { locale = DEFAULT_LOCALE } = Astro.props;
 const t = FAQ[locale];
 const ui = uiFor(locale);
 
-const p = faqPages[locale];
+const p = previewFaqPage(locale);
 const groups = p.groups.map((g) => ({ ...g, label: g.kicker }));
 const all = groups.flatMap((g) => g.faqs);
 const cta = p.cta;

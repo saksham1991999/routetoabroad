@@ -20,8 +20,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import RoutePlanner from '../RoutePlanner.astro';
 import RouteMap from '../RouteMap.astro';
 import { Picture } from 'astro:assets';
+import { previewHomeFaqs } from '../../data/faqs';
 import { faqSchema, howToSchema } from '../../lib/schema';
-import { SITE, CLAIMS, REGISTRATION, whatsappHref } from '../../lib/site';
+import { CLAIMS, whatsappHref } from '../../lib/site';
 import { translatePath, DEFAULT_LOCALE, type Locale } from '../../lib/i18n';
 import { FOUNDERS } from '../../data/founders';
 import { HOME } from '../../i18n/pages/home';
@@ -38,7 +39,7 @@ const travelImg = (await import('../../assets/images/travel-great-wall.jpg')).de
 const tradeImg = (await import('../../assets/images/trade-port.jpg')).default;
 
 const founder = FOUNDERS[locale][0];
-const homeFaqs = t.faq.items;
+const homeFaqs = previewHomeFaqs(locale);
 const waHref = (index: 0 | 1 | 2 | 3) => whatsappHref('china', t.desks.prefill[index]);
 
 /* Portuguese deliberately omits the student count in the reference. */
@@ -275,20 +276,10 @@ const howTo = howToSchema({
           <div class="trust-reg-cols">
             <div>
               <p class="trust-col-label">{t.trust.usLabel}</p>
-              {locale === 'en' && <dl class="trust-dl">
-                <div><dt>Legal name</dt><dd>{SITE.legalName}</dd></div>
-                <div><dt>Jurisdiction</dt><dd>{REGISTRATION.wyomingJurisdiction}</dd></div>
-                <div><dt>Entity ID</dt><dd>{REGISTRATION.wyomingEntityId}</dd></div>
-              </dl>}
               <a class="trust-verify" href="https://wyobiz.wyo.gov" target="_blank" rel="noopener">{t.trust.verifyUS}</a>
             </div>
             <div>
               <p class="trust-col-label">{t.trust.cnLabel}</p>
-              {locale === 'en' && <dl class="trust-dl">
-                <div><dt>Registered name</dt><dd><span lang="zh">{REGISTRATION.chinaRegisteredName}</span> · individual business</dd></div>
-                <div><dt>Credit code (USCC)</dt><dd>{REGISTRATION.chinaUscc}</dd></div>
-                <div><dt>Registration authority</dt><dd>{REGISTRATION.chinaAuthority}</dd></div>
-              </dl>}
               <a class="trust-verify" href="https://www.gsxt.gov.cn" target="_blank" rel="noopener">{t.trust.verifyCN}</a>
             </div>
           </div>
@@ -477,9 +468,6 @@ const howTo = howToSchema({
   .trust-reg-cols { margin-top: 24px; display: grid; gap: 24px; }
   @media (min-width: 640px) { .trust-reg-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   .trust-col-label { font-size: 14px; font-weight: 600; color: var(--color-blue); }
-  .trust-dl { margin-top: 12px; display: grid; gap: 12px; }
-  .trust-dl dt { font-size: 13px; color: var(--color-ink-3); }
-  .trust-dl dd { margin: 2px 0 0; font-size: 15px; line-height: 1.375; overflow-wrap: anywhere; }
   .trust-verify { display: inline-flex; align-items: center; min-height: 44px; margin-top: 8px; font-size: 15px; color: var(--color-blue); text-decoration: underline; }
 
   /* ---------------- faq ---------------- */

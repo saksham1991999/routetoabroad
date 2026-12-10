@@ -13,22 +13,18 @@ export const CONTACT = {
     "directCards": [
       [
         "WhatsApp · China",
-        "+86 188 0232 9491",
         "Fastest route for updates and first responses."
       ],
       [
         "WhatsApp · India",
-        "+91 96330 61109",
         "Fastest route for updates and first responses."
       ],
       [
         "Call · India",
-        "+91 96330 61109",
         "Direct phone support during working hours."
       ],
       [
         "Email",
-        "info@routetoabroad.com",
         "Best for document-heavy enquiries."
       ]
     ],
@@ -76,7 +72,12 @@ export const CONTACT = {
     ],
     "responseText": "We reply within one working day.",
     "usCountry": "USA",
-    "chinaAddress": "Room 609, 6th Floor, No. 18 Yuzhou Road, Shiqiaopu, Jiulongpo District, Chongqing, China"
+    "chinaAddress": "Room 609, 6th Floor, No. 18 Yuzhou Road, Shiqiaopu, Jiulongpo District, Chongqing, China",
+    "validation": {
+      "name": "Please add your name.",
+      "reach": "Please add a valid email or phone number.",
+      "preview": "This is a preview. No email or WhatsApp draft will open."
+    }
   },
   "zh": {
     "title": "联系 Route to Abroad：电话、邮箱与 WhatsApp",
@@ -89,22 +90,18 @@ export const CONTACT = {
     "directCards": [
       [
         "WhatsApp · 中国",
-        "+86 188 0232 9491",
         "适合初次咨询和跟进进度，回复更快捷。"
       ],
       [
         "WhatsApp · 印度",
-        "+91 96330 61109",
         "适合初次咨询和跟进进度，回复更快捷。"
       ],
       [
         "致电 · 印度",
-        "+91 96330 61109",
         "工作时间可直接来电咨询。"
       ],
       [
         "电子邮件",
-        "info@routetoabroad.com",
         "涉及较多材料的咨询，建议发邮件。"
       ]
     ],
@@ -152,7 +149,12 @@ export const CONTACT = {
     ],
     "responseText": "我们将在一个工作日内回复。",
     "usCountry": "USA",
-    "chinaAddress": ""
+    "chinaAddress": "",
+    "validation": {
+      "name": "请输入您的姓名。",
+      "reach": "请输入有效的电子邮箱或电话号码。",
+      "preview": "这是预览，不会打开电子邮件或 WhatsApp 草稿。"
+    }
   },
   "fr": {
     "title": "Contacter Route to Abroad : WhatsApp, téléphone, e-mail",
@@ -165,22 +167,18 @@ export const CONTACT = {
     "directCards": [
       [
         "WhatsApp · Chine",
-        "+86 188 0232 9491",
         "Pour un premier échange ou un point rapide sur votre dossier."
       ],
       [
         "WhatsApp · Inde",
-        "+91 96330 61109",
         "Pour un premier échange ou un point rapide sur votre dossier."
       ],
       [
         "Téléphone · Inde",
-        "+91 96330 61109",
         "Pour parler directement à notre équipe pendant les heures de bureau."
       ],
       [
         "E-mail",
-        "info@routetoabroad.com",
         "À privilégier si vous avez des documents à joindre."
       ]
     ],
@@ -228,7 +226,12 @@ export const CONTACT = {
     ],
     "responseText": "Nous répondons sous un jour ouvré.",
     "usCountry": "USA",
-    "chinaAddress": "Bureau 609, 6e étage, 18 Yuzhou Road, Shiqiaopu, district de Jiulongpo, Chongqing, Chine"
+    "chinaAddress": "Bureau 609, 6e étage, 18 Yuzhou Road, Shiqiaopu, district de Jiulongpo, Chongqing, Chine",
+    "validation": {
+      "name": "Saisissez votre nom.",
+      "reach": "Saisissez une adresse e-mail ou un numéro de téléphone valide.",
+      "preview": "Ceci est un aperçu. Aucun brouillon d’e-mail ou de message WhatsApp ne sera ouvert."
+    }
   },
   "ar": {
     "title": "تواصل مع Route to Abroad | واتساب والهاتف والبريد",
@@ -241,22 +244,18 @@ export const CONTACT = {
     "directCards": [
       [
         "واتساب · الصين",
-        "+86 188 0232 9491",
         "أسرع وسيلة للحصول على رد أولي ومتابعة المستجدات."
       ],
       [
         "واتساب · الهند",
-        "+91 96330 61109",
         "أسرع وسيلة للحصول على رد أولي ومتابعة المستجدات."
       ],
       [
         "اتصال هاتفي · الهند",
-        "+91 96330 61109",
         "دعم مباشر عبر الهاتف خلال ساعات العمل."
       ],
       [
         "البريد الإلكتروني",
-        "info@routetoabroad.com",
         "الأنسب للاستفسارات التي تتضمن مستندات كثيرة."
       ]
     ],
@@ -304,7 +303,12 @@ export const CONTACT = {
     ],
     "responseText": "نرد خلال يوم عمل واحد.",
     "usCountry": "USA",
-    "chinaAddress": "الغرفة 609، الطابق 6، رقم 18 طريق يوتشو، شيتشياوبو، حي جيولونغبو، تشونغتشينغ، الصين"
+    "chinaAddress": "الغرفة 609، الطابق 6، رقم 18 طريق يوتشو، شيتشياوبو، حي جيولونغبو، تشونغتشينغ، الصين",
+    "validation": {
+      "name": "يرجى إدخال اسمك.",
+      "reach": "يرجى إدخال عنوان بريد إلكتروني أو رقم هاتف صالح.",
+      "preview": "هذه معاينة. لن تُفتح مسودة بريد إلكتروني أو رسالة واتساب."
+    }
   },
   "es": {
     "title": "Contacto de Route to Abroad | WhatsApp, teléfono y correo",
@@ -317,22 +321,18 @@ export const CONTACT = {
     "directCards": [
       [
         "WhatsApp · China",
-        "+86 188 0232 9491",
         "La vía más rápida para una primera respuesta o para consultar el estado de su trámite."
       ],
       [
         "WhatsApp · India",
-        "+91 96330 61109",
         "La vía más rápida para una primera respuesta o para consultar el estado de su trámite."
       ],
       [
         "Teléfono · India",
-        "+91 96330 61109",
         "Atención directa en horario laboral."
       ],
       [
         "Correo electrónico",
-        "info@routetoabroad.com",
         "La mejor opción si necesita adjuntar varios documentos."
       ]
     ],
@@ -380,7 +380,12 @@ export const CONTACT = {
     ],
     "responseText": "Respondemos en un día hábil.",
     "usCountry": "USA",
-    "chinaAddress": "Oficina 609, 6.º piso, n.º 18 de Yuzhou Road, Shiqiaopu, distrito de Jiulongpo, Chongqing, China"
+    "chinaAddress": "Oficina 609, 6.º piso, n.º 18 de Yuzhou Road, Shiqiaopu, distrito de Jiulongpo, Chongqing, China",
+    "validation": {
+      "name": "Introduzca su nombre.",
+      "reach": "Introduzca un correo electrónico o un número de teléfono válido.",
+      "preview": "Esta es una vista previa. No se abrirá ningún borrador de correo ni de WhatsApp."
+    }
   },
   "de": {
     "title": "Kontakt zu Route to Abroad | WhatsApp",
@@ -393,22 +398,18 @@ export const CONTACT = {
     "directCards": [
       [
         "WhatsApp · China",
-        "+86 188 0232 9491",
         "Der schnellste Weg für eine erste Antwort und für den weiteren Austausch."
       ],
       [
         "WhatsApp · Indien",
-        "+91 96330 61109",
         "Der schnellste Weg für eine erste Antwort und für den weiteren Austausch."
       ],
       [
         "Anruf · Indien",
-        "+91 96330 61109",
         "Direktes Gespräch während der Geschäftszeiten."
       ],
       [
         "E-Mail",
-        "info@routetoabroad.com",
         "Sinnvoll, wenn viele Unterlagen dazugehören."
       ]
     ],
@@ -456,7 +457,12 @@ export const CONTACT = {
     ],
     "responseText": "Wir antworten innerhalb eines Werktags.",
     "usCountry": "USA",
-    "chinaAddress": "Raum 609, 6. Etage, Nr. 18 Yuzhou Road, Shiqiaopu, Bezirk Jiulongpo, Chongqing, China"
+    "chinaAddress": "Raum 609, 6. Etage, Nr. 18 Yuzhou Road, Shiqiaopu, Bezirk Jiulongpo, Chongqing, China",
+    "validation": {
+      "name": "Geben Sie bitte Ihren Namen ein.",
+      "reach": "Geben Sie eine gültige E-Mail-Adresse oder Telefonnummer ein.",
+      "preview": "Dies ist eine Vorschau. Es werden keine E-Mail- oder WhatsApp-Entwürfe geöffnet."
+    }
   },
   "ja": {
     "title": "お問い合わせ｜WhatsApp・電話・メール",
@@ -469,22 +475,18 @@ export const CONTACT = {
     "directCards": [
       [
         "WhatsApp · 中国",
-        "+86 188 0232 9491",
         "近況と最初の返信には、いちばん速い経路です。"
       ],
       [
         "WhatsApp · インド",
-        "+91 96330 61109",
         "近況と最初の返信には、いちばん速い経路です。"
       ],
       [
         "電話 · インド",
-        "+91 96330 61109",
         "営業時間内の、直接の電話サポートです。"
       ],
       [
         "メール",
-        "info@routetoabroad.com",
         "書類が多い問い合わせに向いています。"
       ]
     ],
@@ -532,7 +534,12 @@ export const CONTACT = {
     ],
     "responseText": "1営業日以内にご返信します。",
     "usCountry": "USA",
-    "chinaAddress": "中国・重慶市九竜坡区石橋鋪・渝州路18号6階609室"
+    "chinaAddress": "中国・重慶市九竜坡区石橋鋪・渝州路18号6階609室",
+    "validation": {
+      "name": "お名前を入力してください。",
+      "reach": "有効なメールアドレスまたは電話番号を入力してください。",
+      "preview": "これはプレビューです。メールや WhatsApp の下書きは開きません。"
+    }
   },
   "pt": {
     "title": "Contato Route to Abroad | WhatsApp e e-mail",
@@ -545,22 +552,18 @@ export const CONTACT = {
     "directCards": [
       [
         "WhatsApp · China",
-        "+86 188 0232 9491",
         "O caminho mais rápido para a primeira resposta."
       ],
       [
         "WhatsApp · Índia",
-        "+91 96330 61109",
         "O caminho mais rápido para a primeira resposta."
       ],
       [
         "Ligar · Índia",
-        "+91 96330 61109",
         "Atendimento por telefone no horário de trabalho."
       ],
       [
         "E-mail",
-        "info@routetoabroad.com",
         "Melhor quando o pedido leva documentos."
       ]
     ],
@@ -608,7 +611,12 @@ export const CONTACT = {
     ],
     "responseText": "Respondemos em até um dia útil.",
     "usCountry": "EUA",
-    "chinaAddress": "Sala 609, 6.º andar, n.º 18, Yuzhou Road, Shiqiaopu, distrito de Jiulongpo, Chongqing, China"
+    "chinaAddress": "Sala 609, 6.º andar, n.º 18, Yuzhou Road, Shiqiaopu, distrito de Jiulongpo, Chongqing, China",
+    "validation": {
+      "name": "Informe seu nome.",
+      "reach": "Informe um e-mail ou número de telefone válido.",
+      "preview": "Esta é uma prévia. Nenhum rascunho de e-mail ou WhatsApp será aberto."
+    }
   },
   "hi": {
     "title": "संपर्क करें | WhatsApp, कॉल, ईमेल",
@@ -621,22 +629,18 @@ export const CONTACT = {
     "directCards": [
       [
         "WhatsApp · चीन",
-        "+86 188 0232 9491",
         "अपडेट और पहले जवाब के लिए सबसे तेज़ रास्ता।"
       ],
       [
         "WhatsApp · भारत",
-        "+91 96330 61109",
         "अपडेट और पहले जवाब के लिए सबसे तेज़ रास्ता।"
       ],
       [
         "कॉल · भारत",
-        "+91 96330 61109",
         "काम के घंटों में सीधी फ़ोन मदद।"
       ],
       [
         "ईमेल",
-        "info@routetoabroad.com",
         "दस्तावेज़ वाली पूछताछ के लिए सही।"
       ]
     ],
@@ -684,8 +688,13 @@ export const CONTACT = {
     ],
     "responseText": "हम एक कार्य दिवस में जवाब देते हैं।",
     "usCountry": "USA",
-    "chinaAddress": "Room 609, 6th Floor, No. 18 Yuzhou Road, Shiqiaopu, Jiulongpo District, Chongqing, China"
+    "chinaAddress": "Room 609, 6th Floor, No. 18 Yuzhou Road, Shiqiaopu, Jiulongpo District, Chongqing, China",
+    "validation": {
+      "name": "कृपया अपना नाम लिखें।",
+      "reach": "कृपया मान्य ईमेल या फ़ोन नंबर लिखें।",
+      "preview": "यह एक प्रीव्यू है। कोई ईमेल या WhatsApp ड्राफ़्ट नहीं खुलेगा।"
+    }
   }
 } satisfies Record<Locale, {
-  title: string; description: string; crumb: string; hero: string; heroLede: string; heroSummary: string; directTitle: string; directCards: string[][]; formTitle: string; formLede: string; deskLabel: string; desks: string[][]; fieldLabels: string[]; notePlaceholder: string; emailButton: string; waButton: string; draftNote: string; waIntros: string[]; officeLabels: string[]; responseText: string; usCountry: string; chinaAddress: string;
+  title: string; description: string; crumb: string; hero: string; heroLede: string; heroSummary: string; directTitle: string; directCards: [[string,string], [string,string], [string,string], [string,string]]; formTitle: string; formLede: string; deskLabel: string; desks: string[][]; fieldLabels: string[]; notePlaceholder: string; emailButton: string; waButton: string; draftNote: string; waIntros: string[]; officeLabels: string[]; responseText: string; usCountry: string; chinaAddress: string; validation: { name: string; reach: string; preview: string };
 }>;

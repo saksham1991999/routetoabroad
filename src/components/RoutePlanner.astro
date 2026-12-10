@@ -21,6 +21,7 @@ import { DEFAULT_LOCALE, type Locale } from '../lib/i18n';
 import { uiFor } from '../i18n/ui';
 import { HOME } from '../i18n/pages/home';
 import { PLANNER_DETAILS } from '../i18n/pages/planner-details';
+import { MAP_DEFAULT_ORIGIN, MAP_DEFAULT_LAT_LON } from '../lib/route-map';
 
 interface Props {
   locale?: Locale;
@@ -28,19 +29,13 @@ interface Props {
   compact?: boolean;
 }
 const { locale = DEFAULT_LOCALE, initialPurpose, compact = false } = Astro.props;
-const t = HOME[locale].planner;
 const ui = uiFor(locale);
 const details = PLANNER_DETAILS[locale];
-
-/* ---- route map projection (shared with the home hero map) --------------
- * Two-point linear fit against the reference map: United States
- * (lon -98 / lat 39) → (148.4, 107.1) and China (lon 106.5 / lat 29.6) →
- * (639, 137.6). */
-const CHINA_PT: [number, number] = [639, 137.6];
+const t = { ...HOME[locale].planner, ...details.copy };
 
 /** Country centroids for the map + search. [code, lat, lon] */
 const COUNTRIES: [string, number, number][] = [
-  ['US', 39, -98], ['IN', 22, 78], ['PK', 30, 70], ['BD', 24, 90], ['NP', 28, 84],
+  ['US', 39, -98], [MAP_DEFAULT_ORIGIN, ...MAP_DEFAULT_LAT_LON], ['PK', 30, 70], ['BD', 24, 90], ['NP', 28, 84],
   ['NG', 9, 8], ['KE', 0, 37], ['AE', 24, 54], ['ID', -2, 118], ['LK', 7, 81],
   ['GH', 8, -1], ['EG', 27, 30], ['SA', 24, 45], ['MY', 4, 102], ['TH', 15, 101],
   ['VN', 16, 106], ['PH', 13, 122], ['KZ', 48, 67], ['UZ', 41, 64], ['RU', 60, 90],
@@ -59,7 +54,6 @@ const COUNTRIES: [string, number, number][] = [
   ['HK', 22, 114], ['TW', 24, 121],
 ];
 const CHIP_CODES = ['IN', 'PK', 'BD', 'NP', 'NG', 'KE', 'AE', 'ID'];
-const ORIGIN_DEFAULT = 'IN';
 const regionNames = new Intl.DisplayNames([locale], { type: 'region' });
 const chipCountries = CHIP_CODES.map((code) => ({ code, name: regionNames.of(code) ?? code }));
 
@@ -76,7 +70,7 @@ const stepOf = (n: number, total: number) => t.stepOf.replace('{n}', String(n)).
 const plannerData = {
   locale,
   initialPurpose: initialPurpose ?? null,
-  t: { ...t, ...details.copy },
+  t,
   countries: COUNTRIES,
   chips: CHIP_CODES,
   programmes,
@@ -84,15 +78,15 @@ const plannerData = {
   tradeCategories,
   sizes: t.sizes,
   qtyLabels: t.qtyLabels,
-  china: CHINA_PT,
-  originDefault: ORIGIN_DEFAULT,
+  originDefault: MAP_DEFAULT_ORIGIN,
   indiaPhone: SITE.phoneIndiaHref,
   whatsapp: SITE.whatsappChina,
   // In a hosted preview no enquiries are sent.
   endpoint: process.env.CONTEXT && process.env.CONTEXT !== 'production' ? null : FORMSPREE_ENDPOINT,
-  formFeedback: { success: ui.forms.contact.success, name: ui.forms.contact.errors.name, reach: ui.forms.contact.errors.email },
+  formFeedback: { success: ui.forms.contact.success, name: ui.forms.contact.errors.name, reach: details.invalidReach },
   details,
   journeyTitles: HOME[locale].journey.steps.map(({ title }) => title),
+  studyDescription: HOME[locale].journey.steps[1].body,
   tradeDescription: HOME[locale].desks.tradeBody,
 };
 ---
@@ -119,10 +113,10 @@ const plannerData = {
     <fieldset>
       <legend class="sr-only">{t.originQ}</legend>
       <h2 tabindex="-1" class="plan-q" data-plan-q>{t.originQ}</h2>
-      <p class="plan-hint" data-plan-hint>{t.originGuess} <strong>{regionNames.of(ORIGIN_DEFAULT)}</strong>{locale === 'zh' ? '。' : '.'} {t.originConfirm}</p>
+      <p class="plan-hint" data-plan-hint>{t.originGuess} <strong>{regionNames.of(MAP_DEFAULT_ORIGIN)}</strong>{locale === 'zh' ? '。' : '.'} {t.originConfirm}</p>
       <div class="plan-choices plan-choices--2" data-plan-choices>
         {chipCountries.map((c) => (
-          <button type="button" class="choice plan-choice" aria-pressed={c.code === ORIGIN_DEFAULT ? 'true' : 'false'} data-country={c.code}>
+          <button type="button" class="choice plan-choice" aria-pressed={c.code === MAP_DEFAULT_ORIGIN ? 'true' : 'false'} data-country={c.code}>
             <span class="plan-choice-label">{c.name}</span>
             <span aria-hidden="true" class="plan-tick">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
@@ -147,6 +141,8 @@ const plannerData = {
 <script>
   import type { PlannerStrings } from '../i18n/pages/home';
   import type { PlannerDetails } from '../i18n/pages/planner-details';
+  import { isContactReachValid } from '../lib/contact-draft';
+  import { MAP_DEFAULT_LAT_LON, MAP_STUDY_CITIES, projectRoutePoint, routeArcPath } from '../lib/route-map';
 
   // ===================== Route planner (vanilla TS) =====================
   // The wizard is a small state machine: origin -> purpose -> purpose-specific
@@ -163,7 +159,6 @@ const plannerData = {
     tradeCategories: string[];
     sizes: string[];
     qtyLabels: string[];
-    china: [number, number];
     originDefault: string;
     indiaPhone: string;
     whatsapp: string;
@@ -171,6 +166,7 @@ const plannerData = {
     formFeedback: { success: string; name: string; reach: string };
     details: PlannerDetails;
     journeyTitles: string[];
+    studyDescription: string;
     tradeDescription: string;
   }
   interface State {
@@ -206,7 +202,7 @@ const plannerData = {
     const countryMap = new Map(cfg.countries.map((c) => [c[0], c]));
     const latLon = (code?: string) => {
       const c = code ? countryMap.get(code) : undefined;
-      return c ? [c[1], c[2]] : [22, 78];
+      return c ? ([c[1], c[2]] as const) : MAP_DEFAULT_LAT_LON;
     };
 
     let state: State = { origin: cfg.originDefault, purpose: cfg.initialPurpose ?? undefined };
@@ -239,7 +235,7 @@ const plannerData = {
     const monthLabel = (key: string) => {
       if (key === 'unsure') return t.unsure;
       const [y, m] = key.split('-').map(Number);
-      return new Intl.DateTimeFormat('en', { month: 'long', year: 'numeric' }).format(new Date(y, m - 1, 1));
+      return new Intl.DateTimeFormat(cfg.locale, { month: 'long', year: 'numeric' }).format(new Date(y, m - 1, 1));
     };
     const intakes = (): string[] => {
       const now = new Date();
@@ -450,8 +446,8 @@ const plannerData = {
       const message = lines.join('\n');
       const wa = `${cfg.whatsapp}?text=${encodeURIComponent(message)}`;
       const intro = state.purpose === 'study'
-        ? detail.programmeDescriptions?.[state.programme ?? 0]
-        : state.purpose === 'travel' ? detail.tripDescriptions?.[state.tripType ?? 0] : cfg.tradeDescription;
+        ? (detail.programmeDescriptions[state.programme ?? 0] || cfg.studyDescription)
+        : state.purpose === 'travel' ? (detail.tripDescriptions[state.tripType ?? 0] || detail.tripHints[state.tripType ?? 0]) : cfg.tradeDescription;
 
       return `
         <div>
@@ -534,11 +530,11 @@ const plannerData = {
         if (submit.disabled) return;
         const fullName = name.value.trim();
         const contact = reach.value.trim();
-        const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact);
-        const phoneOk = /^\+?[\d(). -]+$/.test(contact) && contact.replace(/\D/g, '').length >= 7;
+        const reachOk = isContactReachValid(contact);
+        const isEmail = reachOk && contact.includes('@');
         showFieldError(name, fullName ? '' : cfg.formFeedback.name);
-        showFieldError(reach, emailOk || phoneOk ? '' : cfg.formFeedback.reach);
-        if (!fullName || (!emailOk && !phoneOk)) { (!fullName ? name : reach).focus(); return; }
+        showFieldError(reach, reachOk ? '' : cfg.formFeedback.reach);
+        if (!fullName || !reachOk) { (!fullName ? name : reach).focus(); return; }
 
         status.textContent = '';
         submit.disabled = true;
@@ -547,12 +543,12 @@ const plannerData = {
         const data = new FormData(form);
         data.set('fullName', fullName);
         data.delete('reach');
-        data.set(emailOk ? 'email' : 'phone', contact);
+        data.set(isEmail ? 'email' : 'phone', contact);
         data.set('locale', cfg.locale);
         data.set('serviceContext', state.purpose === 'study' ? 'education' : state.purpose === 'travel' ? 'tourism' : 'trade');
         try {
-          if (!cfg.endpoint) {
-            status.textContent = 'Preview: nothing was sent.';
+          if (!cfg.endpoint || document.documentElement.dataset.enquiryPreview === 'true') {
+            status.textContent = document.documentElement.dataset.formPreview ?? 'Preview: nothing was sent.';
             status.focus();
             return;
           }
@@ -748,18 +744,10 @@ const plannerData = {
     }
 
     /* ---- map ---- */
-    const project = (lat: number, lon: number): [number, number] => [
-      Math.max(110, Math.min(870, 2.399 * lon + 383.5)),
-      Math.max(40, Math.min(400, -3.245 * lat + 233.7)),
-    ];
     function updateMap(): void {
-      const [lat, lon] = latLon(state.origin);
-      const [x0, y0] = project(lat, lon);
-      const [x1, y1] = cfg.china;
-      const dist = Math.hypot(x1 - x0, y1 - y0);
-      const arc = Math.max(30, Math.min(120, dist * 0.55));
-      const dx = x1 - x0;
-      const d = `M${x0.toFixed(1)},${y0.toFixed(1)} C${(x0 + dx * 0.25).toFixed(1)},${(y0 - arc).toFixed(1)} ${(x1 - dx * 0.25).toFixed(1)},${(y1 - arc).toFixed(1)} ${x1},${y1}`;
+      const point = projectRoutePoint(...latLon(state.origin));
+      const [x0, y0] = point;
+      const d = routeArcPath(point);
       document.querySelectorAll<SVGPathElement>('[data-map-dash],[data-map-solid]').forEach((p) => p.setAttribute('d', d));
       const setC = (sel: string, cx: number, cy: number) => {
         const el = document.querySelector(sel);
@@ -781,14 +769,13 @@ const plannerData = {
       }
       const cityHost = document.querySelector<SVGGElement>('[data-map-cities]');
       const labelEl = document.querySelector<SVGTextElement>('[data-map-china-label]');
-      const cityPositions = [[116.4, 39.9], [121.5, 31.2], [120.2, 30.3]];
       const cityLabels = detail.cities;
       if (labelEl) labelEl.textContent = state.purpose ? (state.purpose === 'study' ? cityLabels[0] : cityLabels[3]) : countryName('CN');
       if (cityHost) {
         cityHost.replaceChildren();
         if (state.purpose === 'study' && stepKey === 'result') {
-          cityPositions.forEach(([lon, lat], i) => {
-            const [x, y] = project(lat, lon);
+          MAP_STUDY_CITIES.forEach(([lat, lon], i) => {
+            const [x, y] = projectRoutePoint(lat, lon);
             const marker = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
             marker.setAttribute('cx', String(x));
             marker.setAttribute('cy', String(y));

@@ -20,6 +20,7 @@ interface Props {
   qa?: { strong: string; rest: string };
   /** Preselected planner purpose; the purpose step is skipped. */
   purpose: 'study' | 'travel' | 'trade';
+  legacyPlannerFragment?: 'apply' | 'enquire';
 }
 
 const {
@@ -29,6 +30,7 @@ const {
   lede,
   qa,
   purpose,
+  legacyPlannerFragment,
 } = Astro.props;
 
 const ui = uiFor(locale);
@@ -54,7 +56,7 @@ const plannerLabel = HOME[locale].planner.label;
       <RouteMap locale={locale} />
     </div>
 
-    <div class="desk-hero-side">
+    <div class="desk-hero-side" id={legacyPlannerFragment} tabindex={legacyPlannerFragment ? -1 : undefined}>
       <RoutePlanner locale={locale} initialPurpose={purpose} />
     </div>
   </div>
@@ -64,7 +66,8 @@ const plannerLabel = HOME[locale].planner.label;
   .desk-h1 { margin-block-start: 1.25rem; }
   .desk-hero-standard .desk-h1 { max-inline-size: 12ch; }
   .desk-hero-trade .desk-h1 { max-inline-size: 13ch; }
-  .desk-answer { border-radius: 1rem; font-size: .9375rem; }
+  .desk-answer { font-size: .9375rem; }
+  .desk-hero-side[id] { scroll-margin-block-start: calc(var(--header-h) + 1rem); }
   @media (min-width: 40rem) { .desk-answer { font-size: 1rem; } }
   @media (min-width: 64rem) { .desk-sub { margin-block-start: 1.25rem; } }
 </style>

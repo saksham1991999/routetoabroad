@@ -3,7 +3,7 @@
     "study-in-china": {
       "meta": {
         "title": "Study in China: Programmes, Scholarships, and Visas",
-        "description": "Study in China with Route to Abroad across 40+ universities, with support for admissions, CSC scholarships, JW202/X1 visa steps, and arrival planning."
+        "description": "Study in China with Route to Abroad across 40+ universities, with support for admissions, CSC scholarships, student-visa steps, and arrival planning."
       },
       "hero": {
         "home": "Home",
@@ -14,25 +14,7 @@
         "lede": "English-taught degrees at 40+ recognised Chinese universities. Pick a programme and intake to see your route."
       },
       "faq": {
-        "title": "Questions people ask first",
-        "items": [
-          {
-            "question": "Are the programmes taught in English?",
-            "answer": "Yes. We place international students on English-taught programmes. Chinese language programmes follow the HSK 1-6 pathway, with exam registration handled."
-          },
-          {
-            "question": "Is the MBBS degree recognised?",
-            "answer": "We place medical students only at universities listed by China's Ministry of Education and in the World Directory of Medical Schools. Your advisor explains what that means for licensing in your own country."
-          },
-          {
-            "question": "Can I get a scholarship?",
-            "answer": "We prepare Chinese Government (CSC) and university scholarship applications. Your shortlist shows the scholarship options for each programme. No one can promise a scholarship, and we won't."
-          },
-          {
-            "question": "What happens when I arrive?",
-            "answer": "Airport pickup, dormitory registration, residence permit, SIM card and bank account. After that you have a named contact who answers when you or your parents call."
-          }
-        ]
+        "title": "Questions people ask first"
       },
       "cta": {
         "title": "Let's build the route together.",
@@ -43,7 +25,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=Hello%20RouteToAbroad%2C%20Education%20desk.%20I'd%20like%20to%20talk%20about%20studying%20in%20China."
+          "message": "Hello RouteToAbroad, Education desk. I'd like to talk about studying in China."
         }
       },
       "overview": {
@@ -88,7 +70,7 @@
             "University matching and applications",
             "Chinese Government (CSC) and university scholarships",
             "Document preparation, translation and attestation",
-            "Admission letter, JW202 and student visa",
+            "Admission letter, the applicable visa documents and student visa",
             "Airport pickup, accommodation and residence permit",
             "Support after arrival on campus"
           ]
@@ -137,7 +119,7 @@
             },
             {
               "title": "Admission & visa",
-              "text": "Admission letter and JW202 tracked; medical, embassy appointment and interview preparation."
+              "text": "Admission letter and the applicable visa documents tracked; medical, embassy appointment and interview preparation."
             },
             {
               "title": "Arrival",
@@ -193,25 +175,7 @@
         "lede": "Educational tours, business delegations, and private trips with visas, logistics, and one WhatsApp desk from start to return."
       },
       "faq": {
-        "title": "Questions people ask first",
-        "items": [
-          {
-            "question": "What kinds of China trips do you handle?",
-            "answer": "Educational tours, business delegations, and private or group trips. We tailor the route to your dates, group profile, and goals."
-          },
-          {
-            "question": "Do you handle visa and logistics?",
-            "answer": "Yes. We prepare visa files and handle flights, high-speed rail, hotels, and local transport."
-          },
-          {
-            "question": "Can you plan food preferences in advance?",
-            "answer": "Yes. Vegetarian and halal dining can be arranged before travel so your group itinerary runs smoothly."
-          },
-          {
-            "question": "How does support work during the trip?",
-            "answer": "You get one WhatsApp desk for the whole journey, with 24/7 support while you are in China."
-          }
-        ]
+        "title": "Questions people ask first"
       },
       "cta": {
         "title": "Let's build the route together.",
@@ -222,7 +186,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=Hello%20RouteToAbroad%2C%20Travel%20desk.%20I'd%20like%20to%20plan%20a%20trip%20to%20China."
+          "message": "Hello RouteToAbroad, Travel desk. I'd like to plan a trip to China."
         }
       },
       "overview": {
@@ -303,7 +267,7 @@
               "text": "One WhatsApp desk for the whole trip."
             }
           ],
-          "cityLabel": "Where our students study",
+          "cityLabel": "Cities we visit",
           "cities": [
             "Beijing",
             "Shanghai",
@@ -327,25 +291,7 @@
         "lede": "Find, audit, and manage suppliers in China, then move goods to your warehouse with one accountable trade desk."
       },
       "faq": {
-        "title": "Questions people ask first",
-        "items": [
-          {
-            "question": "How do you find suppliers?",
-            "answer": "We build supplier shortlists from a network of 200+ vetted factories and match options to your product and quantity needs."
-          },
-          {
-            "question": "When do you charge your fee?",
-            "answer": "We work on a success-fee model: we are paid when your goods ship."
-          },
-          {
-            "question": "Do you inspect quality before shipment?",
-            "answer": "Yes. We run AQL inspections during production and again before shipment where needed."
-          },
-          {
-            "question": "Can you support customs and shipping?",
-            "answer": "Yes. We support HS classification, certificates of origin, and sea or air logistics including LCL and FCL."
-          }
-        ]
+        "title": "Questions people ask first"
       },
       "cta": {
         "title": "Let's build the route together.",
@@ -356,7 +302,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=Hello%20RouteToAbroad%2C%20Trade%20desk.%20I'd%20like%20to%20source%20products%20from%20China."
+          "message": "Hello RouteToAbroad, Trade desk. I'd like to source products from China."
         }
       },
       "overview": {
@@ -442,7 +388,7 @@
     "study-in-china": {
       "meta": {
         "title": "الدراسة في الصين: الجامعات والمنح وتأشيرة الطالب",
-        "description": "ادرس في الصين مع Route to Abroad عبر 40+ جامعة، مع دعم للقبول ومنح CSC وخطوات تأشيرة JW202/X1 والتخطيط للوصول."
+        "description": "ادرس في الصين مع Route to Abroad عبر 40+ جامعة، مع دعم للقبول ومنح CSC وتأشيرة الطالب والتخطيط للوصول."
       },
       "hero": {
         "home": "الرئيسية",
@@ -453,25 +399,7 @@
         "lede": "برامج بالإنجليزية في 40+ جامعة صينية معترف بها. اختر البرنامج ودفعة القبول لتعرف خطواتك."
       },
       "faq": {
-        "title": "أول ما يسألنا عنه عملاؤنا",
-        "items": [
-          {
-            "question": "هل تُدرّس البرامج بالإنجليزية؟",
-            "answer": "نعم، نساعد الطلاب الدوليين على الالتحاق ببرامج تُدرّس بالإنجليزية. أما برامج اللغة الصينية فتتبع مستويات HSK من 1 إلى 6، ونتولى التسجيل في الاختبار."
-          },
-          {
-            "question": "هل شهادة الطب (MBBS) معترف بها؟",
-            "answer": "نساعد طلاب الطب على الالتحاق بجامعات مدرجة لدى وزارة التعليم الصينية وفي الدليل العالمي لكليات الطب. يوضّح لك مستشارك ما يعنيه ذلك لمتطلبات الترخيص المهني في بلدك."
-          },
-          {
-            "question": "هل يمكنني الحصول على منحة دراسية؟",
-            "answer": "نعدّ طلبات منح الحكومة الصينية (CSC) ومنح الجامعات. وفي قائمتك المختصرة ستجد خيارات المنح لكل برنامج. لا نَعِد بمنحة مضمونة."
-          },
-          {
-            "question": "ما الدعم الذي أحصل عليه بعد الوصول؟",
-            "answer": "نرتّب الاستقبال من المطار وتسجيل السكن وتصريح الإقامة وشريحة الهاتف والحساب المصرفي. وبعدها يبقى لك ولأسرتك شخص محدد للتواصل عند الحاجة."
-          }
-        ]
+        "title": "أول ما يسألنا عنه عملاؤنا"
       },
       "cta": {
         "title": "لنبنِ الطريق معًا.",
@@ -482,7 +410,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%81%D8%B1%D9%8A%D9%82%20%D9%82%D8%B3%D9%85%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D9%81%D9%8A%20RouteToAbroad%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%8A%D9%86."
+          "message": "مرحبًا بفريق قسم التعليم في RouteToAbroad، أود الاستفسار عن الدراسة في الصين."
         }
       },
       "overview": {
@@ -527,7 +455,7 @@
             "اختيار الجامعة المناسبة والتقديم",
             "منح الحكومة الصينية (CSC) ومنح الجامعات",
             "إعداد المستندات وترجمتها وتصديقها",
-            "خطاب القبول ونموذج JW202 وتأشيرة الطالب",
+            "خطاب القبول ووثائق التأشيرة المطلوبة وتأشيرة الطالب",
             "الاستقبال في المطار والسكن وتصريح الإقامة",
             "دعم بعد الوصول إلى الحرم الجامعي"
           ]
@@ -576,7 +504,7 @@
             },
             {
               "title": "القبول والتأشيرة",
-              "text": "متابعة خطاب القبول ونموذج JW202، والفحص الطبي وموعد السفارة والتحضير للمقابلة."
+              "text": "متابعة خطاب القبول ووثائق التأشيرة المطلوبة، والفحص الطبي وموعد السفارة والتحضير للمقابلة."
             },
             {
               "title": "الوصول",
@@ -632,25 +560,7 @@
         "lede": "جولات تعليمية ووفود أعمال ورحلات خاصة. ننسّق التأشيرات والتنقلات، ويرافقك مكتب واتساب واحد من التخطيط حتى العودة."
       },
       "faq": {
-        "title": "أول ما يسألنا عنه عملاؤنا",
-        "items": [
-          {
-            "question": "ما أنواع الرحلات التي تنظّمونها في الصين؟",
-            "answer": "ننظّم جولات تعليمية ووفود أعمال ورحلات خاصة أو جماعية. نصمّم البرنامج وفق مواعيدكم واهتمامات المجموعة وأهدافها."
-          },
-          {
-            "question": "هل تتولّون إجراءات التأشيرة والتنقل؟",
-            "answer": "نعم. نعدّ ملفات التأشيرة وننسّق الطيران والقطارات السريعة والفنادق والتنقل المحلي."
-          },
-          {
-            "question": "هل يمكن ترتيب الوجبات مسبقًا؟",
-            "answer": "نعم. نرتّب الخيارات النباتية والحلال قبل السفر ليتوافق برنامج المجموعة مع احتياجاتها."
-          },
-          {
-            "question": "كيف أتواصل معكم أثناء الرحلة؟",
-            "answer": "لكم مكتب واتساب واحد طوال الرحلة، مع دعم على مدار الساعة (24/7) أثناء وجودكم في الصين."
-          }
-        ]
+        "title": "أول ما يسألنا عنه عملاؤنا"
       },
       "cta": {
         "title": "لنبنِ الطريق معًا.",
@@ -661,7 +571,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%81%D8%B1%D9%8A%D9%82%20%D9%82%D8%B3%D9%85%20%D8%A7%D9%84%D8%B3%D9%81%D8%B1%20%D9%81%D9%8A%20RouteToAbroad%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7%20%D9%84%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D8%B5%D9%8A%D9%86."
+          "message": "مرحبًا بفريق قسم السفر في RouteToAbroad، أود التخطيط لرحلة إلى الصين."
         }
       },
       "overview": {
@@ -742,7 +652,7 @@
               "text": "مكتب واتساب واحد طوال الرحلة."
             }
           ],
-          "cityLabel": "أين يدرس طلابنا",
+          "cityLabel": "المدن التي نزورها",
           "cities": [
             "بكين",
             "شنغهاي",
@@ -766,25 +676,7 @@
         "lede": "نتولى البحث عن الموردين في الصين وتدقيق المصانع ومتابعة الطلبية حتى تصل إلى مستودعك، عبر قسم تجارة واحد."
       },
       "faq": {
-        "title": "أول ما يسألنا عنه عملاؤنا",
-        "items": [
-          {
-            "question": "كيف تجدون الموردين؟",
-            "answer": "نرشّح موردين من شبكة تضم 200+ مصنع خضع للتدقيق، وفق مواصفات المنتج والكمية المطلوبة."
-          },
-          {
-            "question": "متى تستحقون أتعابكم؟",
-            "answer": "نعمل بنموذج الأتعاب عند النجاح: نستحق أتعابنا عند شحن بضائعك."
-          },
-          {
-            "question": "هل تفحصون الجودة قبل الشحن؟",
-            "answer": "نعم. نجري فحوصات وفق معيار AQL أثناء الإنتاج، ونكرّرها قبل الشحن عند الحاجة."
-          },
-          {
-            "question": "هل تساعدون في الجمارك والشحن؟",
-            "answer": "نعم. نساعد في التصنيف الجمركي (HS) وشهادات المنشأ والشحن البحري أو الجوي، بما فيه الشحن المجمّع (LCL) والحاوية الكاملة (FCL)."
-          }
-        ]
+        "title": "أول ما يسألنا عنه عملاؤنا"
       },
       "cta": {
         "title": "لنبنِ الطريق معًا.",
@@ -795,7 +687,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%A8%D9%81%D8%B1%D9%8A%D9%82%20%D9%82%D8%B3%D9%85%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D9%81%D9%8A%20RouteToAbroad%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AA%D9%88%D8%B1%D9%8A%D8%AF%20%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%8A%D9%86."
+          "message": "مرحبًا بفريق قسم التجارة في RouteToAbroad، أرغب في توريد منتجات من الصين."
         }
       },
       "overview": {
@@ -881,7 +773,7 @@
     "study-in-china": {
       "meta": {
         "title": "Studieren in China: Studiengänge, Stipendien und Visum",
-        "description": "Studium in China mit Route to Abroad an 40+ Hochschulen: Zulassung, CSC-Stipendium, Schritte für JW202 und Visum X1 sowie die Ankunft."
+        "description": "Studium in China mit Route to Abroad an 40+ Hochschulen: Zulassung, CSC-Stipendium, das Studierendenvisum sowie die Ankunft."
       },
       "hero": {
         "home": "Startseite",
@@ -892,25 +784,7 @@
         "lede": "Englischsprachige Studiengänge an 40+ anerkannten Partnerhochschulen in China. Wählen Sie Studiengang und Studienstart, um Ihre nächsten Schritte zu sehen."
       },
       "faq": {
-        "title": "Was Sie vorab wissen sollten",
-        "items": [
-          {
-            "question": "Werden die Studiengänge auf Englisch unterrichtet?",
-            "answer": "Ja. Wir vermitteln internationale Studierende in englischsprachige Studiengänge. Die Chinesischkurse sind auf die Stufen HSK 1–6 ausgerichtet. Wir übernehmen die Prüfungsanmeldung."
-          },
-          {
-            "question": "Ist ein MBBS-Abschluss aus China anerkannt?",
-            "answer": "Wir vermitteln Medizinstudierende nur an Hochschulen, die beim chinesischen Bildungsministerium und im World Directory of Medical Schools verzeichnet sind. Unsere Studienberatung erklärt Ihnen, was das für die Berufszulassung in Ihrem Land bedeutet."
-          },
-          {
-            "question": "Kann ich ein Stipendium bekommen?",
-            "answer": "Wir bereiten Bewerbungen für das chinesische Regierungsstipendium (CSC) und für Hochschulstipendien vor. In Ihrer Hochschulauswahl sehen Sie, welche Stipendien für die einzelnen Studiengänge infrage kommen. Eine Zusage kann niemand garantieren."
-          },
-          {
-            "question": "Was passiert nach meiner Ankunft?",
-            "answer": "Wir organisieren die Abholung am Flughafen und helfen bei der Anmeldung im Wohnheim, der Aufenthaltserlaubnis, der SIM-Karte und dem Bankkonto. Auch danach haben Sie und Ihre Eltern eine feste Ansprechperson."
-          }
-        ]
+        "title": "Was Sie vorab wissen sollten"
       },
       "cta": {
         "title": "Planen wir gemeinsam Ihr Vorhaben in China.",
@@ -921,7 +795,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=Guten%20Tag%2C%20ich%20m%C3%B6chte%20mich%20zum%20Studium%20in%20China%20beraten%20lassen."
+          "message": "Guten Tag, ich möchte mich zum Studium in China beraten lassen."
         }
       },
       "overview": {
@@ -966,7 +840,7 @@
             "Hochschulauswahl und Bewerbung",
             "Chinesisches Regierungsstipendium (CSC) und Hochschulstipendien",
             "Unterlagen zusammenstellen, übersetzen und beglaubigen lassen",
-            "Zulassungsbescheid, JW202 und Studierendenvisum",
+            "Zulassungsbescheid, die erforderlichen Visumunterlagen und Studierendenvisum",
             "Flughafenabholung, Unterkunft und Aufenthaltserlaubnis",
             "Betreuung nach der Ankunft auf dem Campus"
           ]
@@ -1015,7 +889,7 @@
             },
             {
               "title": "Zulassung und Visum",
-              "text": "Wir behalten Zulassungsbescheid und JW202 im Blick und helfen bei Untersuchung, Botschaftstermin und Vorbereitung auf das Gespräch."
+              "text": "Wir behalten Zulassungsbescheid und die erforderlichen Visumunterlagen im Blick und helfen bei Untersuchung, Botschaftstermin und Vorbereitung auf das Gespräch."
             },
             {
               "title": "Ankunft",
@@ -1071,25 +945,7 @@
         "lede": "Bildungsreisen, Geschäftsdelegationen und Privatreisen mit Visumservice, Reiseorganisation und einer WhatsApp-Anlaufstelle bis zur Rückkehr."
       },
       "faq": {
-        "title": "Was Sie vorab wissen sollten",
-        "items": [
-          {
-            "question": "Welche China-Reisen organisieren Sie?",
-            "answer": "Bildungsreisen, Geschäftsdelegationen sowie Privat- und Gruppenreisen. Der Reiseverlauf richtet sich nach Ihren Terminen, Ihrer Gruppe und Ihren Zielen."
-          },
-          {
-            "question": "Übernehmen Sie Visumunterlagen und Reiseorganisation?",
-            "answer": "Ja. Wir bereiten die Visumunterlagen vor und kümmern uns um Flüge, Schnellzüge, Hotels und den Transport vor Ort."
-          },
-          {
-            "question": "Können Sie Wünsche zur Verpflegung vorab berücksichtigen?",
-            "answer": "Ja. Vegetarische oder Halal-Verpflegung können wir vor der Abreise für Ihre Gruppe organisieren."
-          },
-          {
-            "question": "Wie erreichen wir Sie während der Reise?",
-            "answer": "Für die gesamte Reise haben Sie eine WhatsApp-Anlaufstelle. Während Ihres Aufenthalts in China sind wir dort rund um die Uhr erreichbar."
-          }
-        ]
+        "title": "Was Sie vorab wissen sollten"
       },
       "cta": {
         "title": "Planen wir gemeinsam Ihr Vorhaben in China.",
@@ -1100,7 +956,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=Guten%20Tag%2C%20ich%20m%C3%B6chte%20eine%20Reise%20nach%20China%20planen."
+          "message": "Guten Tag, ich möchte eine Reise nach China planen."
         }
       },
       "overview": {
@@ -1181,7 +1037,7 @@
               "text": "Eine WhatsApp-Anlaufstelle für die gesamte Reise."
             }
           ],
-          "cityLabel": "Wo die von uns vermittelten Studierenden studieren",
+          "cityLabel": "Städte, die wir besuchen",
           "cities": [
             "Peking",
             "Shanghai",
@@ -1205,25 +1061,7 @@
         "lede": "Unsere Handelsberatung findet, prüft und betreut Lieferanten in China und organisiert den Transport bis zu Ihrem Lager."
       },
       "faq": {
-        "title": "Was Sie vorab wissen sollten",
-        "items": [
-          {
-            "question": "Wie finden Sie geeignete Lieferanten?",
-            "answer": "Wir wählen aus einem Netz von 200+ geprüften Fabriken die Lieferanten aus, die zu Ihrem Produkt und Ihrer Bestellmenge passen."
-          },
-          {
-            "question": "Wann wird Ihr Honorar fällig?",
-            "answer": "Unser Erfolgshonorar wird beim Versand Ihrer Ware fällig."
-          },
-          {
-            "question": "Prüfen Sie die Qualität vor dem Versand?",
-            "answer": "Ja. Wir prüfen nach AQL während der Fertigung und bei Bedarf erneut vor dem Versand."
-          },
-          {
-            "question": "Unterstützen Sie bei Zoll und Versand?",
-            "answer": "Ja. Wir helfen bei der HS-Einreihung, bei Ursprungszeugnissen und bei der See- oder Luftfracht, einschließlich LCL und FCL."
-          }
-        ]
+        "title": "Was Sie vorab wissen sollten"
       },
       "cta": {
         "title": "Planen wir gemeinsam Ihr Vorhaben in China.",
@@ -1234,7 +1072,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=Guten%20Tag%2C%20ich%20m%C3%B6chte%20Produkte%20aus%20China%20beschaffen."
+          "message": "Guten Tag, ich möchte Produkte aus China beschaffen."
         }
       },
       "overview": {
@@ -1320,7 +1158,7 @@
     "study-in-china": {
       "meta": {
         "title": "Estudiar en China: carreras, becas y visado",
-        "description": "Estudie en China con Route to Abroad en más de 40 universidades, con apoyo en la admisión, las becas CSC, el visado JW202/X1 y la llegada."
+        "description": "Estudie en China con Route to Abroad en más de 40 universidades, con apoyo en la admisión, las becas CSC, el visado de estudiante y la llegada."
       },
       "hero": {
         "home": "Inicio",
@@ -1331,25 +1169,7 @@
         "lede": "Estudie en inglés en una de las más de 40 universidades reconocidas con las que trabajamos en China. Elija un programa y una convocatoria para saber por dónde empezar."
       },
       "faq": {
-        "title": "Lo primero que suelen preguntarnos",
-        "items": [
-          {
-            "question": "¿Los programas se imparten en inglés?",
-            "answer": "Sí. Ayudamos a estudiantes internacionales a ingresar en programas impartidos en inglés. Los cursos de chino siguen los niveles HSK 1–6 y nos encargamos de la inscripción al examen."
-          },
-          {
-            "question": "¿Tiene reconocimiento el título de medicina (MBBS)?",
-            "answer": "Solo tramitamos solicitudes para universidades que figuran en el registro del Ministerio de Educación de China y en el World Directory of Medical Schools. Su asesor le explicará qué implica para ejercer en su país."
-          },
-          {
-            "question": "¿Puedo solicitar una beca?",
-            "answer": "Preparamos solicitudes de becas del Gobierno chino (CSC) y de las universidades. Su selección de programas incluye las becas disponibles para cada uno. La concesión no está garantizada."
-          },
-          {
-            "question": "¿Qué apoyo tendré al llegar?",
-            "answer": "Le recogemos en el aeropuerto y le ayudamos con el ingreso a la residencia, el permiso de residencia, la tarjeta SIM y la cuenta bancaria. Después, usted y su familia tendrán una persona de contacto."
-          }
-        ]
+        "title": "Lo primero que suelen preguntarnos"
       },
       "cta": {
         "title": "Planifiquemos juntos su ruta a China.",
@@ -1360,7 +1180,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=Hola%2C%20equipo%20de%20educaci%C3%B3n%20de%20Route%20to%20Abroad.%20Me%20gustar%C3%ADa%20recibir%20orientaci%C3%B3n%20para%20estudiar%20en%20China."
+          "message": "Hola, equipo de educación de Route to Abroad. Me gustaría recibir orientación para estudiar en China."
         }
       },
       "overview": {
@@ -1405,7 +1225,7 @@
             "Selección de universidades y solicitudes de admisión",
             "Becas del Gobierno chino (CSC) y de las universidades",
             "Preparación, traducción y certificación de documentos",
-            "Carta de admisión, JW202 y visado de estudiante",
+            "Carta de admisión, los documentos de visado correspondientes y visado de estudiante",
             "Traslado desde el aeropuerto, alojamiento y permiso de residencia",
             "Asistencia en el campus después de la llegada"
           ]
@@ -1454,7 +1274,7 @@
             },
             {
               "title": "Admisión y visado",
-              "text": "Hacemos seguimiento de la carta de admisión y el JW202. Le orientamos sobre el examen médico, la cita consular y la entrevista."
+              "text": "Hacemos seguimiento de la carta de admisión y los documentos de visado correspondientes. Le orientamos sobre el examen médico, la cita consular y la entrevista."
             },
             {
               "title": "Llegada",
@@ -1510,25 +1330,7 @@
         "lede": "Viajes educativos, delegaciones empresariales y viajes privados. Gestionamos el visado y la logística, con atención por WhatsApp hasta el regreso."
       },
       "faq": {
-        "title": "Lo primero que suelen preguntarnos",
-        "items": [
-          {
-            "question": "¿Qué tipos de viaje organizan en China?",
-            "answer": "Viajes educativos, delegaciones empresariales y viajes privados o en grupo. Adaptamos el itinerario a sus fechas, al perfil del grupo y a sus objetivos."
-          },
-          {
-            "question": "¿Gestionan el visado y la logística?",
-            "answer": "Sí. Preparamos la solicitud de visado y gestionamos los vuelos, los trenes de alta velocidad, los hoteles y el transporte local."
-          },
-          {
-            "question": "¿Pueden organizar las comidas con antelación?",
-            "answer": "Sí. Podemos organizar comidas vegetarianas y halal antes del viaje para facilitar la logística del grupo."
-          },
-          {
-            "question": "¿Qué atención ofrecen durante el viaje?",
-            "answer": "Tendrá un único canal de atención por WhatsApp durante todo el viaje, disponible las 24 horas mientras esté en China."
-          }
-        ]
+        "title": "Lo primero que suelen preguntarnos"
       },
       "cta": {
         "title": "Planifiquemos juntos su ruta a China.",
@@ -1539,7 +1341,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=Hola%2C%20equipo%20de%20viajes%20de%20Route%20to%20Abroad.%20Quisiera%20organizar%20un%20viaje%20a%20China."
+          "message": "Hola, equipo de viajes de Route to Abroad. Quisiera organizar un viaje a China."
         }
       },
       "overview": {
@@ -1620,7 +1422,7 @@
               "text": "Un único canal de atención por WhatsApp durante todo el viaje."
             }
           ],
-          "cityLabel": "Dónde estudian nuestros alumnos",
+          "cityLabel": "Ciudades que visitamos",
           "cities": [
             "Pekín",
             "Shanghái",
@@ -1644,25 +1446,7 @@
         "lede": "Buscamos, auditamos y gestionamos proveedores en China. Un solo equipo de comercio coordina el envío de la mercancía hasta su almacén."
       },
       "faq": {
-        "title": "Lo primero que suelen preguntarnos",
-        "items": [
-          {
-            "question": "¿Cómo encuentran proveedores?",
-            "answer": "Seleccionamos proveedores de una red de más de 200 fábricas verificadas según el producto y la cantidad que necesite."
-          },
-          {
-            "question": "¿En qué momento cobran sus honorarios?",
-            "answer": "Trabajamos con honorarios por éxito: cobramos cuando se envía la mercancía."
-          },
-          {
-            "question": "¿Inspeccionan la mercancía antes de enviarla?",
-            "answer": "Sí. Realizamos inspecciones AQL durante la producción y, si hace falta, repetimos la inspección antes del envío."
-          },
-          {
-            "question": "¿Ayudan con la aduana y el envío?",
-            "answer": "Sí. Le ayudamos con la clasificación arancelaria (HS), los certificados de origen y el transporte por aire o mar, incluidas las modalidades LCL y FCL."
-          }
-        ]
+        "title": "Lo primero que suelen preguntarnos"
       },
       "cta": {
         "title": "Planifiquemos juntos su ruta a China.",
@@ -1673,7 +1457,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=Hola%2C%20equipo%20de%20comercio%20de%20Route%20to%20Abroad.%20Quisiera%20importar%20productos%20de%20China."
+          "message": "Hola, equipo de comercio de Route to Abroad. Quisiera importar productos de China."
         }
       },
       "overview": {
@@ -1770,25 +1554,7 @@
         "lede": "Des cursus en anglais dans plus de 40 universités chinoises reconnues. Choisissez un cursus et une rentrée pour connaître les étapes."
       },
       "faq": {
-        "title": "Les premières questions que vous nous posez",
-        "items": [
-          {
-            "question": "Les cours sont-ils dispensés en anglais ?",
-            "answer": "Oui, nous accompagnons les étudiants internationaux vers des cursus enseignés en anglais. Les cursus de chinois préparent au HSK du niveau 1 au niveau 6, et nous prenons en charge l’inscription à l’examen."
-          },
-          {
-            "question": "Le diplôme de médecine MBBS est-il reconnu ?",
-            "answer": "Nous orientons les étudiants en médecine uniquement vers des établissements reconnus par le ministère chinois de l’Éducation et inscrits au World Directory of Medical Schools. Votre conseiller vous explique ce que cela implique pour exercer dans votre pays."
-          },
-          {
-            "question": "Puis-je obtenir une bourse d’études ?",
-            "answer": "Nous préparons les demandes de bourse du gouvernement chinois (CSC) et des universités. Votre sélection précise les possibilités pour chaque cursus. Nous ne promettons jamais l’attribution d’une bourse."
-          },
-          {
-            "question": "Comment se passe mon arrivée en Chine ?",
-            "answer": "Accueil à l’aéroport, installation en résidence, demande de titre de séjour, carte SIM et compte bancaire : nous vous accompagnons sur place. Ensuite, vous et vos parents gardez un contact attitré."
-          }
-        ]
+        "title": "Les premières questions que vous nous posez"
       },
       "cta": {
         "title": "Construisons la route ensemble.",
@@ -1799,7 +1565,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=Bonjour%20Route%20to%20Abroad%2C%20j%E2%80%99aimerais%20%C3%A9changer%20avec%20le%20p%C3%B4le%20%C3%A9ducation%20sur%20mon%20projet%20d%E2%80%99%C3%A9tudes%20en%20Chine."
+          "message": "Bonjour Route to Abroad, j’aimerais échanger avec le pôle éducation sur mon projet d’études en Chine."
         }
       },
       "overview": {
@@ -1844,7 +1610,7 @@
             "Choix des universités et candidatures",
             "Bourses du gouvernement chinois (CSC) et des universités",
             "Préparation, traduction et légalisation des documents",
-            "Lettre d’admission, JW202 et visa étudiant",
+            "Lettre d’admission, les justificatifs de visa nécessaires et visa étudiant",
             "Accueil à l’aéroport, logement et titre de séjour",
             "Suivi après l’arrivée sur le campus"
           ]
@@ -1893,7 +1659,7 @@
             },
             {
               "title": "Admission et visa",
-              "text": "Suivi de la lettre d’admission et du JW202 ; visite médicale, rendez-vous à l’ambassade, entretien."
+              "text": "Suivi de la lettre d’admission et des justificatifs de visa nécessaires ; visite médicale, rendez-vous à l’ambassade, entretien."
             },
             {
               "title": "Arrivée",
@@ -1949,25 +1715,7 @@
         "lede": "Séjours éducatifs, délégations d’affaires et voyages privés : nous organisons les formalités et les réservations, et restons joignables sur WhatsApp jusqu’au retour."
       },
       "faq": {
-        "title": "Les premières questions que vous nous posez",
-        "items": [
-          {
-            "question": "Quels voyages en Chine organisez-vous ?",
-            "answer": "Des séjours éducatifs, des délégations d’affaires et des voyages privés ou en groupe. L’itinéraire tient compte de vos dates, des participants et du but du séjour."
-          },
-          {
-            "question": "Prenez-vous en charge le visa et les réservations ?",
-            "answer": "Oui. Nous préparons les dossiers de visa et organisons les vols, les trajets en train à grande vitesse, les hôtels et les transports locaux."
-          },
-          {
-            "question": "Peut-on prévoir des repas végétariens ou halal ?",
-            "answer": "Oui. Nous pouvons les réserver avant le départ pour votre groupe."
-          },
-          {
-            "question": "Qui contacter pendant le voyage ?",
-            "answer": "Vous avez un seul contact WhatsApp pour tout le séjour, joignable 24 h/24 pendant votre présence en Chine."
-          }
-        ]
+        "title": "Les premières questions que vous nous posez"
       },
       "cta": {
         "title": "Construisons la route ensemble.",
@@ -1978,7 +1726,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=Bonjour%20Route%20to%20Abroad%2C%20j%E2%80%99aimerais%20organiser%20un%20voyage%20en%20Chine%20avec%20le%20p%C3%B4le%20voyage."
+          "message": "Bonjour Route to Abroad, j’aimerais organiser un voyage en Chine avec le pôle voyage."
         }
       },
       "overview": {
@@ -2059,7 +1807,7 @@
               "text": "Un seul contact WhatsApp, tout le voyage."
             }
           ],
-          "cityLabel": "Où étudient nos étudiants",
+          "cityLabel": "Les villes que nous visitons",
           "cities": [
             "Pékin",
             "Shanghai",
@@ -2083,25 +1831,7 @@
         "lede": "Recherche de fournisseurs, audits d’usine, livraison à votre entrepôt : le pôle commerce suit votre commande de bout en bout."
       },
       "faq": {
-        "title": "Les premières questions que vous nous posez",
-        "items": [
-          {
-            "question": "Comment trouvez-vous les fournisseurs ?",
-            "answer": "Nous sélectionnons des fournisseurs dans un réseau de plus de 200 usines vérifiées, selon le produit et les quantités recherchés."
-          },
-          {
-            "question": "À quel moment facture-t-on les honoraires ?",
-            "answer": "Nos honoraires au succès sont dus à l’expédition de vos marchandises."
-          },
-          {
-            "question": "Vérifiez-vous la qualité avant l’expédition ?",
-            "answer": "Oui. Nous effectuons des inspections AQL en cours de production et, si nécessaire, avant l’expédition."
-          },
-          {
-            "question": "Pouvez-vous aider pour la douane et le transport ?",
-            "answer": "Oui. Nous vous aidons pour le classement SH (HS), les certificats d’origine et le fret maritime ou aérien, en conteneur partagé (LCL) ou complet (FCL)."
-          }
-        ]
+        "title": "Les premières questions que vous nous posez"
       },
       "cta": {
         "title": "Construisons la route ensemble.",
@@ -2112,7 +1842,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=Bonjour%20Route%20to%20Abroad%2C%20j%E2%80%99aimerais%20%C3%A9changer%20avec%20le%20p%C3%B4le%20commerce%20sur%20un%20projet%20de%20sourcing%20en%20Chine."
+          "message": "Bonjour Route to Abroad, j’aimerais échanger avec le pôle commerce sur un projet de sourcing en Chine."
         }
       },
       "overview": {
@@ -2198,7 +1928,7 @@
     "study-in-china": {
       "meta": {
         "title": "चीन में पढ़ाई: MBBS, छात्रवृत्ति, वीज़ा",
-        "description": "Route to Abroad के साथ 40+ विश्वविद्यालयों में चीन में पढ़ाई: एडमिशन, CSC छात्रवृत्ति, JW202/X1 वीज़ा के कदम और पहुँच की योजना।"
+        "description": "Route to Abroad के साथ 40+ विश्वविद्यालयों में चीन में पढ़ाई: एडमिशन, CSC छात्रवृत्ति, स्टूडेंट वीज़ा के कदम और पहुँच की योजना।"
       },
       "hero": {
         "home": "होम",
@@ -2209,25 +1939,7 @@
         "lede": "40+ मान्यता-प्राप्त चीनी विश्वविद्यालयों में अंग्रेज़ी माध्यम डिग्री। प्रोग्राम और इंटेक चुनें, रास्ता देखें।"
       },
       "faq": {
-        "title": "जो सवाल पहले आते हैं",
-        "items": [
-          {
-            "question": "क्या प्रोग्राम अंग्रेज़ी में पढ़ाए जाते हैं?",
-            "answer": "हाँ। हम अंतरराष्ट्रीय छात्रों को अंग्रेज़ी माध्यम प्रोग्राम में रखते हैं। चीनी भाषा के प्रोग्राम HSK 1-6 के रास्ते पर चलते हैं, परीक्षा रजिस्ट्रेशन हम संभालते हैं।"
-          },
-          {
-            "question": "क्या MBBS डिग्री मान्य है?",
-            "answer": "हम मेडिकल छात्रों को सिर्फ़ उन्हीं विश्वविद्यालयों में रखते हैं जो चीन के शिक्षा मंत्रालय और World Directory of Medical Schools में सूचीबद्ध हैं। आपके देश में लाइसेंसिंग का मतलब सलाहकार समझाता है।"
-          },
-          {
-            "question": "क्या छात्रवृत्ति मिल सकती है?",
-            "answer": "हम चीनी सरकार (CSC) और विश्वविद्यालय छात्रवृत्ति के आवेदन तैयार करते हैं। शॉर्टलिस्ट में हर प्रोग्राम की छात्रवृत्ति दिखती है। कोई वादा नहीं कर सकता, और हम नहीं करेंगे।"
-          },
-          {
-            "question": "पहुँचने पर क्या होता है?",
-            "answer": "एयरपोर्ट पिकअप, डॉर्मिटरी रजिस्ट्रेशन, रेज़िडेंस परमिट, SIM और बैंक अकाउंट। उसके बाद एक नाम वाला संपर्क, जब आप या आपके माता-पिता कॉल करें।"
-          }
-        ]
+        "title": "जो सवाल पहले आते हैं"
       },
       "cta": {
         "title": "आइए रास्ता साथ बनाएँ।",
@@ -2238,7 +1950,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20RouteToAbroad%2C%20%E0%A4%8F%E0%A4%9C%E0%A5%81%E0%A4%95%E0%A5%87%E0%A4%B6%E0%A4%A8%20%E0%A4%A1%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%A4%20%E0%A4%9A%E0%A5%80%E0%A4%A8%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AA%E0%A4%A2%E0%A4%BC%E0%A4%BE%E0%A4%88%20%E0%A4%AA%E0%A4%B0%20%E0%A4%AC%E0%A4%BE%E0%A4%A4%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4"
+          "message": "नमस्ते RouteToAbroad, एजुकेशन डेस्क। चीन में पढ़ाई पर बात करनी है।"
         }
       },
       "overview": {
@@ -2283,7 +1995,7 @@
             "विश्वविद्यालय मैचिंग और आवेदन",
             "चीनी सरकार (CSC) और विश्वविद्यालय छात्रवृत्ति",
             "दस्तावेज़ तैयारी, अनुवाद और अटेस्टेशन",
-            "एडमिशन लेटर, JW202 और स्टूडेंट वीज़ा",
+            "एडमिशन लेटर, वीज़ा के लिए ज़रूरी दस्तावेज़ और स्टूडेंट वीज़ा",
             "एयरपोर्ट पिकअप, आवास और रेज़िडेंस परमिट",
             "कैंपस पहुँचने के बाद सपोर्ट"
           ]
@@ -2332,7 +2044,7 @@
             },
             {
               "title": "एडमिशन और वीज़ा",
-              "text": "एडमिशन लेटर और JW202 ट्रैक; मेडिकल, एम्बेसी अपॉइंटमेंट और इंटरव्यू की तैयारी।"
+              "text": "एडमिशन लेटर और वीज़ा के लिए ज़रूरी दस्तावेज़ ट्रैक; मेडिकल, एम्बेसी अपॉइंटमेंट और इंटरव्यू की तैयारी।"
             },
             {
               "title": "आगमन",
@@ -2388,25 +2100,7 @@
         "lede": "शैक्षिक टूर, बिज़नेस डेलिगेशन और निजी यात्रा — वीज़ा, लॉजिस्टिक्स और एक WhatsApp डेस्क, जाने से लौटने तक।"
       },
       "faq": {
-        "title": "जो सवाल पहले आते हैं",
-        "items": [
-          {
-            "question": "आप किस तरह की चीन यात्रा संभालते हैं?",
-            "answer": "शैक्षिक टूर, बिज़नेस डेलिगेशन, और निजी या ग्रुप यात्रा। रास्ता आपकी तारीखों, ग्रुप और लक्ष्य के हिसाब से बनता है।"
-          },
-          {
-            "question": "वीज़ा और लॉजिस्टिक्स आप संभालते हैं?",
-            "answer": "हाँ। वीज़ा फ़ाइल तैयार करते हैं, और फ़्लाइट, हाई-स्पीड रेल, होटल व लोकल ट्रांसपोर्ट संभालते हैं।"
-          },
-          {
-            "question": "खाने की पसंद पहले से प्लान हो सकती है?",
-            "answer": "हाँ। शाकाहारी और हलाल भोजन यात्रा से पहले तय हो सकता है, ताकि ग्रुप का दिन सुचारु रहे।"
-          },
-          {
-            "question": "यात्रा के दौरान सपोर्ट कैसे मिलता है?",
-            "answer": "पूरी यात्रा के लिए एक WhatsApp डेस्क, चीन में रहते हुए 24/7 सपोर्ट।"
-          }
-        ]
+        "title": "जो सवाल पहले आते हैं"
       },
       "cta": {
         "title": "आइए रास्ता साथ बनाएँ।",
@@ -2417,7 +2111,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20RouteToAbroad%2C%20%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%88%E0%A4%B5%E0%A4%B2%20%E0%A4%A1%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%A4%20%E0%A4%9A%E0%A5%80%E0%A4%A8%20%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%20%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%A8%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4"
+          "message": "नमस्ते RouteToAbroad, ट्रैवल डेस्क। चीन यात्रा प्लान करनी है।"
         }
       },
       "overview": {
@@ -2498,7 +2192,7 @@
               "text": "पूरी यात्रा के लिए एक WhatsApp डेस्क।"
             }
           ],
-          "cityLabel": "हमारे छात्र कहाँ पढ़ते हैं",
+          "cityLabel": "वे शहर जहाँ हम जाते हैं",
           "cities": [
             "बीजिंग",
             "शंघाई",
@@ -2522,25 +2216,7 @@
         "lede": "चीन में सप्लायर खोजें, ऑडिट करें और संभालें, फिर माल आपके वेयरहाउस तक। एक ज़िम्मेदार ट्रेड डेस्क।"
       },
       "faq": {
-        "title": "जो सवाल पहले आते हैं",
-        "items": [
-          {
-            "question": "सप्लायर कैसे खोजते हैं?",
-            "answer": "200+ जाँची हुई फ़ैक्टरियों के नेटवर्क से शॉर्टलिस्ट बनती है, आपके प्रोडक्ट और मात्रा के हिसाब से।"
-          },
-          {
-            "question": "फीस कब लेते हैं?",
-            "answer": "सक्सेस फीस मॉडल: माल शिप होने पर भुगतान।"
-          },
-          {
-            "question": "शिपमेंट से पहले क्वालिटी जाँच होती है?",
-            "answer": "हाँ। प्रोडक्शन के दौरान और ज़रूरत हो तो शिपमेंट से पहले AQL जाँच।"
-          },
-          {
-            "question": "कस्टम्स और शिपिंग में सपोर्ट मिलता है?",
-            "answer": "हाँ। HS क्लासिफ़िकेशन, ऑरिजिन सर्टिफ़िकेट, और LCL व FCL सहित सी या एयर लॉजिस्टिक्स।"
-          }
-        ]
+        "title": "जो सवाल पहले आते हैं"
       },
       "cta": {
         "title": "आइए रास्ता साथ बनाएँ।",
@@ -2551,7 +2227,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20RouteToAbroad%2C%20%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A1%20%E0%A4%A1%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%A4%20%E0%A4%9A%E0%A5%80%E0%A4%A8%20%E0%A4%B8%E0%A5%87%20%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%20%E0%A4%B8%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%B8%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A4%BE%20%E0%A4%B9%E0%A5%88%E0%A5%A4"
+          "message": "नमस्ते RouteToAbroad, ट्रेड डेस्क। चीन से सामान सोर्स करना है।"
         }
       },
       "overview": {
@@ -2637,7 +2313,7 @@
     "study-in-china": {
       "meta": {
         "title": "中国留学｜英語課程・奨学金・学生ビザ",
-        "description": "提携40以上の大学で中国留学。Route to Abroadが出願、中国政府奨学金（CSC）、JW202／X1の学生ビザ、到着の手配まで担当します。"
+        "description": "提携40以上の大学で中国留学。Route to Abroadが出願、中国政府奨学金（CSC）、学生ビザの手続き、到着の手配まで担当します。"
       },
       "hero": {
         "home": "ホーム",
@@ -2648,25 +2324,7 @@
         "lede": "英語で学べる学位を、認められた中国の大学40以上から選べます。プログラムと入学期を選ぶと、ルートが表示されます。"
       },
       "faq": {
-        "title": "最初に聞かれる質問",
-        "items": [
-          {
-            "question": "授業は英語ですか？",
-            "answer": "はい。留学生は英語で学ぶプログラムに案内します。中国語の課程はHSK 1〜6の道筋で、試験の申し込みも担当します。"
-          },
-          {
-            "question": "MBBSの学位は認められますか？",
-            "answer": "医学の留学先は、中国教育部のリストと世界医学大学名鑑の両方に載る大学だけです。自国の免許に何を意味するかは、アドバイザーが説明します。"
-          },
-          {
-            "question": "奨学金は取れますか？",
-            "answer": "中国政府奨学金（CSC）と大学奨学金の申請を準備します。候補リストには、プログラムごとの奨学金の選択肢を出します。奨学金を約束する人はいません。当社もしません。"
-          },
-          {
-            "question": "到着したら何をしてもらえますか？",
-            "answer": "空港出迎え、寮の登録、居留許可、SIM、銀行口座まで対応します。その後は、学生本人やご両親が電話したときに出る、名前の分かる担当がつきます。"
-          }
-        ]
+        "title": "最初に聞かれる質問"
       },
       "cta": {
         "title": "一緒にルートを作りましょう。",
@@ -2677,7 +2335,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81RouteToAbroad%E3%81%AE%E7%95%99%E5%AD%A6%E3%83%87%E3%82%B9%E3%82%AF%E3%81%A7%E3%81%99%E3%80%82%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82"
+          "message": "こんにちは、RouteToAbroadの留学デスクです。中国留学について相談したいです。"
         }
       },
       "overview": {
@@ -2722,7 +2380,7 @@
             "大学の選定と出願",
             "中国政府奨学金（CSC）と大学奨学金",
             "書類の準備、翻訳、認証",
-            "入学許可書、JW202、学生ビザ",
+            "入学許可書、必要なビザ書類、学生ビザ",
             "空港出迎え、住居、居留許可",
             "キャンパス到着後のサポート"
           ]
@@ -2771,7 +2429,7 @@
             },
             {
               "title": "合格とビザ",
-              "text": "入学許可書とJW202を追跡。健康診断、大使館の予約、面接の準備。"
+              "text": "入学許可書と必要なビザ書類を追跡。健康診断、大使館の予約、面接の準備。"
             },
             {
               "title": "到着",
@@ -2827,25 +2485,7 @@
         "lede": "教育ツアー、ビジネス視察団、プライベート旅行。ビザと移動を整え、出発から帰国まで一つのWhatsAppデスクが対応します。"
       },
       "faq": {
-        "title": "最初に聞かれる質問",
-        "items": [
-          {
-            "question": "どんな中国旅行を扱いますか？",
-            "answer": "教育ツアー、ビジネス視察団、個人またはグループ旅行です。日程、人数、目的に合わせてルートを組みます。"
-          },
-          {
-            "question": "ビザと移動も担当しますか？",
-            "answer": "はい。ビザ書類を整え、航空便、高速鉄道、ホテル、現地交通を手配します。"
-          },
-          {
-            "question": "食事の希望は事前に組めますか？",
-            "answer": "はい。ベジタリアンとハラールは出発前に手配でき、団体の日程が滞りにくくなります。"
-          },
-          {
-            "question": "旅行中のサポートはどうなりますか？",
-            "answer": "旅程全体で一つのWhatsAppデスクが対応し、中国滞在中は24時間支援します。"
-          }
-        ]
+        "title": "最初に聞かれる質問"
       },
       "cta": {
         "title": "一緒にルートを作りましょう。",
@@ -2856,7 +2496,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81RouteToAbroad%E3%81%AE%E6%97%85%E8%A1%8C%E3%83%87%E3%82%B9%E3%82%AF%E3%81%A7%E3%81%99%E3%80%82%E4%B8%AD%E5%9B%BD%E6%97%85%E8%A1%8C%E3%82%92%E8%A8%88%E7%94%BB%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82"
+          "message": "こんにちは、RouteToAbroadの旅行デスクです。中国旅行を計画したいです。"
         }
       },
       "overview": {
@@ -2937,7 +2577,7 @@
               "text": "旅行全体で、一つのWhatsAppデスク。"
             }
           ],
-          "cityLabel": "学生が学ぶ都市",
+          "cityLabel": "訪問する都市",
           "cities": [
             "北京",
             "上海",
@@ -2961,25 +2601,7 @@
         "lede": "中国のサプライヤーを探し、監査し、管理します。倉庫までの輸送も、責任を持つ貿易デスクが担います。"
       },
       "faq": {
-        "title": "最初に聞かれる質問",
-        "items": [
-          {
-            "question": "サプライヤーはどう見つけますか？",
-            "answer": "審査済み工場200以上のネットワークから候補を作り、製品と数量に合うものを合わせます。"
-          },
-          {
-            "question": "報酬はいつ発生しますか？",
-            "answer": "成功報酬です。商品が出荷されたときに報酬をいただきます。"
-          },
-          {
-            "question": "出荷前に品質を見ますか？",
-            "answer": "はい。生産中と、必要な場合は出荷前に、AQL検査を行います。"
-          },
-          {
-            "question": "通関と輸送も支援しますか？",
-            "answer": "はい。HS分類、原産地証明書、海上・航空（LCLとFCL）を支援します。"
-          }
-        ]
+        "title": "最初に聞かれる質問"
       },
       "cta": {
         "title": "一緒にルートを作りましょう。",
@@ -2990,7 +2612,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81RouteToAbroad%E3%81%AE%E8%B2%BF%E6%98%93%E3%83%87%E3%82%B9%E3%82%AF%E3%81%A7%E3%81%99%E3%80%82%E4%B8%AD%E5%9B%BD%E3%81%8B%E3%82%89%E8%A3%BD%E5%93%81%E3%82%92%E8%AA%BF%E9%81%94%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82"
+          "message": "こんにちは、RouteToAbroadの貿易デスクです。中国から製品を調達したいです。"
         }
       },
       "overview": {
@@ -3076,7 +2698,7 @@
     "study-in-china": {
       "meta": {
         "title": "Estudar na China: MBBS, bolsas e visto",
-        "description": "Estude na China com a Route to Abroad em mais de 40 universidades, com apoio em admissão, bolsa CSC, etapas do visto JW202/X1 e planejamento da chegada."
+        "description": "Estude na China com a Route to Abroad em mais de 40 universidades, com apoio em admissão, bolsa CSC, as etapas do visto de estudante e planejamento da chegada."
       },
       "hero": {
         "home": "Início",
@@ -3087,25 +2709,7 @@
         "lede": "Graduação em inglês em mais de 40 universidades chinesas reconhecidas. Escolha o programa e o ingresso para ver a rota."
       },
       "faq": {
-        "title": "O que as pessoas perguntam primeiro",
-        "items": [
-          {
-            "question": "Os programas são em inglês?",
-            "answer": "Sim. Colocamos estudantes internacionais em programas em inglês. O percurso de língua chinesa segue o HSK 1–6, e a inscrição na prova fica conosco."
-          },
-          {
-            "question": "O diploma de MBBS é reconhecido?",
-            "answer": "Só colocamos estudante de medicina em universidade listada pelo Ministério da Educação da China e no World Directory of Medical Schools. O consultor explica o que isso significa para a habilitação no seu país."
-          },
-          {
-            "question": "Consigo bolsa?",
-            "answer": "Preparamos a candidatura à bolsa do governo chinês (CSC) e à bolsa da universidade. A lista curta mostra as opções de bolsa de cada programa. Ninguém pode prometer bolsa, e nós não prometemos."
-          },
-          {
-            "question": "O que acontece quando eu chego?",
-            "answer": "Recepção no aeroporto, registro no dormitório, permissão de residência, chip e conta bancária. Depois disso, há um contato nomeado que atende quando você ou os seus pais ligam."
-          }
-        ]
+        "title": "O que as pessoas perguntam primeiro"
       },
       "cta": {
         "title": "Vamos construir a rota juntos.",
@@ -3116,7 +2720,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=Ol%C3%A1%2C%20RouteToAbroad%2C%20mesa%20de%20estudos.%20Quero%20falar%20sobre%20estudar%20na%20China."
+          "message": "Olá, RouteToAbroad, mesa de estudos. Quero falar sobre estudar na China."
         }
       },
       "overview": {
@@ -3161,7 +2765,7 @@
             "Escolha de universidade e candidatura",
             "Bolsa do governo chinês (CSC) e bolsa da universidade",
             "Preparação, tradução e autenticação de documentos",
-            "Carta de admissão, JW202 e visto de estudante",
+            "Carta de admissão, os documentos de visto necessários e visto de estudante",
             "Recepção no aeroporto, moradia e permissão de residência",
             "Apoio depois da chegada ao campus"
           ]
@@ -3210,7 +2814,7 @@
             },
             {
               "title": "Admissão e visto",
-              "text": "Carta de admissão e JW202 acompanhados; exame médico, agendamento na embaixada e preparo da entrevista."
+              "text": "Carta de admissão e os documentos de visto necessários acompanhados; exame médico, agendamento na embaixada e preparo da entrevista."
             },
             {
               "title": "Chegada",
@@ -3266,25 +2870,7 @@
         "lede": "Tour educacional, delegação de negócios e viagem particular, com visto, logística e uma mesa no WhatsApp da saída ao retorno."
       },
       "faq": {
-        "title": "O que as pessoas perguntam primeiro",
-        "items": [
-          {
-            "question": "Que tipos de viagem à China vocês conduzem?",
-            "answer": "Tour educacional, delegação de negócios e viagem particular ou em grupo. Ajustamos a rota às datas, ao perfil do grupo e ao objetivo."
-          },
-          {
-            "question": "Vocês cuidam do visto e da logística?",
-            "answer": "Sim. Preparamos o dossiê do visto e conduzimos voo, trem de alta velocidade, hotel e transporte local."
-          },
-          {
-            "question": "Dá para planejar a comida antes?",
-            "answer": "Sim. Refeição vegetariana e halal pode ser combinada antes da viagem, para o roteiro do grupo correr sem atrito."
-          },
-          {
-            "question": "Como funciona o apoio durante a viagem?",
-            "answer": "Você tem uma mesa no WhatsApp para a viagem inteira, com apoio 24 horas enquanto estiver na China."
-          }
-        ]
+        "title": "O que as pessoas perguntam primeiro"
       },
       "cta": {
         "title": "Vamos construir a rota juntos.",
@@ -3295,7 +2881,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=Ol%C3%A1%2C%20RouteToAbroad%2C%20mesa%20de%20viagens.%20Quero%20planejar%20uma%20viagem%20%C3%A0%20China."
+          "message": "Olá, RouteToAbroad, mesa de viagens. Quero planejar uma viagem à China."
         }
       },
       "overview": {
@@ -3376,7 +2962,7 @@
               "text": "Uma mesa no WhatsApp para a viagem inteira."
             }
           ],
-          "cityLabel": "Onde os nossos estudantes estudam",
+          "cityLabel": "Cidades que visitamos",
           "cities": [
             "Pequim",
             "Xangai",
@@ -3400,25 +2986,7 @@
         "lede": "Encontre, audite e gerencie fornecedores na China, e leve a mercadoria ao seu armazém com uma mesa de comércio responsável."
       },
       "faq": {
-        "title": "O que as pessoas perguntam primeiro",
-        "items": [
-          {
-            "question": "Como vocês encontram fornecedores?",
-            "answer": "Montamos a lista a partir de uma rede de mais de 200 fábricas verificadas e cruzamos as opções com o seu produto e a quantidade."
-          },
-          {
-            "question": "Quando vocês cobram a taxa?",
-            "answer": "Trabalhamos com taxa de sucesso: recebemos quando a mercadoria embarca."
-          },
-          {
-            "question": "Vocês inspecionam a qualidade antes do embarque?",
-            "answer": "Sim. Fazemos inspeção AQL durante a produção e de novo antes do embarque, quando necessário."
-          },
-          {
-            "question": "Vocês apoiam alfândega e frete?",
-            "answer": "Sim. Apoiamos classificação HS, certificado de origem e logística marítima ou aérea, inclusive LCL e FCL."
-          }
-        ]
+        "title": "O que as pessoas perguntam primeiro"
       },
       "cta": {
         "title": "Vamos construir a rota juntos.",
@@ -3429,7 +2997,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=Ol%C3%A1%2C%20RouteToAbroad%2C%20mesa%20de%20com%C3%A9rcio.%20Quero%20fazer%20sourcing%20na%20China."
+          "message": "Olá, RouteToAbroad, mesa de comércio. Quero fazer sourcing na China."
         }
       },
       "overview": {
@@ -3515,7 +3083,7 @@
     "study-in-china": {
       "meta": {
         "title": "来华留学申请：英语授课、奖学金与学生签证",
-        "description": "在 Route to Abroad 申请来华留学，可对接 40+ 所中国合作院校，并获得入学申请、中国政府奖学金（CSC）、JW202／X1 学生签证和抵校安排方面的支持。"
+        "description": "在 Route to Abroad 申请来华留学，可对接 40+ 所中国合作院校，并获得入学申请、中国政府奖学金（CSC）、学生签证和抵校安排方面的支持。"
       },
       "hero": {
         "home": "首页",
@@ -3526,25 +3094,7 @@
         "lede": "40+ 所获认可的中国高校提供英语授课项目。选好专业和入学批次，即可查看申请步骤。"
       },
       "faq": {
-        "title": "咨询前常见的问题",
-        "items": [
-          {
-            "question": "来华留学有英语授课项目吗？",
-            "answer": "有。我们协助国际学生申请英语授课项目。汉语项目按 HSK 1–6 级规划学习，并可协助报名考试。"
-          },
-          {
-            "question": "在中国取得的 MBBS 学位在国外受认可吗？",
-            "answer": "我们只推荐列于中国教育部相关名录及《世界医学院校名录》的医学类院校。能否在您所在国家执业，由当地监管部门决定；顾问可以协助您核对要求。"
-          },
-          {
-            "question": "来华留学生可以申请哪些奖学金？",
-            "answer": "我们协助准备中国政府奖学金（CSC）及高校奖学金申请。择校清单会列出各项目可申请的奖学金；我们不会承诺获奖。"
-          },
-          {
-            "question": "抵达中国后，你们提供哪些帮助？",
-            "answer": "我们协助接机、宿舍登记、办理居留许可、开通手机卡和银行开户。此后仍有一位明确的对接人，您或家长有事可以直接联系。"
-          }
-        ]
+        "title": "咨询前常见的问题"
       },
       "cta": {
         "title": "携手共建通往中国的路。",
@@ -3555,7 +3105,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E7%95%99%E5%AD%A6%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E6%9D%A5%E5%8D%8E%E7%95%99%E5%AD%A6%E3%80%82"
+          "message": "Route to Abroad 留学服务台，您好！我想咨询来华留学。"
         }
       },
       "overview": {
@@ -3600,7 +3150,7 @@
             "院校匹配与申请",
             "中国政府奖学金（CSC）及高校奖学金",
             "文件准备、翻译与认证",
-            "录取通知书、JW202 及学生签证",
+            "录取通知书、所需的签证材料 及学生签证",
             "接机、住宿与居留许可办理",
             "抵达后的校园支持"
           ]
@@ -3649,7 +3199,7 @@
             },
             {
               "title": "录取与签证",
-              "text": "跟进录取通知书和 JW202；体检、使馆预约及面签辅导。"
+              "text": "跟进录取通知书和 所需的签证材料；体检、使馆预约及面签辅导。"
             },
             {
               "title": "抵达",
@@ -3705,25 +3255,7 @@
         "lede": "研学、商务考察、私人定制游：我们协助处理签证与行程，全程由同一个 WhatsApp 服务台对接。"
       },
       "faq": {
-        "title": "咨询前常见的问题",
-        "items": [
-          {
-            "question": "可以安排哪些来华旅行？",
-            "answer": "我们可安排研学考察、商务代表团、私人或团体旅行，并根据出行日期、团组构成和旅行目的定制路线。"
-          },
-          {
-            "question": "你们协助办理签证和预订交通住宿吗？",
-            "answer": "是的。我们协助准备签证材料，并安排机票、高铁、酒店和当地交通。"
-          },
-          {
-            "question": "能提前安排素食或清真餐饮吗？",
-            "answer": "可以。出发前告诉我们团组的餐饮需求，我们会提前安排素食或清真餐饮。"
-          },
-          {
-            "question": "在中国旅行期间怎样联系你们？",
-            "answer": "全程由同一个 WhatsApp 服务台对接；在华期间可全天候联系。"
-          }
-        ]
+        "title": "咨询前常见的问题"
       },
       "cta": {
         "title": "携手共建通往中国的路。",
@@ -3734,7 +3266,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E6%97%85%E8%A1%8C%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E6%83%B3%E8%A7%84%E5%88%92%E4%B8%80%E6%AC%A1%E4%B8%AD%E5%9B%BD%E6%97%85%E8%A1%8C%E3%80%82"
+          "message": "Route to Abroad 旅行服务台，您好！我想规划一次中国旅行。"
         }
       },
       "overview": {
@@ -3815,7 +3347,7 @@
               "text": "一个 WhatsApp 服务台，覆盖全程。"
             }
           ],
-          "cityLabel": "学生就读地区",
+          "cityLabel": "行程覆盖的城市",
           "cities": [
             "北京",
             "上海",
@@ -3839,25 +3371,7 @@
         "lede": "从筛选、审核和管理中国供应商，到把货送至您的仓库，全程由贸易服务台负责。"
       },
       "faq": {
-        "title": "咨询前常见的问题",
-        "items": [
-          {
-            "question": "你们如何筛选中国供应商？",
-            "answer": "我们从 200+ 家经过审核的工厂中，按产品规格和采购量筛选供应商。"
-          },
-          {
-            "question": "采购服务什么时候收费？",
-            "answer": "我们采用发运后收费模式：货物发运后才收取服务费。"
-          },
-          {
-            "question": "发运前会做质检吗？",
-            "answer": "会。我们在生产过程中安排 AQL 抽检，必要时在发运前再检一次。"
-          },
-          {
-            "question": "可以协助报关和国际运输吗？",
-            "answer": "可以。我们协助办理 HS 编码归类、原产地证书，以及海运或空运，海运可选拼箱或整箱。"
-          }
-        ]
+        "title": "咨询前常见的问题"
       },
       "cta": {
         "title": "携手共建通往中国的路。",
@@ -3868,7 +3382,7 @@
         },
         "whatsapp": {
           "label": "WhatsApp",
-          "href": "https://wa.me/8618802329491?text=Route%20to%20Abroad%20%E8%B4%B8%E6%98%93%E6%9C%8D%E5%8A%A1%E5%8F%B0%EF%BC%8C%E6%82%A8%E5%A5%BD%EF%BC%81%E6%88%91%E6%83%B3%E4%BB%8E%E4%B8%AD%E5%9B%BD%E9%87%87%E8%B4%AD%E5%95%86%E5%93%81%E3%80%82"
+          "message": "Route to Abroad 贸易服务台，您好！我想从中国采购商品。"
         }
       },
       "overview": {

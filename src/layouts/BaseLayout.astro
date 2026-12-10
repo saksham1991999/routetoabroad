@@ -10,7 +10,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Seo from '../components/Seo.astro';
 import SiteSchemas from '../components/SiteSchemas.astro';
-import { SITE, whatsappHref, whatsappMessageFor } from '../lib/site';
+import { SITE, previewNoSendMessage, whatsappHref, whatsappMessageFor } from '../lib/site';
 import { localeFromPath, LOCALE_META, stripLocalePrefix, type Locale } from '../lib/i18n';
 import { uiFor } from '../i18n/ui';
 
@@ -85,6 +85,7 @@ const isContactPage =
   class="no-js"
   style={localeFont ? `--font-locale: '${localeFont}'` : undefined}
   data-enquiry-preview={process.env.CONTEXT && process.env.CONTEXT !== 'production' ? 'true' : undefined}
+  data-form-preview={previewNoSendMessage(pageLocale)}
   data-form-success={ui.form.success}
   data-form-fail={ui.form.fail}
   data-form-network={ui.form.network}
@@ -242,7 +243,11 @@ const isContactPage =
           e.preventDefault();
           if (!validate(form)) return;
           if (document.documentElement.dataset.enquiryPreview === 'true') {
-            if (status) status.textContent = 'Preview: nothing was sent.';
+            if (status) {
+              status.hidden = false;
+              status.className = 'form-status ok';
+              status.textContent = document.documentElement.dataset.formPreview ?? '';
+            }
             return;
           }
 

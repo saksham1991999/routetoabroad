@@ -15,5 +15,5 @@ export function contactDraft(
 export function isContactReachValid(value: string): boolean {
   const reach = value.trim();
   return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(reach)
-    || (/^\+?[\d\s().-]{7,}$/.test(reach) && reach.replace(/\D/g, '').length >= 8);
+    || (/^\+?[\d ().-]+$/.test(reach) && reach.replace(/\D/g, '').length >= 7);
 }

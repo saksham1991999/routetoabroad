@@ -66,10 +66,13 @@ export function verifyAndBuild(root, { context, verifyOnly = false } = {}) {
   }
   const mustExist = [...contract.referenceRoutes, ...contract.productionSitemapExtras];
   requireUnique(mustExist, 'pinned route manifest');
+  // A sitemap entry introduced in one locale must appear (and self-canonicalize)
+  // in every supported locale, even before it is pinned in the manifest.
+  const allStems = new Set([...mustExist, ...[...urlsByLocale.values()].flatMap(routes => [...routes.keys()])]);
   const checkedCanonicals = new Set();
   for (const locale of contract.locales) {
     const sitemapRoutes = urlsByLocale.get(locale);
-    for (const stem of new Set([...mustExist, ...sitemapRoutes.keys()])) {
+    for (const stem of allStems) {
       const path = slug(locale, stem);
       const indexed = !contract.sitemapExcluded.includes(stem);
       assert.equal(sitemapRoutes.has(stem), indexed, `wrong sitemap inclusion: ${path}`);

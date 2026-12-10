@@ -121,7 +121,7 @@ export interface HomeStrings {
     verifyUS: string;
     verifyCN: string;
   };
-  faq: { title: string; items: { question: string; answer: string }[] };
+  faq: { title: string };
   cta: { title: string; lede: string; plan: string; whatsapp: string };
   planner: PlannerStrings;
 }
@@ -148,7 +148,7 @@ const en: HomeStrings = {
   },
   desks: {
     title: "Three desks, one team.",
-    lede: "RouteToAbroad is a US-registered consultancy connecting students, travellers and businesses from around the world with China.",
+    lede: "Route to Abroad connects students, travellers and businesses around the world with China.",
     eduLabel: "Education desk",
     eduTag: "Our lead desk",
     eduTitle: "From first message to campus gate.",
@@ -203,7 +203,7 @@ const en: HomeStrings = {
       },
       {
         title: "Admission & visa",
-        body: "Admission letter and JW202 tracked; medical, embassy appointment and interview preparation."
+        body: "We help track your admission letter and prepare the applicable visa paperwork, including appointments and interviews as needed."
       },
       {
         title: "Arrival",
@@ -232,41 +232,15 @@ const en: HomeStrings = {
     founderRole: "Founder & CEO",
     founderBio: "Minhaj Al Shukoor leads Route to Abroad's direction, partnerships, and accountable delivery across the three desks.",
     quote: "A student today is a trade partner tomorrow.",
-    registered: "Registered and accountable",
-    registeredBody: "RouteToAbroad operates through Route to Abroad LLC, a limited liability company registered with the Secretary of State of Wyoming, USA. In China, we operate through a registered business in Chongqing.",
+    registered: "Business registries",
+    registeredBody: "Check official business registration records in the United States and China.",
     usLabel: "United States",
     cnLabel: "China",
     verifyUS: "Verify at wyobiz.wyo.gov",
     verifyCN: "Verify at gsxt.gov.cn"
   },
   faq: {
-    title: "Questions people ask first",
-    items: [
-      {
-        question: "Do you guarantee admission or a scholarship?",
-        answer: "No. We don't guarantee admissions and we never use fake scholarship letters or altered documents. We match you with recognised universities that fit your marks, budget and goals, and we prepare your files properly."
-      },
-      {
-        question: "Which universities do you work with?",
-        answer: "More than forty partner universities across China, including in Beijing, Shanghai and Hangzhou. Every one is listed by China's Ministry of Education. Medical programmes must also appear in the World Directory of Medical Schools."
-      },
-      {
-        question: "What happens after I send my plan?",
-        answer: "An advisor reads it and replies within one working day. For students, the first step is a free call on your marks, budget and goals, with an honest answer, including when a route is not right."
-      },
-      {
-        question: "Can you help with the visa?",
-        answer: "Yes. For students we track the admission letter and JW202 and help with the medical, embassy appointment and interview. For travellers we prepare visa files and book flights, rail and hotels."
-      },
-      {
-        question: "How does the trade desk get paid?",
-        answer: "We work on a success-fee model: we are paid when your goods ship. Factories are audited on site before any commitment is made."
-      },
-      {
-        question: "Who is behind RouteToAbroad?",
-        answer: "Route to Abroad LLC, registered in Wyoming, USA, with a registered business in Chongqing, China. The company is led by founder and CEO Minhaj Al Shukoor."
-      }
-    ]
+    title: "Questions people ask first"
   },
   cta: {
     title: "Let's build the route together.",
@@ -359,7 +333,7 @@ const zh: HomeStrings = {
   },
   desks: {
     title: "三大业务，同一支团队。",
-    lede: "Route to Abroad 是一家在美国注册的咨询机构，为世界各地的学生、游客和企业对接中国。",
+    lede: "Route to Abroad 帮助世界各地的学生、旅行者和企业了解并对接中国。",
     eduLabel: "留学服务台",
     eduTag: "核心业务",
     eduTitle: "从第一条咨询，到校门口。",
@@ -414,7 +388,7 @@ const zh: HomeStrings = {
       },
       {
         title: "录取与签证",
-        body: "跟进录取通知书和 JW202；体检、使馆预约及面签辅导。"
+        body: "协助跟进录取通知书并准备适用的签证材料，视需要提供预约和面谈方面的协助。"
       },
       {
         title: "抵达",
@@ -443,41 +417,15 @@ const zh: HomeStrings = {
     founderRole: "创始人兼首席执行官",
     founderBio: "Minhaj Al Shukoor负责 Route to Abroad 的发展方向与合作，并统筹三大服务台的交付。",
     quote: "今天的留学生，明天的贸易伙伴。",
-    registered: "依法注册，责任明确",
-    registeredBody: "Route to Abroad 通过在美国怀俄明州州务卿处注册的有限责任公司 Route to Abroad LLC 运营；在中国，则通过在重庆注册的经营主体开展业务。",
+    registered: "企业登记查询",
+    registeredBody: "可通过美国和中国的官方登记系统查询企业登记信息。",
     usLabel: "美国",
     cnLabel: "中国",
     verifyUS: "查验平台： wyobiz.wyo.gov",
     verifyCN: "查验平台： gsxt.gov.cn"
   },
   faq: {
-    title: "咨询前常见的问题",
-    items: [
-      {
-        question: "你们能保证录取或拿到奖学金吗？",
-        answer: "不能。我们不承诺保录取，不伪造奖学金信函，也不篡改文件。我们会按您的成绩、预算和目标匹配认可院校，并协助备齐申请材料。"
-      },
-      {
-        question: "你们和哪些中国高校合作？",
-        answer: "我们在全国有 40+ 所合作院校，覆盖北京、上海、杭州等城市，院校均列于中国教育部相关名录。医学项目还须符合《世界医学院校名录》的相关要求。"
-      },
-      {
-        question: "发送方案后会怎样？",
-        answer: "顾问会阅读您填写的信息，并在一个工作日内回复。留学咨询从免费通话开始：我们会了解您的成绩、预算和目标，也会坦诚说明哪些方案不适合您。"
-      },
-      {
-        question: "可以协助办理签证吗？",
-        answer: "可以。留学方面，我们跟进录取通知书和 JW202，并协助准备体检、使馆预约和面谈；旅行方面，我们协助准备签证材料，也可安排机票、火车票和酒店。"
-      },
-      {
-        question: "采购服务什么时候收费？",
-        answer: "我们采用发运后收费模式：货物发运后才收取服务费。在作出采购承诺之前，我们会先实地验厂。"
-      },
-      {
-        question: "Route to Abroad 是什么公司？",
-        answer: "Route to Abroad LLC 注册于美国怀俄明州，在中国重庆设有依法登记的经营主体。创始人兼首席执行官是 Minhaj Al Shukoor。"
-      }
-    ]
+    title: "咨询前常见的问题"
   },
   cta: {
     title: "携手共建通往中国的路。",
@@ -570,7 +518,7 @@ const fr: HomeStrings = {
   },
   desks: {
     title: "Trois pôles, une seule équipe.",
-    lede: "Route to Abroad est un cabinet de conseil enregistré aux États-Unis, qui relie étudiants, voyageurs et entreprises du monde entier à la Chine.",
+    lede: "Route to Abroad accompagne les étudiants, les voyageurs et les entreprises du monde entier dans leurs projets en Chine.",
     eduLabel: "Pôle éducation",
     eduTag: "Notre pôle principal",
     eduTitle: "Du premier message au portail du campus.",
@@ -625,7 +573,7 @@ const fr: HomeStrings = {
       },
       {
         title: "Admission et visa",
-        body: "Suivi de la lettre d’admission et du JW202 ; visite médicale, rendez-vous à l’ambassade, entretien."
+        body: "Suivi de la lettre d’admission et préparation des pièces de visa applicables, avec aide pour les rendez-vous et les entretiens si nécessaire."
       },
       {
         title: "Arrivée",
@@ -654,41 +602,15 @@ const fr: HomeStrings = {
     founderRole: "Fondateur, PDG",
     founderBio: "Minhaj Al Shukoor dirige l’orientation de Route to Abroad, ses partenariats et la tenue des engagements des trois pôles.",
     quote: "Étudiant aujourd’hui, partenaire demain.",
-    registered: "Immatriculés aux États-Unis et en Chine",
-    registeredBody: "Route to Abroad exerce par l’intermédiaire de Route to Abroad LLC, société à responsabilité limitée enregistrée auprès du Secretary of State du Wyoming (États-Unis). En Chine, nous exerçons par une entreprise immatriculée à Chongqing.",
+    registered: "Registres des entreprises",
+    registeredBody: "Consultez les registres officiels des entreprises aux États-Unis et en Chine.",
     usLabel: "États-Unis",
     cnLabel: "Chine",
     verifyUS: "Vérifier sur wyobiz.wyo.gov",
     verifyCN: "Vérifier sur gsxt.gov.cn"
   },
   faq: {
-    title: "Les premières questions que vous nous posez",
-    items: [
-      {
-        question: "Garantissez-vous une admission ou une bourse ?",
-        answer: "Non. Nous ne garantissons aucune admission et n’utilisons ni fausse lettre de bourse ni document modifié. Nous préparons votre dossier pour des universités reconnues, choisies selon vos notes, votre budget et vos objectifs."
-      },
-      {
-        question: "Avec quelles universités travaillez-vous ?",
-        answer: "Avec plus de 40 universités partenaires en Chine, notamment à Pékin, Shanghai et Hangzhou. Toutes figurent sur la liste du ministère chinois de l’Éducation. Pour la médecine, l’établissement doit aussi figurer au World Directory of Medical Schools."
-      },
-      {
-        question: "Que se passe-t-il après l’envoi de mon projet ?",
-        answer: "Un conseiller lit votre demande et vous répond sous un jour ouvré. Pour les études, le premier échange est un appel gratuit sur vos notes, votre budget et vos objectifs. Si une piste ne vous convient pas, nous vous le disons."
-      },
-      {
-        question: "Pouvez-vous m’aider à obtenir un visa pour la Chine ?",
-        answer: "Oui. Pour les études, nous suivons la lettre d’admission et le JW202, et vous aidons à préparer la visite médicale, le rendez-vous à l’ambassade et l’entretien. Pour les voyages, nous préparons le dossier de visa et réservons les vols, les trains et les hôtels."
-      },
-      {
-        question: "Comment le pôle commerce est-il rémunéré ?",
-        answer: "Nos honoraires au succès sont dus à l’expédition de vos marchandises. Les usines sont auditées sur place avant tout engagement."
-      },
-      {
-        question: "Qui dirige Route to Abroad ?",
-        answer: "Le fondateur et PDG est Minhaj Al Shukoor. Route to Abroad LLC est enregistrée dans le Wyoming, aux États-Unis, et nous exerçons en Chine par une entreprise immatriculée à Chongqing."
-      }
-    ]
+    title: "Les premières questions que vous nous posez"
   },
   cta: {
     title: "Construisons la route ensemble.",
@@ -781,7 +703,7 @@ const ar: HomeStrings = {
   },
   desks: {
     title: "3 أقسام، وفريق واحد.",
-    lede: "RouteToAbroad شركة استشارية مسجّلة في الولايات المتحدة، تربط الطلاب والمسافرين والشركات من أنحاء العالم بالصين.",
+    lede: "تساعد Route to Abroad الطلاب والمسافرين والشركات من أنحاء العالم في مشاريعهم في الصين.",
     eduLabel: "قسم التعليم",
     eduTag: "قسمنا الرئيسي",
     eduTitle: "من أول رسالة إلى بوابة الحرم الجامعي.",
@@ -836,7 +758,7 @@ const ar: HomeStrings = {
       },
       {
         title: "القبول والتأشيرة",
-        body: "متابعة خطاب القبول ونموذج JW202، والفحص الطبي وموعد السفارة والتحضير للمقابلة."
+        body: "نساعدك في متابعة خطاب القبول وإعداد مستندات التأشيرة المناسبة، وترتيب المواعيد والتحضير للمقابلات عند الحاجة."
       },
       {
         title: "الوصول",
@@ -865,41 +787,15 @@ const ar: HomeStrings = {
     founderRole: "المؤسس والرئيس التنفيذي",
     founderBio: "Minhaj Al Shukoor يقود توجه Route to Abroad وشراكاتها، ويضمن تنفيذ العمل بمسؤولية عبر الأقسام الثلاثة.",
     quote: "طالب اليوم شريك تجاري في الغد.",
-    registered: "تسجيل رسمي ومسؤولية واضحة",
-    registeredBody: "تعمل RouteToAbroad من خلال Route to Abroad LLC، وهي شركة ذات مسؤولية محدودة مسجلة لدى سكرتير ولاية وايومنغ في الولايات المتحدة، وتعمل في الصين من خلال منشأة تجارية مسجلة في تشونغتشينغ.",
+    registered: "سجلات الأعمال",
+    registeredBody: "يمكنك الرجوع إلى سجلات الأعمال الرسمية في الولايات المتحدة والصين.",
     usLabel: "الولايات المتحدة",
     cnLabel: "الصين",
     verifyUS: "تحقّق عبر wyobiz.wyo.gov",
     verifyCN: "تحقّق عبر gsxt.gov.cn"
   },
   faq: {
-    title: "أول ما يسألنا عنه عملاؤنا",
-    items: [
-      {
-        question: "هل تضمنون القبول أو المنحة الدراسية؟",
-        answer: "لا نضمن القبول أو المنحة، ولا نستخدم خطابات منح مزيفة أو مستندات معدّلة. نرشّح لك جامعات معترفًا بها تناسب درجاتك وميزانيتك وأهدافك، ونعدّ ملفك وفق المتطلبات."
-      },
-      {
-        question: "مع أي جامعات تعملون؟",
-        answer: "نتعاون مع 40+ جامعة شريكة في أنحاء الصين، منها جامعات في بكين وشنغهاي وهانغتشو. جميعها مدرجة لدى وزارة التعليم الصينية، ويجب أن تُدرج برامج الطب أيضًا في الدليل العالمي لكليات الطب."
-      },
-      {
-        question: "ماذا يحدث بعد إرسال خطتي؟",
-        answer: "يراجعها مستشار ويرد خلال يوم عمل واحد. وللطلاب نبدأ بمكالمة مجانية لمراجعة الدرجات والميزانية والأهداف؛ ونخبرك بصراحة إن كان المسار لا يناسبك."
-      },
-      {
-        question: "هل تساعدون في إجراءات التأشيرة؟",
-        answer: "نعم. للطلاب نتابع خطاب القبول ونموذج JW202 ونساعد في الفحص الطبي وموعد السفارة والتحضير للمقابلة. وللمسافرين نعدّ ملفات التأشيرة ونحجز الطيران والقطارات والفنادق."
-      },
-      {
-        question: "متى تُدفع أتعاب قسم التجارة؟",
-        answer: "نعمل بنموذج الأتعاب عند النجاح: نستحق أتعابنا عند شحن بضائعك. وندقق المصانع ميدانيًا قبل أي التزام."
-      },
-      {
-        question: "من يقف وراء RouteToAbroad؟",
-        answer: "تعمل Route to Abroad LLC من مقرها المسجّل في وايومنغ بالولايات المتحدة، ومن خلال منشأة مسجّلة في تشونغتشينغ بالصين. يقود الشركة مؤسسها ورئيسها التنفيذي Minhaj Al Shukoor."
-      }
-    ]
+    title: "أول ما يسألنا عنه عملاؤنا"
   },
   cta: {
     title: "لنبنِ الطريق معًا.",
@@ -992,7 +888,7 @@ const es: HomeStrings = {
   },
   desks: {
     title: "Tres áreas, un solo equipo.",
-    lede: "Route to Abroad es una consultora registrada en Estados Unidos que conecta con China a estudiantes, viajeros y empresas de todo el mundo.",
+    lede: "Route to Abroad ayuda a estudiantes, viajeros y empresas de todo el mundo con sus proyectos en China.",
     eduLabel: "Equipo de educación",
     eduTag: "Nuestra área principal",
     eduTitle: "Del primer mensaje al primer día en el campus.",
@@ -1047,7 +943,7 @@ const es: HomeStrings = {
       },
       {
         title: "Admisión y visado",
-        body: "Hacemos seguimiento de la carta de admisión y el JW202. Le orientamos sobre el examen médico, la cita consular y la entrevista."
+        body: "Le ayudamos a seguir la carta de admisión y a preparar la documentación de visado aplicable, así como las citas y entrevistas cuando sean necesarias."
       },
       {
         title: "Llegada",
@@ -1076,41 +972,15 @@ const es: HomeStrings = {
     founderRole: "Fundador y director general",
     founderBio: "Minhaj Al Shukoor dirige la estrategia, las alianzas y el trabajo de los tres equipos de Route to Abroad.",
     quote: "Quien hoy estudia en China puede ser mañana un socio comercial.",
-    registered: "Registro y responsabilidad",
-    registeredBody: "Route to Abroad opera a través de Route to Abroad LLC, una sociedad de responsabilidad limitada inscrita en la Secretaría de Estado de Wyoming, Estados Unidos. En China operamos a través de un negocio registrado en Chongqing.",
+    registered: "Registros empresariales",
+    registeredBody: "Consulte los registros empresariales oficiales de Estados Unidos y China.",
     usLabel: "Estados Unidos",
     cnLabel: "China",
     verifyUS: "Verificar en wyobiz.wyo.gov",
     verifyCN: "Verificar en gsxt.gov.cn"
   },
   faq: {
-    title: "Lo primero que suelen preguntarnos",
-    items: [
-      {
-        question: "¿Garantizan la admisión o una beca?",
-        answer: "No. No garantizamos la admisión ni usamos cartas de beca falsas ni documentos alterados. Buscamos universidades reconocidas que encajen con sus calificaciones, presupuesto y objetivos, y preparamos bien su solicitud."
-      },
-      {
-        question: "¿Con qué universidades trabajan?",
-        answer: "Colaboramos con más de 40 universidades en China, entre ellas instituciones de Pekín, Shanghái y Hangzhou. Todas figuran en el registro del Ministerio de Educación de China. Para medicina, también exigimos que figuren en el World Directory of Medical Schools."
-      },
-      {
-        question: "¿Qué pasa después de enviar mi plan?",
-        answer: "Un asesor revisa su plan y responde en un día hábil. Si quiere estudiar, empezamos con una llamada gratuita sobre sus calificaciones, presupuesto y objetivos. Si una opción no le conviene, se lo diremos."
-      },
-      {
-        question: "¿Me pueden ayudar con el visado?",
-        answer: "Sí. Para estudiantes, hacemos seguimiento de la carta de admisión y del JW202, y ayudamos con el examen médico, la cita y la entrevista consular. Para viajeros, preparamos la solicitud y reservamos vuelos, trenes y hoteles."
-      },
-      {
-        question: "¿Cuándo cobra el equipo de comercio?",
-        answer: "Trabajamos con honorarios por éxito: cobramos cuando se envía la mercancía. Auditamos las fábricas en persona antes de asumir cualquier compromiso."
-      },
-      {
-        question: "¿Quién está detrás de Route to Abroad?",
-        answer: "Route to Abroad LLC está registrada en Wyoming, Estados Unidos, y opera en China a través de un negocio registrado en Chongqing. El fundador y director general es Minhaj Al Shukoor."
-      }
-    ]
+    title: "Lo primero que suelen preguntarnos"
   },
   cta: {
     title: "Planifiquemos juntos su ruta a China.",
@@ -1203,7 +1073,7 @@ const de: HomeStrings = {
   },
   desks: {
     title: "Drei Beratungsbereiche, ein Team.",
-    lede: "Route to Abroad ist ein in den USA registriertes Beratungsunternehmen. Wir begleiten Studierende, Reisende und Unternehmen aus aller Welt bei ihren Vorhaben in China.",
+    lede: "Route to Abroad unterstützt Studierende, Reisende und Unternehmen weltweit bei ihren Vorhaben in China.",
     eduLabel: "Studienberatung",
     eduTag: "Unser Schwerpunkt",
     eduTitle: "Von der ersten Anfrage bis auf den Campus",
@@ -1258,7 +1128,7 @@ const de: HomeStrings = {
       },
       {
         title: "Zulassung und Visum",
-        body: "Wir behalten Zulassungsbescheid und JW202 im Blick und helfen bei Untersuchung, Botschaftstermin und Vorbereitung auf das Gespräch."
+        body: "Wir helfen beim Nachverfolgen des Zulassungsbescheids und bei den erforderlichen Visumunterlagen sowie bei Bedarf bei Terminen und Gesprächen."
       },
       {
         title: "Ankunft",
@@ -1287,41 +1157,15 @@ const de: HomeStrings = {
     founderRole: "Gründer und Geschäftsführer",
     founderBio: "Minhaj Al Shukoor verantwortet die Ausrichtung von Route to Abroad, die Partnerschaften und die Umsetzung in den drei Beratungsbereichen.",
     quote: "Wer heute in China studiert, kann morgen Handelspartner sein.",
-    registered: "Registrierung und Verantwortung",
-    registeredBody: "Route to Abroad firmiert als Route to Abroad LLC, eine beim Secretary of State des US-Bundesstaats Wyoming registrierte Gesellschaft mit beschränkter Haftung nach US-Recht. In China sind wir über ein eingetragenes Gewerbe in Chongqing tätig.",
+    registered: "Unternehmensregister",
+    registeredBody: "Hier finden Sie die offiziellen Unternehmensregister der USA und Chinas.",
     usLabel: "Vereinigte Staaten",
     cnLabel: "China",
     verifyUS: "Prüfen unter wyobiz.wyo.gov",
     verifyCN: "Prüfen unter gsxt.gov.cn"
   },
   faq: {
-    title: "Was Sie vorab wissen sollten",
-    items: [
-      {
-        question: "Garantieren Sie eine Zulassung oder ein Stipendium?",
-        answer: "Nein. Wir garantieren keine Zulassung und verwenden weder gefälschte Stipendienbescheide noch veränderte Unterlagen. Wir suchen anerkannte Hochschulen, die zu Ihren Noten, Ihrem Budget und Ihren Zielen passen, und bereiten Ihre Bewerbung sorgfältig vor."
-      },
-      {
-        question: "Mit welchen Hochschulen arbeiten Sie zusammen?",
-        answer: "Mit mehr als 40 Partnerhochschulen in ganz China, unter anderem in Peking, Shanghai und Hangzhou. Alle sind beim chinesischen Bildungsministerium gelistet. Medizinische Fakultäten müssen außerdem im World Directory of Medical Schools verzeichnet sein."
-      },
-      {
-        question: "Was passiert, nachdem ich meinen Plan gesendet habe?",
-        answer: "Unser Beratungsteam liest Ihren Plan und antwortet innerhalb eines Werktags. Wenn Sie studieren möchten, sprechen wir zunächst kostenlos über Ihre Noten, Ihr Budget und Ihre Ziele. Wir sagen Ihnen auch offen, wenn ein Studienweg nicht zu Ihnen passt."
-      },
-      {
-        question: "Helfen Sie beim Visumantrag?",
-        answer: "Ja. Für Studierende behalten wir Zulassungsbescheid und JW202 im Blick und helfen bei der ärztlichen Untersuchung, beim Botschaftstermin und bei der Vorbereitung auf das Gespräch. Für Reisende bereiten wir die Visumunterlagen vor und buchen Flüge, Züge und Hotels."
-      },
-      {
-        question: "Wie wird die Handelsberatung vergütet?",
-        answer: "Wir arbeiten mit einem Erfolgshonorar, das beim Versand Ihrer Ware fällig wird. Bevor Sie sich verpflichten, prüfen wir die Fabrik vor Ort."
-      },
-      {
-        question: "Wer steht hinter Route to Abroad?",
-        answer: "Route to Abroad LLC ist in Wyoming, USA, registriert und betreibt in Chongqing ein eingetragenes Gewerbe. Gründer und Geschäftsführer ist Minhaj Al Shukoor."
-      }
-    ]
+    title: "Was Sie vorab wissen sollten"
   },
   cta: {
     title: "Planen wir gemeinsam Ihr Vorhaben in China.",
@@ -1414,7 +1258,7 @@ const ja: HomeStrings = {
   },
   desks: {
     title: "3つのデスク、一つのチーム。",
-    lede: "RouteToAbroadは米国で登記したコンサルティング会社です。世界各地の学生、旅行者、企業を中国とつなぎます。",
+    lede: "Route to Abroadは、世界各地の学生、旅行者、企業の中国での計画を支援します。",
     eduLabel: "留学デスク",
     eduTag: "主担当デスク",
     eduTitle: "最初のメッセージから、キャンパスの門まで。",
@@ -1469,7 +1313,7 @@ const ja: HomeStrings = {
       },
       {
         title: "合格とビザ",
-        body: "入学許可書とJW202を追跡。健康診断、大使館の予約、面接の準備。"
+        body: "入学許可書の進捗確認、必要なビザ書類の準備、必要に応じた予約や面接の準備を支援します。"
       },
       {
         title: "到着",
@@ -1498,41 +1342,15 @@ const ja: HomeStrings = {
     founderRole: "創業者 兼 CEO",
     founderBio: "Minhaj Al Shukoorが、留学、旅行、貿易の三本柱における方針、提携、そして責任を持った実行を率いています。",
     quote: "今日の留学生が、明日の貿易相手になる。",
-    registered: "登記され、説明責任があります",
-    registeredBody: "RouteToAbroadは、米国ワイオミング州務長官に登記した有限責任会社、Route to Abroad LLCとして運営しています。中国では、重慶の登録事業者として運営しています。",
+    registered: "企業登録情報",
+    registeredBody: "米国と中国の公的な登録機関で企業情報をご確認ください。",
     usLabel: "米国",
     cnLabel: "中国",
     verifyUS: "確認先 wyobiz.wyo.gov",
     verifyCN: "確認先 gsxt.gov.cn"
   },
   faq: {
-    title: "最初に聞かれる質問",
-    items: [
-      {
-        question: "入学や奨学金は保証されますか？",
-        answer: "保証しません。入学の確約、偽の奨学金通知、改ざんした書類は使いません。成績、予算、目標に合う、認められた大学を選び、書類を正しく整えます。"
-      },
-      {
-        question: "どの大学と仕事をしていますか？",
-        answer: "北京、上海、杭州を含む、中国各地の提携大学が40以上あります。いずれも中国教育部のリストに掲載されています。医学課程は、世界医学大学名鑑（World Directory of Medical Schools）にも掲載されている必要があります。"
-      },
-      {
-        question: "計画を送ったあと、どうなりますか？",
-        answer: "アドバイザーが読み、1営業日以内に返信します。留学の場合、最初は成績・予算・目標についての無料通話です。そのルートが合わないときも、そのままお伝えします。"
-      },
-      {
-        question: "ビザも手伝ってもらえますか？",
-        answer: "はい。留学生は入学許可書とJW202の進行を追い、健康診断、大使館の予約、面接の準備を手伝います。旅行者はビザ書類を整え、航空便、鉄道、ホテルを手配します。"
-      },
-      {
-        question: "貿易デスクの報酬はどうなりますか？",
-        answer: "成功報酬です。商品が出荷されたときに報酬をいただきます。約束の前に、工場を現地で監査します。"
-      },
-      {
-        question: "RouteToAbroadの運営は誰ですか？",
-        answer: "米国ワイオミング州のRoute to Abroad LLCと、中国・重慶の登録事業者です。創業者兼CEOのMinhaj Al Shukoorが率いています。"
-      }
-    ]
+    title: "最初に聞かれる質問"
   },
   cta: {
     title: "一緒にルートを作りましょう。",
@@ -1625,7 +1443,7 @@ const pt: HomeStrings = {
   },
   desks: {
     title: "Três mesas, uma equipe.",
-    lede: "A RouteToAbroad é uma consultoria registrada nos EUA que liga estudantes, viajantes e empresas do mundo todo à China.",
+    lede: "A Route to Abroad ajuda estudantes, viajantes e empresas do mundo todo em seus projetos na China.",
     eduLabel: "Mesa de estudos",
     eduTag: "A nossa mesa principal",
     eduTitle: "Da primeira mensagem ao portão do campus.",
@@ -1680,7 +1498,7 @@ const pt: HomeStrings = {
       },
       {
         title: "Admissão e visto",
-        body: "Carta de admissão e JW202 acompanhados; exame médico, agendamento na embaixada e preparo da entrevista."
+        body: "Ajudamos a acompanhar a carta de admissão e a preparar os documentos de visto aplicáveis, incluindo agendamentos e entrevistas quando necessário."
       },
       {
         title: "Chegada",
@@ -1709,41 +1527,15 @@ const pt: HomeStrings = {
     founderRole: "Fundador e CEO",
     founderBio: "Minhaj Al Shukoor conduz a direção, as parcerias e a entrega responsável da Route to Abroad nas três mesas.",
     quote: "O estudante de hoje é o parceiro comercial de amanhã.",
-    registered: "Registrada e responsável",
-    registeredBody: "A RouteToAbroad opera pela Route to Abroad LLC, sociedade de responsabilidade limitada registrada na Secretaria de Estado de Wyoming, EUA. Na China, operamos por um negócio registrado em Chongqing.",
+    registered: "Registros empresariais",
+    registeredBody: "Consulte os registros empresariais oficiais dos Estados Unidos e da China.",
     usLabel: "Estados Unidos",
     cnLabel: "China",
     verifyUS: "Conferir em wyobiz.wyo.gov",
     verifyCN: "Conferir em gsxt.gov.cn"
   },
   faq: {
-    title: "O que as pessoas perguntam primeiro",
-    items: [
-      {
-        question: "Vocês garantem admissão ou bolsa?",
-        answer: "Não. Não garantimos admissão e nunca usamos carta falsa de bolsa nem documento alterado. Indicamos universidades reconhecidas que cabem nas suas notas, no orçamento e no objetivo, e preparamos o dossiê direito."
-      },
-      {
-        question: "Com quais universidades vocês trabalham?",
-        answer: "Mais de quarenta universidades parceiras na China, inclusive em Pequim, Xangai e Hangzhou. Todas estão listadas pelo Ministério da Educação da China. Programa de medicina também precisa constar no World Directory of Medical Schools."
-      },
-      {
-        question: "O que acontece depois que eu envio o plano?",
-        answer: "Um consultor lê e responde em até um dia útil. Para estudante, o primeiro passo é uma conversa gratuita sobre notas, orçamento e objetivo, com resposta honesta, inclusive quando a rota não serve."
-      },
-      {
-        question: "Vocês ajudam com o visto?",
-        answer: "Sim. Para estudante, acompanhamos a carta de admissão e o JW202 e ajudamos no exame médico, no agendamento da embaixada e na entrevista. Para viajante, preparamos o dossiê do visto e reservamos voo, trem e hotel."
-      },
-      {
-        question: "Como a mesa de comércio é paga?",
-        answer: "Trabalhamos com taxa de sucesso: recebemos quando a mercadoria embarca. A fábrica é auditada no local antes de qualquer compromisso."
-      },
-      {
-        question: "Quem está por trás da RouteToAbroad?",
-        answer: "A Route to Abroad LLC, registrada em Wyoming, EUA, com um negócio registrado em Chongqing, China. A empresa é liderada pelo fundador e CEO Minhaj Al Shukoor."
-      }
-    ]
+    title: "O que as pessoas perguntam primeiro"
   },
   cta: {
     title: "Vamos construir a rota juntos.",
@@ -1836,7 +1628,7 @@ const hi: HomeStrings = {
   },
   desks: {
     title: "तीन डेस्क, एक टीम।",
-    lede: "RouteToAbroad अमेरिका में रजिस्टर्ड कंसल्टेंसी है, जो दुनिया भर के छात्रों, यात्रियों और व्यवसायों को चीन से जोड़ती है।",
+    lede: "Route to Abroad दुनिया भर के छात्रों, यात्रियों और व्यवसायों को चीन से जुड़ी उनकी योजनाओं में मदद करता है।",
     eduLabel: "एजुकेशन डेस्क",
     eduTag: "हमारा मुख्य डेस्क",
     eduTitle: "पहले मैसेज से कैंपस गेट तक।",
@@ -1891,7 +1683,7 @@ const hi: HomeStrings = {
       },
       {
         title: "एडमिशन और वीज़ा",
-        body: "एडमिशन लेटर और JW202 ट्रैक; मेडिकल, एम्बेसी अपॉइंटमेंट और इंटरव्यू की तैयारी।"
+        body: "हम प्रवेश पत्र की स्थिति पर नज़र रखने और लागू वीज़ा दस्तावेज़ तैयार करने में मदद करते हैं। ज़रूरत पड़ने पर अपॉइंटमेंट और इंटरव्यू की तैयारी में भी सहायता करते हैं।"
       },
       {
         title: "आगमन",
@@ -1920,41 +1712,15 @@ const hi: HomeStrings = {
     founderRole: "संस्थापक और CEO",
     founderBio: "Minhaj Al Shukoor Route to Abroad की दिशा, पार्टनरशिप और तीनों डेस्क की जवाबदेह डिलीवरी देखते हैं।",
     quote: "आज का विद्यार्थी कल का व्यापारिक साझेदार है।",
-    registered: "रजिस्टर्ड और जवाबदेह",
-    registeredBody: "RouteToAbroad, Route to Abroad LLC के माध्यम से काम करता है — USA के वायोमिंग राज्य के सेक्रेटरी ऑफ़ स्टेट के पास रजिस्टर्ड लिमिटेड लाइबिलिटी कंपनी। चीन में हम चोंगकिंग के रजिस्टर्ड व्यवसाय के माध्यम से काम करते हैं।",
+    registered: "व्यवसाय पंजीकरण",
+    registeredBody: "अमेरिका और चीन के आधिकारिक व्यवसाय रजिस्टर देखें।",
     usLabel: "संयुक्त राज्य",
     cnLabel: "चीन",
     verifyUS: "यहाँ जाँचें wyobiz.wyo.gov",
     verifyCN: "यहाँ जाँचें gsxt.gov.cn"
   },
   faq: {
-    title: "जो सवाल पहले आते हैं",
-    items: [
-      {
-        question: "क्या एडमिशन या छात्रवृत्ति की गारंटी है?",
-        answer: "नहीं। हम एडमिशन की गारंटी नहीं देते, और नकली छात्रवृत्ति पत्र या बदले हुए दस्तावेज़ कभी इस्तेमाल नहीं करते। अंक, बजट और लक्ष्य के हिसाब से मान्यता-प्राप्त विश्वविद्यालय मिलाते हैं, और फ़ाइल ठीक से तैयार करते हैं।"
-      },
-      {
-        question: "आप किन विश्वविद्यालयों के साथ काम करते हैं?",
-        answer: "चीन भर में चालीस से अधिक पार्टनर विश्वविद्यालय, बीजिंग, शंघाई और हांगझोउ समेत। हर एक चीन के शिक्षा मंत्रालय की सूची में है। मेडिकल प्रोग्राम World Directory of Medical Schools में भी होने चाहिए।"
-      },
-      {
-        question: "योजना भेजने के बाद क्या होता है?",
-        answer: "सलाहकार पढ़कर एक कार्य दिवस में जवाब देता है। छात्रों के लिए पहला कदम अंक, बजट और लक्ष्य पर मुफ़्त कॉल है — ईमानदार जवाब, यह भी कि रास्ता सही नहीं है।"
-      },
-      {
-        question: "वीज़ा में मदद मिलेगी?",
-        answer: "हाँ। छात्रों के लिए एडमिशन लेटर और JW202 ट्रैक करते हैं, मेडिकल, एम्बेसी अपॉइंटमेंट और इंटरव्यू में मदद करते हैं। यात्रियों के लिए वीज़ा फ़ाइल, फ़्लाइट, रेल और होटल।"
-      },
-      {
-        question: "ट्रेड डेस्क का भुगतान कैसे होता है?",
-        answer: "सक्सेस फीस मॉडल: माल शिप होने पर भुगतान। किसी भी कमिटमेंट से पहले फ़ैक्टरी का ऑन-साइट ऑडिट।"
-      },
-      {
-        question: "RouteToAbroad के पीछे कौन है?",
-        answer: "Route to Abroad LLC, वायोमिंग, USA में रजिस्टर्ड, और चोंगकिंग, चीन में रजिस्टर्ड व्यवसाय। कंपनी के संस्थापक और CEO Minhaj Al Shukoor हैं।"
-      }
-    ]
+    title: "जो सवाल पहले आते हैं"
   },
   cta: {
     title: "आइए रास्ता साथ बनाएँ।",

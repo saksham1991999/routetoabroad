@@ -97,6 +97,22 @@ const GENERAL_WHATSAPP_MESSAGES = {
 
 export const GENERAL_WHATSAPP_MESSAGE = GENERAL_WHATSAPP_MESSAGES.en;
 
+const PREVIEW_NO_SEND_MESSAGES: Record<Locale, string> = {
+  en: 'Preview: nothing was sent.',
+  ar: 'معاينة: لم يتم إرسال أي شيء.',
+  de: 'Vorschau: Es wurde nichts gesendet.',
+  es: 'Vista previa: no se ha enviado nada.',
+  fr: 'Aperçu : aucun message n’a été envoyé.',
+  hi: 'पूर्वावलोकन: कुछ नहीं भेजा गया।',
+  ja: 'プレビュー：送信されていません。',
+  pt: 'Prévia: nada foi enviado.',
+  zh: '预览：未发送任何内容。',
+};
+
+export function previewNoSendMessage(locale: Locale): string {
+  return PREVIEW_NO_SEND_MESSAGES[locale];
+}
+
 export function whatsappMessageFor(locale: Locale): string {
   return GENERAL_WHATSAPP_MESSAGES[locale];
 }
