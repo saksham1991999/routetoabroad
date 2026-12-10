@@ -21,25 +21,37 @@ const { locale = DEFAULT_LOCALE } = Astro.props;
 const t = GLOSSARY_PAGE[locale];
 const ui = uiFor(locale);
 const p = glossaryPages[locale];
-// The preview's Latin-only bucketing drops the entire Arabic glossary.
- // Preserve the current localized definitions instead of publishing an empty hub.
-const fallback = new Map<string, typeof p.groups>();
+// Preserve all canonical entries and legacy links, preferring approved preview copy.
 const stableId = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-if (!p.groups.length) {
-  for (const [i, term] of GLOSSARY[locale].entries()) {
-    const first = term.term.trim().charAt(0).toUpperCase();
-    const label = /[A-Z]/.test(first) ? first : '#';
-    const id = `letter-${label === '#' ? 'num' : label.toLowerCase()}`;
-    const stable = stableId(GLOSSARY.en[i]?.term ?? term.term) || `term-${i + 1}`;
-    let bucket = fallback.get(label)?.[0];
-    if (!bucket) {
-      bucket = { id, label, terms: [] };
-      fallback.set(label, [bucket]);
-    }
-    bucket.terms.push({ id: stable, copy: [t.categories[term.category], term.term, term.definition] });
+const previewIds: Record<string, string> = {
+  'bill-of-lading-b-l': 'bill-of-lading',
+  'intake-september-march': 'intake-windows',
+  'jw202-form': 'jw202-jw201',
+  'lc-letter-of-credit': 'letter-of-credit',
+  'physical-examination-form': 'physical-exam-form',
+  'tt-telegraphic-transfer': 'telegraphic-transfer',
+  '240-hour-visa-free-transit': 'visa-free-transit',
+};
+const groups = p.groups.map(group => ({ ...group, terms: group.terms.slice() }));
+const byId = new Map(groups.flatMap(group => group.terms.map(term => [term.id, term])));
+const aliases = new Map<string, string>();
+for (const [index, term] of GLOSSARY[locale].entries()) {
+  const stable = stableId(GLOSSARY.en[index]?.term ?? term.term) || `term-${index + 1}`;
+  const approved = previewIds[stable] ?? stable;
+  if (byId.has(approved)) {
+    if (stable !== approved) aliases.set(approved, stable);
+    continue;
   }
+  const first = term.term.trim().charAt(0).toUpperCase();
+  const label = /[A-Z]/.test(first) ? first : '#';
+  let group = groups.find(item => item.label === label);
+  if (!group) {
+    group = { id: `letter-${label === '#' ? 'num' : label.toLowerCase()}`, label, terms: [] };
+    groups.push(group);
+  }
+  group.terms.push({ id: stable, copy: [t.categories[term.category], term.term, term.definition] });
 }
-const groups = p.groups.length ? p.groups : [...fallback.values()].flat().sort((a, b) => a.label.localeCompare(b.label));
+groups.sort((a, b) => a.label.localeCompare(b.label));
 const groupMap = new Set(groups.map((g) => g.label));
 const letters = (groupMap.has('#') ? '#ABCDEFGHIJKLMNOPQRSTUVWXYZ' : 'ABCDEFGHIJKLMNOPQRSTUVWXYZ').split('');
 const terms = groups.flatMap((group) => group.terms);
@@ -107,6 +119,7 @@ const terms = groups.flatMap((group) => group.terms);
             <ol class="terms">
               {g.terms.map(({ id, copy: [category, term, definition] }) => (
                 <li id={id} class="card term-card">
+                  {aliases.has(id) && <span id={aliases.get(id)} aria-hidden="true" />}
                   <p class="term-cat">{category}</p>
                   <h4 class="term-name">{term}</h4>
                   <p class="term-def">{definition}</p>

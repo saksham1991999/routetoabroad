@@ -31,12 +31,12 @@ const fields = panel.content.slice(1);
   description={preview.description}
   path="/tools/timeline-planner"
   locale={locale}
-  jsonLd={preview.faq ? [faqSchema(preview.faq.items)] : []}
   crumbs={[
     { name: t.toolsCrumb, url: translatePath('/tools', locale) },
     { name: t.crumb, url: translatePath('/tools/timeline-planner', locale) },
   ]}
   jsonLd={[
+    ...(preview.faq ? [faqSchema(preview.faq.items)] : []),
     howToSchema({
       name: t.howTo.name,
       description: t.howTo.description,
