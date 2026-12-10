@@ -6,7 +6,7 @@ import ResourceArticleSection from './ResourceArticleSection.astro';
 import { resourceDetails, type DetailKind } from '../../data/preview-resources/details';
 import { beijingFaq } from '../../data/preview-resources/beijing-faq';
 import { articleSchema, faqSchema } from '../../lib/schema';
-import { SITE } from '../../lib/site';
+import { SITE, resourceWhatsAppHref } from '../../lib/site';
 import { localizeHtmlLinks, translatePath, type Locale } from '../../lib/i18n';
 import { uiFor } from '../../i18n/ui';
 import { GUIDES_INDEX } from '../../i18n/pages/guides-index';
@@ -102,7 +102,7 @@ const faqs = enFallback
   : p.faqs.items;
 if (!faqs.length) throw new Error(`Localized resource FAQ missing: ${localId}`);
 const schema = [article, faqSchema(faqs)];
-const action = (href: string) => /^https:\/\/wa\.me\/\d+(?:\?|$)/.test(href) ? href : translatePath('/contact', locale);
+const action = (href: string) => resourceWhatsAppHref(href) ?? translatePath('/contact', locale);
 ---
 <BaseLayout exactMetadata locale={locale} title={p.title} description={p.description} path={path}
   type="article" crumbs={crumbs} jsonLd={schema}
